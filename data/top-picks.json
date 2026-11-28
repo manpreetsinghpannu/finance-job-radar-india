@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T22:00:15.181Z",
+ "generated_at": "2026-11-28T22:53:29.180Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 202,
+   "matching": 203,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -4132,6 +4132,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 3
+  },
+  "https://www.linkedin.com/jobs/view/carbon-credit-management-expert-at-ag-horizon-pvt-ltd-4495365606": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 2
   }
  }
 }
