@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T22:53:29.180Z",
+ "generated_at": "2026-11-28T23:51:22.355Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 203,
+   "matching": 202,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -222,7 +222,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 55,
+   "matching": 54,
    "picks": [
     {
      "title": "Analyst – Fund Accounting",
@@ -3482,16 +3482,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 16
-  },
-  "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Wholesale-Credit-Risk-Support-Intermediate-Analyst_261009393": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 26
-  },
-  "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Fund-Accounting-Specialist_261001126": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 6
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783": {
    "id": "finance",
