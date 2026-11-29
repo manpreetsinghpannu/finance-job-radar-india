@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 29 Nov, 09:15** (UK time) · **779 open roles** at 409 firms · the radar checks every board about once an hour.
+Updated **Sun 29 Nov, 09:52** (UK time) · **779 open roles** at 409 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 29 Nov, 09:05** · hourly scan · checked 99 boards · **2 new roles**
+**Sun 29 Nov, 09:42** · hourly scan · checked 99 boards · **0 new roles**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-pivot-apparel-4495606480) | Pivot Apparel | Mumbai, Maharashtra, India |
-| 2026-11-29 | [Junior Financial Analyst](https://www.linkedin.com/jobs/view/junior-financial-analyst-at-graystone-capital-4494279413) | Graystone Capital | Hyderabad, Telangana, India |
+Nothing new this time. The last scan that found something was **Sun 29 Nov, 09:05** (2: Finance 2); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -63,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 29 November
+
+<sub>Nothing new at: 09:42</sub>
 
 <details>
 <summary><b>09:05</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -1994,25 +1991,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <sub>Nothing new at: 11:11, 10:38</sub>
-
-<details>
-<summary><b>09:43</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-21 | [Associate - Financial Reporting - Hyderabad](https://www.linkedin.com/jobs/view/associate-financial-reporting-hyderabad-at-deloitte-4466505246) | Deloitte | Hyderabad, Telangana, India |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-22 | [Wholesale Credit Risk EMEA Associate - Technology, Media & Telecoms](https://www.linkedin.com/jobs/view/wholesale-credit-risk-emea-associate-technology-media-telecoms-at-jpmorganchase-4449914663) | JPMorganChase | Mumbai, Maharashtra, India |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
 
 ## All open roles by CV
 
