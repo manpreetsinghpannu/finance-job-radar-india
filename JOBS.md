@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 29 Nov, 01:52** (UK time) · **777 open roles** at 408 firms · the radar checks every board about once an hour.
+Updated **Sun 29 Nov, 02:51** (UK time) · **777 open roles** at 408 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 29 Nov, 01:43** · hourly scan · checked 99 boards · **1 new role**
+**Sun 29 Nov, 02:43** · hourly scan · checked 99 boards · **1 new role**
 
-### Finance (FP&A) CV: 1
+### Credit CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-11-29 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-dashpute-and-associates-4494243867) | Dashpute and Associates | Pune Division, Maharashtra, India |
+| 2026-11-28 | [Quant Model Risk Analyst](https://www.linkedin.com/jobs/view/quant-model-risk-analyst-at-jpmorganchase-4432452093) | JPMorganChase | Mumbai, Maharashtra, India |
 
 ## Top picks for each CV
 
@@ -62,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 29 November
+
+<details>
+<summary><b>02:43</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-11-28 | [Quant Model Risk Analyst](https://www.linkedin.com/jobs/view/quant-model-risk-analyst-at-jpmorganchase-4432452093) | JPMorganChase | Mumbai, Maharashtra, India |
+
+</details>
 
 <details>
 <summary><b>01:43</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2047,17 +2058,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 04:42, 03:41, 03:07</sub>
 
-<details>
-<summary><b>02:36</b> · hourly scan · <b>1 new</b> → Consulting 1</summary>
-
-#### Consulting CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| — | [Consultant / Oracle Consolidation / Bengaluru / Finance Transformation / Business Finance](https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-Oracle-Consolidation-Bengaluru-Finance-Transformation-Business-Finance/59276244/) | Deloitte India | Bengaluru |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (319)](#finance-fpa-cv-319) · [Credit (192)](#credit-cv-192) · [Equity (51)](#equity-cv-51) · [Investment (96)](#investment-ib--pe-cv-96) · [Consulting (35)](#consulting-cv-35) · [Real Estate (15)](#real-estate-cv-15) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (28)](#other-fits-no-cv-closely-may-still-be-worth-a-look-28)
@@ -2394,6 +2394,7 @@ Everything matched so far, newest first within each CV: [Finance (319)](#finance
 | 2026-11-28 | [Credit Analyst_Support Services-Credit_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/277564) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | 2026-11-28 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-abc-aditya-birla-housing-finance-limited-4463353657) | ABC - Aditya Birla Housing Finance Limited | Maharashtra, India |
 | 2026-11-28 | [US SMB Underwriting Analyst](https://www.linkedin.com/jobs/view/us-smb-underwriting-analyst-at-flexiple-4496043502) | Flexiple | India |
+| 2026-11-28 | [Quant Model Risk Analyst](https://www.linkedin.com/jobs/view/quant-model-risk-analyst-at-jpmorganchase-4432452093) | JPMorganChase | Mumbai, Maharashtra, India |
 | 2026-11-28 | [Management Trainee-Risk Analyst_SUPPORT SERVICES-Risk Analytics_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/277579) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | 2026-11-28 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-4495367155) | Axis Bank | Davangere, Karnataka, India |
 | 2026-11-28 | [Credit and Collections Specialist](https://www.linkedin.com/jobs/view/credit-and-collections-specialist-at-kroll-4477718299) | Kroll | Mumbai Metropolitan Region |
@@ -2532,7 +2533,6 @@ Everything matched so far, newest first within each CV: [Finance (319)](#finance
 | 2026-11-12 | [Credit Executive](https://www.linkedin.com/jobs/view/credit-executive-at-vinmar-international-4472115447) | Vinmar International | Mumbai Metropolitan Region |
 | 2026-11-12 | [Business Risk Analyst - Supply Chain Finance](https://www.linkedin.com/jobs/view/business-risk-analyst-supply-chain-finance-at-idfc-first-bank-4471999589) | IDFC FIRST Bank | Mumbai, Maharashtra, India |
 | 2026-11-12 | [Credit Executive_Tractors and Farm Equipments (TFE)-Credit_Thane](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/274963) | Kotak Mahindra Bank | Thane, Maharashtra, India |
-| 2026-11-12 | [Analyst - Liquidity Risk Reporting](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Chennai-DLF-IT-Park/Analyst---Liquidity-Risk-Reporting_JR-0000134751) | Barclays | Chennai, DLF IT Park |
 | 2026-11-12 | [Quantitative Analytics Market Risk Modeler](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Mumbai-Nirlon-Knowledge-Park-BX-9th--11-12-floor/Quantitative-Analytics-Market-Risk-Modeler_JR-0000128143-1) | Barclays | Mumbai, Nirlon Knowledge Park (BX) 9th & 11-12 flo |
 | 2026-11-12 | [Associate Consultant - Debt](https://www.linkedin.com/jobs/view/associate-consultant-debt-at-kpmg-india-4472328250) | KPMG India | Gurgaon, Haryana, India |
 | 2026-11-12 | [Market Risk Officer](https://www.linkedin.com/jobs/view/market-risk-officer-at-bnp-paribas-4490360717) | BNP Paribas | Mumbai, Maharashtra, India |
@@ -2886,6 +2886,7 @@ Everything matched so far, newest first within each CV: [Finance (319)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 29 Nov, 02:45 | Analyst - Liquidity Risk Reporting | Barclays |
 | Sat 28 Nov, 23:45 | Wholesale Credit Risk Support Intermediate Analyst | Citi |
 | Sat 28 Nov, 23:45 | Fund Accounting Specialist | Citi |
 | Sat 28 Nov, 20:43 | Fund Accounting Supervisor | Intellectual Capital HR Consulting Pvt. Ltd. |
@@ -3003,6 +3004,5 @@ Everything matched so far, newest first within each CV: [Finance (319)](#finance
 | Sun 22 Nov, 11:13 | Credit Associate | PInterview- Management Consultant Coaching |
 | Sun 22 Nov, 08:54 | IN_Associate_ Financial Due Diligence /Transaction Services _Deals_Advisory_Bangalore | PwC India |
 | Sun 22 Nov, 03:08 | FP&A Analyst (Remote) | Joblet-AI |
-| Sun 22 Nov, 02:38 | Financial Analyst | Jobs4PanIndia |
 
 </details>

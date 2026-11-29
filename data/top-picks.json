@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T01:52:37.766Z",
+ "generated_at": "2026-11-29T02:51:30.091Z",
  "order": [
   "finance",
   "credit",
@@ -1177,11 +1177,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 4
-  },
-  "https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Chennai-DLF-IT-Park/Analyst---Liquidity-Risk-Reporting_JR-0000134751": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
   },
   "https://southasiacareers.deloitte.com/job/Bengaluru-Analyst-Finance-AI-Implementation-Bengaluru-Finance-Transformation-Finance-Strategy/61496144/": {
    "id": "consulting",
@@ -4137,6 +4132,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/quant-model-risk-analyst-at-jpmorganchase-4432452093": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 17
   }
  }
 }
