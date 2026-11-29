@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 29 Nov, 17:50** (UK time) · **785 open roles** at 414 firms · the radar checks every board about once an hour.
+Updated **Sun 29 Nov, 18:09** (UK time) · **786 open roles** at 415 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 29 Nov, 17:42** · hourly scan · checked 99 boards · **1 new role**
+**Sun 29 Nov, 18:00** · hourly scan · checked 99 boards · **2 new roles**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-11-29 | [Financial Reporting](https://www.linkedin.com/jobs/view/financial-reporting-at-makemytrip-4428833379) | MakeMyTrip | Gurgaon, Haryana, India |
+| 2026-11-29 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4495606691) | Rutway wellness pvt ltd | Ajmer, Rajasthan, India |
+
+### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-11-29 | [Investment Banking Associate](https://www.linkedin.com/jobs/view/investment-banking-associate-at-spa-merchant-bankers-ltd-4495610689) | SPA Merchant Bankers Ltd | Delhi, India |
 
 ## Top picks for each CV
 
@@ -37,7 +43,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Equity Research Analyst - Global Research Center, Mumbai](https://www.linkedin.com/jobs/view/equity-research-analyst-global-research-center-mumbai-at-jpmorganchase-4487297697) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-26
 2. [Equity Research Analyst (Industrial Goods)](https://www.linkedin.com/jobs/view/equity-research-analyst-industrial-goods-at-aviva-india-4493400369) · Aviva India · Mumbai, Maharashtra, India · posted 2026-11-25
 
-**Investment (IB / PE) CV** (116 matching)
+**Investment (IB / PE) CV** (117 matching)
 
 1. [Investment Banking Analyst - CA, Debt Syndication, Private Equity](https://www.linkedin.com/jobs/view/investment-banking-analyst-ca-debt-syndication-private-equity-at-prp-professional-edge-associates-pvt-ltd-4491133079) · PRP Professional Edge Associates Pvt Ltd · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate](https://www.linkedin.com/jobs/view/assurance-financial-markets-valuation-private-equity-private-credit-associate-at-pwc-acceleration-center-india-4491920264) · PwC Acceleration Center India · Kolkata, West Bengal, India · posted 2026-11-20
@@ -64,13 +70,19 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Sunday 29 November
 
 <details>
-<summary><b>17:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+<summary><b>18:00</b> · hourly scan · <b>2 new</b> → Finance 1 · Investment 1</summary>
 
 #### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-11-29 | [Financial Reporting](https://www.linkedin.com/jobs/view/financial-reporting-at-makemytrip-4428833379) | MakeMyTrip | Gurgaon, Haryana, India |
+| 2026-11-29 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4495606691) | Rutway wellness pvt ltd | Ajmer, Rajasthan, India |
+
+#### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-11-29 | [Investment Banking Associate](https://www.linkedin.com/jobs/view/investment-banking-associate-at-spa-merchant-bankers-ltd-4495610689) | SPA Merchant Bankers Ltd | Delhi, India |
 
 </details>
 
@@ -1994,7 +2006,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (325)](#finance-fpa-cv-325) · [Credit (194)](#credit-cv-194) · [Equity (50)](#equity-cv-50) · [Investment (96)](#investment-ib--pe-cv-96) · [Consulting (35)](#consulting-cv-35) · [Real Estate (15)](#real-estate-cv-15) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (29)](#other-fits-no-cv-closely-may-still-be-worth-a-look-29)
+Everything matched so far, newest first within each CV: [Finance (325)](#finance-fpa-cv-325) · [Credit (194)](#credit-cv-194) · [Equity (50)](#equity-cv-50) · [Investment (97)](#investment-ib--pe-cv-97) · [Consulting (35)](#consulting-cv-35) · [Real Estate (15)](#real-estate-cv-15) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (29)](#other-fits-no-cv-closely-may-still-be-worth-a-look-29)
 
 ### Finance (FP&A) CV: 325
 
@@ -2005,7 +2017,7 @@ Everything matched so far, newest first within each CV: [Finance (325)](#finance
 | 2026-11-29 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-ecolibrium-4494291220) | Ecolibrium | Bangalore Urban, Karnataka, India |
 | 2026-11-29 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-dashpute-and-associates-4494243867) | Dashpute and Associates | Pune Division, Maharashtra, India |
 | 2026-11-29 | [Cost Accountant, Vadodara, GUJ](https://www.linkedin.com/jobs/view/cost-accountant-vadodara-guj-at-trelleborg-sealing-solutions-4476283609) | Trelleborg Sealing Solutions | Vadodara, Gujarat, India |
-| 2026-11-29 | [Financial Reporting](https://www.linkedin.com/jobs/view/financial-reporting-at-makemytrip-4428833379) | MakeMyTrip | Gurgaon, Haryana, India |
+| 2026-11-29 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4495606691) | Rutway wellness pvt ltd | Ajmer, Rajasthan, India |
 | 2026-11-28 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-altum-credo-home-finance-private-limited-4494222999) | Altum Credo Home Finance Private Limited | Pune Division, Maharashtra, India |
 | 2026-11-28 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-4495367762) | Global Giant In Construction Space | Noida, Uttar Pradesh, India |
 | 2026-11-28 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-rehbar-financial-services-4495379543) | Rehbar Financial Services | Bengaluru, Karnataka, India |
@@ -2580,10 +2592,11 @@ Everything matched so far, newest first within each CV: [Finance (325)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 96
+### Investment (IB / PE) CV: 97
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-11-29 | [Investment Banking Associate](https://www.linkedin.com/jobs/view/investment-banking-associate-at-spa-merchant-bankers-ltd-4495610689) | SPA Merchant Bankers Ltd | Delhi, India |
 | 2026-11-28 | [Team Member - Valuation & IFRS](https://www.linkedin.com/jobs/view/team-member-valuation-ifrs-at-aditya-birla-health-insurance-company-limited-4463351993) | Aditya Birla Health Insurance Company Limited | Maharashtra, India |
 | 2026-11-27 | [Investment Banking Analyst (Front office) - Officer](https://www.linkedin.com/jobs/view/investment-banking-analyst-front-office-officer-at-citi-4486902954) | Citi | Mumbai, Maharashtra, India |
 | 2026-11-27 | [Financial Modelling Analyst – Private Equity & Credit (Remote)](https://www.linkedin.com/jobs/view/financial-modelling-analyst-%E2%80%93-private-equity-credit-remote-at-bullpen-talent-4488111669) | Bullpen Talent | India |
