@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 29 Nov, 10:52** (UK time) · **781 open roles** at 410 firms · the radar checks every board about once an hour.
+Updated **Sun 29 Nov, 11:18** (UK time) · **781 open roles** at 410 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 29 Nov, 10:45** · hourly scan · checked 99 boards · **2 new roles**
+**Sun 29 Nov, 11:10** · hourly scan · checked 99 boards · **0 new roles**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-29 | [Cost Accountant, Vadodara, GUJ](https://www.linkedin.com/jobs/view/cost-accountant-vadodara-guj-at-trelleborg-sealing-solutions-4476283609) | Trelleborg Sealing Solutions | Vadodara, Gujarat, India |
-| 2026-11-28 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-workday-4485843195) | Workday | Pune/Pimpri-Chinchwad Area |
+Nothing new this time. The last scan that found something was **Sun 29 Nov, 10:45** (2: Finance 2); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -63,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 29 November
+
+<sub>Nothing new at: 11:10</sub>
 
 <details>
 <summary><b>10:45</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -2007,8 +2004,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 11:11</sub>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (322)](#finance-fpa-cv-322) · [Credit (193)](#credit-cv-193) · [Equity (51)](#equity-cv-51) · [Investment (96)](#investment-ib--pe-cv-96) · [Consulting (35)](#consulting-cv-35) · [Real Estate (15)](#real-estate-cv-15) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (28)](#other-fits-no-cv-closely-may-still-be-worth-a-look-28)
@@ -2837,7 +2832,7 @@ Everything matched so far, newest first within each CV: [Finance (322)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>116 roles taken off the list because the firm closed the posting</summary>
+<summary>114 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2955,7 +2950,5 @@ Everything matched so far, newest first within each CV: [Finance (322)](#finance
 | Sun 22 Nov, 18:45 | Financial Analyst - AR & AP | Cancard Inc. |
 | Sun 22 Nov, 18:44 | Accountant | ADCO |
 | Sun 22 Nov, 15:38 | Consultant - Financial Institutions & Counterparty Risk | Northern Trust |
-| Sun 22 Nov, 11:13 | FP&A Advisor | Shell |
-| Sun 22 Nov, 11:13 | Credit Associate | PInterview- Management Consultant Coaching |
 
 </details>
