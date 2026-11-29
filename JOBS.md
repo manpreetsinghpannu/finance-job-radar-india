@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 29 Nov, 06:51** (UK time) · **777 open roles** at 407 firms · the radar checks every board about once an hour.
+Updated **Sun 29 Nov, 07:49** (UK time) · **777 open roles** at 407 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 29 Nov, 06:41** · hourly scan · checked 99 boards · **0 new roles**
+**Sun 29 Nov, 07:41** · hourly scan · checked 99 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sun 29 Nov, 03:00** (1: Credit 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 29 November
 
-<sub>Nothing new at: 06:41, 05:42, 04:42, 03:42</sub>
+<sub>Nothing new at: 07:41, 06:41, 05:42, 04:42, 03:42</sub>
 
 <details>
 <summary><b>03:00</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -2016,8 +2016,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-11-22 | [Credit Underwriter - Credit Analysis, Home Loans](https://www.linkedin.com/jobs/view/credit-underwriter-credit-analysis-home-loans-at-acura-solutions-ltd-4493174532) | ACURA SOLUTIONS LTD | Bengaluru, Karnataka, India |
 
 </details>
-
-<sub>Nothing new at: 07:36</sub>
 
 ## All open roles by CV
 
