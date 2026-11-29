@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T13:51:51.913Z",
+ "generated_at": "2026-11-29T14:51:31.274Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 185,
+   "matching": 186,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -4166,6 +4166,11 @@
   "https://www.linkedin.com/jobs/view/accountant-at-naxose-4495383678": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/credit-officer-at-sk-finance-ltd-4495602843": {
+   "id": "credit",
+   "cv": "Credit CV",
    "score": 8
   }
  }
