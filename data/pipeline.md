@@ -1176,5 +1176,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/junior-financial-analyst-at-graystone-capital-4494279413 | Graystone Capital | Junior Financial Analyst | Hyderabad, Telangana, India | posted: 2026-11-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/cost-accountant-vadodara-guj-at-trelleborg-sealing-solutions-4476283609 | Trelleborg Sealing Solutions | Cost Accountant, Vadodara, GUJ | Vadodara, Gujarat, India | posted: 2026-11-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-workday-4485843195 | Workday | Accountant | Pune/Pimpri-Chinchwad Area | posted: 2026-11-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/cost-and-management-accountants-cma-articleship-15-months-1-at-holcim-4463351288 | Holcim | Cost and Management Accountants (CMA)- Articleship- 15 months 1 | Navi Mumbai, Maharashtra, India | posted: 2026-11-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-naxose-4495383678 | Naxose | Accountant | Thrissur, Kerala, India | posted: 2026-11-28 | note: via LinkedIn
 
 ## Processed
