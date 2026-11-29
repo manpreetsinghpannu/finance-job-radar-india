@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 29 Nov, 02:51** (UK time) · **777 open roles** at 408 firms · the radar checks every board about once an hour.
+Updated **Sun 29 Nov, 03:09** (UK time) · **778 open roles** at 408 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 29 Nov, 02:43** · hourly scan · checked 99 boards · **1 new role**
+**Sun 29 Nov, 03:00** · hourly scan · checked 99 boards · **1 new role**
 
 ### Credit CV: 1
 
@@ -27,7 +27,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
 
-**Credit CV** (184 matching)
+**Credit CV** (185 matching)
 
 1. [Wholesale Credit Risk Analyst](https://www.linkedin.com/jobs/view/wholesale-credit-risk-analyst-at-jpmorganchase-4490184706) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Wholesale Credit Risk Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210806803) · JPMorgan Chase · Mumbai, Maharashtra, India · posted 2026-11-16
@@ -64,7 +64,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Sunday 29 November
 
 <details>
-<summary><b>02:43</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
+<summary><b>03:00</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
 
 #### Credit CV: 1
 
@@ -2056,11 +2056,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 04:42, 03:41, 03:07</sub>
+<sub>Nothing new at: 04:42, 03:41</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (319)](#finance-fpa-cv-319) · [Credit (192)](#credit-cv-192) · [Equity (51)](#equity-cv-51) · [Investment (96)](#investment-ib--pe-cv-96) · [Consulting (35)](#consulting-cv-35) · [Real Estate (15)](#real-estate-cv-15) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (28)](#other-fits-no-cv-closely-may-still-be-worth-a-look-28)
+Everything matched so far, newest first within each CV: [Finance (319)](#finance-fpa-cv-319) · [Credit (193)](#credit-cv-193) · [Equity (51)](#equity-cv-51) · [Investment (96)](#investment-ib--pe-cv-96) · [Consulting (35)](#consulting-cv-35) · [Real Estate (15)](#real-estate-cv-15) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (28)](#other-fits-no-cv-closely-may-still-be-worth-a-look-28)
 
 ### Finance (FP&A) CV: 319
 
@@ -2386,7 +2386,7 @@ Everything matched so far, newest first within each CV: [Finance (319)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 192
+### Credit CV: 193
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2882,7 +2882,7 @@ Everything matched so far, newest first within each CV: [Finance (319)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>118 roles taken off the list because the firm closed the posting</summary>
+<summary>116 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -3003,6 +3003,5 @@ Everything matched so far, newest first within each CV: [Finance (319)](#finance
 | Sun 22 Nov, 11:13 | FP&A Advisor | Shell |
 | Sun 22 Nov, 11:13 | Credit Associate | PInterview- Management Consultant Coaching |
 | Sun 22 Nov, 08:54 | IN_Associate_ Financial Due Diligence /Transaction Services _Deals_Advisory_Bangalore | PwC India |
-| Sun 22 Nov, 03:08 | FP&A Analyst (Remote) | Joblet-AI |
 
 </details>

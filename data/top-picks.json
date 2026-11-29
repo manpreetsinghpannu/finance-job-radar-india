@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T02:51:30.091Z",
+ "generated_at": "2026-11-29T03:09:32.166Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 184,
+   "matching": 185,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
