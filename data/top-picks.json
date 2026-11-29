@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T01:04:01.358Z",
+ "generated_at": "2026-11-29T01:52:37.766Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 337,
+   "matching": 339,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -4132,6 +4132,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/accountant-at-dashpute-and-associates-4494243867": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
