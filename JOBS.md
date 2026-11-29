@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 29 Nov, 20:09** (UK time) · **788 open roles** at 417 firms · the radar checks every board about once an hour.
+Updated **Sun 29 Nov, 20:49** (UK time) · **787 open roles** at 418 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 29 Nov, 20:00** · hourly scan · checked 99 boards · **2 new roles**
+**Sun 29 Nov, 20:40** · hourly scan · checked 99 boards · **1 new role**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-29 | [Financial Reporting Analyst](https://www.linkedin.com/jobs/view/financial-reporting-analyst-at-bisways-consulting-group-4495610763) | BISWAYS CONSULTING GROUP | Chennai, Tamil Nadu, India |
-
-### Credit CV: 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-11-29 | [ACH- Credit - SME Retail - Hyderabad](https://www.linkedin.com/jobs/view/ach-credit-sme-retail-hyderabad-at-aditya-birla-capital-4463366381) | Aditya Birla Capital | Telangana, India |
+| 2026-11-29 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-flexing-it%C2%AE-4496096211) | Flexing It® | Mumbai, Maharashtra, India |
 
 ## Top picks for each CV
 
@@ -38,22 +32,22 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Wholesale Credit Risk Analyst](https://www.linkedin.com/jobs/view/wholesale-credit-risk-analyst-at-jpmorganchase-4490184706) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Wholesale Credit Risk Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210806803) · JPMorgan Chase · Mumbai, Maharashtra, India · posted 2026-11-16
 
-**Equity CV** (68 matching)
+**Equity CV** (67 matching)
 
 1. [Equity Research Analyst - Global Research Center, Mumbai](https://www.linkedin.com/jobs/view/equity-research-analyst-global-research-center-mumbai-at-jpmorganchase-4487297697) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-26
 2. [Equity Research Analyst (Industrial Goods)](https://www.linkedin.com/jobs/view/equity-research-analyst-industrial-goods-at-aviva-india-4493400369) · Aviva India · Mumbai, Maharashtra, India · posted 2026-11-25
 
-**Investment (IB / PE) CV** (117 matching)
+**Investment (IB / PE) CV** (115 matching)
 
 1. [Investment Banking Analyst - CA, Debt Syndication, Private Equity](https://www.linkedin.com/jobs/view/investment-banking-analyst-ca-debt-syndication-private-equity-at-prp-professional-edge-associates-pvt-ltd-4491133079) · PRP Professional Edge Associates Pvt Ltd · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate](https://www.linkedin.com/jobs/view/assurance-financial-markets-valuation-private-equity-private-credit-associate-at-pwc-acceleration-center-india-4491920264) · PwC Acceleration Center India · Kolkata, West Bengal, India · posted 2026-11-20
 
-**Consulting CV** (60 matching)
+**Consulting CV** (59 matching)
 
 1. [Corporate Strategy Analyst](https://www.linkedin.com/jobs/view/corporate-strategy-analyst-at-erm-4494246012) · ERM · Greater Kolkata Area · posted 2026-11-28
 2. [Operations & Strategy Analyst](https://www.linkedin.com/jobs/view/operations-strategy-analyst-at-samarthya-financial-services-pvt-ltd-4493880505) · Samarthya Financial Services Pvt Ltd · Hyderabad, Telangana, India · posted 2026-11-27
 
-**Real Estate CV** (48 matching)
+**Real Estate CV** (47 matching)
 
 1. [Property Accountant, Commercial Real Estate](https://www.linkedin.com/jobs/view/property-accountant-commercial-real-estate-at-versatile-club-employer-of-record-4493750532) · Versatile Club Employer of Record · India · posted 2026-11-23
 2. [Asset & Wealth Management (Private)– Real Estate Asset Management Analyst - Bengaluru](https://www.linkedin.com/jobs/view/asset-wealth-management-private-%E2%80%93-real-estate-asset-management-analyst-bengaluru-at-goldman-sachs-4463871045) · Goldman Sachs · Bengaluru, Karnataka, India · posted 2026-11-13
@@ -68,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 29 November
+
+<details>
+<summary><b>20:40</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-11-29 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-flexing-it%C2%AE-4496096211) | Flexing It® | Mumbai, Maharashtra, India |
+
+</details>
 
 <details>
 <summary><b>20:00</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
@@ -1986,28 +1991,18 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 23:39, 22:52, 22:39, 21:39</sub>
 
-<details>
-<summary><b>20:40</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-22 | [Accountant (Invoice To Cash)](https://www.linkedin.com/jobs/view/accountant-invoice-to-cash-at-caterpillar-inc-4482441835) | Caterpillar Inc. | Bengaluru East, Karnataka, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (327)](#finance-fpa-cv-327) · [Credit (195)](#credit-cv-195) · [Equity (50)](#equity-cv-50) · [Investment (97)](#investment-ib--pe-cv-97) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (29)](#other-fits-no-cv-closely-may-still-be-worth-a-look-29)
+Everything matched so far, newest first within each CV: [Finance (328)](#finance-fpa-cv-328) · [Credit (195)](#credit-cv-195) · [Equity (50)](#equity-cv-50) · [Investment (95)](#investment-ib--pe-cv-95) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (29)](#other-fits-no-cv-closely-may-still-be-worth-a-look-29)
 
-### Finance (FP&A) CV: 327
+### Finance (FP&A) CV: 328
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-11-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-pivot-apparel-4495606480) | Pivot Apparel | Mumbai, Maharashtra, India |
 | 2026-11-29 | [Junior Financial Analyst](https://www.linkedin.com/jobs/view/junior-financial-analyst-at-graystone-capital-4494279413) | Graystone Capital | Hyderabad, Telangana, India |
 | 2026-11-29 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-ecolibrium-4494291220) | Ecolibrium | Bangalore Urban, Karnataka, India |
+| 2026-11-29 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-flexing-it%C2%AE-4496096211) | Flexing It® | Mumbai, Maharashtra, India |
 | 2026-11-29 | [Financial Reporting Analyst](https://www.linkedin.com/jobs/view/financial-reporting-analyst-at-bisways-consulting-group-4495610763) | BISWAYS CONSULTING GROUP | Chennai, Tamil Nadu, India |
 | 2026-11-29 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-dashpute-and-associates-4494243867) | Dashpute and Associates | Pune Division, Maharashtra, India |
 | 2026-11-29 | [Cost Accountant, Vadodara, GUJ](https://www.linkedin.com/jobs/view/cost-accountant-vadodara-guj-at-trelleborg-sealing-solutions-4476283609) | Trelleborg Sealing Solutions | Vadodara, Gujarat, India |
@@ -2588,7 +2583,7 @@ Everything matched so far, newest first within each CV: [Finance (327)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 97
+### Investment (IB / PE) CV: 95
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2667,7 +2662,6 @@ Everything matched so far, newest first within each CV: [Finance (327)](#finance
 | 2026-11-12 | [Capital Markets Operations Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Operations-Associate_AIOC-S01674582) | Accenture | Mumbai |
 | 2026-11-11 | [Wells Fargo Investment Banking Analyst (Securities Research Associate)](https://www.linkedin.com/jobs/view/wells-fargo-investment-banking-analyst-securities-research-associate-at-wells-fargo-4489993145) | Wells Fargo | Greater Hyderabad Area |
 | 2026-11-11 | [Hiring Private Equity Accounting Professionals!](https://www.linkedin.com/jobs/view/hiring-private-equity-accounting-professionals%21-at-ss-c-technologies-4219655014) | SS&C Technologies | Navi Mumbai, Maharashtra, India |
-| 2026-11-11 | [Consultant - Portfolio Valuations (Equity Valuation)](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30051769) | KPMG India | Gurgaon, Haryana, India |
 | 2026-11-11 | [Consultant - Business Valuation](https://www.linkedin.com/jobs/view/consultant-business-valuation-at-kpmg-india-4462995406) | KPMG India | Gurgaon, Haryana, India |
 | 2026-11-11 | [Fund Accounting : Private Equity/ Real estate](https://www.linkedin.com/jobs/view/fund-accounting-private-equity-real-estate-at-mnc-4480850263) | MNC | Pune City, Maharashtra, India |
 | 2026-11-11 | [Team Member - Treasury & Corporate Finance](https://www.linkedin.com/jobs/view/team-member-treasury-corporate-finance-at-adani-ports-and-sez-4464475303) | Adani Ports and SEZ | Ahmedabad, Gujarat, India |
@@ -2679,7 +2673,6 @@ Everything matched so far, newest first within each CV: [Finance (327)](#finance
 | 2026-11-09 | [Associate - Strategic Advisory (India Coverage)](https://www.linkedin.com/jobs/view/associate-strategic-advisory-india-coverage-at-pjt-partners-4487959405) | PJT Partners | Mumbai, Maharashtra, India |
 | 2026-11-09 | [Associate Consultant- M&A](https://www.linkedin.com/jobs/view/associate-consultant-m-a-at-kpmg-india-4479987470) | KPMG India | Gurgaon, Haryana, India |
 | 2026-11-09 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01674087-1) | Accenture | Bengaluru |
-| 2026-11-09 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01674090-1) | Accenture | Bengaluru |
 | 2026-11-09 | [Capital Markets Operations Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Operations-Analyst_AIOC-S01674091-1) | Accenture | Bengaluru |
 | 2026-11-09 | [Capital Markets Operations Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Operations-Analyst_AIOC-S01674095-1) | Accenture | Bengaluru |
 | 2026-11-09 | [Investment Associate](https://www.linkedin.com/jobs/view/investment-associate-at-partnerone-4489137574) | PartnerOne | India |
@@ -2832,10 +2825,12 @@ Everything matched so far, newest first within each CV: [Finance (327)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>111 roles taken off the list because the firm closed the posting</summary>
+<summary>113 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 29 Nov, 20:40 | Consultant - Portfolio Valuations (Equity Valuation) | KPMG India |
+| Sun 29 Nov, 20:40 | Capital Markets Services Analyst | Accenture |
 | Sun 29 Nov, 20:02 | Consultant-Finance Transformation Pune | KPMG India |
 | Sun 29 Nov, 15:43 | Product Research Analyst -1 to 3 years of experience in investment research, financial advisory - CA with CFA level 2&3( Nariman Point - Mumbai) | Talent Corner HR Services Pvt Ltd |
 | Sun 29 Nov, 05:49 | Chartered Accountant | HAIR RAP BY YOYO |
