@@ -1169,5 +1169,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/us-smb-underwriting-analyst-at-flexiple-4496043502 | Flexiple | US SMB Underwriting Analyst | India | posted: 2026-11-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-and-collections-specialist-at-kroll-4477718299 | Kroll | Credit and Collections Specialist | Mumbai Metropolitan Region | posted: 2026-11-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/carbon-credit-management-expert-at-ag-horizon-pvt-ltd-4495365606 | AG Horizon Pvt. Ltd. | Carbon Credit Management Expert | Gurugram, Haryana, India | posted: 2026-11-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/mrgr-treasury-associate-at-jpmorganchase-4406809578 | JPMorganChase | MRGR Treasury- Associate | Bengaluru, Karnataka, India | posted: 2026-11-28 | note: via LinkedIn
 
 ## Processed
