@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T18:47:27.498Z",
+ "generated_at": "2026-11-29T19:50:25.782Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 346,
+   "matching": 347,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 186,
+   "matching": 187,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -158,7 +158,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 61,
+   "matching": 60,
    "picks": [
     {
      "title": "Corporate Strategy Analyst",
@@ -222,7 +222,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 51,
+   "matching": 52,
    "picks": [
     {
      "title": "Fund Accounting or Reporting Analyst",
@@ -862,11 +862,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 6
-  },
-  "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30051754": {
-   "id": "consulting",
-   "cv": "Consulting CV",
-   "score": 8
   },
   "https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-APM-Scrum-Master-Bengaluru-Finance-Transformation-Finance-Strategy/61420644/": {
    "id": "consulting",
@@ -4186,6 +4181,21 @@
   "https://www.linkedin.com/jobs/view/financial-reporting-at-makemytrip-4428833379": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/financial-reporting-analyst-at-bisways-consulting-group-4495610763": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-flexing-it%C2%AE-4496096211": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/ach-credit-sme-retail-hyderabad-at-aditya-birla-capital-4463366381": {
+   "id": "credit",
+   "cv": "Credit CV",
    "score": 8
   }
  }

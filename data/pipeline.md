@@ -1183,5 +1183,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/accountant-4495606691 | Rutway wellness pvt ltd | Accountant | Ajmer, Rajasthan, India | posted: 2026-11-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-at-spa-merchant-bankers-ltd-4495610689 | SPA Merchant Bankers Ltd | Investment Banking Associate | Delhi, India | posted: 2026-11-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-reporting-at-makemytrip-4428833379 | MakeMyTrip | Financial Reporting | Gurgaon, Haryana, India | posted: 2026-11-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-reporting-analyst-at-bisways-consulting-group-4495610763 | BISWAYS CONSULTING GROUP | Financial Reporting Analyst | Chennai, Tamil Nadu, India | posted: 2026-11-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-flexing-it%C2%AE-4496096211 | Flexing It® | Finance Business Partner | Mumbai, Maharashtra, India | posted: 2026-11-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/ach-credit-sme-retail-hyderabad-at-aditya-birla-capital-4463366381 | Aditya Birla Capital | ACH- Credit - SME Retail - Hyderabad | Telangana, India | posted: 2026-11-29 | note: via LinkedIn
 
 ## Processed
