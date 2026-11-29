@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T03:09:32.166Z",
+ "generated_at": "2026-11-29T03:49:10.967Z",
  "order": [
   "finance",
   "credit",
@@ -1177,6 +1177,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 4
+  },
+  "https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Chennai-DLF-IT-Park/Analyst---Liquidity-Risk-Reporting_JR-0000134751": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 8
   },
   "https://southasiacareers.deloitte.com/job/Bengaluru-Analyst-Finance-AI-Implementation-Bengaluru-Finance-Transformation-Finance-Strategy/61496144/": {
    "id": "consulting",
