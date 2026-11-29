@@ -1174,5 +1174,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/quant-model-risk-analyst-at-jpmorganchase-4432452093 | JPMorganChase | Quant Model Risk Analyst | Mumbai, Maharashtra, India | posted: 2026-11-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-pivot-apparel-4495606480 | Pivot Apparel | Financial Analyst | Mumbai, Maharashtra, India | posted: 2026-11-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/junior-financial-analyst-at-graystone-capital-4494279413 | Graystone Capital | Junior Financial Analyst | Hyderabad, Telangana, India | posted: 2026-11-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/cost-accountant-vadodara-guj-at-trelleborg-sealing-solutions-4476283609 | Trelleborg Sealing Solutions | Cost Accountant, Vadodara, GUJ | Vadodara, Gujarat, India | posted: 2026-11-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-workday-4485843195 | Workday | Accountant | Pune/Pimpri-Chinchwad Area | posted: 2026-11-28 | note: via LinkedIn
 
 ## Processed
