@@ -1182,5 +1182,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-ecolibrium-4494291220 | Ecolibrium | FP&A Analyst | Bangalore Urban, Karnataka, India | posted: 2026-11-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-4495606691 | Rutway wellness pvt ltd | Accountant | Ajmer, Rajasthan, India | posted: 2026-11-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-at-spa-merchant-bankers-ltd-4495610689 | SPA Merchant Bankers Ltd | Investment Banking Associate | Delhi, India | posted: 2026-11-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-reporting-at-makemytrip-4428833379 | MakeMyTrip | Financial Reporting | Gurgaon, Haryana, India | posted: 2026-11-29 | note: via LinkedIn
 
 ## Processed
