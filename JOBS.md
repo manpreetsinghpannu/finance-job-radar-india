@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 29 Nov, 08:52** (UK time) · **777 open roles** at 407 firms · the radar checks every board about once an hour.
+Updated **Sun 29 Nov, 09:15** (UK time) · **779 open roles** at 409 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,20 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 29 Nov, 08:43** · hourly scan · checked 99 boards · **0 new roles**
+**Sun 29 Nov, 09:05** · hourly scan · checked 99 boards · **2 new roles**
 
-Nothing new this time. The last scan that found something was **Sun 29 Nov, 03:00** (1: Credit 1); open it in the scan log below.
+### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-11-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-pivot-apparel-4495606480) | Pivot Apparel | Mumbai, Maharashtra, India |
+| 2026-11-29 | [Junior Financial Analyst](https://www.linkedin.com/jobs/view/junior-financial-analyst-at-graystone-capital-4494279413) | Graystone Capital | Hyderabad, Telangana, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (338 matching)
+**Finance (FP&A) CV** (340 matching)
 
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
@@ -59,7 +64,19 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 29 November
 
-<sub>Nothing new at: 08:43, 07:41, 06:41, 05:42, 04:42, 03:42</sub>
+<details>
+<summary><b>09:05</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-11-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-pivot-apparel-4495606480) | Pivot Apparel | Mumbai, Maharashtra, India |
+| 2026-11-29 | [Junior Financial Analyst](https://www.linkedin.com/jobs/view/junior-financial-analyst-at-graystone-capital-4494279413) | Graystone Capital | Hyderabad, Telangana, India |
+
+</details>
+
+<sub>Nothing new at: 07:41, 06:41, 05:42, 04:42, 03:42</sub>
 
 <details>
 <summary><b>03:00</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -1999,12 +2016,14 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (318)](#finance-fpa-cv-318) · [Credit (193)](#credit-cv-193) · [Equity (51)](#equity-cv-51) · [Investment (96)](#investment-ib--pe-cv-96) · [Consulting (35)](#consulting-cv-35) · [Real Estate (15)](#real-estate-cv-15) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (28)](#other-fits-no-cv-closely-may-still-be-worth-a-look-28)
+Everything matched so far, newest first within each CV: [Finance (320)](#finance-fpa-cv-320) · [Credit (193)](#credit-cv-193) · [Equity (51)](#equity-cv-51) · [Investment (96)](#investment-ib--pe-cv-96) · [Consulting (35)](#consulting-cv-35) · [Real Estate (15)](#real-estate-cv-15) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (28)](#other-fits-no-cv-closely-may-still-be-worth-a-look-28)
 
-### Finance (FP&A) CV: 318
+### Finance (FP&A) CV: 320
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-11-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-pivot-apparel-4495606480) | Pivot Apparel | Mumbai, Maharashtra, India |
+| 2026-11-29 | [Junior Financial Analyst](https://www.linkedin.com/jobs/view/junior-financial-analyst-at-graystone-capital-4494279413) | Graystone Capital | Hyderabad, Telangana, India |
 | 2026-11-29 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-dashpute-and-associates-4494243867) | Dashpute and Associates | Pune Division, Maharashtra, India |
 | 2026-11-28 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-altum-credo-home-finance-private-limited-4494222999) | Altum Credo Home Finance Private Limited | Pune Division, Maharashtra, India |
 | 2026-11-28 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-4495367762) | Global Giant In Construction Space | Noida, Uttar Pradesh, India |
@@ -2821,7 +2840,7 @@ Everything matched so far, newest first within each CV: [Finance (318)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>117 roles taken off the list because the firm closed the posting</summary>
+<summary>116 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2941,6 +2960,5 @@ Everything matched so far, newest first within each CV: [Finance (318)](#finance
 | Sun 22 Nov, 15:38 | Consultant - Financial Institutions & Counterparty Risk | Northern Trust |
 | Sun 22 Nov, 11:13 | FP&A Advisor | Shell |
 | Sun 22 Nov, 11:13 | Credit Associate | PInterview- Management Consultant Coaching |
-| Sun 22 Nov, 08:54 | IN_Associate_ Financial Due Diligence /Transaction Services _Deals_Advisory_Bangalore | PwC India |
 
 </details>

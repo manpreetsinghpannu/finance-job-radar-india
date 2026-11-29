@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T08:52:26.082Z",
+ "generated_at": "2026-11-29T09:15:33.954Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 338,
+   "matching": 340,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -4137,6 +4137,16 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-at-pivot-apparel-4495606480": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/junior-financial-analyst-at-graystone-capital-4494279413": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }
