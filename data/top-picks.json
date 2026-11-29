@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T16:49:33.103Z",
+ "generated_at": "2026-11-29T17:50:11.272Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 344,
+   "matching": 345,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -4172,6 +4172,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/financial-reporting-at-makemytrip-4428833379": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
