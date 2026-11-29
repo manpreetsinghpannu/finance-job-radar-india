@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 29 Nov, 22:50** (UK time) · **787 open roles** at 418 firms · the radar checks every board about once an hour.
+Updated **Sun 29 Nov, 23:50** (UK time) · **787 open roles** at 418 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,20 +10,24 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 29 Nov, 22:40** · hourly scan · checked 99 boards · **0 new roles**
+**Sun 29 Nov, 23:42** · hourly scan · checked 99 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Sun 29 Nov, 20:40** (1: Finance 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-11-29 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-plastic-bank-4494500294) | Plastic Bank | Greater Bengaluru Area |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (347 matching)
+**Finance (FP&A) CV** (348 matching)
 
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
 
-**Credit CV** (187 matching)
+**Credit CV** (186 matching)
 
 1. [Wholesale Credit Risk Analyst](https://www.linkedin.com/jobs/view/wholesale-credit-risk-analyst-at-jpmorganchase-4490184706) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Wholesale Credit Risk Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210806803) · JPMorgan Chase · Mumbai, Maharashtra, India · posted 2026-11-16
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 29 November
+
+<details>
+<summary><b>23:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-11-29 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-plastic-bank-4494500294) | Plastic Bank | Greater Bengaluru Area |
+
+</details>
 
 <sub>Nothing new at: 22:40, 21:43</sub>
 
@@ -240,16 +255,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>20:42</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-28 | [US SMB Underwriting Analyst](https://www.linkedin.com/jobs/view/us-smb-underwriting-analyst-at-flexiple-4496043502) | Flexiple | India |
-
-</details>
+<sub>Nothing new at: 20:42</sub>
 
 <details>
 <summary><b>19:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1985,21 +1991,18 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-### Sunday 22 November
-
-<sub>Nothing new at: 23:39, 22:52</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (328)](#finance-fpa-cv-328) · [Credit (195)](#credit-cv-195) · [Equity (50)](#equity-cv-50) · [Investment (95)](#investment-ib--pe-cv-95) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (29)](#other-fits-no-cv-closely-may-still-be-worth-a-look-29)
+Everything matched so far, newest first within each CV: [Finance (329)](#finance-fpa-cv-329) · [Credit (194)](#credit-cv-194) · [Equity (50)](#equity-cv-50) · [Investment (95)](#investment-ib--pe-cv-95) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (29)](#other-fits-no-cv-closely-may-still-be-worth-a-look-29)
 
-### Finance (FP&A) CV: 328
+### Finance (FP&A) CV: 329
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-11-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-pivot-apparel-4495606480) | Pivot Apparel | Mumbai, Maharashtra, India |
 | 2026-11-29 | [Junior Financial Analyst](https://www.linkedin.com/jobs/view/junior-financial-analyst-at-graystone-capital-4494279413) | Graystone Capital | Hyderabad, Telangana, India |
 | 2026-11-29 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-ecolibrium-4494291220) | Ecolibrium | Bangalore Urban, Karnataka, India |
+| 2026-11-29 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-plastic-bank-4494500294) | Plastic Bank | Greater Bengaluru Area |
 | 2026-11-29 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-flexing-it%C2%AE-4496096211) | Flexing It® | Mumbai, Maharashtra, India |
 | 2026-11-29 | [Financial Reporting Analyst](https://www.linkedin.com/jobs/view/financial-reporting-analyst-at-bisways-consulting-group-4495610763) | BISWAYS CONSULTING GROUP | Chennai, Tamil Nadu, India |
 | 2026-11-29 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-dashpute-and-associates-4494243867) | Dashpute and Associates | Pune Division, Maharashtra, India |
@@ -2326,7 +2329,7 @@ Everything matched so far, newest first within each CV: [Finance (328)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 195
+### Credit CV: 194
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2335,7 +2338,6 @@ Everything matched so far, newest first within each CV: [Finance (328)](#finance
 | 2026-11-28 | [Credit Analyst – Risk & Digital Lending](https://www.linkedin.com/jobs/view/credit-analyst-%E2%80%93-risk-digital-lending-at-carcred-4494243672) | CarCred | Raipur, Chhattisgarh, India |
 | 2026-11-28 | [Credit Analyst_Support Services-Credit_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/277564) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | 2026-11-28 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-abc-aditya-birla-housing-finance-limited-4463353657) | ABC - Aditya Birla Housing Finance Limited | Maharashtra, India |
-| 2026-11-28 | [US SMB Underwriting Analyst](https://www.linkedin.com/jobs/view/us-smb-underwriting-analyst-at-flexiple-4496043502) | Flexiple | India |
 | 2026-11-28 | [Quant Model Risk Analyst](https://www.linkedin.com/jobs/view/quant-model-risk-analyst-at-jpmorganchase-4432452093) | JPMorganChase | Mumbai, Maharashtra, India |
 | 2026-11-28 | [Management Trainee-Risk Analyst_SUPPORT SERVICES-Risk Analytics_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/277579) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | 2026-11-28 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-4495367155) | Axis Bank | Davangere, Karnataka, India |
@@ -2823,10 +2825,11 @@ Everything matched so far, newest first within each CV: [Finance (328)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>113 roles taken off the list because the firm closed the posting</summary>
+<summary>114 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 29 Nov, 23:43 | US SMB Underwriting Analyst | Flexiple |
 | Sun 29 Nov, 20:40 | Consultant - Portfolio Valuations (Equity Valuation) | KPMG India |
 | Sun 29 Nov, 20:40 | Capital Markets Services Analyst | Accenture |
 | Sun 29 Nov, 20:02 | Consultant-Finance Transformation Pune | KPMG India |
