@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 30 Nov, 10:51** (UK time) · **794 open roles** at 431 firms · the radar checks every board about once an hour.
+Updated **Mon 30 Nov, 11:15** (UK time) · **799 open roles** at 433 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,27 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 30 Nov, 10:42** · hourly scan · checked 99 boards · **1 new role**
+**Mon 30 Nov, 11:05** · hourly scan · checked 99 boards · **6 new roles**
+
+### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-11-30 | [Financial Analyst, Fixed Assets](https://www.linkedin.com/jobs/view/financial-analyst-fixed-assets-at-ralph-lauren-4494513986) | Ralph Lauren | Bengaluru, Karnataka, India |
+| 2026-11-30 | [Associate - FP&A](https://www.linkedin.com/jobs/view/associate-fp-a-at-cognizant-4495939105) | Cognizant | Gurgaon, Haryana, India |
+
+### Equity CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-11-30 | [Analyst - Equity Research](https://www.linkedin.com/jobs/view/analyst-equity-research-at-bnp-paribas-4496325720) | BNP Paribas | Mumbai, Maharashtra, India |
+
+### Investment (IB / PE) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-11-30 | [Investment Banking Analyst](https://www.linkedin.com/jobs/view/investment-banking-analyst-at-elevora-capital-advisors-4494517751) | Elevora Capital Advisors | Mumbai Metropolitan Region |
+| 2026-11-30 | [Corporate Finance](https://www.linkedin.com/jobs/view/corporate-finance-at-zeta-global-4495919791) | Zeta Global | Hyderabad, Telangana, India |
 
 ### Other (fits no CV closely, may still be worth a look): 1
 
@@ -22,7 +42,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (354 matching)
+**Finance (FP&A) CV** (356 matching)
 
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
@@ -32,12 +52,12 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Wholesale Credit Risk Analyst](https://www.linkedin.com/jobs/view/wholesale-credit-risk-analyst-at-jpmorganchase-4490184706) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Wholesale Credit Risk Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210806803) · JPMorgan Chase · Mumbai, Maharashtra, India · posted 2026-11-16
 
-**Equity CV** (66 matching)
+**Equity CV** (67 matching)
 
 1. [Equity Research Analyst - Global Research Center, Mumbai](https://www.linkedin.com/jobs/view/equity-research-analyst-global-research-center-mumbai-at-jpmorganchase-4487297697) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-26
 2. [Equity Research Analyst (Industrial Goods)](https://www.linkedin.com/jobs/view/equity-research-analyst-industrial-goods-at-aviva-india-4493400369) · Aviva India · Mumbai, Maharashtra, India · posted 2026-11-25
 
-**Investment (IB / PE) CV** (114 matching)
+**Investment (IB / PE) CV** (116 matching)
 
 1. [Investment Banking Analyst - CA, Debt Syndication, Private Equity](https://www.linkedin.com/jobs/view/investment-banking-analyst-ca-debt-syndication-private-equity-at-prp-professional-edge-associates-pvt-ltd-4491133079) · PRP Professional Edge Associates Pvt Ltd · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate](https://www.linkedin.com/jobs/view/assurance-financial-markets-valuation-private-equity-private-credit-associate-at-pwc-acceleration-center-india-4491920264) · PwC Acceleration Center India · Kolkata, West Bengal, India · posted 2026-11-20
@@ -64,7 +84,27 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Monday 30 November
 
 <details>
-<summary><b>10:42</b> · hourly scan · <b>1 new</b> → Other 1</summary>
+<summary><b>11:05</b> · hourly scan · <b>6 new</b> → Finance 2 · Equity 1 · Investment 2 · Other 1</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-11-30 | [Financial Analyst, Fixed Assets](https://www.linkedin.com/jobs/view/financial-analyst-fixed-assets-at-ralph-lauren-4494513986) | Ralph Lauren | Bengaluru, Karnataka, India |
+| 2026-11-30 | [Associate - FP&A](https://www.linkedin.com/jobs/view/associate-fp-a-at-cognizant-4495939105) | Cognizant | Gurgaon, Haryana, India |
+
+#### Equity CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-11-30 | [Analyst - Equity Research](https://www.linkedin.com/jobs/view/analyst-equity-research-at-bnp-paribas-4496325720) | BNP Paribas | Mumbai, Maharashtra, India |
+
+#### Investment (IB / PE) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-11-30 | [Investment Banking Analyst](https://www.linkedin.com/jobs/view/investment-banking-analyst-at-elevora-capital-advisors-4494517751) | Elevora Capital Advisors | Mumbai Metropolitan Region |
+| 2026-11-30 | [Corporate Finance](https://www.linkedin.com/jobs/view/corporate-finance-at-zeta-global-4495919791) | Zeta Global | Hyderabad, Telangana, India |
 
 #### Other (fits no CV closely, may still be worth a look): 1
 
@@ -1976,14 +2016,16 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (337)](#finance-fpa-cv-337) · [Credit (192)](#credit-cv-192) · [Equity (51)](#equity-cv-51) · [Investment (94)](#investment-ib--pe-cv-94) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (29)](#other-fits-no-cv-closely-may-still-be-worth-a-look-29)
+Everything matched so far, newest first within each CV: [Finance (339)](#finance-fpa-cv-339) · [Credit (192)](#credit-cv-192) · [Equity (52)](#equity-cv-52) · [Investment (96)](#investment-ib--pe-cv-96) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (29)](#other-fits-no-cv-closely-may-still-be-worth-a-look-29)
 
-### Finance (FP&A) CV: 337
+### Finance (FP&A) CV: 339
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-11-30 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-jivo-wellness-4495921533) | Jivo Wellness | New Delhi, Delhi, India |
 | 2026-11-30 | [Finance Analyst - CRE](https://www.linkedin.com/jobs/view/finance-analyst-cre-at-clik-ai-4495913839) | Clik.ai | Gurugram, Haryana, India |
+| 2026-11-30 | [Financial Analyst, Fixed Assets](https://www.linkedin.com/jobs/view/financial-analyst-fixed-assets-at-ralph-lauren-4494513986) | Ralph Lauren | Bengaluru, Karnataka, India |
+| 2026-11-30 | [Associate - FP&A](https://www.linkedin.com/jobs/view/associate-fp-a-at-cognizant-4495939105) | Cognizant | Gurgaon, Haryana, India |
 | 2026-11-30 | [Finance Business Partner for Global Functions](https://www.linkedin.com/jobs/view/finance-business-partner-for-global-functions-at-elsevier-4495699386) | Elsevier | Chennai, Tamil Nadu, India |
 | 2026-11-30 | [Finance Executive - R2R & Treasury](https://www.linkedin.com/jobs/view/finance-executive-r2r-treasury-at-coats-4495913491) | Coats | Bengaluru, Karnataka, India |
 | 2026-11-30 | [Pricing Analyst-4](https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Pricing-Analyst-4_R0000481760-1) | Target India | Bangalore,India |
@@ -2517,11 +2559,12 @@ Everything matched so far, newest first within each CV: [Finance (337)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 51
+### Equity CV: 52
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-11-30 | [Derrivates research analyst](https://www.linkedin.com/jobs/view/derrivates-research-analyst-at-72-street-4494508123) | 72 Street | Mumbai, Maharashtra, India |
+| 2026-11-30 | [Analyst - Equity Research](https://www.linkedin.com/jobs/view/analyst-equity-research-at-bnp-paribas-4496325720) | BNP Paribas | Mumbai, Maharashtra, India |
 | 2026-11-30 | [Equity Research Contributor](https://www.linkedin.com/jobs/view/equity-research-contributor-at-shree-sharda-group-4495905446) | Shree Sharda Group | New Delhi, Delhi, India |
 | 2026-11-26 | [Equity Research Analyst - Global Research Center, Mumbai](https://www.linkedin.com/jobs/view/equity-research-analyst-global-research-center-mumbai-at-jpmorganchase-4487297697) | JPMorganChase | Mumbai, Maharashtra, India |
 | 2026-11-26 | [Multi Assets Index Quant Research Analyst](https://www.linkedin.com/jobs/view/multi-assets-index-quant-research-analyst-at-msci-inc-4493802851) | MSCI Inc. | Mumbai Metropolitan Region |
@@ -2573,10 +2616,12 @@ Everything matched so far, newest first within each CV: [Finance (337)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 94
+### Investment (IB / PE) CV: 96
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-11-30 | [Investment Banking Analyst](https://www.linkedin.com/jobs/view/investment-banking-analyst-at-elevora-capital-advisors-4494517751) | Elevora Capital Advisors | Mumbai Metropolitan Region |
+| 2026-11-30 | [Corporate Finance](https://www.linkedin.com/jobs/view/corporate-finance-at-zeta-global-4495919791) | Zeta Global | Hyderabad, Telangana, India |
 | — | [Abogado/a Corporate M&A (Valencia)](https://careers.ey.com/ey/job/Valencia-Abogadoa-Corporate-M&A-%28Valencia%29-46023/1402220733/) | EY |  |
 | 2026-11-29 | [Investment Banking Associate](https://www.linkedin.com/jobs/view/investment-banking-associate-at-spa-merchant-bankers-ltd-4495610689) | SPA Merchant Bankers Ltd | Delhi, India |
 | 2026-11-28 | [Team Member - Valuation & IFRS](https://www.linkedin.com/jobs/view/team-member-valuation-ifrs-at-aditya-birla-health-insurance-company-limited-4463351993) | Aditya Birla Health Insurance Company Limited | Maharashtra, India |
@@ -2819,8 +2864,8 @@ Everything matched so far, newest first within each CV: [Finance (337)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Mon 30 Nov, 10:51 | ARM – Debt Syndication | GrowthAlly Advisors Private Limited |
-| Mon 30 Nov, 10:45 | Quant Analytics Associate | JPMorgan Chase |
+| Mon 30 Nov, 11:12 | ARM – Debt Syndication | GrowthAlly Advisors Private Limited |
+| Mon 30 Nov, 11:09 | Quant Analytics Associate | JPMorgan Chase |
 | Mon 30 Nov, 09:47 | Management Accountant | Others |
 | Mon 30 Nov, 09:44 | Analyst Macro Product control | Barclays |
 | Mon 30 Nov, 09:43 | Treasury Risk (Mid Office ) - 7 to 12 Yrs - upto 40 L - Immediate Joiner Mumbai | Employee Forums |
