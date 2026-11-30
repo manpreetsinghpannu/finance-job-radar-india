@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T20:18:14.457Z",
+ "generated_at": "2026-11-30T20:54:27.830Z",
  "order": [
   "finance",
   "credit",
@@ -74,16 +74,15 @@
      "sponsor": null
     },
     {
-     "title": "Wholesale Credit Risk Analyst",
-     "company": "JPMorgan Chase",
-     "location": "Mumbai, Maharashtra, India",
-     "posted": "2026-11-16",
-     "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210806803",
-     "score": 29,
+     "title": "Credit Analyst – Risk & Digital Lending",
+     "company": "CarCred",
+     "location": "Raipur, Chhattisgarh, India",
+     "posted": "2026-11-28",
+     "url": "https://www.linkedin.com/jobs/view/credit-analyst-%E2%80%93-risk-digital-lending-at-carcred-4494243672",
+     "score": 28,
      "why": [
-      "Credit Risk",
-      "Wholesale Credit",
-      "Risk Analyst"
+      "Credit Analyst",
+      "Lending"
      ],
      "sponsor": null
     }
@@ -1647,11 +1646,6 @@
    "id": "consulting",
    "cv": "Consulting CV",
    "score": 5
-  },
-  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210806803": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 29
   },
   "https://www.linkedin.com/jobs/view/third-party-risk-analyst-at-stripe-4467282037": {
    "id": "credit",
@@ -4297,6 +4291,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/analyst-agent-credit-collections-at-othain-group-inc-4494556434": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
   }
  }
 }
