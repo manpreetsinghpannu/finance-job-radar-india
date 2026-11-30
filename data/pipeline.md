@@ -1190,4 +1190,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/derrivates-research-analyst-at-72-street-4494508123 | 72 Street | Derrivates research analyst | Mumbai, Maharashtra, India | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/cfin-p2p-treasury-solution-architect-at-abb-4441971216 | ABB | CFIN P2P & Treasury Solution Architect | Bengaluru East, Karnataka, India | posted: 2026-11-29 | note: via LinkedIn
 
+- [ ] https://careers.ey.com/ey/job/Valencia-Abogadoa-Corporate-M&A-%28Valencia%29-46023/1402220733/ | EY | Abogado/a Corporate M&A (Valencia)
+
 ## Processed
