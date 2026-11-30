@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 30 Nov, 14:52** (UK time) · **803 open roles** at 435 firms · the radar checks every board about once an hour.
+Updated **Mon 30 Nov, 15:49** (UK time) · **803 open roles** at 435 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 30 Nov, 14:43** · hourly scan · checked 99 boards · **0 new roles**
+**Mon 30 Nov, 15:42** · hourly scan · checked 99 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Mon 30 Nov, 13:43** (1: Finance 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-11-30 | [Finance Analyst - Point of Care](https://www.linkedin.com/jobs/view/finance-analyst-point-of-care-at-siemens-healthineers-4484665444) | Siemens Healthineers | Bengaluru, Karnataka, India |
 
 ## Top picks for each CV
 
@@ -48,7 +52,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Property Accountant, Commercial Real Estate](https://www.linkedin.com/jobs/view/property-accountant-commercial-real-estate-at-versatile-club-employer-of-record-4493750532) · Versatile Club Employer of Record · India · posted 2026-11-23
 2. [Asset & Wealth Management (Private)– Real Estate Asset Management Analyst - Bengaluru](https://www.linkedin.com/jobs/view/asset-wealth-management-private-%E2%80%93-real-estate-asset-management-analyst-bengaluru-at-goldman-sachs-4463871045) · Goldman Sachs · Bengaluru, Karnataka, India · posted 2026-11-13
 
-**Fund CV (written for India; tweak the header for UK roles)** (53 matching)
+**Fund CV (written for India; tweak the header for UK roles)** (52 matching)
 
 1. [Fund Accounting or Reporting Analyst](https://www.linkedin.com/jobs/view/fund-accounting-or-reporting-analyst-at-deutsche-bank-4490124473) · Deutsche Bank · Jaipur, Rajasthan, India · posted 2026-11-16
 2. [Analyst – Fund Accounting](https://www.linkedin.com/jobs/view/analyst-%E2%80%93-fund-accounting-at-bnp-paribas-4495290007) · BNP Paribas · Mumbai, Maharashtra, India · posted 2026-11-26
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 30 November
+
+<details>
+<summary><b>15:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-11-30 | [Finance Analyst - Point of Care](https://www.linkedin.com/jobs/view/finance-analyst-point-of-care-at-siemens-healthineers-4484665444) | Siemens Healthineers | Bengaluru, Karnataka, India |
+
+</details>
 
 <sub>Nothing new at: 14:43</sub>
 
@@ -1917,28 +1932,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>15:42</b> · hourly scan · <b>2 new</b> → Finance 1 · Equity 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-23 | [Financial Analyst - Corporate Development](https://www.linkedin.com/jobs/view/financial-analyst-corporate-development-at-highradius-4492624357) | HighRadius | Hyderabad, Telangana, India |
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-23 | [Equity Research (Banking & Insurance Sector)](https://www.linkedin.com/jobs/view/equity-research-banking-insurance-sector-at-acuity-analytics-4492613641) | Acuity Analytics | Bengaluru, Karnataka, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (342)](#finance-fpa-cv-342) · [Credit (192)](#credit-cv-192) · [Equity (52)](#equity-cv-52) · [Investment (96)](#investment-ib--pe-cv-96) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (30)](#other-fits-no-cv-closely-may-still-be-worth-a-look-30)
+Everything matched so far, newest first within each CV: [Finance (343)](#finance-fpa-cv-343) · [Credit (192)](#credit-cv-192) · [Equity (52)](#equity-cv-52) · [Investment (96)](#investment-ib--pe-cv-96) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (30)](#other-fits-no-cv-closely-may-still-be-worth-a-look-30)
 
-### Finance (FP&A) CV: 342
+### Finance (FP&A) CV: 343
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1947,6 +1945,7 @@ Everything matched so far, newest first within each CV: [Finance (342)](#finance
 | 2026-11-30 | [Financial Analyst, Fixed Assets](https://www.linkedin.com/jobs/view/financial-analyst-fixed-assets-at-ralph-lauren-4494513986) | Ralph Lauren | Bengaluru, Karnataka, India |
 | 2026-11-30 | [Financial Analyst - Mohali](https://www.linkedin.com/jobs/view/financial-analyst-mohali-at-one-bcg-one-business-consulting-group-4495954408) | ONE BCG - ONE Business Consulting Group | Mohali district, India |
 | 2026-11-30 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-cbre-4496331669) | CBRE | Hyderabad, Telangana, India |
+| 2026-11-30 | [Finance Analyst - Point of Care](https://www.linkedin.com/jobs/view/finance-analyst-point-of-care-at-siemens-healthineers-4484665444) | Siemens Healthineers | Bengaluru, Karnataka, India |
 | 2026-11-30 | [Associate - FP&A](https://www.linkedin.com/jobs/view/associate-fp-a-at-cognizant-4495939105) | Cognizant | Gurgaon, Haryana, India |
 | 2026-11-30 | [Finance Business Partner for Global Functions](https://www.linkedin.com/jobs/view/finance-business-partner-for-global-functions-at-elsevier-4495699386) | Elsevier | Chennai, Tamil Nadu, India |
 | 2026-11-30 | [Finance Executive - R2R & Treasury](https://www.linkedin.com/jobs/view/finance-executive-r2r-treasury-at-coats-4495913491) | Coats | Bengaluru, Karnataka, India |
@@ -2699,7 +2698,7 @@ Everything matched so far, newest first within each CV: [Finance (342)](#finance
 | — | [AM-Asset Management](https://careers.nomura.com/Nomura/job/Gurugram-AM-Asset-Management/1437613200/) | Nomura | Gurugram |
 | — | [Analyst/Associate, Real Estate Debt](https://careers.gic.com.sg/job/London-AnalystAssociate%2C-Real-Estate-Debt/1369516266/) | GIC |  |
 
-### Fund CV (written for India; tweak the header for UK roles): 42
+### Fund CV (written for India; tweak the header for UK roles): 41
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2716,7 +2715,6 @@ Everything matched so far, newest first within each CV: [Finance (342)](#finance
 | 2026-11-22 | [Expert Fund Accountant](https://www.linkedin.com/jobs/view/expert-fund-accountant-at-csc-4493384174) | CSC | Bengaluru, Karnataka, India |
 | 2026-11-20 | [Alternative Fund Services - Private Fund Services - Fund Accounting - Analyst/Associate - Bangalore](https://www.linkedin.com/jobs/view/alternative-fund-services-private-fund-services-fund-accounting-analyst-associate-bangalore-at-jpmorganchase-4459609079) | JPMorganChase | Bengaluru, Karnataka, India |
 | 2026-11-20 | [Fund Accounting - Mumbai](https://www.linkedin.com/jobs/view/fund-accounting-mumbai-at-csc-4462276794) | CSC | Mumbai, Maharashtra, India |
-| 2026-11-20 | [Fund Accounting – Financial Reporting](https://www.linkedin.com/jobs/view/fund-accounting-%E2%80%93-financial-reporting-at-promaynov-advisory-services-pvt-ltd-4492564500) | Promaynov Advisory Services Pvt. Ltd | Pune City, Maharashtra, India |
 | 2026-11-20 | [Associate , Investment Operations Specialist, SMA (Separately Managed Accounts) Solutions](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Mumbai-India/Associate---Investment-Operations-Specialist--SMA--Separately-Managed-Accounts--Solutions_R267258) | BlackRock | Mumbai, India |
 | 2026-11-19 | [Associate – Fund Accounting](https://www.linkedin.com/jobs/view/associate-%E2%80%93-fund-accounting-at-bnp-paribas-4492408782) | BNP Paribas | Tamil Nadu, India |
 | 2026-11-19 | [Associate- Fund Accounting](https://www.linkedin.com/jobs/view/associate-fund-accounting-at-acuity-analytics-4484913475) | Acuity Analytics | Gurugram, Haryana, India |
@@ -2784,10 +2782,11 @@ Everything matched so far, newest first within each CV: [Finance (342)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>117 roles taken off the list because the firm closed the posting</summary>
+<summary>116 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 30 Nov, 15:46 | Fund Accounting – Financial Reporting | Promaynov Advisory Services Pvt. Ltd |
 | Mon 30 Nov, 11:12 | ARM – Debt Syndication | GrowthAlly Advisors Private Limited |
 | Mon 30 Nov, 11:09 | Quant Analytics Associate | JPMorgan Chase |
 | Mon 30 Nov, 09:47 | Management Accountant | Others |
@@ -2903,7 +2902,5 @@ Everything matched so far, newest first within each CV: [Finance (342)](#finance
 | Mon 23 Nov, 17:40 | Analyst - Product Control | Barclays |
 | Mon 23 Nov, 17:39 | Associate, Credit IR | Ares Management |
 | Mon 23 Nov, 16:39 | Accountant | Peak Realty India Pvt Ltd |
-| Mon 23 Nov, 15:44 | Investment Banking Analyst | MoW Capital |
-| Mon 23 Nov, 15:23 | Investment Banking Analyst | Cap Connect |
 
 </details>

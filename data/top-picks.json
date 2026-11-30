@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T14:52:58.427Z",
+ "generated_at": "2026-11-30T15:49:58.939Z",
  "order": [
   "finance",
   "credit",
@@ -222,7 +222,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 53,
+   "matching": 52,
    "picks": [
     {
      "title": "Fund Accounting or Reporting Analyst",
@@ -2383,11 +2383,6 @@
    "cv": "Equity CV",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/fund-accounting-%E2%80%93-financial-reporting-at-promaynov-advisory-services-pvt-ltd-4492564500": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/australian-smsf-accountant-at-counthq-4492793909": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4264,6 +4259,11 @@
    "score": 0
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-cbre-4496331669": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-point-of-care-at-siemens-healthineers-4484665444": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18

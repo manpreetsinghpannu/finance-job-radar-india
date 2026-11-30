@@ -1217,5 +1217,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-controller-analyst-at-jpmorganchase-4377562034 | JPMorganChase | Financial Controller - Analyst | Bengaluru, Karnataka, India | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/associate-fixed-income-product-controller-at-jefferies-4495937118 | Jefferies | Associate - Fixed Income Product controller | Mumbai, Maharashtra, India | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-cbre-4496331669 | CBRE | Finance Analyst | Hyderabad, Telangana, India | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-point-of-care-at-siemens-healthineers-4484665444 | Siemens Healthineers | Finance Analyst - Point of Care | Bengaluru, Karnataka, India | posted: 2026-11-30 | note: via LinkedIn
 
 ## Processed
