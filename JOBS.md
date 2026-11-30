@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 30 Nov, 22:51** (UK time) · **809 open roles** at 440 firms · the radar checks every board about once an hour.
+Updated **Mon 30 Nov, 23:52** (UK time) · **810 open roles** at 440 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 30 Nov, 22:41** · hourly scan · checked 100 boards · **0 new roles**
+**Mon 30 Nov, 23:42** · hourly scan · checked 100 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Mon 30 Nov, 20:45** (1: Credit 1); open it in the scan log below.
+### Equity CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-11-30 | [Offshore :: Associate, Reporting & Portfolio Analytics :: Hybrid in Hyderabad](https://www.linkedin.com/jobs/view/offshore-associate-reporting-portfolio-analytics-hybrid-in-hyderabad-at-kpg99-inc-4496537307) | KPG99 INC | Hyderabad, Telangana, India |
 
 ## Top picks for each CV
 
@@ -28,7 +32,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Wholesale Credit Risk Analyst](https://www.linkedin.com/jobs/view/wholesale-credit-risk-analyst-at-jpmorganchase-4490184706) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Credit Analyst – Risk & Digital Lending](https://www.linkedin.com/jobs/view/credit-analyst-%E2%80%93-risk-digital-lending-at-carcred-4494243672) · CarCred · Raipur, Chhattisgarh, India · posted 2026-11-28
 
-**Equity CV** (68 matching)
+**Equity CV** (69 matching)
 
 1. [Equity Research Analyst - Global Research Center, Mumbai](https://www.linkedin.com/jobs/view/equity-research-analyst-global-research-center-mumbai-at-jpmorganchase-4487297697) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-26
 2. [Equity Research Analyst (Industrial Goods)](https://www.linkedin.com/jobs/view/equity-research-analyst-industrial-goods-at-aviva-india-4493400369) · Aviva India · Mumbai, Maharashtra, India · posted 2026-11-25
@@ -48,7 +52,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Property Accountant, Commercial Real Estate](https://www.linkedin.com/jobs/view/property-accountant-commercial-real-estate-at-versatile-club-employer-of-record-4493750532) · Versatile Club Employer of Record · India · posted 2026-11-23
 2. [Asset & Wealth Management (Private)– Real Estate Asset Management Analyst - Bengaluru](https://www.linkedin.com/jobs/view/asset-wealth-management-private-%E2%80%93-real-estate-asset-management-analyst-bengaluru-at-goldman-sachs-4463871045) · Goldman Sachs · Bengaluru, Karnataka, India · posted 2026-11-13
 
-**Fund CV (written for India; tweak the header for UK roles)** (53 matching)
+**Fund CV (written for India; tweak the header for UK roles)** (54 matching)
 
 1. [Fund Accounting or Reporting Analyst](https://www.linkedin.com/jobs/view/fund-accounting-or-reporting-analyst-at-deutsche-bank-4490124473) · Deutsche Bank · Jaipur, Rajasthan, India · posted 2026-11-16
 2. [Analyst – Fund Accounting](https://www.linkedin.com/jobs/view/analyst-%E2%80%93-fund-accounting-at-bnp-paribas-4495290007) · BNP Paribas · Mumbai, Maharashtra, India · posted 2026-11-26
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 30 November
+
+<details>
+<summary><b>23:42</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
+
+#### Equity CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-11-30 | [Offshore :: Associate, Reporting & Portfolio Analytics :: Hybrid in Hyderabad](https://www.linkedin.com/jobs/view/offshore-associate-reporting-portfolio-analytics-hybrid-in-hyderabad-at-kpg99-inc-4496537307) | KPG99 INC | Hyderabad, Telangana, India |
+
+</details>
 
 <sub>Nothing new at: 22:41, 21:43</sub>
 
@@ -1952,13 +1967,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-### Monday 23 November
-
-<sub>Nothing new at: 23:42</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (346)](#finance-fpa-cv-346) · [Credit (193)](#credit-cv-193) · [Equity (53)](#equity-cv-53) · [Investment (97)](#investment-ib--pe-cv-97) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (30)](#other-fits-no-cv-closely-may-still-be-worth-a-look-30)
+Everything matched so far, newest first within each CV: [Finance (346)](#finance-fpa-cv-346) · [Credit (193)](#credit-cv-193) · [Equity (54)](#equity-cv-54) · [Investment (97)](#investment-ib--pe-cv-97) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (30)](#other-fits-no-cv-closely-may-still-be-worth-a-look-30)
 
 ### Finance (FP&A) CV: 346
 
@@ -2509,7 +2520,7 @@ Everything matched so far, newest first within each CV: [Finance (346)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 53
+### Equity CV: 54
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2517,6 +2528,7 @@ Everything matched so far, newest first within each CV: [Finance (346)](#finance
 | 2026-11-30 | [Analyst - Equity Research](https://www.linkedin.com/jobs/view/analyst-equity-research-at-bnp-paribas-4496325720) | BNP Paribas | Mumbai, Maharashtra, India |
 | 2026-11-30 | [Equity Research Contributor](https://www.linkedin.com/jobs/view/equity-research-contributor-at-shree-sharda-group-4495905446) | Shree Sharda Group | New Delhi, Delhi, India |
 | 2026-11-30 | [Associate, Reporting & Portfolio Analytics](https://www.linkedin.com/jobs/view/associate-reporting-portfolio-analytics-at-kpg99-inc-4496370424) | KPG99 INC | Hyderabad, Telangana, India |
+| 2026-11-30 | [Offshore :: Associate, Reporting & Portfolio Analytics :: Hybrid in Hyderabad](https://www.linkedin.com/jobs/view/offshore-associate-reporting-portfolio-analytics-hybrid-in-hyderabad-at-kpg99-inc-4496537307) | KPG99 INC | Hyderabad, Telangana, India |
 | 2026-11-26 | [Equity Research Analyst - Global Research Center, Mumbai](https://www.linkedin.com/jobs/view/equity-research-analyst-global-research-center-mumbai-at-jpmorganchase-4487297697) | JPMorganChase | Mumbai, Maharashtra, India |
 | 2026-11-26 | [Multi Assets Index Quant Research Analyst](https://www.linkedin.com/jobs/view/multi-assets-index-quant-research-analyst-at-msci-inc-4493802851) | MSCI Inc. | Mumbai Metropolitan Region |
 | 2026-11-26 | [Associate - Equity Research - Avendus Spark](https://www.linkedin.com/jobs/view/associate-equity-research-avendus-spark-at-avendus-4495289495) | Avendus | Chennai, Tamil Nadu, India |
