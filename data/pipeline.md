@@ -1187,5 +1187,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/ach-credit-sme-retail-hyderabad-at-aditya-birla-capital-4463366381 | Aditya Birla Capital | ACH- Credit - SME Retail - Hyderabad | Telangana, India | posted: 2026-11-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-flexing-it%C2%AE-4496096211 | Flexing It® | Finance Business Partner | Mumbai, Maharashtra, India | posted: 2026-11-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-plastic-bank-4494500294 | Plastic Bank | Financial Planning Analyst | Greater Bengaluru Area | posted: 2026-11-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/derrivates-research-analyst-at-72-street-4494508123 | 72 Street | Derrivates research analyst | Mumbai, Maharashtra, India | posted: 2026-11-30 | note: via LinkedIn
 
 ## Processed
