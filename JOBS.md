@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 30 Nov, 19:51** (UK time) · **808 open roles** at 438 firms · the radar checks every board about once an hour.
+Updated **Mon 30 Nov, 20:18** (UK time) · **809 open roles** at 439 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 30 Nov, 19:42** · hourly scan · checked 99 boards · **0 new roles**
+**Mon 30 Nov, 20:18** · new firms added: roles already open at firms added this day (no alerts sent) · checked 100 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Mon 30 Nov, 18:41** (3: Finance 1 · Investment 1 · Fund 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-11-28 | [Regional Accountant](https://careers.marutisuzuki.com/global/en/job/34025/Regional-Accountant) | Maruti Suzuki |  |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (361 matching)
+**Finance (FP&A) CV** (362 matching)
 
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 30 November
+
+<details>
+<summary><b>20:18</b> · new firms added: roles already open at firms added this day (no alerts sent) · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-11-28 | [Regional Accountant](https://careers.marutisuzuki.com/global/en/job/34025/Regional-Accountant) | Maruti Suzuki |  |
+
+</details>
 
 <sub>Nothing new at: 19:42</sub>
 
@@ -1934,9 +1949,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (345)](#finance-fpa-cv-345) · [Credit (193)](#credit-cv-193) · [Equity (53)](#equity-cv-53) · [Investment (97)](#investment-ib--pe-cv-97) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (30)](#other-fits-no-cv-closely-may-still-be-worth-a-look-30)
+Everything matched so far, newest first within each CV: [Finance (346)](#finance-fpa-cv-346) · [Credit (193)](#credit-cv-193) · [Equity (53)](#equity-cv-53) · [Investment (97)](#investment-ib--pe-cv-97) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (30)](#other-fits-no-cv-closely-may-still-be-worth-a-look-30)
 
-### Finance (FP&A) CV: 345
+### Finance (FP&A) CV: 346
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1981,6 +1996,7 @@ Everything matched so far, newest first within each CV: [Finance (345)](#finance
 | 2026-11-28 | [Trust Accountant](https://www.linkedin.com/jobs/view/trust-accountant-at-freadom-edu-4495373361) | Freadom Edu | Gurugram, Haryana, India |
 | 2026-11-28 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-workday-4485843195) | Workday | Pune/Pimpri-Chinchwad Area |
 | 2026-11-28 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-naxose-4495383678) | Naxose | Thrissur, Kerala, India |
+| 2026-11-28 | [Regional Accountant](https://careers.marutisuzuki.com/global/en/job/34025/Regional-Accountant) | Maruti Suzuki |  |
 | 2026-11-28 | [Officer, Specialist, Operations, Trns Svcs-Treasury/Cash Mgmt, Corporate Banking (BL0158)](https://www.linkedin.com/jobs/view/officer-specialist-operations-trns-svcs-treasury-cash-mgmt-corporate-banking-bl0158-at-dbs-bank-4443365576) | DBS Bank | Chennai, Tamil Nadu, India |
 | 2026-11-27 | [Finance Analyst II, Finance And Business Services (FABS)](https://www.linkedin.com/jobs/view/finance-analyst-ii-finance-and-business-services-fabs-at-amazon-4495801788) | Amazon | Bengaluru, Karnataka, India |
 | 2026-11-27 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-american-express-4495093687) | American Express | Gurugram, Haryana, India |

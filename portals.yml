@@ -583,3 +583,7 @@ tracked_companies:
     careers_url: https://talent.lowes.com
     provider: phenom
     # added by find-ats (phenom) 2026-11-09
+  - name: "Maruti Suzuki"
+    careers_url: https://careers.marutisuzuki.com
+    provider: phenom
+    # added by find-ats (phenom) 2026-11-30

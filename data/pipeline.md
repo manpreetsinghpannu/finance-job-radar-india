@@ -1227,4 +1227,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/analyst-hospitality-advisory-feasibility-valuation-pune-at-zipped-hospitality-4494535684 | Zipped Hospitality | Analyst - Hospitality Advisory, Feasibility & Valuation | Pune | Pune City, Maharashtra, India | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/implementation-associate-portfolio-monitoring-valuations-at-73-strings-4491171298 | 73 Strings | Implementation Associate, Portfolio Monitoring & Valuations | Hyderabad, Telangana, India | posted: 2026-11-30 | note: via LinkedIn
 
+- [ ] https://careers.marutisuzuki.com/global/en/job/34025/Regional-Accountant | Maruti Suzuki | Regional Accountant | posted: 2026-11-28
+
 ## Processed
