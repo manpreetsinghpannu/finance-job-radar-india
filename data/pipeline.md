@@ -1221,5 +1221,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-talenteam-4496357669 | TalenTeam | Financial Analyst | Mumbai, Maharashtra, India | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/associate-%E2%80%93-alt-credit-secured-pvt-finance-mortgage-at-bnp-paribas-4496376219 | BNP Paribas | Associate – Alt Credit- Secured Pvt. Finance & Mortgage | Tamil Nadu, India | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/associate-reporting-portfolio-analytics-at-kpg99-inc-4496370424 | KPG99 INC | Associate, Reporting & Portfolio Analytics | Hyderabad, Telangana, India | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-accounting-at-input-zero-technologies-4496372750 | Input Zero Technologies | Financial Analyst - Accounting | Gurugram, Haryana, India | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-zepcruit-4496367339 | Zepcruit | Accountant | Chennai, Tamil Nadu, India | posted: 2026-11-30 | note: via LinkedIn
 
 ## Processed

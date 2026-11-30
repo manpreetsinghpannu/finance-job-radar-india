@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 30 Nov, 16:52** (UK time) · **805 open roles** at 436 firms · the radar checks every board about once an hour.
+Updated **Mon 30 Nov, 17:54** (UK time) · **806 open roles** at 437 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,31 +10,20 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 30 Nov, 16:43** · hourly scan · checked 99 boards · **3 new roles**
+**Mon 30 Nov, 17:43** · hourly scan · checked 99 boards · **2 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-30 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-talenteam-4496357669) | TalenTeam | Mumbai, Maharashtra, India |
-
-### Credit CV: 1
+### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-11-30 | [Associate – Alt Credit- Secured Pvt. Finance & Mortgage](https://www.linkedin.com/jobs/view/associate-%E2%80%93-alt-credit-secured-pvt-finance-mortgage-at-bnp-paribas-4496376219) | BNP Paribas | Tamil Nadu, India |
-
-### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-30 | [Associate, Reporting & Portfolio Analytics](https://www.linkedin.com/jobs/view/associate-reporting-portfolio-analytics-at-kpg99-inc-4496370424) | KPG99 INC | Hyderabad, Telangana, India |
+| 2026-11-30 | [Financial Analyst - Accounting](https://www.linkedin.com/jobs/view/financial-analyst-accounting-at-input-zero-technologies-4496372750) | Input Zero Technologies | Gurugram, Haryana, India |
+| 2026-11-30 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-zepcruit-4496367339) | Zepcruit | Chennai, Tamil Nadu, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (360 matching)
+**Finance (FP&A) CV** (361 matching)
 
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
@@ -74,6 +63,18 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 30 November
+
+<details>
+<summary><b>17:43</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-11-30 | [Financial Analyst - Accounting](https://www.linkedin.com/jobs/view/financial-analyst-accounting-at-input-zero-technologies-4496372750) | Input Zero Technologies | Gurugram, Haryana, India |
+| 2026-11-30 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-zepcruit-4496367339) | Zepcruit | Chennai, Tamil Nadu, India |
+
+</details>
 
 <details>
 <summary><b>16:43</b> · hourly scan · <b>3 new</b> → Finance 1 · Credit 1 · Equity 1</summary>
@@ -211,13 +212,12 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>07:40</b> · hourly scan · <b>3 new</b> → Finance 2 · Fund 1</summary>
+<summary><b>07:40</b> · hourly scan · <b>2 new</b> → Finance 1 · Fund 1</summary>
 
-#### Finance (FP&A) CV: 2
+#### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-11-30 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-barclays-partners-4495921061) | Barclays Partners | Greater Delhi Area |
 | 2026-11-30 | [Plant Accountant](https://www.linkedin.com/jobs/view/plant-accountant-at-exide-industries-limited-4495906756) | Exide Industries Limited | Kolkata, West Bengal, India |
 
 #### Fund CV (written for India; tweak the header for UK roles): 1
@@ -225,6 +225,8 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-11-30 | [Fund Accounting Associate](https://www.linkedin.com/jobs/view/fund-accounting-associate-at-opeff-technologies-4495906654) | OpEff Technologies | New Delhi, Delhi, India |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1924,39 +1926,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 19:17, 18:38</sub>
 
-<details>
-<summary><b>17:39</b> · hourly scan · <b>6 new</b> → Finance 4 · Credit 1 · Investment 1</summary>
-
-#### Finance (FP&A) CV: 4
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-23 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-cisco-4485986613) | Cisco | Bengaluru, Karnataka, India |
-| 2026-11-23 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-hitachi-energy-4493677554) | Hitachi Energy | Savli, Gujarat, India |
-| 2026-11-23 | [Financial Analyst-Supply Chain](https://www.linkedin.com/jobs/view/financial-analyst-supply-chain-at-hp-4493672919) | HP | Bengaluru, Karnataka, India |
-| 2026-11-23 | [FP&A Associate](https://www.linkedin.com/jobs/view/fp-a-associate-at-cushman-wakefield-4493654746) | Cushman & Wakefield | Bengaluru, Karnataka, India |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-23 | [Associate, Credit Portfolio Management, Risk Management Group](https://www.linkedin.com/jobs/view/associate-credit-portfolio-management-risk-management-group-at-dbs-bank-4493670575) | DBS Bank | Greater Chennai Area |
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-23 | [Global Capital Market - Associate, Infra Capital Markets (Mumbai)](https://www.linkedin.com/jobs/view/global-capital-market-associate-infra-capital-markets-mumbai-at-morgan-stanley-4478529104) | Morgan Stanley | Mumbai, Maharashtra, India |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (344)](#finance-fpa-cv-344) · [Credit (193)](#credit-cv-193) · [Equity (53)](#equity-cv-53) · [Investment (96)](#investment-ib--pe-cv-96) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (40)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-40) · [Other (30)](#other-fits-no-cv-closely-may-still-be-worth-a-look-30)
+Everything matched so far, newest first within each CV: [Finance (345)](#finance-fpa-cv-345) · [Credit (193)](#credit-cv-193) · [Equity (53)](#equity-cv-53) · [Investment (96)](#investment-ib--pe-cv-96) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (40)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-40) · [Other (30)](#other-fits-no-cv-closely-may-still-be-worth-a-look-30)
 
-### Finance (FP&A) CV: 344
+### Finance (FP&A) CV: 345
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1967,18 +1941,19 @@ Everything matched so far, newest first within each CV: [Finance (344)](#finance
 | 2026-11-30 | [Financial Analyst - Mohali](https://www.linkedin.com/jobs/view/financial-analyst-mohali-at-one-bcg-one-business-consulting-group-4495954408) | ONE BCG - ONE Business Consulting Group | Mohali district, India |
 | 2026-11-30 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-cbre-4496331669) | CBRE | Hyderabad, Telangana, India |
 | 2026-11-30 | [Finance Analyst - Point of Care](https://www.linkedin.com/jobs/view/finance-analyst-point-of-care-at-siemens-healthineers-4484665444) | Siemens Healthineers | Bengaluru, Karnataka, India |
+| 2026-11-30 | [Financial Analyst - Accounting](https://www.linkedin.com/jobs/view/financial-analyst-accounting-at-input-zero-technologies-4496372750) | Input Zero Technologies | Gurugram, Haryana, India |
 | 2026-11-30 | [Associate - FP&A](https://www.linkedin.com/jobs/view/associate-fp-a-at-cognizant-4495939105) | Cognizant | Gurgaon, Haryana, India |
 | 2026-11-30 | [Finance Business Partner for Global Functions](https://www.linkedin.com/jobs/view/finance-business-partner-for-global-functions-at-elsevier-4495699386) | Elsevier | Chennai, Tamil Nadu, India |
 | 2026-11-30 | [Finance Executive - R2R & Treasury](https://www.linkedin.com/jobs/view/finance-executive-r2r-treasury-at-coats-4495913491) | Coats | Bengaluru, Karnataka, India |
 | 2026-11-30 | [Pricing Analyst-4](https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Pricing-Analyst-4_R0000481760-1) | Target India | Bangalore,India |
 | 2026-11-30 | [Financial Controller - Analyst](https://www.linkedin.com/jobs/view/financial-controller-analyst-at-jpmorganchase-4377562034) | JPMorganChase | Bengaluru, Karnataka, India |
-| 2026-11-30 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-barclays-partners-4495921061) | Barclays Partners | Greater Delhi Area |
 | 2026-11-30 | [Financial Planning and Analysis Specialist](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-specialist-at-rapidbrains-4495684717) | RapidBrains | Trivandrum, Kerala, India |
 | 2026-11-30 | [Financial Accountant - IFRS 101/102](https://www.linkedin.com/jobs/view/financial-accountant-ifrs-101-102-at-ceeq-4494508455) | CeeQ | Bengaluru, Karnataka, India |
 | 2026-11-30 | [Accountant (CA Inter or Final)](https://www.linkedin.com/jobs/view/accountant-ca-inter-or-final-at-navalt-4495693078) | Navalt | Kochi, Kerala, India |
 | 2026-11-30 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-duruper-4494226955) | Duruper | Bengaluru, Karnataka, India |
 | 2026-11-30 | [Plant Accountant](https://www.linkedin.com/jobs/view/plant-accountant-at-exide-industries-limited-4495906756) | Exide Industries Limited | Kolkata, West Bengal, India |
 | 2026-11-30 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-mahotsav-group-4493819820) | Mahotsav Group | Surat, Gujarat, India |
+| 2026-11-30 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-zepcruit-4496367339) | Zepcruit | Chennai, Tamil Nadu, India |
 | 2026-11-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-pivot-apparel-4495606480) | Pivot Apparel | Mumbai, Maharashtra, India |
 | 2026-11-29 | [Junior Financial Analyst](https://www.linkedin.com/jobs/view/junior-financial-analyst-at-graystone-capital-4494279413) | Graystone Capital | Hyderabad, Telangana, India |
 | 2026-11-29 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-ecolibrium-4494291220) | Ecolibrium | Bangalore Urban, Karnataka, India |
@@ -2804,10 +2779,11 @@ Everything matched so far, newest first within each CV: [Finance (344)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>116 roles taken off the list because the firm closed the posting</summary>
+<summary>114 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 30 Nov, 17:51 | Finance Associate | Barclays Partners |
 | Mon 30 Nov, 16:45 | Fund Accounting Settlement Operations | SKS Enterpprises - Human Resource Planning and Management |
 | Mon 30 Nov, 15:46 | Fund Accounting – Financial Reporting | Promaynov Advisory Services Pvt. Ltd |
 | Mon 30 Nov, 11:12 | ARM – Debt Syndication | GrowthAlly Advisors Private Limited |
@@ -2921,8 +2897,5 @@ Everything matched so far, newest first within each CV: [Finance (344)](#finance
 | Tue 24 Nov, 06:38 | Research Analyst | JPMorgan Chase |
 | Tue 24 Nov, 05:41 | Asset Management | CES |
 | Tue 24 Nov, 02:54 | Tech M&A Analyst – Investment Banking, Deal Origination | SA Global Advisors |
-| Mon 23 Nov, 17:40 | Treasury Finance - Analyst | Barclays |
-| Mon 23 Nov, 17:40 | Analyst - Product Control | Barclays |
-| Mon 23 Nov, 17:39 | Associate, Credit IR | Ares Management |
 
 </details>

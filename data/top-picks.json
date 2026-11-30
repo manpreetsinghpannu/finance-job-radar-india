@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T16:52:40.504Z",
+ "generated_at": "2026-11-30T17:54:01.614Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 360,
+   "matching": 361,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -4168,11 +4168,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/finance-associate-at-barclays-partners-4495921061": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/plant-accountant-at-exide-industries-limited-4495906756": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4277,6 +4272,16 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-accounting-at-input-zero-technologies-4496372750": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/accountant-at-zepcruit-4496367339": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
