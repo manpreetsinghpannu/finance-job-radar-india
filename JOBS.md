@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 30 Nov, 20:54** (UK time) · **809 open roles** at 440 firms · the radar checks every board about once an hour.
+Updated **Mon 30 Nov, 21:32** (UK time) · **809 open roles** at 440 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 30 Nov, 20:45** · hourly scan · checked 100 boards · **1 new role**
+**Mon 30 Nov, 21:23** · hourly scan · checked 100 boards · **0 new roles**
 
-### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-30 | [Analyst/Agent - Credit & Collections](https://www.linkedin.com/jobs/view/analyst-agent-credit-collections-at-othain-group-inc-4494556434) | Othain Group Inc. | Hyderabad, Telangana, India |
+Nothing new this time. The last scan that found something was **Mon 30 Nov, 20:45** (1: Credit 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 30 November
+
+<sub>Nothing new at: 21:23</sub>
 
 <details>
 <summary><b>20:45</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -1956,7 +1954,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Monday 23 November
 
-<sub>Nothing new at: 23:42, 22:37, 21:37, 21:19</sub>
+<sub>Nothing new at: 23:42, 22:37, 21:37</sub>
 
 ## All open roles by CV
 
