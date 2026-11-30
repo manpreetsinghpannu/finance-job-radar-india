@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T08:50:35.486Z",
+ "generated_at": "2026-11-30T09:52:15.043Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 356,
+   "matching": 354,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -1282,11 +1282,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Pune-Gera-Commerzone-SEZ/Analyst-Macro-Product-control_JR-0000114732": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/trainee-%E2%80%93-credit-portfolio-management-societe-generale-india-mumbai-at-societe-generale-4474339377": {
    "id": "credit",
@@ -3788,11 +3783,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/treasury-risk-mid-office-7-to-12-yrs-upto-40-l-immediate-joiner-mumbai-at-employee-forums-4493882148": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/credit-and-collection-executive-at-salarype-ai-4495080688": {
    "id": "credit",
    "cv": "Credit CV",
@@ -4223,11 +4213,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-others-4494519245": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-jivo-wellness-4495921533": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4237,6 +4222,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-cre-at-clik-ai-4495913839": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }
