@@ -1216,5 +1216,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-mohali-at-one-bcg-one-business-consulting-group-4495954408 | ONE BCG - ONE Business Consulting Group | Financial Analyst - Mohali | Mohali district, India | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-controller-analyst-at-jpmorganchase-4377562034 | JPMorganChase | Financial Controller - Analyst | Bengaluru, Karnataka, India | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/associate-fixed-income-product-controller-at-jefferies-4495937118 | Jefferies | Associate - Fixed Income Product controller | Mumbai, Maharashtra, India | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-cbre-4496331669 | CBRE | Finance Analyst | Hyderabad, Telangana, India | posted: 2026-11-30 | note: via LinkedIn
 
 ## Processed
