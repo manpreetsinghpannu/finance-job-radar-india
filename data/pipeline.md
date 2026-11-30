@@ -1202,4 +1202,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/fund-accounting-associate-at-opeff-technologies-4495906654 | OpEff Technologies | Fund Accounting Associate | New Delhi, Delhi, India | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-executive-r2r-treasury-at-coats-4495913491 | Coats | Finance Executive - R2R & Treasury | Bengaluru, Karnataka, India | posted: 2026-11-30 | note: via LinkedIn
 
+- [ ] https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Pricing-Analyst-4_R0000481760-1 | Target India | Pricing Analyst-4 | Bangalore,India | posted: 2026-11-30
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-others-4494519245 | Others | Management Accountant | Jabalpur, Madhya Pradesh, India | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-jivo-wellness-4495921533 | Jivo Wellness | Finance Analyst | New Delhi, Delhi, India | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-at-mahotsav-group-4493819820 | Mahotsav Group | Financial Controller | Surat, Gujarat, India | posted: 2026-11-30 | note: via LinkedIn
+
 ## Processed
