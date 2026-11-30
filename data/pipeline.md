@@ -1218,5 +1218,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/associate-fixed-income-product-controller-at-jefferies-4495937118 | Jefferies | Associate - Fixed Income Product controller | Mumbai, Maharashtra, India | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-cbre-4496331669 | CBRE | Finance Analyst | Hyderabad, Telangana, India | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-point-of-care-at-siemens-healthineers-4484665444 | Siemens Healthineers | Finance Analyst - Point of Care | Bengaluru, Karnataka, India | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-talenteam-4496357669 | TalenTeam | Financial Analyst | Mumbai, Maharashtra, India | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-%E2%80%93-alt-credit-secured-pvt-finance-mortgage-at-bnp-paribas-4496376219 | BNP Paribas | Associate – Alt Credit- Secured Pvt. Finance & Mortgage | Tamil Nadu, India | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-reporting-portfolio-analytics-at-kpg99-inc-4496370424 | KPG99 INC | Associate, Reporting & Portfolio Analytics | Hyderabad, Telangana, India | posted: 2026-11-30 | note: via LinkedIn
 
 ## Processed
