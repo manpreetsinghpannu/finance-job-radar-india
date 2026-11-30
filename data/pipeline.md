@@ -1223,5 +1223,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/associate-reporting-portfolio-analytics-at-kpg99-inc-4496370424 | KPG99 INC | Associate, Reporting & Portfolio Analytics | Hyderabad, Telangana, India | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-accounting-at-input-zero-technologies-4496372750 | Input Zero Technologies | Financial Analyst - Accounting | Gurugram, Haryana, India | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-zepcruit-4496367339 | Zepcruit | Accountant | Chennai, Tamil Nadu, India | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-ii-inops-finance-at-amazon-4496507144 | Amazon | Financial Analyst II, INOPs Finance | Bengaluru, Karnataka, India | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/analyst-hospitality-advisory-feasibility-valuation-pune-at-zipped-hospitality-4494535684 | Zipped Hospitality | Analyst - Hospitality Advisory, Feasibility & Valuation | Pune | Pune City, Maharashtra, India | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/implementation-associate-portfolio-monitoring-valuations-at-73-strings-4491171298 | 73 Strings | Implementation Associate, Portfolio Monitoring & Valuations | Hyderabad, Telangana, India | posted: 2026-11-30 | note: via LinkedIn
 
 ## Processed
