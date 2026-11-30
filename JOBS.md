@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 30 Nov, 18:51** (UK time) · **808 open roles** at 438 firms · the radar checks every board about once an hour.
+Updated **Mon 30 Nov, 19:51** (UK time) · **808 open roles** at 438 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,25 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 30 Nov, 18:41** · hourly scan · checked 99 boards · **3 new roles**
+**Mon 30 Nov, 19:42** · hourly scan · checked 99 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-30 | [Financial Analyst II, INOPs Finance](https://www.linkedin.com/jobs/view/financial-analyst-ii-inops-finance-at-amazon-4496507144) | Amazon | Bengaluru, Karnataka, India |
-
-### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-30 | [Analyst - Hospitality Advisory, Feasibility & Valuation](https://www.linkedin.com/jobs/view/analyst-hospitality-advisory-feasibility-valuation-pune-at-zipped-hospitality-4494535684) | Zipped Hospitality | Pune |
-
-### Fund CV (written for India; tweak the header for UK roles): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-30 | [Implementation Associate, Portfolio Monitoring & Valuations](https://www.linkedin.com/jobs/view/implementation-associate-portfolio-monitoring-valuations-at-73-strings-4491171298) | 73 Strings | Hyderabad, Telangana, India |
+Nothing new this time. The last scan that found something was **Mon 30 Nov, 18:41** (3: Finance 1 · Investment 1 · Fund 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -74,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 30 November
+
+<sub>Nothing new at: 19:42</sub>
 
 <details>
 <summary><b>18:41</b> · hourly scan · <b>3 new</b> → Finance 1 · Investment 1 · Fund 1</summary>
@@ -1945,21 +1931,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Monday 23 November
 
 <sub>Nothing new at: 23:42, 22:37, 21:37, 21:19, 20:37</sub>
-
-<details>
-<summary><b>19:39</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-23 | [Associate Financial Analyst, Daily Valuation - India](https://www.linkedin.com/jobs/view/associate-financial-analyst-daily-valuation-india-at-ascensus-4493682881) | Ascensus | Greater Hyderabad Area |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
-<sub>Nothing new at: 19:17</sub>
 
 ## All open roles by CV
 
