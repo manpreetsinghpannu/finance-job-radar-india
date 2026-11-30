@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 30 Nov, 01:55** (UK time) · **788 open roles** at 419 firms · the radar checks every board about once an hour.
+Updated **Mon 30 Nov, 02:18** (UK time) · **788 open roles** at 418 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 30 Nov, 01:46** · hourly scan · checked 99 boards · **1 new role**
+**Mon 30 Nov, 02:08** · hourly scan · checked 99 boards · **2 new roles**
+
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-11-29 | [CFIN P2P & Treasury Solution Architect](https://www.linkedin.com/jobs/view/cfin-p2p-treasury-solution-architect-at-abb-4441971216) | ABB | Bengaluru East, Karnataka, India |
 
 ### Equity CV: 1
 
@@ -22,7 +28,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (345 matching)
+**Finance (FP&A) CV** (346 matching)
 
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
@@ -64,7 +70,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Monday 30 November
 
 <details>
-<summary><b>01:46</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
+<summary><b>02:08</b> · hourly scan · <b>2 new</b> → Finance 1 · Equity 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-11-29 | [CFIN P2P & Treasury Solution Architect](https://www.linkedin.com/jobs/view/cfin-p2p-treasury-solution-architect-at-abb-4441971216) | ABB | Bengaluru East, Karnataka, India |
 
 #### Equity CV: 1
 
@@ -393,7 +405,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>06:40</b> · hourly scan · <b>3 new</b> → Credit 1 · Equity 1 · Other 1</summary>
+<summary><b>06:40</b> · hourly scan · <b>2 new</b> → Credit 1 · Other 1</summary>
 
 #### Credit CV: 1
 
@@ -401,17 +413,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|
 | 2026-11-27 | [Area Credit Head](https://www.linkedin.com/jobs/view/area-credit-head-at-aditya-birla-capital-4463362426) | Aditya Birla Capital | Uttarakhand, India |
 
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-28 | [Research Analyst (Remote)](https://www.linkedin.com/jobs/view/research-analyst-remote-at-joblet-ai-4494238538) | Joblet-AI | Bangalore Urban, Karnataka, India |
-
 #### Other (fits no CV closely, may still be worth a look): 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-11-27 | [Research Monitoring and Evaluation Officer](https://www.linkedin.com/jobs/view/research-monitoring-and-evaluation-officer-at-vowels-of-the-people-association-4495832437) | Vowels of the People Association | Pune Division, Maharashtra, India |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1995,9 +2003,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (329)](#finance-fpa-cv-329) · [Credit (194)](#credit-cv-194) · [Equity (51)](#equity-cv-51) · [Investment (95)](#investment-ib--pe-cv-95) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (29)](#other-fits-no-cv-closely-may-still-be-worth-a-look-29)
+Everything matched so far, newest first within each CV: [Finance (330)](#finance-fpa-cv-330) · [Credit (194)](#credit-cv-194) · [Equity (50)](#equity-cv-50) · [Investment (95)](#investment-ib--pe-cv-95) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (29)](#other-fits-no-cv-closely-may-still-be-worth-a-look-29)
 
-### Finance (FP&A) CV: 329
+### Finance (FP&A) CV: 330
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2011,6 +2019,7 @@ Everything matched so far, newest first within each CV: [Finance (329)](#finance
 | 2026-11-29 | [Cost Accountant, Vadodara, GUJ](https://www.linkedin.com/jobs/view/cost-accountant-vadodara-guj-at-trelleborg-sealing-solutions-4476283609) | Trelleborg Sealing Solutions | Vadodara, Gujarat, India |
 | 2026-11-29 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4495606691) | Rutway wellness pvt ltd | Ajmer, Rajasthan, India |
 | 2026-11-29 | [Financial Reporting](https://www.linkedin.com/jobs/view/financial-reporting-at-makemytrip-4428833379) | MakeMyTrip | Gurgaon, Haryana, India |
+| 2026-11-29 | [CFIN P2P & Treasury Solution Architect](https://www.linkedin.com/jobs/view/cfin-p2p-treasury-solution-architect-at-abb-4441971216) | ABB | Bengaluru East, Karnataka, India |
 | 2026-11-28 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-altum-credo-home-finance-private-limited-4494222999) | Altum Credo Home Finance Private Limited | Pune Division, Maharashtra, India |
 | 2026-11-28 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-4495367762) | Global Giant In Construction Space | Noida, Uttar Pradesh, India |
 | 2026-11-28 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-rehbar-financial-services-4495379543) | Rehbar Financial Services | Bengaluru, Karnataka, India |
@@ -2535,7 +2544,6 @@ Everything matched so far, newest first within each CV: [Finance (329)](#finance
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-11-30 | [Derrivates research analyst](https://www.linkedin.com/jobs/view/derrivates-research-analyst-at-72-street-4494508123) | 72 Street | Mumbai, Maharashtra, India |
-| 2026-11-28 | [Research Analyst (Remote)](https://www.linkedin.com/jobs/view/research-analyst-remote-at-joblet-ai-4494238538) | Joblet-AI | Bangalore Urban, Karnataka, India |
 | 2026-11-26 | [Equity Research Analyst - Global Research Center, Mumbai](https://www.linkedin.com/jobs/view/equity-research-analyst-global-research-center-mumbai-at-jpmorganchase-4487297697) | JPMorganChase | Mumbai, Maharashtra, India |
 | 2026-11-26 | [Multi Assets Index Quant Research Analyst](https://www.linkedin.com/jobs/view/multi-assets-index-quant-research-analyst-at-msci-inc-4493802851) | MSCI Inc. | Mumbai Metropolitan Region |
 | 2026-11-26 | [Associate - Equity Research - Avendus Spark](https://www.linkedin.com/jobs/view/associate-equity-research-avendus-spark-at-avendus-4495289495) | Avendus | Chennai, Tamil Nadu, India |
@@ -2828,10 +2836,11 @@ Everything matched so far, newest first within each CV: [Finance (329)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>114 roles taken off the list because the firm closed the posting</summary>
+<summary>115 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 30 Nov, 02:11 | Research Analyst (Remote) | Joblet-AI |
 | Sun 29 Nov, 23:43 | US SMB Underwriting Analyst | Flexiple |
 | Sun 29 Nov, 20:40 | Consultant - Portfolio Valuations (Equity Valuation) | KPMG India |
 | Sun 29 Nov, 20:40 | Capital Markets Services Analyst | Accenture |
