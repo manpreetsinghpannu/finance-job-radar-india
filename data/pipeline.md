@@ -1193,5 +1193,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://careers.ey.com/ey/job/Valencia-Abogadoa-Corporate-M&A-%28Valencia%29-46023/1402220733/ | EY | Abogado/a Corporate M&A (Valencia)
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-and-analysis-specialist-at-rapidbrains-4495684717 | RapidBrains | Financial Planning and Analysis Specialist | Trivandrum, Kerala, India | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-for-global-functions-at-elsevier-4495699386 | Elsevier | Finance Business Partner for Global Functions | Chennai, Tamil Nadu, India | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-contributor-at-shree-sharda-group-4495905446 | Shree Sharda Group | Equity Research Contributor | New Delhi, Delhi, India | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-ifrs-101-102-at-ceeq-4494508455 | CeeQ | Financial Accountant - IFRS 101/102 | Bengaluru, Karnataka, India | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-ca-inter-or-final-at-navalt-4495693078 | Navalt | Accountant (CA Inter or Final) | Kochi, Kerala, India | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-duruper-4494226955 | Duruper | Accountant | Bengaluru, Karnataka, India | posted: 2026-11-30 | note: via LinkedIn
 
 ## Processed
