@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 30 Nov, 07:50** (UK time) · **793 open roles** at 426 firms · the radar checks every board about once an hour.
+Updated **Mon 30 Nov, 08:09** (UK time) · **793 open roles** at 427 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,20 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 30 Nov, 07:40** · hourly scan · checked 99 boards · **3 new roles**
+**Mon 30 Nov, 08:02** · hourly scan · checked 99 boards · **1 new role**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-30 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-barclays-partners-4495921061) | Barclays Partners | Greater Delhi Area |
-| 2026-11-30 | [Plant Accountant](https://www.linkedin.com/jobs/view/plant-accountant-at-exide-industries-limited-4495906756) | Exide Industries Limited | Kolkata, West Bengal, India |
-
-### Fund CV (written for India; tweak the header for UK roles): 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-11-30 | [Fund Accounting Associate](https://www.linkedin.com/jobs/view/fund-accounting-associate-at-opeff-technologies-4495906654) | OpEff Technologies | New Delhi, Delhi, India |
+| 2026-11-30 | [Finance Executive - R2R & Treasury](https://www.linkedin.com/jobs/view/finance-executive-r2r-treasury-at-coats-4495913491) | Coats | Bengaluru, Karnataka, India |
 
 ## Top picks for each CV
 
@@ -69,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 30 November
+
+<details>
+<summary><b>08:02</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-11-30 | [Finance Executive - R2R & Treasury](https://www.linkedin.com/jobs/view/finance-executive-r2r-treasury-at-coats-4495913491) | Coats | Bengaluru, Karnataka, India |
+
+</details>
 
 <details>
 <summary><b>07:40</b> · hourly scan · <b>3 new</b> → Finance 2 · Fund 1</summary>
@@ -633,9 +637,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 <sub>Nothing new at: 13:14</sub>
 
 <details>
-<summary><b>12:39</b> · hourly scan · <b>9 new</b> → Finance 6 · Credit 2 · Real Estate 1</summary>
+<summary><b>12:39</b> · hourly scan · <b>8 new</b> → Finance 5 · Credit 2 · Real Estate 1</summary>
 
-#### Finance (FP&A) CV: 6
+#### Finance (FP&A) CV: 5
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -643,7 +647,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-11-27 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-american-express-4495093687) | American Express | Gurugram, Haryana, India |
 | 2026-11-26 | [Finance Analyst – Management Company Close](https://www.linkedin.com/jobs/view/finance-analyst-%E2%80%93-management-company-close-at-millennium-4460965971) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-27 | [Commercial Finance Specialist](https://www.linkedin.com/jobs/view/commercial-finance-specialist-at-philips-4495310045) | Philips | Bengaluru, Karnataka, India |
-| 2026-11-27 | [Treasury and Risk Management (TRM) Analyst / Specialist](https://www.linkedin.com/jobs/view/treasury-and-risk-management-trm-analyst-specialist-at-ntt-data-north-america-4479539248) | NTT DATA North America | Bangalore Urban, Karnataka, India |
 | 2026-11-27 | [Assistant Officer, Specialist, Operations, Trns Svcs-Treasury/Cash Mgmt, Corporate Banking, Technology and Operations](https://www.linkedin.com/jobs/view/assistant-officer-specialist-operations-trns-svcs-treasury-cash-mgmt-corporate-banking-technology-and-operations-at-dbs-bank-4443358975) | DBS Bank | Chennai, Tamil Nadu, India |
 
 #### Credit CV: 2
@@ -658,6 +661,8 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-11-27 | [Associate - Asset Management Client Institutional Reporting](https://www.linkedin.com/jobs/view/associate-asset-management-client-institutional-reporting-at-bnp-paribas-4495805111) | BNP Paribas | Dewas, Madhya Pradesh, India |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -2003,6 +2008,7 @@ Everything matched so far, newest first within each CV: [Finance (335)](#finance
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-11-30 | [Finance Business Partner for Global Functions](https://www.linkedin.com/jobs/view/finance-business-partner-for-global-functions-at-elsevier-4495699386) | Elsevier | Chennai, Tamil Nadu, India |
+| 2026-11-30 | [Finance Executive - R2R & Treasury](https://www.linkedin.com/jobs/view/finance-executive-r2r-treasury-at-coats-4495913491) | Coats | Bengaluru, Karnataka, India |
 | 2026-11-30 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-barclays-partners-4495921061) | Barclays Partners | Greater Delhi Area |
 | 2026-11-30 | [Financial Planning and Analysis Specialist](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-specialist-at-rapidbrains-4495684717) | RapidBrains | Trivandrum, Kerala, India |
 | 2026-11-30 | [Financial Accountant - IFRS 101/102](https://www.linkedin.com/jobs/view/financial-accountant-ifrs-101-102-at-ceeq-4494508455) | CeeQ | Bengaluru, Karnataka, India |
@@ -2045,7 +2051,6 @@ Everything matched so far, newest first within each CV: [Finance (335)](#finance
 | 2026-11-27 | [Commercial Finance Specialist](https://www.linkedin.com/jobs/view/commercial-finance-specialist-at-philips-4495310045) | Philips | Bengaluru, Karnataka, India |
 | 2026-11-27 | [Global Trading Market Risk - Product Control Advisor](https://www.linkedin.com/jobs/view/global-trading-market-risk-product-control-advisor-at-exxonmobil-india-careers-4426310244) | ExxonMobil India Careers | Bengaluru, Karnataka, India |
 | 2026-11-27 | [Specialist, Financial Planning & Analysis Representative](https://www.linkedin.com/jobs/view/specialist-financial-planning-analysis-representative-at-bny-4479792198) | BNY | Pune/Pimpri-Chinchwad Area |
-| 2026-11-27 | [Treasury and Risk Management (TRM) Analyst / Specialist](https://www.linkedin.com/jobs/view/treasury-and-risk-management-trm-analyst-specialist-at-ntt-data-north-america-4479539248) | NTT DATA North America | Bangalore Urban, Karnataka, India |
 | 2026-11-27 | [Assistant Officer, Specialist, Operations, Trns Svcs-Treasury/Cash Mgmt, Corporate Banking, Technology and Operations](https://www.linkedin.com/jobs/view/assistant-officer-specialist-operations-trns-svcs-treasury-cash-mgmt-corporate-banking-technology-and-operations-at-dbs-bank-4443358975) | DBS Bank | Chennai, Tamil Nadu, India |
 | 2026-11-27 | [Assurance – Risk Modelling Services - Treasury Consulting Specialist – Associate](https://www.linkedin.com/jobs/view/assurance-%E2%80%93-risk-modelling-services-treasury-consulting-specialist-%E2%80%93-associate-at-pwc-acceleration-center-india-4477069571) | PwC Acceleration Center India | Bengaluru East, Karnataka, India |
 | 2026-11-26 | [Junior Financial Analyst](https://www.linkedin.com/jobs/view/junior-financial-analyst-at-asia-pacific-inc-4493458973) | Asia Pacific Inc. | Hyderabad, Telangana, India |
@@ -2834,10 +2839,11 @@ Everything matched so far, newest first within each CV: [Finance (335)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>119 roles taken off the list because the firm closed the posting</summary>
+<summary>120 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 30 Nov, 08:05 | Treasury and Risk Management (TRM) Analyst / Specialist | NTT DATA North America |
 | Mon 30 Nov, 07:42 | Associate, FP&A | Elanco |
 | Mon 30 Nov, 04:42 | Associate Consultant, Capital Markets Operations | Northern Trust |
 | Mon 30 Nov, 04:41 | Transaction Services - US Operations | Citi |

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T07:50:22.941Z",
+ "generated_at": "2026-11-30T08:09:33.404Z",
  "order": [
   "finance",
   "credit",
@@ -3868,11 +3868,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/treasury-and-risk-management-trm-analyst-specialist-at-ntt-data-north-america-4479539248": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
   "https://www.linkedin.com/jobs/view/associate-asset-management-client-institutional-reporting-at-bnp-paribas-4495805111": {
    "id": "real_estate",
    "cv": "Real Estate CV",
@@ -4217,6 +4212,11 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/finance-executive-r2r-treasury-at-coats-4495913491": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
   }
  }
 }

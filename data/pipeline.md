@@ -1200,5 +1200,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-associate-at-barclays-partners-4495921061 | Barclays Partners | Finance Associate | Greater Delhi Area | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/plant-accountant-at-exide-industries-limited-4495906756 | Exide Industries Limited | Plant Accountant | Kolkata, West Bengal, India | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/fund-accounting-associate-at-opeff-technologies-4495906654 | OpEff Technologies | Fund Accounting Associate | New Delhi, Delhi, India | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-executive-r2r-treasury-at-coats-4495913491 | Coats | Finance Executive - R2R & Treasury | Bengaluru, Karnataka, India | posted: 2026-11-30 | note: via LinkedIn
 
 ## Processed
