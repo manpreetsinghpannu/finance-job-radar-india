@@ -1192,5 +1192,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://careers.ey.com/ey/job/Valencia-Abogadoa-Corporate-M&A-%28Valencia%29-46023/1402220733/ | EY | Abogado/a Corporate M&A (Valencia)
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-and-analysis-specialist-at-rapidbrains-4495684717 | RapidBrains | Financial Planning and Analysis Specialist | Trivandrum, Kerala, India | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-for-global-functions-at-elsevier-4495699386 | Elsevier | Finance Business Partner for Global Functions | Chennai, Tamil Nadu, India | posted: 2026-11-30 | note: via LinkedIn
 
 ## Processed
