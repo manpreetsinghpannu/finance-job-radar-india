@@ -1207,5 +1207,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-jivo-wellness-4495921533 | Jivo Wellness | Finance Analyst | New Delhi, Delhi, India | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-controller-at-mahotsav-group-4493819820 | Mahotsav Group | Financial Controller | Surat, Gujarat, India | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-cre-at-clik-ai-4495913839 | Clik.ai | Finance Analyst - CRE | Gurugram, Haryana, India | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/analyst-fixed-income-product-controller-at-jefferies-4495929467 | Jefferies | Analyst - Fixed Income Product controller | Mumbai, Maharashtra, India | posted: 2026-11-30 | note: via LinkedIn
 
 ## Processed

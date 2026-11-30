@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T09:52:15.043Z",
+ "generated_at": "2026-11-30T10:51:53.054Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 183,
+   "matching": 182,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -502,11 +502,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 10
-  },
-  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210793061": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-signode-4488822866": {
    "id": "finance",
@@ -3518,11 +3513,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 16
   },
-  "https://www.linkedin.com/jobs/view/arm-%E2%80%93-debt-syndication-at-growthally-advisors-private-limited-4494783079": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 7
-  },
   "https://www.linkedin.com/jobs/view/investment-banking-analyst-at-pesh-group-4493484617": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -4227,6 +4217,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/analyst-fixed-income-product-controller-at-jefferies-4495929467": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
