@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T17:52:25.761Z",
+ "generated_at": "2026-12-01T18:50:28.174Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 354,
+   "matching": 355,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 189,
+   "matching": 188,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 115,
+   "matching": 114,
    "picks": [
     {
      "title": "Investment Banking Analyst - CA, Debt Syndication, Private Equity",
@@ -3512,11 +3512,6 @@
    "cv": "Credit CV",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/corporate-credit-analyst-trade-finance-underwriting-mumbai-4493805107": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 17
-  },
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811553": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -4302,11 +4297,6 @@
    "cv": "Equity CV",
    "score": 28
   },
-  "https://www.linkedin.com/jobs/view/investment-banking-analyst-at-pipraiser-4494826200": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/treasury-analyst-at-greystar-4496599671": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4436,6 +4426,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/jr-financial-analyst-at-caclubindia-4497036927": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }
