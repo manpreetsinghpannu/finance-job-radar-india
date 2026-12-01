@@ -1252,5 +1252,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/yardi-accountant-night-shift-at-rhc-india-4496700250 | RHC India | Yardi Accountant - Night Shift | Ahmedabad, Gujarat, India | posted: 2026-12-01 | note: via LinkedIn
 
 - [ ] https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Mumbai-India/Valuation-Governance--Tech---Ops--Associate_R267301 | BlackRock | Valuation Governance, Tech & Ops, Associate | Mumbai, India | posted: 2026-12-01
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-hewlett-packard-enterprise-4496719803 | Hewlett Packard Enterprise | Financial Analyst | Bengaluru, Karnataka, India | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-ashland-4496739084 | Ashland | Credit Analyst | Greater Hyderabad Area | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/executive-risk-analyst-at-macquarie-group-4494848048 | Macquarie Group | Executive Risk Analyst | Gurugram, Haryana, India | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-%E2%80%93-corporate-finance-coe-at-bain-company-4488146568 | Bain & Company | Associate – Corporate Finance CoE | Gurugram, Haryana, India | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/oliver-wyman-research-analyst-corporate-and-institutional-banking-gurugram-at-oliver-wyman-4496721768 | Oliver Wyman | Oliver Wyman - Research Analyst - Corporate and Institutional Banking- Gurugram | Gurugram, Haryana, India | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/asset-wealth-management-investment-grade-private-credit-structured-corporate-credit-%E2%80%93-analyst-bengaluru-at-goldman-sachs-4496609414 | Goldman Sachs | Asset & Wealth Management, Investment Grade Private Credit / Structured Corporate Credit – Analyst - Bengaluru | Bengaluru, Karnataka, India | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/walkin-drive-wealth-accountant-acca-qualified-or-with-10-papers-completed-03-dec-26-at-eton-solutions-lp-4496297362 | Eton Solutions LP | Walkin-drive- Wealth Accountant (ACCA Qualified or with 10 papers completed) 03 Dec 26 | Bengaluru, Karnataka, India | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-franklin-templeton-4487218101 | Franklin Templeton | Accountant | Greater Hyderabad Area | posted: 2026-12-01 | note: via LinkedIn
 
 ## Processed
