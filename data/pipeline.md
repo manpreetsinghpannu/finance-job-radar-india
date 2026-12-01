@@ -1273,5 +1273,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-collections-analyst-at-emagine-4496622761 | emagine | Credit & Collections Analyst | Bengaluru, Karnataka, India | posted: 2026-12-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-risk-specialist-at-r-systems-4496647018 | R Systems | Credit Risk Specialist | Bengaluru, Karnataka, India | posted: 2026-12-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/jr-financial-analyst-at-caclubindia-4497036927 | CAclubindia | Jr. Financial Analyst | Delhi, Delhi, India | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/central-securities-depository-risk-analyst-at-hsbc-4497049700 | HSBC | Central Securities Depository Risk Analyst | Bengaluru, Karnataka, India | posted: 2026-12-01 | note: via LinkedIn
 
 ## Processed

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T18:50:28.174Z",
+ "generated_at": "2026-12-01T19:54:49.966Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 188,
+   "matching": 189,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 71,
+   "matching": 70,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -221,7 +221,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 52,
+   "matching": 51,
    "picks": [
     {
      "title": "Fund Accounting or Reporting Analyst",
@@ -4247,11 +4247,6 @@
    "cv": "Credit CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/offshore-associate-reporting-portfolio-analytics-hybrid-in-hyderabad-at-kpg99-inc-4496537307": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/credit-financial-analyst-%E2%80%93-cma-data-project-reports-dpr-msme-loans-at-techdome-4496233917": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4431,6 +4426,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/central-securities-depository-risk-analyst-at-hsbc-4497049700": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
   }
  }
 }
