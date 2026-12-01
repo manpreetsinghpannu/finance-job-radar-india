@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T13:52:22.144Z",
+ "generated_at": "2026-12-01T14:51:38.991Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 182,
+   "matching": 187,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 114,
+   "matching": 115,
    "picks": [
     {
      "title": "Investment Banking Analyst - CA, Debt Syndication, Private Equity",
@@ -4396,6 +4396,31 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Corporate-Credit-Underwriting---Leveraged-Finance---Officer_261013514": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 15
+  },
+  "https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Corporate-Credit-Analysis---Singapore-Coverage---Officer_261009526": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 9
+  },
+  "https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Analyst-1---C10_261010638-1": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 19
+  },
+  "https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer---C12---MUMBAI_261010653": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 9
+  },
+  "https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer---C13---MUMBAI_261010881-1": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 9
   }
  }
 }

@@ -1264,4 +1264,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-analyst-%E2%80%93-ferns-investments-ulsoor-bangalore-at-rosetta-hospitality-4496605676 | Rosetta Hospitality | Investment Analyst – Ferns Investments - Ulsoor Bangalore | Bengaluru East, Karnataka, India | posted: 2026-12-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-drop-out-ca-at-arthtattva-4494850841 | Arthtattva | Financial Analyst - Drop out CA | Bengaluru, Karnataka, India | posted: 2026-12-01 | note: via LinkedIn
 
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Corporate-Credit-Underwriting---Leveraged-Finance---Officer_261013514 | Citi | Corporate Credit Underwriting - Leveraged Finance - Officer | Mumbai Maharashtra India | posted: 2026-12-01
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Corporate-Credit-Analysis---Singapore-Coverage---Officer_261009526 | Citi | Corporate Credit Analysis - Singapore Coverage - Officer | Mumbai Maharashtra India | posted: 2026-12-01
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Analyst-1---C10_261010638-1 | Citi | Credit Analyst 1 - C10 | Mumbai Maharashtra India | posted: 2026-12-01
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer---C12---MUMBAI_261010653 | Citi | Credit Officer - C12 - MUMBAI | Mumbai Maharashtra India | posted: 2026-12-01
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer---C13---MUMBAI_261010881-1 | Citi | Credit Officer - C13 - MUMBAI | Mumbai Maharashtra India | posted: 2026-12-01
+
 ## Processed
