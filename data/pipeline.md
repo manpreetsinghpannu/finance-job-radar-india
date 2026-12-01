@@ -1251,4 +1251,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/ccs-fund-accounting-at-akron-intel-4494827676 | Akron Intel | CCS Fund Accounting | Mumbai, Maharashtra, India | posted: 2026-12-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/yardi-accountant-night-shift-at-rhc-india-4496700250 | RHC India | Yardi Accountant - Night Shift | Ahmedabad, Gujarat, India | posted: 2026-12-01 | note: via LinkedIn
 
+- [ ] https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Mumbai-India/Valuation-Governance--Tech---Ops--Associate_R267301 | BlackRock | Valuation Governance, Tech & Ops, Associate | Mumbai, India | posted: 2026-12-01
+
 ## Processed

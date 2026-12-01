@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T11:11:09.999Z",
+ "generated_at": "2026-12-01T11:50:46.683Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 352,
+   "matching": 350,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 112,
+   "matching": 113,
    "picks": [
     {
      "title": "Investment Banking Analyst - CA, Debt Syndication, Private Equity",
@@ -188,7 +188,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 45,
+   "matching": 46,
    "picks": [
     {
      "title": "Property Accountant, Commercial Real Estate",
@@ -3537,16 +3537,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 16
   },
-  "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Specialist---F-A---Treasury-4B_JR10036988-3": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 0
-  },
-  "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Specialist---F-A---Treasury-4A_JR10036987-3": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 0
-  },
   "https://www.linkedin.com/jobs/view/fp-a-analyst-at-solenis-4493819036": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4351,6 +4341,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Mumbai-India/Valuation-Governance--Tech---Ops--Associate_R267301": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 16
   }
  }
 }
