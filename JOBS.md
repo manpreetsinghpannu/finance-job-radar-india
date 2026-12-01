@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 1 Dec, 14:51** (UK time) · **834 open roles** at 451 firms · the radar checks every board about once an hour.
+Updated **Tue 1 Dec, 15:50** (UK time) · **835 open roles** at 452 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,28 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 1 Dec, 14:43** · hourly scan · checked 100 boards · **5 new roles**
+**Tue 1 Dec, 15:42** · hourly scan · checked 100 boards · **1 new role**
 
-### Credit CV: 4
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-01 | [Credit Analyst 1 - C10](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Analyst-1---C10_261010638-1) | Citi | Mumbai Maharashtra India |
-| 2026-12-01 | [Corporate Credit Analysis - Singapore Coverage - Officer](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Corporate-Credit-Analysis---Singapore-Coverage---Officer_261009526) | Citi | Mumbai Maharashtra India |
-| 2026-12-01 | [Credit Officer - C12 - MUMBAI](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer---C12---MUMBAI_261010653) | Citi | Mumbai Maharashtra India |
-| 2026-12-01 | [Credit Officer - C13 - MUMBAI](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer---C13---MUMBAI_261010881-1) | Citi | Mumbai Maharashtra India |
-
-### Investment (IB / PE) CV: 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-01 | [Corporate Credit Underwriting - Leveraged Finance - Officer](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Corporate-Credit-Underwriting---Leveraged-Finance---Officer_261013514) | Citi | Mumbai Maharashtra India |
+| 2026-12-01 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-nch-4496755556) | NCH | Hyderabad, Telangana, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (353 matching)
+**Finance (FP&A) CV** (354 matching)
 
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
@@ -71,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 1 December
+
+<details>
+<summary><b>15:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-01 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-nch-4496755556) | NCH | Hyderabad, Telangana, India |
+
+</details>
 
 <details>
 <summary><b>14:43</b> · hourly scan · <b>5 new</b> → Credit 4 · Investment 1</summary>
@@ -1945,29 +1947,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>15:39</b> · hourly scan · <b>3 new</b> → Finance 2 · Equity 1</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-24 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-4493023355) | CITY ROYAL ENTERPRISE PVT.LTD | Pune District, Maharashtra, India |
-| 2026-11-24 | [Treasury Specialist](https://www.linkedin.com/jobs/view/treasury-specialist-at-sulzer-4433442780) | Sulzer | Pune Division, Maharashtra, India |
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-24 | [Research Associate - Auto](https://www.linkedin.com/jobs/view/research-associate-auto-at-emkay-global-financial-services-ltd-4484655897) | Emkay Global Financial Services Ltd | Mumbai Metropolitan Region |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (350)](#finance-fpa-cv-350) · [Credit (200)](#credit-cv-200) · [Equity (59)](#equity-cv-59) · [Investment (102)](#investment-ib--pe-cv-102) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (32)](#other-fits-no-cv-closely-may-still-be-worth-a-look-32)
+Everything matched so far, newest first within each CV: [Finance (351)](#finance-fpa-cv-351) · [Credit (200)](#credit-cv-200) · [Equity (59)](#equity-cv-59) · [Investment (102)](#investment-ib--pe-cv-102) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (32)](#other-fits-no-cv-closely-may-still-be-worth-a-look-32)
 
-### Finance (FP&A) CV: 350
+### Finance (FP&A) CV: 351
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1977,6 +1961,7 @@ Everything matched so far, newest first within each CV: [Finance (350)](#finance
 | 2026-12-01 | [Finance Analyst for Chennai](https://www.linkedin.com/jobs/view/finance-analyst-for-chennai-at-green-start-management-consultancy-4494805992) | Green Start Management Consultancy | Chennai, Tamil Nadu, India |
 | 2026-12-01 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-hewlett-packard-enterprise-4496719803) | Hewlett Packard Enterprise | Bengaluru, Karnataka, India |
 | 2026-12-01 | [Financial Analyst - Drop out CA](https://www.linkedin.com/jobs/view/financial-analyst-drop-out-ca-at-arthtattva-4494850841) | Arthtattva | Bengaluru, Karnataka, India |
+| 2026-12-01 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-nch-4496755556) | NCH | Hyderabad, Telangana, India |
 | 2026-12-01 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-greystar-4496599671) | Greystar | Bengaluru, Karnataka, India |
 | 2026-12-01 | [Yardi Accountant - Night Shift](https://www.linkedin.com/jobs/view/yardi-accountant-night-shift-at-rhc-india-4496700250) | RHC India | Ahmedabad, Gujarat, India |
 | 2026-12-01 | [Walkin-drive- Wealth Accountant (ACCA Qualified or with 10 papers completed) 03 Dec 26](https://www.linkedin.com/jobs/view/walkin-drive-wealth-accountant-acca-qualified-or-with-10-papers-completed-03-dec-26-at-eton-solutions-lp-4496297362) | Eton Solutions LP | Bengaluru, Karnataka, India |
@@ -2844,7 +2829,7 @@ Everything matched so far, newest first within each CV: [Finance (350)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>113 roles taken off the list because the firm closed the posting</summary>
+<summary>111 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2959,7 +2944,5 @@ Everything matched so far, newest first within each CV: [Finance (350)](#finance
 | Tue 24 Nov, 16:43 | Financial Controller | Muscle Pro Nutrition Pvt Ltd |
 | Tue 24 Nov, 16:43 | Financial analyst - Corporate Accounting | ONE BCG - ONE Business Consulting Group |
 | Tue 24 Nov, 16:42 | Research Analyst | News Capital Market |
-| Tue 24 Nov, 15:44 | Investment Associate, Financial Services, Debt | British International Investment |
-| Tue 24 Nov, 15:42 | Financial Analyst: Mergers & Acquisitions | Cornell Fitness Centers |
 
 </details>

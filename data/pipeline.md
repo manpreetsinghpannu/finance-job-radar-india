@@ -1269,5 +1269,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Analyst-1---C10_261010638-1 | Citi | Credit Analyst 1 - C10 | Mumbai Maharashtra India | posted: 2026-12-01
 - [ ] https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer---C12---MUMBAI_261010653 | Citi | Credit Officer - C12 - MUMBAI | Mumbai Maharashtra India | posted: 2026-12-01
 - [ ] https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer---C13---MUMBAI_261010881-1 | Citi | Credit Officer - C13 - MUMBAI | Mumbai Maharashtra India | posted: 2026-12-01
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-nch-4496755556 | NCH | FP&A Analyst | Hyderabad, Telangana, India | posted: 2026-12-01 | note: via LinkedIn
 
 ## Processed
