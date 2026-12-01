@@ -1248,5 +1248,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278076 | Kotak Mahindra Bank | Credit Monitoring Executive_Comm. Bank HO & Support_0163_1504_1046875 | Mumbai, Maharashtra, India | posted: 2026-12-01
 - [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278087 | Kotak Mahindra Bank | Credit Analyst_SUPPORT SERVICES_0140_1504_1056616 | Mumbai, Maharashtra, India | posted: 2026-12-01
 - [ ] https://www.linkedin.com/jobs/view/associate-qual-quant-at-acuity-analytics-4496290305 | Acuity Analytics | Associate- Qual/Quant | Gurugram, Haryana, India | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/ccs-fund-accounting-at-akron-intel-4494827676 | Akron Intel | CCS Fund Accounting | Mumbai, Maharashtra, India | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/yardi-accountant-night-shift-at-rhc-india-4496700250 | RHC India | Yardi Accountant - Night Shift | Ahmedabad, Gujarat, India | posted: 2026-12-01 | note: via LinkedIn
 
 ## Processed

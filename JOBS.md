@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 1 Dec, 10:52** (UK time) · **818 open roles** at 445 firms · the radar checks every board about once an hour.
+Updated **Tue 1 Dec, 11:11** (UK time) · **820 open roles** at 446 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 1 Dec, 10:42** · hourly scan · checked 100 boards · **3 new roles**
+**Tue 1 Dec, 11:03** · hourly scan · checked 100 boards · **5 new roles**
+
+### Credit CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-01 | [Yardi Accountant - Night Shift](https://www.linkedin.com/jobs/view/yardi-accountant-night-shift-at-rhc-india-4496700250) | RHC India | Ahmedabad, Gujarat, India |
 
 ### Credit CV: 2
 
@@ -18,6 +24,12 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 |---|---|---|---|
 | 2026-12-01 | [Credit Analyst_SUPPORT SERVICES_0140_1504_1056616](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278087) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | 2026-12-01 | [Credit Monitoring Executive_Comm. Bank HO & Support_0163_1504_1046875](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278076) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
+
+### Fund CV (written for India; tweak the header for UK roles): 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-01 | [CCS Fund Accounting](https://www.linkedin.com/jobs/view/ccs-fund-accounting-at-akron-intel-4494827676) | Akron Intel | Mumbai, Maharashtra, India |
 
 ### Other (fits no CV closely, may still be worth a look): 1
 
@@ -29,7 +41,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (351 matching)
+**Finance (FP&A) CV** (352 matching)
 
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
@@ -59,7 +71,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Property Accountant, Commercial Real Estate](https://www.linkedin.com/jobs/view/property-accountant-commercial-real-estate-at-versatile-club-employer-of-record-4493750532) · Versatile Club Employer of Record · India · posted 2026-11-23
 2. [Asset & Wealth Management (Private)– Real Estate Asset Management Analyst - Bengaluru](https://www.linkedin.com/jobs/view/asset-wealth-management-private-%E2%80%93-real-estate-asset-management-analyst-bengaluru-at-goldman-sachs-4463871045) · Goldman Sachs · Bengaluru, Karnataka, India · posted 2026-11-13
 
-**Fund CV (written for India; tweak the header for UK roles)** (51 matching)
+**Fund CV (written for India; tweak the header for UK roles)** (52 matching)
 
 1. [Fund Accounting or Reporting Analyst](https://www.linkedin.com/jobs/view/fund-accounting-or-reporting-analyst-at-deutsche-bank-4490124473) · Deutsche Bank · Jaipur, Rajasthan, India · posted 2026-11-16
 2. [Analyst – Fund Accounting](https://www.linkedin.com/jobs/view/analyst-%E2%80%93-fund-accounting-at-bnp-paribas-4495290007) · BNP Paribas · Mumbai, Maharashtra, India · posted 2026-11-26
@@ -71,7 +83,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Tuesday 1 December
 
 <details>
-<summary><b>10:42</b> · hourly scan · <b>3 new</b> → Credit 2 · Other 1</summary>
+<summary><b>11:03</b> · hourly scan · <b>5 new</b> → Finance 1 · Credit 2 · Fund 1 · Other 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-01 | [Yardi Accountant - Night Shift](https://www.linkedin.com/jobs/view/yardi-accountant-night-shift-at-rhc-india-4496700250) | RHC India | Ahmedabad, Gujarat, India |
 
 #### Credit CV: 2
 
@@ -79,6 +97,12 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|
 | 2026-12-01 | [Credit Analyst_SUPPORT SERVICES_0140_1504_1056616](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278087) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | 2026-12-01 | [Credit Monitoring Executive_Comm. Bank HO & Support_0163_1504_1046875](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278076) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
+
+#### Fund CV (written for India; tweak the header for UK roles): 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-01 | [CCS Fund Accounting](https://www.linkedin.com/jobs/view/ccs-fund-accounting-at-akron-intel-4494827676) | Akron Intel | Mumbai, Maharashtra, India |
 
 #### Other (fits no CV closely, may still be worth a look): 1
 
@@ -1966,9 +1990,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (348)](#finance-fpa-cv-348) · [Credit (192)](#credit-cv-192) · [Equity (57)](#equity-cv-57) · [Investment (99)](#investment-ib--pe-cv-99) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (32)](#other-fits-no-cv-closely-may-still-be-worth-a-look-32)
+Everything matched so far, newest first within each CV: [Finance (349)](#finance-fpa-cv-349) · [Credit (192)](#credit-cv-192) · [Equity (57)](#equity-cv-57) · [Investment (99)](#investment-ib--pe-cv-99) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (32)](#other-fits-no-cv-closely-may-still-be-worth-a-look-32)
 
-### Finance (FP&A) CV: 348
+### Finance (FP&A) CV: 349
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1977,6 +2001,7 @@ Everything matched so far, newest first within each CV: [Finance (348)](#finance
 | 2026-12-01 | [Ralph Lauren Financial Analyst, Fixed Assets](https://www.linkedin.com/jobs/view/ralph-lauren-financial-analyst-fixed-assets-at-bof-careers-4496255601) | BoF Careers | Bangalore Urban, Karnataka, India |
 | 2026-12-01 | [Finance Analyst for Chennai](https://www.linkedin.com/jobs/view/finance-analyst-for-chennai-at-green-start-management-consultancy-4494805992) | Green Start Management Consultancy | Chennai, Tamil Nadu, India |
 | 2026-12-01 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-greystar-4496599671) | Greystar | Bengaluru, Karnataka, India |
+| 2026-12-01 | [Yardi Accountant - Night Shift](https://www.linkedin.com/jobs/view/yardi-accountant-night-shift-at-rhc-india-4496700250) | RHC India | Ahmedabad, Gujarat, India |
 | 2026-11-30 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-talenteam-4496357669) | TalenTeam | Mumbai, Maharashtra, India |
 | 2026-11-30 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-jivo-wellness-4495921533) | Jivo Wellness | New Delhi, Delhi, India |
 | 2026-11-30 | [Finance Analyst - CRE](https://www.linkedin.com/jobs/view/finance-analyst-cre-at-clik-ai-4495913839) | Clik.ai | Gurugram, Haryana, India |
@@ -2743,10 +2768,11 @@ Everything matched so far, newest first within each CV: [Finance (348)](#finance
 | — | [AM-Asset Management](https://careers.nomura.com/Nomura/job/Gurugram-AM-Asset-Management/1437613200/) | Nomura | Gurugram |
 | — | [Analyst/Associate, Real Estate Debt](https://careers.gic.com.sg/job/London-AnalystAssociate%2C-Real-Estate-Debt/1369516266/) | GIC |  |
 
-### Fund CV (written for India; tweak the header for UK roles): 41
+### Fund CV (written for India; tweak the header for UK roles): 42
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-01 | [CCS Fund Accounting](https://www.linkedin.com/jobs/view/ccs-fund-accounting-at-akron-intel-4494827676) | Akron Intel | Mumbai, Maharashtra, India |
 | 2026-11-30 | [Fund Accounting Associate](https://www.linkedin.com/jobs/view/fund-accounting-associate-at-opeff-technologies-4495906654) | OpEff Technologies | New Delhi, Delhi, India |
 | 2026-11-30 | [Implementation Associate, Portfolio Monitoring & Valuations](https://www.linkedin.com/jobs/view/implementation-associate-portfolio-monitoring-valuations-at-73-strings-4491171298) | 73 Strings | Hyderabad, Telangana, India |
 | 2026-11-26 | [Analyst – Fund Accounting](https://www.linkedin.com/jobs/view/analyst-%E2%80%93-fund-accounting-at-bnp-paribas-4495290007) | BNP Paribas | Mumbai, Maharashtra, India |

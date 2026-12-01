@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T10:52:12.255Z",
+ "generated_at": "2026-12-01T11:11:09.999Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 351,
+   "matching": 352,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -221,7 +221,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 51,
+   "matching": 52,
    "picks": [
     {
      "title": "Fund Accounting or Reporting Analyst",
@@ -4341,6 +4341,16 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/ccs-fund-accounting-at-akron-intel-4494827676": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/yardi-accountant-night-shift-at-rhc-india-4496700250": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
