@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T00:15:13.168Z",
+ "generated_at": "2026-12-01T00:51:21.516Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 178,
+   "matching": 177,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -221,7 +221,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 52,
+   "matching": 51,
    "picks": [
     {
      "title": "Fund Accounting or Reporting Analyst",
@@ -1816,11 +1816,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Mumbai-India/Analyst-Associate---Private-Credit--Middle-Office-Operations_R266727": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 13
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-ii-plant-operations-at-te-connectivity-4491559137": {
    "id": "finance",
