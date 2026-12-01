@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 1 Dec, 09:50** (UK time) · **815 open roles** at 445 firms · the radar checks every board about once an hour.
+Updated **Tue 1 Dec, 10:52** (UK time) · **818 open roles** at 445 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,20 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 1 Dec, 09:41** · hourly scan · checked 100 boards · **1 new role**
+**Tue 1 Dec, 10:42** · hourly scan · checked 100 boards · **3 new roles**
 
-### Finance (FP&A) CV: 1
+### Credit CV: 2
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-01 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-greystar-4496599671) | Greystar | Bengaluru, Karnataka, India |
+| 2026-12-01 | [Credit Analyst_SUPPORT SERVICES_0140_1504_1056616](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278087) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
+| 2026-12-01 | [Credit Monitoring Executive_Comm. Bank HO & Support_0163_1504_1046875](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278076) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
+
+### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-01 | [Associate- Qual/Quant](https://www.linkedin.com/jobs/view/associate-qual-quant-at-acuity-analytics-4496290305) | Acuity Analytics | Gurugram, Haryana, India |
 
 ## Top picks for each CV
 
@@ -27,7 +34,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
 
-**Credit CV** (176 matching)
+**Credit CV** (178 matching)
 
 1. [Wholesale Credit Risk Analyst](https://www.linkedin.com/jobs/view/wholesale-credit-risk-analyst-at-jpmorganchase-4490184706) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Credit Analyst – Risk & Digital Lending](https://www.linkedin.com/jobs/view/credit-analyst-%E2%80%93-risk-digital-lending-at-carcred-4494243672) · CarCred · Raipur, Chhattisgarh, India · posted 2026-11-28
@@ -62,6 +69,24 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 1 December
+
+<details>
+<summary><b>10:42</b> · hourly scan · <b>3 new</b> → Credit 2 · Other 1</summary>
+
+#### Credit CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-01 | [Credit Analyst_SUPPORT SERVICES_0140_1504_1056616](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278087) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
+| 2026-12-01 | [Credit Monitoring Executive_Comm. Bank HO & Support_0163_1504_1046875](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278076) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-01 | [Associate- Qual/Quant](https://www.linkedin.com/jobs/view/associate-qual-quant-at-acuity-analytics-4496290305) | Acuity Analytics | Gurugram, Haryana, India |
+
+</details>
 
 <details>
 <summary><b>09:41</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1939,27 +1964,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>10:39</b> · hourly scan · <b>3 new</b> → Finance 2 · Equity 1</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-24 | [Trainee - Finance Associate](https://www.linkedin.com/jobs/view/trainee-finance-associate-at-himalaya-wellness-company-4494107479) | Himalaya Wellness Company | Bengaluru, Karnataka, India |
-| 2026-11-24 | [Financial Control Accountant](https://www.linkedin.com/jobs/view/financial-control-accountant-at-fnz-4484646120) | FNZ | Gurugram, Haryana, India |
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-24 | [Research Analyst (Equities)](https://www.linkedin.com/jobs/view/research-analyst-equities-at-imc-trading-4423926245) | IMC Trading | Mumbai Metropolitan Region |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (348)](#finance-fpa-cv-348) · [Credit (190)](#credit-cv-190) · [Equity (57)](#equity-cv-57) · [Investment (99)](#investment-ib--pe-cv-99) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (31)](#other-fits-no-cv-closely-may-still-be-worth-a-look-31)
+Everything matched so far, newest first within each CV: [Finance (348)](#finance-fpa-cv-348) · [Credit (192)](#credit-cv-192) · [Equity (57)](#equity-cv-57) · [Investment (99)](#investment-ib--pe-cv-99) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (32)](#other-fits-no-cv-closely-may-still-be-worth-a-look-32)
 
 ### Finance (FP&A) CV: 348
 
@@ -2314,10 +2321,12 @@ Everything matched so far, newest first within each CV: [Finance (348)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 190
+### Credit CV: 192
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-01 | [Credit Analyst_SUPPORT SERVICES_0140_1504_1056616](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278087) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
+| 2026-12-01 | [Credit Monitoring Executive_Comm. Bank HO & Support_0163_1504_1046875](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278076) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | 2026-11-30 | [Analyst/Agent - Credit & Collections](https://www.linkedin.com/jobs/view/analyst-agent-credit-collections-at-othain-group-inc-4494556434) | Othain Group Inc. | Hyderabad, Telangana, India |
 | 2026-11-30 | [Associate – Alt Credit- Secured Pvt. Finance & Mortgage](https://www.linkedin.com/jobs/view/associate-%E2%80%93-alt-credit-secured-pvt-finance-mortgage-at-bnp-paribas-4496376219) | BNP Paribas | Tamil Nadu, India |
 | 2026-11-29 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-at-sk-finance-ltd-4495602843) | SK Finance Ltd | Palwal, Haryana, India |
@@ -2780,11 +2789,12 @@ Everything matched so far, newest first within each CV: [Finance (348)](#finance
 | — | [Associate, Fund Accounting (Alternative Credit)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Fund-Accounting--Alternative-Credit-_R8158) | Ares Management | Mumbai, India |
 | 2026-11-05 | [Fund Accounting Analyst](https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Fund-Accounting-Analyst_261001424) | Citi | Pune Maharashtra India |
 
-### Other (fits no CV closely, may still be worth a look): 31
+### Other (fits no CV closely, may still be worth a look): 32
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-01 | [Fixed Income Division - Associate/Senior Associate, Rates Trading Assistant (Mumbai)](https://morganstanley.eightfold.ai/careers?pid=549801634533&domain=morganstanley.com) | Morgan Stanley | Mumbai, Maharashtra, India |
+| 2026-12-01 | [Associate- Qual/Quant](https://www.linkedin.com/jobs/view/associate-qual-quant-at-acuity-analytics-4496290305) | Acuity Analytics | Gurugram, Haryana, India |
 | 2026-11-30 | [Analyst - Fixed Income Product controller](https://www.linkedin.com/jobs/view/analyst-fixed-income-product-controller-at-jefferies-4495929467) | Jefferies | Mumbai, Maharashtra, India |
 | 2026-11-30 | [Associate - Fixed Income Product controller](https://www.linkedin.com/jobs/view/associate-fixed-income-product-controller-at-jefferies-4495937118) | Jefferies | Mumbai, Maharashtra, India |
 | 2026-11-28 | [Monitoring and Evaluation Officer, South Asia Hub – Health Systems (Learning and Impact)](https://www.linkedin.com/jobs/view/monitoring-and-evaluation-officer-south-asia-hub-%E2%80%93-health-systems-learning-and-impact-at-path-4483333221) | PATH | Greater Delhi Area |

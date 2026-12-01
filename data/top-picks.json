@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T09:50:31.126Z",
+ "generated_at": "2026-12-01T10:52:12.255Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 176,
+   "matching": 178,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -4326,6 +4326,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278076": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
+  },
+  "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278087": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/associate-qual-quant-at-acuity-analytics-4496290305": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
