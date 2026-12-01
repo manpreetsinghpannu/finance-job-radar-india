@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T22:49:53.105Z",
+ "generated_at": "2026-12-01T23:48:49.000Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 189,
+   "matching": 188,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -3516,11 +3516,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 27
-  },
-  "https://www.linkedin.com/jobs/view/corporate-credit-analyst-trade-finance-underwriting-bank-thane-mumbai-4493805107": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 17
   },
   "https://www.linkedin.com/jobs/view/structured-finance-analyst-at-intain-4493812142": {
    "id": "finance",

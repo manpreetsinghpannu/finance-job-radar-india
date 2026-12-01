@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 1 Dec, 22:49** (UK time) · **835 open roles** at 454 firms · the radar checks every board about once an hour.
+Updated **Tue 1 Dec, 23:48** (UK time) · **834 open roles** at 453 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 1 Dec, 22:42** · hourly scan · checked 100 boards · **0 new roles**
+**Tue 1 Dec, 23:41** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Tue 1 Dec, 20:41** (1: Investment 1); open it in the scan log below.
 
@@ -23,7 +23,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
 
-**Credit CV** (189 matching)
+**Credit CV** (188 matching)
 
 1. [Wholesale Credit Risk Analyst](https://www.linkedin.com/jobs/view/wholesale-credit-risk-analyst-at-jpmorganchase-4490184706) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Credit Analyst – Risk & Digital Lending](https://www.linkedin.com/jobs/view/credit-analyst-%E2%80%93-risk-digital-lending-at-carcred-4494243672) · CarCred · Raipur, Chhattisgarh, India · posted 2026-11-28
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Tuesday 1 December
 
-<sub>Nothing new at: 22:42, 21:40</sub>
+<sub>Nothing new at: 23:41, 22:42, 21:40</sub>
 
 <details>
 <summary><b>20:41</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
@@ -1432,7 +1432,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>10:09</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
+<summary><b>10:09</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
 
 #### Finance (FP&A) CV: 1
 
@@ -1440,11 +1440,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|
 | 2026-11-26 | [Structured Finance Analyst](https://www.linkedin.com/jobs/view/structured-finance-analyst-at-intain-4493812142) | Intain | Chennai, Tamil Nadu, India |
 
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-26 | [Corporate Credit Analyst Trade Finance Underwriting BANK (THANE -Mumbai)](https://www.linkedin.com/jobs/view/corporate-credit-analyst-trade-finance-underwriting-bank-thane-mumbai-4493805107) | Manufacturing | Mumbai, Maharashtra, India |
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1857,13 +1853,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-### Tuesday 24 November
-
-<sub>Nothing new at: 23:47</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (351)](#finance-fpa-cv-351) · [Credit (202)](#credit-cv-202) · [Equity (57)](#equity-cv-57) · [Investment (102)](#investment-ib--pe-cv-102) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (32)](#other-fits-no-cv-closely-may-still-be-worth-a-look-32)
+Everything matched so far, newest first within each CV: [Finance (351)](#finance-fpa-cv-351) · [Credit (201)](#credit-cv-201) · [Equity (57)](#equity-cv-57) · [Investment (102)](#investment-ib--pe-cv-102) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (32)](#other-fits-no-cv-closely-may-still-be-worth-a-look-32)
 
 ### Finance (FP&A) CV: 351
 
@@ -2221,7 +2213,7 @@ Everything matched so far, newest first within each CV: [Finance (351)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 202
+### Credit CV: 201
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2264,7 +2256,6 @@ Everything matched so far, newest first within each CV: [Finance (351)](#finance
 | 2026-11-27 | [Corporate Credit Analysis - Greater China Coverage - Officer](https://www.linkedin.com/jobs/view/corporate-credit-analysis-greater-china-coverage-officer-at-citi-4486906771) | Citi | Mumbai, Maharashtra, India |
 | 2026-11-27 | [Area Credit Head](https://www.linkedin.com/jobs/view/area-credit-head-at-aditya-birla-capital-4463362426) | Aditya Birla Capital | Uttarakhand, India |
 | 2026-11-26 | [Credit Analyst African Markets](https://www.linkedin.com/jobs/view/credit-analyst-african-markets-at-intellectual-capital-hr-consulting-pvt-ltd-4493489772) | Intellectual Capital HR Consulting Pvt. Ltd. | Mumbai, Maharashtra, India |
-| 2026-11-26 | [Corporate Credit Analyst Trade Finance Underwriting BANK (THANE -Mumbai)](https://www.linkedin.com/jobs/view/corporate-credit-analyst-trade-finance-underwriting-bank-thane-mumbai-4493805107) | Manufacturing | Mumbai, Maharashtra, India |
 | 2026-11-26 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-4493836289) | DBG ventures | Mumbai, Maharashtra, India |
 | 2026-11-26 | [Market Risk Analyst](https://www.linkedin.com/jobs/view/market-risk-analyst-at-anz-4495296085) | ANZ | Bengaluru, Karnataka, India |
 | 2026-11-26 | [Asset & Wealth Management, Private Credit Investing, Associate, Mumbai](https://www.linkedin.com/jobs/view/asset-wealth-management-private-credit-investing-associate-mumbai-at-goldman-sachs-4367214529) | Goldman Sachs | Mumbai Metropolitan Region |
@@ -2743,10 +2734,11 @@ Everything matched so far, newest first within each CV: [Finance (351)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>110 roles taken off the list because the firm closed the posting</summary>
+<summary>111 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 1 Dec, 23:44 | Corporate Credit Analyst Trade Finance Underwriting BANK (THANE -Mumbai) | Manufacturing |
 | Tue 1 Dec, 22:46 | Associate, Reporting & Portfolio Analytics | KPG99 INC |
 | Tue 1 Dec, 20:45 | FP&A analyst | LIMAGRAIN |
 | Tue 1 Dec, 19:49 | Offshore :: Associate, Reporting & Portfolio Analytics :: Hybrid in Hyderabad | KPG99 INC |
