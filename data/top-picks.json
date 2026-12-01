@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T06:47:42.815Z",
+ "generated_at": "2026-12-01T07:48:33.777Z",
  "order": [
   "finance",
   "credit",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 111,
+   "matching": 112,
    "picks": [
     {
      "title": "Investment Banking Analyst - CA, Debt Syndication, Private Equity",
@@ -4331,6 +4331,11 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 28
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-analyst-at-pipraiser-4494826200": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 18
   }
  }
 }
