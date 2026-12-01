@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T04:51:17.351Z",
+ "generated_at": "2026-12-01T05:49:26.753Z",
  "order": [
   "finance",
   "credit",
@@ -91,8 +91,21 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 66,
+   "matching": 67,
    "picks": [
+    {
+     "title": "Equity Research Analyst",
+     "company": "Edelweiss Financial Services Limited",
+     "location": "Mumbai, Maharashtra, India",
+     "posted": "2026-12-01",
+     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-at-edelweiss-financial-services-limited-4496595019",
+     "score": 29,
+     "why": [
+      "Equity Research",
+      "Research Analyst"
+     ],
+     "sponsor": null
+    },
     {
      "title": "Equity Research Analyst - Global Research Center, Mumbai",
      "company": "JPMorganChase",
@@ -105,26 +118,13 @@
       "Research Analyst"
      ],
      "sponsor": null
-    },
-    {
-     "title": "Equity Research Analyst (Industrial Goods)",
-     "company": "Aviva India",
-     "location": "Mumbai, Maharashtra, India",
-     "posted": "2026-11-25",
-     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-industrial-goods-at-aviva-india-4493400369",
-     "score": 27,
-     "why": [
-      "Equity Research",
-      "Research Analyst"
-     ],
-     "sponsor": null
     }
    ]
   },
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 110,
+   "matching": 111,
    "picks": [
     {
      "title": "Investment Banking Analyst - CA, Debt Syndication, Private Equity",
@@ -1491,11 +1491,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/financial-controller-at-safran-4491279721": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/treasury-analyst-at-optimas-solutions-4491290466": {
    "id": "finance",
@@ -4298,6 +4293,21 @@
    "score": 18
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-planify-capital-limited-4496258406": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://southasiacareers.deloitte.com/job/Mumbai-AM-Financial-Due-Diligence-Mumbai-M&A-TDER-DelhiBangaloreMumbai/60866844/": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/equity-research-analyst-at-edelweiss-financial-services-limited-4496595019": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 29
+  },
+  "https://www.linkedin.com/jobs/view/ralph-lauren-financial-analyst-fixed-assets-at-bof-careers-4496255601": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18

@@ -1233,4 +1233,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-financial-analyst-%E2%80%93-cma-data-project-reports-dpr-msme-loans-at-techdome-4496233917 | Techdome | Credit & Financial Analyst – CMA Data, Project Reports (DPR) & MSME Loans | Hyderabad, Telangana, India | posted: 2026-12-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-planify-capital-limited-4496258406 | Planify Capital Limited | Financial Analyst | Gurugram, Haryana, India | posted: 2026-12-01 | note: via LinkedIn
 
+- [ ] https://southasiacareers.deloitte.com/job/Mumbai-AM-Financial-Due-Diligence-Mumbai-M&A-TDER-DelhiBangaloreMumbai/60866844/ | Deloitte India | AM / Financial Due Diligence / Mumbai / M&A-TDER / Delhi/Bangalore/Mumbai | Mumbai
+- [ ] https://www.linkedin.com/jobs/view/mid-office-treasury-risk-market-risk-liquidity-risk-8-to-15-yrs-upto-40-l-immediate-joiner-at-employee-forums-4494804878 | Employee Forums | Mid Office Treasury Risk | Market Risk | Liquidity Risk - 8 to 15 Yrs - upto 40 L - Immediate Joiner | Mumbai Metropolitan Region | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-at-edelweiss-financial-services-limited-4496595019 | Edelweiss Financial Services Limited | Equity Research Analyst | Mumbai, Maharashtra, India | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/ralph-lauren-financial-analyst-fixed-assets-at-bof-careers-4496255601 | BoF Careers | Ralph Lauren Financial Analyst, Fixed Assets | Bangalore Urban, Karnataka, India | posted: 2026-12-01 | note: via LinkedIn
+
 ## Processed
