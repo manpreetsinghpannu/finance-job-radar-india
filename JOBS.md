@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 1 Dec, 16:55** (UK time) · **836 open roles** at 453 firms · the radar checks every board about once an hour.
+Updated **Tue 1 Dec, 17:15** (UK time) · **837 open roles** at 454 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,14 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 1 Dec, 16:48** · hourly scan · checked 100 boards · **1 new role**
+**Tue 1 Dec, 17:08** · hourly scan · checked 100 boards · **2 new roles**
 
-### Credit CV: 1
+### Credit CV: 2
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-01 | [Credit & Collections Analyst](https://www.linkedin.com/jobs/view/credit-collections-analyst-at-emagine-4496622761) | emagine | Bengaluru, Karnataka, India |
+| 2026-12-01 | [Credit Risk Specialist](https://www.linkedin.com/jobs/view/credit-risk-specialist-at-r-systems-4496647018) | R Systems | Bengaluru, Karnataka, India |
 
 ## Top picks for each CV
 
@@ -27,7 +28,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
 
-**Credit CV** (188 matching)
+**Credit CV** (189 matching)
 
 1. [Wholesale Credit Risk Analyst](https://www.linkedin.com/jobs/view/wholesale-credit-risk-analyst-at-jpmorganchase-4490184706) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Credit Analyst – Risk & Digital Lending](https://www.linkedin.com/jobs/view/credit-analyst-%E2%80%93-risk-digital-lending-at-carcred-4494243672) · CarCred · Raipur, Chhattisgarh, India · posted 2026-11-28
@@ -64,13 +65,14 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Tuesday 1 December
 
 <details>
-<summary><b>16:48</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
+<summary><b>17:08</b> · hourly scan · <b>2 new</b> → Credit 2</summary>
 
-#### Credit CV: 1
+#### Credit CV: 2
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-01 | [Credit & Collections Analyst](https://www.linkedin.com/jobs/view/credit-collections-analyst-at-emagine-4496622761) | emagine | Bengaluru, Karnataka, India |
+| 2026-12-01 | [Credit Risk Specialist](https://www.linkedin.com/jobs/view/credit-risk-specialist-at-r-systems-4496647018) | R Systems | Bengaluru, Karnataka, India |
 
 </details>
 
@@ -1935,7 +1937,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (351)](#finance-fpa-cv-351) · [Credit (201)](#credit-cv-201) · [Equity (59)](#equity-cv-59) · [Investment (102)](#investment-ib--pe-cv-102) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (32)](#other-fits-no-cv-closely-may-still-be-worth-a-look-32)
+Everything matched so far, newest first within each CV: [Finance (351)](#finance-fpa-cv-351) · [Credit (202)](#credit-cv-202) · [Equity (59)](#equity-cv-59) · [Investment (102)](#investment-ib--pe-cv-102) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (32)](#other-fits-no-cv-closely-may-still-be-worth-a-look-32)
 
 ### Finance (FP&A) CV: 351
 
@@ -2293,7 +2295,7 @@ Everything matched so far, newest first within each CV: [Finance (351)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 201
+### Credit CV: 202
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2308,6 +2310,7 @@ Everything matched so far, newest first within each CV: [Finance (351)](#finance
 | 2026-12-01 | [Corporate Credit Analysis - Singapore Coverage - Officer](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Corporate-Credit-Analysis---Singapore-Coverage---Officer_261009526) | Citi | Mumbai Maharashtra India |
 | 2026-12-01 | [Credit Officer - C12 - MUMBAI](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer---C12---MUMBAI_261010653) | Citi | Mumbai Maharashtra India |
 | 2026-12-01 | [Credit Officer - C13 - MUMBAI](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer---C13---MUMBAI_261010881-1) | Citi | Mumbai Maharashtra India |
+| 2026-12-01 | [Credit Risk Specialist](https://www.linkedin.com/jobs/view/credit-risk-specialist-at-r-systems-4496647018) | R Systems | Bengaluru, Karnataka, India |
 | 2026-11-30 | [Analyst/Agent - Credit & Collections](https://www.linkedin.com/jobs/view/analyst-agent-credit-collections-at-othain-group-inc-4494556434) | Othain Group Inc. | Hyderabad, Telangana, India |
 | 2026-11-30 | [Associate – Alt Credit- Secured Pvt. Finance & Mortgage](https://www.linkedin.com/jobs/view/associate-%E2%80%93-alt-credit-secured-pvt-finance-mortgage-at-bnp-paribas-4496376219) | BNP Paribas | Tamil Nadu, India |
 | 2026-11-29 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-at-sk-finance-ltd-4495602843) | SK Finance Ltd | Palwal, Haryana, India |

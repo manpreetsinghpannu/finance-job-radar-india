@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T16:55:42.732Z",
+ "generated_at": "2026-12-01T17:15:10.826Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 188,
+   "matching": 189,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -4431,6 +4431,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/credit-risk-specialist-at-r-systems-4496647018": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 8
   }
  }
 }

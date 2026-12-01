@@ -1271,5 +1271,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer---C13---MUMBAI_261010881-1 | Citi | Credit Officer - C13 - MUMBAI | Mumbai Maharashtra India | posted: 2026-12-01
 - [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-nch-4496755556 | NCH | FP&A Analyst | Hyderabad, Telangana, India | posted: 2026-12-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-collections-analyst-at-emagine-4496622761 | emagine | Credit & Collections Analyst | Bengaluru, Karnataka, India | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-risk-specialist-at-r-systems-4496647018 | R Systems | Credit Risk Specialist | Bengaluru, Karnataka, India | posted: 2026-12-01 | note: via LinkedIn
 
 ## Processed
