@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T21:49:33.433Z",
+ "generated_at": "2026-12-01T22:49:53.105Z",
  "order": [
   "finance",
   "credit",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 70,
+   "matching": 69,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -221,7 +221,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 51,
+   "matching": 50,
    "picks": [
     {
      "title": "Fund Accounting or Reporting Analyst",
@@ -4200,11 +4200,6 @@
   "https://www.linkedin.com/jobs/view/associate-%E2%80%93-alt-credit-secured-pvt-finance-mortgage-at-bnp-paribas-4496376219": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/associate-reporting-portfolio-analytics-at-kpg99-inc-4496370424": {
-   "id": "equity",
-   "cv": "Equity CV",
    "score": 9
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-accounting-at-input-zero-technologies-4496372750": {
