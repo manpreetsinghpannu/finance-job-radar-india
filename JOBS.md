@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 1 Dec, 08:50** (UK time) · **817 open roles** at 445 firms · the radar checks every board about once an hour.
+Updated **Tue 1 Dec, 09:50** (UK time) · **815 open roles** at 445 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 1 Dec, 08:41** · hourly scan · checked 100 boards · **0 new roles**
+**Tue 1 Dec, 09:41** · hourly scan · checked 100 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Tue 1 Dec, 07:40** (1: Investment 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-01 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-greystar-4496599671) | Greystar | Bengaluru, Karnataka, India |
 
 ## Top picks for each CV
 
@@ -23,7 +27,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
 
-**Credit CV** (178 matching)
+**Credit CV** (176 matching)
 
 1. [Wholesale Credit Risk Analyst](https://www.linkedin.com/jobs/view/wholesale-credit-risk-analyst-at-jpmorganchase-4490184706) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Credit Analyst – Risk & Digital Lending](https://www.linkedin.com/jobs/view/credit-analyst-%E2%80%93-risk-digital-lending-at-carcred-4494243672) · CarCred · Raipur, Chhattisgarh, India · posted 2026-11-28
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 1 December
+
+<details>
+<summary><b>09:41</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-01 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-greystar-4496599671) | Greystar | Bengaluru, Karnataka, India |
+
+</details>
 
 <sub>Nothing new at: 08:41</sub>
 
@@ -406,18 +421,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>04:41</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-30 | [Financial Planning and Analysis Specialist](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-specialist-at-rapidbrains-4495684717) | RapidBrains | Trivandrum, Kerala, India |
-
-</details>
-
-<sub>Nothing new at: 03:43</sub>
+<sub>Nothing new at: 04:41, 03:43</sub>
 
 <details>
 <summary><b>02:40</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
@@ -1953,34 +1957,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>09:41</b> · hourly scan · <b>5 new</b> → Finance 2 · Credit 2 · Equity 1</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-24 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-koel-fluid-dynamics-4494315793) | KOEL Fluid Dynamics | Ahmedabad, Gujarat, India |
-| 2026-11-24 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-livspace-4494331184) | Livspace | Bengaluru, Karnataka, India |
-
-#### Credit CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-24 | [Vendor Risk Analyst](https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/Noida-Uttar-Pradesh-India/Vendor-Risk-Analyst_R26_4508) | Ameriprise Financial | Noida, Uttar Pradesh, India |
-| 2026-11-24 | [US Credit SME](https://www.linkedin.com/jobs/view/us-credit-sme-at-art-technology-and-software-4492692346) | Art Technology and Software | India |
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-24 | [Associate Analyst Equity Research (Sell Side)](https://www.linkedin.com/jobs/view/associate-analyst-equity-research-sell-side-at-roots-recruitment-services-4492686594) | Roots Recruitment Services | Mumbai, Maharashtra, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (348)](#finance-fpa-cv-348) · [Credit (192)](#credit-cv-192) · [Equity (57)](#equity-cv-57) · [Investment (99)](#investment-ib--pe-cv-99) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (31)](#other-fits-no-cv-closely-may-still-be-worth-a-look-31)
+Everything matched so far, newest first within each CV: [Finance (348)](#finance-fpa-cv-348) · [Credit (190)](#credit-cv-190) · [Equity (57)](#equity-cv-57) · [Investment (99)](#investment-ib--pe-cv-99) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (31)](#other-fits-no-cv-closely-may-still-be-worth-a-look-31)
 
 ### Finance (FP&A) CV: 348
 
@@ -1990,6 +1969,7 @@ Everything matched so far, newest first within each CV: [Finance (348)](#finance
 | 2026-12-01 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-planify-capital-limited-4496258406) | Planify Capital Limited | Gurugram, Haryana, India |
 | 2026-12-01 | [Ralph Lauren Financial Analyst, Fixed Assets](https://www.linkedin.com/jobs/view/ralph-lauren-financial-analyst-fixed-assets-at-bof-careers-4496255601) | BoF Careers | Bangalore Urban, Karnataka, India |
 | 2026-12-01 | [Finance Analyst for Chennai](https://www.linkedin.com/jobs/view/finance-analyst-for-chennai-at-green-start-management-consultancy-4494805992) | Green Start Management Consultancy | Chennai, Tamil Nadu, India |
+| 2026-12-01 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-greystar-4496599671) | Greystar | Bengaluru, Karnataka, India |
 | 2026-11-30 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-talenteam-4496357669) | TalenTeam | Mumbai, Maharashtra, India |
 | 2026-11-30 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-jivo-wellness-4495921533) | Jivo Wellness | New Delhi, Delhi, India |
 | 2026-11-30 | [Finance Analyst - CRE](https://www.linkedin.com/jobs/view/finance-analyst-cre-at-clik-ai-4495913839) | Clik.ai | Gurugram, Haryana, India |
@@ -2004,7 +1984,6 @@ Everything matched so far, newest first within each CV: [Finance (348)](#finance
 | 2026-11-30 | [Finance Executive - R2R & Treasury](https://www.linkedin.com/jobs/view/finance-executive-r2r-treasury-at-coats-4495913491) | Coats | Bengaluru, Karnataka, India |
 | 2026-11-30 | [Pricing Analyst-4](https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Pricing-Analyst-4_R0000481760-1) | Target India | Bangalore,India |
 | 2026-11-30 | [Financial Controller - Analyst](https://www.linkedin.com/jobs/view/financial-controller-analyst-at-jpmorganchase-4377562034) | JPMorganChase | Bengaluru, Karnataka, India |
-| 2026-11-30 | [Financial Planning and Analysis Specialist](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-specialist-at-rapidbrains-4495684717) | RapidBrains | Trivandrum, Kerala, India |
 | 2026-11-30 | [Accountant (CA Inter or Final)](https://www.linkedin.com/jobs/view/accountant-ca-inter-or-final-at-navalt-4495693078) | Navalt | Kochi, Kerala, India |
 | 2026-11-30 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-duruper-4494226955) | Duruper | Bengaluru, Karnataka, India |
 | 2026-11-30 | [Plant Accountant](https://www.linkedin.com/jobs/view/plant-accountant-at-exide-industries-limited-4495906756) | Exide Industries Limited | Kolkata, West Bengal, India |
@@ -2335,7 +2314,7 @@ Everything matched so far, newest first within each CV: [Finance (348)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 192
+### Credit CV: 190
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2411,8 +2390,6 @@ Everything matched so far, newest first within each CV: [Finance (348)](#finance
 | 2026-11-21 | [Associate - Risk Controls - Market Risk](https://www.linkedin.com/jobs/view/associate-risk-controls-market-risk-at-bnp-paribas-4485372370) | BNP Paribas | Bengaluru, Karnataka, India |
 | 2026-11-20 | [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-kissht-4492915066) | Kissht | Mumbai, Maharashtra, India |
 | 2026-11-20 | [Credit Analyst - Credit Initiation](https://www.linkedin.com/jobs/view/credit-analyst-credit-initiation-at-standard-chartered-india-4492520698) | Standard Chartered India | Delhi, Delhi, India |
-| 2026-11-20 | [Credit Analyst_SUPPORT SERVICES_0211_3891_1045801](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/276244) | Kotak Mahindra Bank | Ludhiana, Punjab, India |
-| 2026-11-20 | [Credit Analyst_SUPPORT SERVICES_0140_1314_1075469](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/276247) | Kotak Mahindra Bank | Maharashtra, India |
 | 2026-11-20 | [Credit Review-Lending Services (Empowering Talent: Job Opportunities for Persons with Disabilities)](https://www.linkedin.com/jobs/view/credit-review-lending-services-empowering-talent-job-opportunities-for-persons-with-disabilities-at-acuity-analytics-4475226262) | Acuity Analytics | Gurugram, Haryana, India |
 | 2026-11-20 | [Counterparty Risk Analyst - CRM](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Mumbai-Nirlon-Knowledge-Park-IB--9th-floor/Counterparty-Risk-Analyst---CRM_JR-0000135309) | Barclays | Mumbai, Nirlon Knowledge Park (IB) , 9th floor |
 | 2026-11-20 | [Market Risk Analyst](https://www.linkedin.com/jobs/view/market-risk-analyst-at-the-citco-group-limited-4491913684) | The Citco Group Limited | Maharashtra, India |
@@ -2842,10 +2819,13 @@ Everything matched so far, newest first within each CV: [Finance (348)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>115 roles taken off the list because the firm closed the posting</summary>
+<summary>117 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 1 Dec, 09:44 | Credit Analyst_SUPPORT SERVICES_0140_1314_1075469 | Kotak Mahindra Bank |
+| Tue 1 Dec, 09:44 | Credit Analyst_SUPPORT SERVICES_0211_3891_1045801 | Kotak Mahindra Bank |
+| Tue 1 Dec, 09:43 | Financial Planning and Analysis Specialist | RapidBrains |
 | Tue 1 Dec, 05:41 | Financial Controller | Safran |
 | Tue 1 Dec, 02:41 | Financial Accountant - IFRS 101/102 | CeeQ |
 | Tue 1 Dec, 00:44 | Analyst/Associate – Private Credit, Middle Office Operations | BlackRock |
@@ -2960,6 +2940,5 @@ Everything matched so far, newest first within each CV: [Finance (348)](#finance
 | Tue 24 Nov, 13:05 | Financial Planning and Analysis Specialist | Vetic |
 | Tue 24 Nov, 13:04 | Executive Secretary - Private Equity - DF - Fund Management - Fund Management Support - Mumbai - Lower Parel - JM | Tata Capital |
 | Tue 24 Nov, 12:42 | Financial Analyst | Visa |
-| Tue 24 Nov, 09:45 | Financial Analyst | HeyEV |
 
 </details>

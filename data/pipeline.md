@@ -1243,5 +1243,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/equity-research-specialist-at-grd-securities-ltd-4494814615 | GRD SECURITIES LTD | Equity Research Specialist | Kolkata, West Bengal, India | posted: 2026-12-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-research-analyst-at-axanoun-investments-4494819313 | Axanoun Investments | Investment Research Analyst | Surat, Gujarat, India | posted: 2026-12-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-at-pipraiser-4494826200 | Pipraiser | Investment Banking Analyst | India | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-greystar-4496599671 | Greystar | Treasury Analyst | Bengaluru, Karnataka, India | posted: 2026-12-01 | note: via LinkedIn
 
 ## Processed

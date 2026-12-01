@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T08:50:54.927Z",
+ "generated_at": "2026-12-01T09:50:31.126Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 178,
+   "matching": 176,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -2447,16 +2447,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 11
   },
-  "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/276244": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 14
-  },
-  "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/276247": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/associate-asset-management-performance-attribution-reporting-at-bnp-paribas-4442506785": {
    "id": "real_estate",
    "cv": "Real Estate CV",
@@ -4117,11 +4107,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/financial-planning-and-analysis-specialist-at-rapidbrains-4495684717": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/finance-business-partner-for-global-functions-at-elsevier-4495699386": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4336,6 +4321,11 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/treasury-analyst-at-greystar-4496599671": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
   }
  }
 }
