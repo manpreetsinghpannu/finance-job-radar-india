@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T00:51:21.516Z",
+ "generated_at": "2026-12-01T01:48:42.213Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 349,
+   "matching": 350,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 177,
+   "matching": 178,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -4296,6 +4296,11 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/credit-financial-analyst-%E2%80%93-cma-data-project-reports-dpr-msme-loans-at-techdome-4496233917": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }

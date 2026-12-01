@@ -1230,5 +1230,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://careers.marutisuzuki.com/global/en/job/34025/Regional-Accountant | Maruti Suzuki | Regional Accountant | posted: 2026-11-28
 - [ ] https://www.linkedin.com/jobs/view/analyst-agent-credit-collections-at-othain-group-inc-4494556434 | Othain Group Inc. | Analyst/Agent - Credit & Collections | Hyderabad, Telangana, India | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/offshore-associate-reporting-portfolio-analytics-hybrid-in-hyderabad-at-kpg99-inc-4496537307 | KPG99 INC | Offshore :: Associate, Reporting & Portfolio Analytics :: Hybrid in Hyderabad | Hyderabad, Telangana, India | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-financial-analyst-%E2%80%93-cma-data-project-reports-dpr-msme-loans-at-techdome-4496233917 | Techdome | Credit & Financial Analyst – CMA Data, Project Reports (DPR) & MSME Loans | Hyderabad, Telangana, India | posted: 2026-12-01 | note: via LinkedIn
 
 ## Processed
