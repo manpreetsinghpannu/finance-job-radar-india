@@ -1238,4 +1238,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-at-edelweiss-financial-services-limited-4496595019 | Edelweiss Financial Services Limited | Equity Research Analyst | Mumbai, Maharashtra, India | posted: 2026-12-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/ralph-lauren-financial-analyst-fixed-assets-at-bof-careers-4496255601 | BoF Careers | Ralph Lauren Financial Analyst, Fixed Assets | Bangalore Urban, Karnataka, India | posted: 2026-12-01 | note: via LinkedIn
 
+- [ ] https://morganstanley.eightfold.ai/careers?pid=549801634533&domain=morganstanley.com | Morgan Stanley | Fixed Income Division - Associate/Senior Associate, Rates Trading Assistant (Mumbai) | Mumbai, Maharashtra, India | posted: 2026-12-01
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-for-chennai-at-green-start-management-consultancy-4494805992 | Green Start Management Consultancy | Finance Analyst for Chennai | Chennai, Tamil Nadu, India | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-specialist-at-grd-securities-ltd-4494814615 | GRD SECURITIES LTD | Equity Research Specialist | Kolkata, West Bengal, India | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-research-analyst-at-axanoun-investments-4494819313 | Axanoun Investments | Investment Research Analyst | Surat, Gujarat, India | posted: 2026-12-01 | note: via LinkedIn
+
 ## Processed
