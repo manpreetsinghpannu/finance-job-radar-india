@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 1 Dec, 17:15** (UK time) · **837 open roles** at 454 firms · the radar checks every board about once an hour.
+Updated **Tue 1 Dec, 17:52** (UK time) · **837 open roles** at 454 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 1 Dec, 17:08** · hourly scan · checked 100 boards · **2 new roles**
+**Tue 1 Dec, 17:42** · hourly scan · checked 100 boards · **0 new roles**
 
-### Credit CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-01 | [Credit & Collections Analyst](https://www.linkedin.com/jobs/view/credit-collections-analyst-at-emagine-4496622761) | emagine | Bengaluru, Karnataka, India |
-| 2026-12-01 | [Credit Risk Specialist](https://www.linkedin.com/jobs/view/credit-risk-specialist-at-r-systems-4496647018) | R Systems | Bengaluru, Karnataka, India |
+Nothing new this time. The last scan that found something was **Tue 1 Dec, 17:08** (2: Credit 2); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -63,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 1 December
+
+<sub>Nothing new at: 17:42</sub>
 
 <details>
 <summary><b>17:08</b> · hourly scan · <b>2 new</b> → Credit 2</summary>
