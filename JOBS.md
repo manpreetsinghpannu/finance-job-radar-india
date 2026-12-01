@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 1 Dec, 02:49** (UK time) · **809 open roles** at 440 firms · the radar checks every board about once an hour.
+Updated **Tue 1 Dec, 03:54** (UK time) · **809 open roles** at 440 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 1 Dec, 02:40** · hourly scan · checked 100 boards · **0 new roles**
+**Tue 1 Dec, 03:45** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Tue 1 Dec, 01:40** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Tuesday 1 December
 
-<sub>Nothing new at: 02:40</sub>
+<sub>Nothing new at: 03:45, 02:40</sub>
 
 <details>
 <summary><b>01:40</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1957,19 +1957,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 04:38</sub>
 
-<details>
-<summary><b>03:37</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-24 | [Finance Specialist - FP&A](https://jobs.bt.com/job/Finance-Specialist-FP-A/64846-en_GB) | BT Group | Gurugram IQ, Gurugram, India, |
-
-</details>
-
-<sub>Nothing new at: 02:51</sub>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (346)](#finance-fpa-cv-346) · [Credit (192)](#credit-cv-192) · [Equity (54)](#equity-cv-54) · [Investment (97)](#investment-ib--pe-cv-97) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (30)](#other-fits-no-cv-closely-may-still-be-worth-a-look-30)
@@ -2826,7 +2813,7 @@ Everything matched so far, newest first within each CV: [Finance (346)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>118 roles taken off the list because the firm closed the posting</summary>
+<summary>117 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2947,6 +2934,5 @@ Everything matched so far, newest first within each CV: [Finance (346)](#finance
 | Tue 24 Nov, 07:44 | Financial Analyst | Cognition Solutions |
 | Tue 24 Nov, 06:38 | Research Analyst | JPMorgan Chase |
 | Tue 24 Nov, 05:41 | Asset Management | CES |
-| Tue 24 Nov, 02:54 | Tech M&A Analyst – Investment Banking, Deal Origination | SA Global Advisors |
 
 </details>
