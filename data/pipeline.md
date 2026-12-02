@@ -1296,4 +1296,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.bt.com/job/R2R-Finance-Analyst/64414-en_GB | BT Group | R2R Finance Analyst | Gurugram IQ, Gurugram, India, | posted: 2026-12-02
 - [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-cnh-4497613694 | CNH | Credit Analyst | Gurgaon, Haryana, India | posted: 2026-12-02 | note: via LinkedIn
 
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278260 | Kotak Mahindra Bank | Credit Analyst-MM_SUPPORT SERVICES_0140_8087_1069842 | Bangalore, Karnataka, India | posted: 2026-12-02
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278262 | Kotak Mahindra Bank | Credit Analyst_SUPPORT SERVICES_0211_0132_1095810 | Raipur, Chhattisgarh, India | posted: 2026-12-02
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-new-delhi-india-hybrid-at-climate-fund-managers-4497638215 | Climate Fund Managers | Investment Associate (New Delhi, India) - Hybrid | New Delhi, Delhi, India | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-investment-banking-at-emkay-global-financial-services-ltd-4495190192 | Emkay Global Financial Services Ltd | Associate - Investment Banking | Mumbai Metropolitan Region | posted: 2026-12-02 | note: via LinkedIn
+
 ## Processed
