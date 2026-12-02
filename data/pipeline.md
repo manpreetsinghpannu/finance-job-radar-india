@@ -1279,4 +1279,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/branch-credit-officer-at-kotak-mahindra-bank-limited-home-finance-4494822432 | Kotak Mahindra Bank Limited. ( Home Finance ) | branch credit officer | Hyderabad, Telangana, India | posted: 2026-12-02 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-lear-corporation-4497287422 | Lear Corporation | Financial Planning Analyst | Pune/Pimpri-Chinchwad Area | posted: 2026-12-02 | note: via LinkedIn
 
+- [ ] https://careers.ey.com/ey/job/Kochi-Management-Accountant-Supervising-Associate-KL-682313/1462403033/ | EY | Management Accountant - Supervising Associate | Kochi
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210716618 | JPMorgan Chase | Financial Controller - Analyst | Mumbai, Maharashtra, India | posted: 2026-12-02
+- [ ] https://www.linkedin.com/jobs/view/ca-article-investment-banking-at-finsmart-advisory-4495150565 | Finsmart Advisory | CA Article - Investment Banking | South Delhi, Delhi, India | posted: 2026-12-02 | note: via LinkedIn
+
 ## Processed
