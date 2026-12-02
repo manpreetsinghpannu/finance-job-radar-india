@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T14:31:22.750Z",
+ "generated_at": "2026-12-02T14:49:27.864Z",
  "order": [
   "finance",
   "credit",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 65,
+   "matching": 66,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -4117,11 +4117,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-mohali-at-one-bcg-one-business-consulting-group-4495954408": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/financial-controller-analyst-at-jpmorganchase-4377562034": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4541,6 +4536,11 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/portfolio-analyst-program-loyalty-at-idfc-first-bank-4481101141": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 13
   }
  }
 }

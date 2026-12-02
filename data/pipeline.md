@@ -1315,5 +1315,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-associate-at-climate-fund-managers-4497664308 | Climate Fund Managers | Investment Associate | New Delhi, Delhi, India | posted: 2026-12-02 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/property-valuation-specialist-4494867480 | The Arch Valuation & Advisory | Property Valuation Specialist | Greater Kolkata Area | posted: 2026-12-02 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/central-fund-accountant-bl-ct-mu-cl-at-amicorp-group-4497664170 | Amicorp Group | Central Fund Accountant - BL, CT, MU, CL | Bengaluru East, Karnataka, India | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/portfolio-analyst-program-loyalty-at-idfc-first-bank-4481101141 | IDFC FIRST Bank | Portfolio Analyst-Program & Loyalty | Mumbai, Maharashtra, India | posted: 2026-12-02 | note: via LinkedIn
 
 ## Processed
