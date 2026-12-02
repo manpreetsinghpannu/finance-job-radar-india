@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T03:53:15.483Z",
+ "generated_at": "2026-12-02T04:54:21.479Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 346,
+   "matching": 347,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -4411,6 +4411,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-lear-corporation-4497287422": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }
