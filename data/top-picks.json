@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T23:48:49.000Z",
+ "generated_at": "2026-12-02T00:48:25.690Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 354,
+   "matching": 346,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 188,
+   "matching": 179,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 69,
+   "matching": 66,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 115,
+   "matching": 110,
    "picks": [
     {
      "title": "Investment Banking Analyst - CA, Debt Syndication, Private Equity",
@@ -157,7 +157,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 58,
+   "matching": 56,
    "picks": [
     {
      "title": "Corporate Strategy Analyst",
@@ -188,7 +188,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 49,
+   "matching": 45,
    "picks": [
     {
      "title": "Property Accountant, Commercial Real Estate",
@@ -221,7 +221,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 50,
+   "matching": 48,
    "picks": [
     {
      "title": "Fund Accounting or Reporting Analyst",
@@ -847,11 +847,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Mumbai-Nirlon-Knowledge-Park-BX-9th--11-12-floor/Wholesale-Credit-Risk-Sanctioning---LevFin---Analyst_JR-0000133976-1": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 25
-  },
   "https://morganstanley.eightfold.ai/careers?pid=549800787343&domain=morganstanley.com": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -1141,11 +1136,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 4
-  },
-  "https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Chennai-DLF-IT-Park/Analyst---Liquidity-Risk-Reporting_JR-0000134751": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
   },
   "https://southasiacareers.deloitte.com/job/Bengaluru-Analyst-Finance-AI-Implementation-Bengaluru-Finance-Transformation-Finance-Strategy/61496144/": {
    "id": "consulting",
@@ -2346,11 +2336,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-nexthire-4492540807": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
   },
   "https://jobs.lever.co/paytm/4e9fab80-dd1f-42c1-a163-8737291e6004": {
    "id": "finance",
@@ -4212,11 +4197,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/analyst-hospitality-advisory-feasibility-valuation-pune-at-zipped-hospitality-4494535684": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/implementation-associate-portfolio-monitoring-valuations-at-73-strings-4491171298": {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
@@ -4421,6 +4401,11 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-at-syneos-health-4497251677": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }

@@ -1275,5 +1275,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/jr-financial-analyst-at-caclubindia-4497036927 | CAclubindia | Jr. Financial Analyst | Delhi, Delhi, India | posted: 2026-12-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/central-securities-depository-risk-analyst-at-hsbc-4497049700 | HSBC | Central Securities Depository Risk Analyst | Bengaluru, Karnataka, India | posted: 2026-12-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/us-valuation-reporting-advisory-at-4at-consulting-4494888484 | 4AT CONSULTING | US Valuation Reporting (Advisory) | Hyderabad, Telangana, India | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-syneos-health-4497251677 | Syneos Health | Financial Analyst | Gurgaon, Haryana, India | posted: 2026-12-02 | note: via LinkedIn
 
 ## Processed
