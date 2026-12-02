@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T18:46:46.330Z",
+ "generated_at": "2026-12-02T19:47:55.401Z",
  "order": [
   "finance",
   "credit",
@@ -4292,11 +4292,6 @@
    "cv": "Equity CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-drop-out-ca-at-arthtattva-4494850841": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
-  },
   "https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Corporate-Credit-Underwriting---Leveraged-Finance---Officer_261013514": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -4581,6 +4576,11 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/fp-a-financial-modelling-analyst-%E2%80%93-group-finance-at-huntingcube-4497824064": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }
