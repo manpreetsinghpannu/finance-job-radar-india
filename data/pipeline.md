@@ -1319,4 +1319,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/chartered-accountant-at-millennium-4488660500 | Millennium | Chartered Accountant | Bengaluru, Karnataka, India | posted: 2026-12-02 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-valethi-technologies-4496921401 | Valethi Technologies | Treasury Analyst | Noida, Uttar Pradesh, India | posted: 2026-12-02 | note: via LinkedIn
 
+- [ ] https://careers.hcltech.com/job/Hardware-Asset-Management/199042-en_US | HCLTech | Hardware Asset Management | posted: 2026-12-02
+- [ ] https://careers.hcltech.com/job/Domain-Architect-Asset-Management%2C-ServiceNow/199514-en_US | HCLTech | Domain Architect - Asset Management, ServiceNow | posted: 2026-12-02
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-investmitra-4496916697 | InvestMitra | Financial Planning Analyst | Ahmedabad, Gujarat, India | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantitative-researcher-at-groww-4496913931 | Groww | Quantitative Researcher | Bengaluru, Karnataka, India | posted: 2026-12-02 | note: via LinkedIn
+
 ## Processed

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T15:45:25.796Z",
+ "generated_at": "2026-12-02T16:48:37.531Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 356,
+   "matching": 357,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 66,
+   "matching": 65,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -188,7 +188,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 49,
+   "matching": 51,
    "picks": [
     {
      "title": "Property Accountant, Commercial Real Estate",
@@ -3337,11 +3337,6 @@
    "cv": "Equity CV",
    "score": 16
   },
-  "https://www.linkedin.com/jobs/view/institutional-equity-research-at-moneylicious-investments-and-consulting-services-private-limited-4494627307": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 13
-  },
   "https://www.linkedin.com/jobs/view/financial-analyst-us-at-winter-4494921057": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4551,6 +4546,26 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://careers.hcltech.com/job/Hardware-Asset-Management/199042-en_US": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 8
+  },
+  "https://careers.hcltech.com/job/Domain-Architect-Asset-Management%2C-ServiceNow/199514-en_US": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-investmitra-4496916697": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/quantitative-researcher-at-groww-4496913931": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
