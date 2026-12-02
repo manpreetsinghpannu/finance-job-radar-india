@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T01:45:45.741Z",
+ "generated_at": "2026-12-02T02:47:59.829Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 179,
+   "matching": 180,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -4406,6 +4406,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/branch-credit-officer-at-kotak-mahindra-bank-limited-home-finance-4494822432": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 8
   }
  }
 }
