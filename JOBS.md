@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 2 Dec, 22:46** (UK time) · **865 open roles** at 464 firms · the radar checks every board about once an hour.
+Updated **Wed 2 Dec, 23:46** (UK time) · **865 open roles** at 464 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 2 Dec, 22:38** · hourly scan · checked 100 boards · **0 new roles**
+**Wed 2 Dec, 23:40** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Wed 2 Dec, 19:41** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Wednesday 2 December
 
-<sub>Nothing new at: 22:38, 21:40, 20:42</sub>
+<sub>Nothing new at: 23:40, 22:38, 21:40, 20:42</sub>
 
 <details>
 <summary><b>19:41</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1849,10 +1849,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-### Wednesday 25 November
-
-<sub>Nothing new at: 23:37, 22:47</sub>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (360)](#finance-fpa-cv-360) · [Credit (208)](#credit-cv-208) · [Equity (58)](#equity-cv-58) · [Investment (107)](#investment-ib--pe-cv-107) · [Consulting (33)](#consulting-cv-33) · [Real Estate (19)](#real-estate-cv-19) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (35)](#other-fits-no-cv-closely-may-still-be-worth-a-look-35)
@@ -2765,7 +2761,7 @@ Everything matched so far, newest first within each CV: [Finance (360)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>100 roles taken off the list because the firm closed the posting</summary>
+<summary>99 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2868,6 +2864,5 @@ Everything matched so far, newest first within each CV: [Finance (360)](#finance
 | Thu 26 Nov, 09:41 | Product Controller - Associate | JPMorgan Chase |
 | Thu 26 Nov, 08:43 | Financial Analyst | Finclubing |
 | Thu 26 Nov, 02:43 | Equity Research Analyst | ANR Business Consulting |
-| Wed 25 Nov, 22:50 | Management Consultant | Sion Advisors |
 
 </details>
