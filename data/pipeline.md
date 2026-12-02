@@ -1323,5 +1323,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://careers.hcltech.com/job/Domain-Architect-Asset-Management%2C-ServiceNow/199514-en_US | HCLTech | Domain Architect - Asset Management, ServiceNow | posted: 2026-12-02
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-investmitra-4496916697 | InvestMitra | Financial Planning Analyst | Ahmedabad, Gujarat, India | posted: 2026-12-02 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantitative-researcher-at-groww-4496913931 | Groww | Quantitative Researcher | Bengaluru, Karnataka, India | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/analyst-credit-analyst-small-medium-enterprises-at-dbs-bank-4497800074 | DBS Bank | Analyst, Credit Analyst, Small Medium Enterprises | Mumbai, Maharashtra, India | posted: 2026-12-02 | note: via LinkedIn
 
 ## Processed
