@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T07:52:35.966Z",
+ "generated_at": "2026-12-02T08:53:11.939Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 351,
+   "matching": 353,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 181,
+   "matching": 183,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 111,
+   "matching": 113,
    "picks": [
     {
      "title": "Investment Banking Analyst - CA, Debt Syndication, Private Equity",
@@ -157,7 +157,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 56,
+   "matching": 55,
    "picks": [
     {
      "title": "Corporate Strategy Analyst",
@@ -188,7 +188,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 45,
+   "matching": 46,
    "picks": [
     {
      "title": "Property Accountant, Commercial Real Estate",
@@ -2662,11 +2662,6 @@
    "cv": "Equity CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/s-c-gn-tech-strategy-transformation-tech-m-a-consultant-at-accenture-services-pvt-ltd-4493117029": {
-   "id": "consulting",
-   "cv": "Consulting CV",
-   "score": 12
-  },
   "https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-Oracle-Consolidation-Bengaluru-Finance-Transformation-Business-Finance/59276244/": {
    "id": "consulting",
    "cv": "Consulting CV",
@@ -4446,6 +4441,31 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 2
+  },
+  "https://www.linkedin.com/jobs/view/corporate-credit-analyst-at-career-update-4497298721": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/am-investment-banking-at-dna-growth-4495158489": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/structured-finance-associate-at-deutsche-bank-4495150872": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/valuation-analyst-at-g-mohandas-and-associates-4497295770": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/procure-to-pay-order-to-cash-and-financial-planning-and-analysis-analyst-at-tata-consultancy-services-4497279816": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }
