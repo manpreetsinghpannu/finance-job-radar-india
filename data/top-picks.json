@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T21:47:00.840Z",
+ "generated_at": "2026-12-02T22:46:26.873Z",
  "order": [
   "finance",
   "credit",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 118,
+   "matching": 117,
    "picks": [
     {
      "title": "Investment Banking Analyst - CA, Debt Syndication, Private Equity",
@@ -3066,11 +3066,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/spe-asset-mgmt-capital-markets-at-cognizant-4494322866": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/analyst-specialist-operations-trns-svcs-trade-operations-corporate-banking-technology-operations-at-dbs-bank-4486143930": {
    "id": "credit",
