@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 2 Dec, 09:17** (UK time) · **842 open roles** at 461 firms · the radar checks every board about once an hour.
+Updated **Wed 2 Dec, 09:52** (UK time) · **844 open roles** at 462 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,32 +10,30 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 2 Dec, 09:04** · hourly scan · checked 100 boards · **4 new roles**
+**Wed 2 Dec, 09:40** · hourly scan · checked 100 boards · **2 new roles**
 
-### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-02 | [Corporate Credit Analyst](https://www.linkedin.com/jobs/view/corporate-credit-analyst-at-career-update-4497298721) | Career Update | Chennai, Tamil Nadu, India |
-
-### Investment (IB / PE) CV: 3
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-02 | [Consultant - Business Valuation](https://www.linkedin.com/jobs/view/consultant-business-valuation-at-grant-thornton-bharat-llp-4495169316) | Grant Thornton Bharat LLP | Gurugram, Haryana, India |
-| 2026-12-02 | [AM - Investment Banking](https://www.linkedin.com/jobs/view/am-investment-banking-at-dna-growth-4495158489) | DNA Growth | Mohali district, India |
-| 2026-12-02 | [1. Finance & Accounts Executive/ 2. Capital Markets Executive](https://www.linkedin.com/jobs/view/1-finance-accounts-executive-2-capital-markets-executive-4495157837) | Oswal Computers & Consultants Pvt. Ltd | Indore, Madhya Pradesh, India |
+| 2026-12-02 | [Structured Finance Associate](https://www.linkedin.com/jobs/view/structured-finance-associate-at-deutsche-bank-4495150872) | Deutsche Bank | Mumbai, Maharashtra, India |
+
+### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-02 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-g-mohandas-and-associates-4497295770) | G Mohandas and Associates | Chennai, Tamil Nadu, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (353 matching)
+**Finance (FP&A) CV** (352 matching)
 
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
 
-**Credit CV** (182 matching)
+**Credit CV** (183 matching)
 
 1. [Wholesale Credit Risk Analyst](https://www.linkedin.com/jobs/view/wholesale-credit-risk-analyst-at-jpmorganchase-4490184706) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Credit Analyst – Risk & Digital Lending](https://www.linkedin.com/jobs/view/credit-analyst-%E2%80%93-risk-digital-lending-at-carcred-4494243672) · CarCred · Raipur, Chhattisgarh, India · posted 2026-11-28
@@ -45,17 +43,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-edelweiss-financial-services-limited-4496595019) · Edelweiss Financial Services Limited · Mumbai, Maharashtra, India · posted 2026-12-01
 2. [Investment Research Analyst](https://www.linkedin.com/jobs/view/investment-research-analyst-at-axanoun-investments-4494819313) · Axanoun Investments · Surat, Gujarat, India · posted 2026-12-01
 
-**Investment (IB / PE) CV** (113 matching)
+**Investment (IB / PE) CV** (115 matching)
 
 1. [Investment Banking Analyst - CA, Debt Syndication, Private Equity](https://www.linkedin.com/jobs/view/investment-banking-analyst-ca-debt-syndication-private-equity-at-prp-professional-edge-associates-pvt-ltd-4491133079) · PRP Professional Edge Associates Pvt Ltd · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate](https://www.linkedin.com/jobs/view/assurance-financial-markets-valuation-private-equity-private-credit-associate-at-pwc-acceleration-center-india-4491920264) · PwC Acceleration Center India · Kolkata, West Bengal, India · posted 2026-11-20
 
-**Consulting CV** (55 matching)
+**Consulting CV** (56 matching)
 
 1. [Corporate Strategy Analyst](https://www.linkedin.com/jobs/view/corporate-strategy-analyst-at-erm-4494246012) · ERM · Greater Kolkata Area · posted 2026-11-28
 2. [Operations & Strategy Analyst](https://www.linkedin.com/jobs/view/operations-strategy-analyst-at-samarthya-financial-services-pvt-ltd-4493880505) · Samarthya Financial Services Pvt Ltd · Hyderabad, Telangana, India · posted 2026-11-27
 
-**Real Estate CV** (46 matching)
+**Real Estate CV** (47 matching)
 
 1. [Property Accountant, Commercial Real Estate](https://www.linkedin.com/jobs/view/property-accountant-commercial-real-estate-at-versatile-club-employer-of-record-4493750532) · Versatile Club Employer of Record · India · posted 2026-11-23
 2. [Asset & Wealth Management (Private)– Real Estate Asset Management Analyst - Bengaluru](https://www.linkedin.com/jobs/view/asset-wealth-management-private-%E2%80%93-real-estate-asset-management-analyst-bengaluru-at-goldman-sachs-4463871045) · Goldman Sachs · Bengaluru, Karnataka, India · posted 2026-11-13
@@ -70,6 +68,23 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 2 December
+
+<details>
+<summary><b>09:40</b> · hourly scan · <b>2 new</b> → Finance 1 · Investment 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-02 | [Structured Finance Associate](https://www.linkedin.com/jobs/view/structured-finance-associate-at-deutsche-bank-4495150872) | Deutsche Bank | Mumbai, Maharashtra, India |
+
+#### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-02 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-g-mohandas-and-associates-4497295770) | G Mohandas and Associates | Chennai, Tamil Nadu, India |
+
+</details>
 
 <details>
 <summary><b>09:04</b> · hourly scan · <b>4 new</b> → Credit 1 · Investment 3</summary>
@@ -1846,34 +1861,16 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>09:39</b> · hourly scan · <b>2 new</b> → Finance 1 · Investment 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-25 | [Associate - Auto Treasury Finance](https://www.linkedin.com/jobs/view/associate-auto-treasury-finance-at-jpmorganchase-4476989056) | JPMorganChase | Bengaluru, Karnataka, India |
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-25 | [Investment Associate](https://www.linkedin.com/jobs/view/investment-associate-at-route78%C2%B0-4493095758) | Route78° | Mumbai, Maharashtra, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (356)](#finance-fpa-cv-356) · [Credit (202)](#credit-cv-202) · [Equity (57)](#equity-cv-57) · [Investment (105)](#investment-ib--pe-cv-105) · [Consulting (33)](#consulting-cv-33) · [Real Estate (15)](#real-estate-cv-15) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (32)](#other-fits-no-cv-closely-may-still-be-worth-a-look-32)
+Everything matched so far, newest first within each CV: [Finance (357)](#finance-fpa-cv-357) · [Credit (202)](#credit-cv-202) · [Equity (57)](#equity-cv-57) · [Investment (106)](#investment-ib--pe-cv-106) · [Consulting (33)](#consulting-cv-33) · [Real Estate (15)](#real-estate-cv-15) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (32)](#other-fits-no-cv-closely-may-still-be-worth-a-look-32)
 
-### Finance (FP&A) CV: 358
+### Finance (FP&A) CV: 357
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-02 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-syneos-health-4497251677) | Syneos Health | Gurgaon, Haryana, India |
 | 2026-12-02 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-lear-corporation-4497287422) | Lear Corporation | Pune/Pimpri-Chinchwad Area |
-| 2026-12-02 | [Procure to Pay, Order To cash, and Financial planning and analysis- Analyst](https://www.linkedin.com/jobs/view/procure-to-pay-order-to-cash-and-financial-planning-and-analysis-analyst-at-tata-consultancy-services-4497279816) | Tata Consultancy Services | Chennai, Tamil Nadu, India |
 | 2026-12-02 | [Financial Controller - Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210716618) | JPMorgan Chase | Mumbai, Maharashtra, India |
 | — | [Management Accountant - Supervising Associate](https://careers.ey.com/ey/job/Kochi-Management-Accountant-Supervising-Associate-KL-682313/1462403033/) | EY | Kochi |
 | 2026-12-02 | [Structured Finance Associate](https://www.linkedin.com/jobs/view/structured-finance-associate-at-deutsche-bank-4495150872) | Deutsche Bank | Mumbai, Maharashtra, India |
@@ -2499,7 +2496,7 @@ Everything matched so far, newest first within each CV: [Finance (356)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 105
+### Investment (IB / PE) CV: 106
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2755,7 +2752,7 @@ Everything matched so far, newest first within each CV: [Finance (356)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>110 roles taken off the list because the firm closed the posting</summary>
+<summary>109 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2868,6 +2865,5 @@ Everything matched so far, newest first within each CV: [Finance (356)](#finance
 | Wed 25 Nov, 11:43 | Fraud Risk Analyst -SQL & Python - 3 to 7 years | ResourceTree Global Services Pvt Ltd |
 | Wed 25 Nov, 11:42 | ITOF Portfolio Analyst - ADO Portfolio Governance + Agile/SAFe + PMO Reporting + Data Quality. | Cenergy International Services |
 | Wed 25 Nov, 10:43 | Quantitative Analyst | Zepcruit |
-| Wed 25 Nov, 09:40 | Associate - Financial Planning and Analysis | JPMorgan Chase |
 
 </details>

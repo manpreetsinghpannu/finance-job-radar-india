@@ -1289,5 +1289,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/1-finance-accounts-executive-2-capital-markets-executive-4495157837 | Oswal Computers & Consultants Pvt. Ltd | 1. Finance & Accounts Executive/ 2. Capital Markets Executive | Indore, Madhya Pradesh, India | posted: 2026-12-02 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/consultant-business-valuation-at-grant-thornton-bharat-llp-4495169316 | Grant Thornton Bharat LLP | Consultant - Business Valuation | Gurugram, Haryana, India | posted: 2026-12-02 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/am-investment-banking-at-dna-growth-4495158489 | DNA Growth | AM - Investment Banking | Mohali district, India | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/valuation-analyst-at-g-mohandas-and-associates-4497295770 | G Mohandas and Associates | Valuation Analyst | Chennai, Tamil Nadu, India | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/structured-finance-associate-at-deutsche-bank-4495150872 | Deutsche Bank | Structured Finance Associate | Mumbai, Maharashtra, India | posted: 2026-12-02 | note: via LinkedIn
 
 ## Processed
