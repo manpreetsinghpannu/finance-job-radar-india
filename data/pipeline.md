@@ -1282,5 +1282,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://careers.ey.com/ey/job/Kochi-Management-Accountant-Supervising-Associate-KL-682313/1462403033/ | EY | Management Accountant - Supervising Associate | Kochi
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210716618 | JPMorgan Chase | Financial Controller - Analyst | Mumbai, Maharashtra, India | posted: 2026-12-02
 - [ ] https://www.linkedin.com/jobs/view/ca-article-investment-banking-at-finsmart-advisory-4495150565 | Finsmart Advisory | CA Article - Investment Banking | South Delhi, Delhi, India | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-portfolio-risk-at-saaki-argus-and-averil-consulting-4497602567 | Saaki Argus and Averil Consulting | Credit Portfolio Risk | Chennai, Tamil Nadu, India | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/international-finance-treasury-at-emotorad-4497290938 | EMotorad | International Finance & Treasury | Pune/Pimpri-Chinchwad Area | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-adani-global-capability-centre-4497299118 | Adani Global Capability Centre | Treasury Operations Specialist | Ahmedabad, Gujarat, India | posted: 2026-12-02 | note: via LinkedIn
 
 ## Processed

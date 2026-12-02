@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 2 Dec, 06:52** (UK time) · **836 open roles** at 455 firms · the radar checks every board about once an hour.
+Updated **Wed 2 Dec, 07:52** (UK time) · **839 open roles** at 458 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,31 +10,31 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 2 Dec, 06:42** · hourly scan · checked 100 boards · **3 new roles**
+**Wed 2 Dec, 07:41** · hourly scan · checked 100 boards · **3 new roles**
 
 ### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-02 | [Financial Controller - Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210716618) | JPMorgan Chase | Mumbai, Maharashtra, India |
-| — | [Management Accountant - Supervising Associate](https://careers.ey.com/ey/job/Kochi-Management-Accountant-Supervising-Associate-KL-682313/1462403033/) | EY | Kochi |
+| 2026-12-02 | [International Finance & Treasury](https://www.linkedin.com/jobs/view/international-finance-treasury-at-emotorad-4497290938) | EMotorad | Pune/Pimpri-Chinchwad Area |
+| 2026-12-02 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-adani-global-capability-centre-4497299118) | Adani Global Capability Centre | Ahmedabad, Gujarat, India |
 
-### Investment (IB / PE) CV: 1
+### Credit CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-02 | [CA Article - Investment Banking](https://www.linkedin.com/jobs/view/ca-article-investment-banking-at-finsmart-advisory-4495150565) | Finsmart Advisory | South Delhi, Delhi, India |
+| 2026-12-02 | [Credit Portfolio Risk](https://www.linkedin.com/jobs/view/credit-portfolio-risk-at-saaki-argus-and-averil-consulting-4497602567) | Saaki Argus and Averil Consulting | Chennai, Tamil Nadu, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (349 matching)
+**Finance (FP&A) CV** (351 matching)
 
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
 
-**Credit CV** (180 matching)
+**Credit CV** (181 matching)
 
 1. [Wholesale Credit Risk Analyst](https://www.linkedin.com/jobs/view/wholesale-credit-risk-analyst-at-jpmorganchase-4490184706) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Credit Analyst – Risk & Digital Lending](https://www.linkedin.com/jobs/view/credit-analyst-%E2%80%93-risk-digital-lending-at-carcred-4494243672) · CarCred · Raipur, Chhattisgarh, India · posted 2026-11-28
@@ -69,6 +69,24 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 2 December
+
+<details>
+<summary><b>07:41</b> · hourly scan · <b>3 new</b> → Finance 2 · Credit 1</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-02 | [International Finance & Treasury](https://www.linkedin.com/jobs/view/international-finance-treasury-at-emotorad-4497290938) | EMotorad | Pune/Pimpri-Chinchwad Area |
+| 2026-12-02 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-adani-global-capability-centre-4497299118) | Adani Global Capability Centre | Ahmedabad, Gujarat, India |
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-02 | [Credit Portfolio Risk](https://www.linkedin.com/jobs/view/credit-portfolio-risk-at-saaki-argus-and-averil-consulting-4497602567) | Saaki Argus and Averil Consulting | Chennai, Tamil Nadu, India |
+
+</details>
 
 <details>
 <summary><b>06:42</b> · hourly scan · <b>3 new</b> → Finance 2 · Investment 1</summary>
@@ -1838,29 +1856,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>07:39</b> · hourly scan · <b>3 new</b> → Finance 2 · Credit 1</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-25 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-applylegal-com-4493082987) | Applylegal.com | Raipur, Chhattisgarh, India |
-| 2026-11-25 | [Treasury](https://www.linkedin.com/jobs/view/treasury-at-katalaiser-4494794207) | KatalAiser | Chennai, Tamil Nadu, India |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-25 | [Analyst - Credit & Account Management (Oceania)](https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/MUFG-Global-Service-Private-Ltd---Mumbai-NKP/Analyst---Credit---Account-Management--Oceania-_10080705-WD) | MUFG | MUFG Global Service Private Ltd. - Mumbai (NKP) |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (354)](#finance-fpa-cv-354) · [Credit (200)](#credit-cv-200) · [Equity (57)](#equity-cv-57) · [Investment (102)](#investment-ib--pe-cv-102) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (32)](#other-fits-no-cv-closely-may-still-be-worth-a-look-32)
+Everything matched so far, newest first within each CV: [Finance (356)](#finance-fpa-cv-356) · [Credit (201)](#credit-cv-201) · [Equity (57)](#equity-cv-57) · [Investment (102)](#investment-ib--pe-cv-102) · [Consulting (34)](#consulting-cv-34) · [Real Estate (15)](#real-estate-cv-15) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (32)](#other-fits-no-cv-closely-may-still-be-worth-a-look-32)
 
-### Finance (FP&A) CV: 354
+### Finance (FP&A) CV: 356
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1868,6 +1868,8 @@ Everything matched so far, newest first within each CV: [Finance (354)](#finance
 | 2026-12-02 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-lear-corporation-4497287422) | Lear Corporation | Pune/Pimpri-Chinchwad Area |
 | 2026-12-02 | [Financial Controller - Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210716618) | JPMorgan Chase | Mumbai, Maharashtra, India |
 | — | [Management Accountant - Supervising Associate](https://careers.ey.com/ey/job/Kochi-Management-Accountant-Supervising-Associate-KL-682313/1462403033/) | EY | Kochi |
+| 2026-12-02 | [International Finance & Treasury](https://www.linkedin.com/jobs/view/international-finance-treasury-at-emotorad-4497290938) | EMotorad | Pune/Pimpri-Chinchwad Area |
+| 2026-12-02 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-adani-global-capability-centre-4497299118) | Adani Global Capability Centre | Ahmedabad, Gujarat, India |
 | 2026-12-01 | [Credit & Financial Analyst – CMA Data, Project Reports (DPR) & MSME Loans](https://www.linkedin.com/jobs/view/credit-financial-analyst-%E2%80%93-cma-data-project-reports-dpr-msme-loans-at-techdome-4496233917) | Techdome | Hyderabad, Telangana, India |
 | 2026-12-01 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-planify-capital-limited-4496258406) | Planify Capital Limited | Gurugram, Haryana, India |
 | 2026-12-01 | [Ralph Lauren Financial Analyst, Fixed Assets](https://www.linkedin.com/jobs/view/ralph-lauren-financial-analyst-fixed-assets-at-bof-careers-4496255601) | BoF Careers | Bangalore Urban, Karnataka, India |
@@ -2219,10 +2221,11 @@ Everything matched so far, newest first within each CV: [Finance (354)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 200
+### Credit CV: 201
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-02 | [Credit Portfolio Risk](https://www.linkedin.com/jobs/view/credit-portfolio-risk-at-saaki-argus-and-averil-consulting-4497602567) | Saaki Argus and Averil Consulting | Chennai, Tamil Nadu, India |
 | 2026-12-02 | [branch credit officer](https://www.linkedin.com/jobs/view/branch-credit-officer-at-kotak-mahindra-bank-limited-home-finance-4494822432) | Kotak Mahindra Bank Limited. | Hyderabad, Telangana, India |
 | 2026-12-01 | [Credit Analyst_SUPPORT SERVICES_0140_1504_1056616](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278087) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | 2026-12-01 | [Credit Analyst 1 - C10](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Analyst-1---C10_261010638-1) | Citi | Mumbai Maharashtra India |
