@@ -1292,4 +1292,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/valuation-analyst-at-g-mohandas-and-associates-4497295770 | G Mohandas and Associates | Valuation Analyst | Chennai, Tamil Nadu, India | posted: 2026-12-02 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/structured-finance-associate-at-deutsche-bank-4495150872 | Deutsche Bank | Structured Finance Associate | Mumbai, Maharashtra, India | posted: 2026-12-02 | note: via LinkedIn
 
+- [ ] https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Mumbai-India/Risk---Quantitative-Strats--Public-Markets---Associate_R267275 | BlackRock | Risk & Quantitative Strats, Public Markets , Associate | Mumbai, India | posted: 2026-12-02
+- [ ] https://jobs.bt.com/job/R2R-Finance-Analyst/64414-en_GB | BT Group | R2R Finance Analyst | Gurugram IQ, Gurugram, India, | posted: 2026-12-02
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-cnh-4497613694 | CNH | Credit Analyst | Gurgaon, Haryana, India | posted: 2026-12-02 | note: via LinkedIn
+
 ## Processed
