@@ -1325,4 +1325,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/quantitative-researcher-at-groww-4496913931 | Groww | Quantitative Researcher | Bengaluru, Karnataka, India | posted: 2026-12-02 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/analyst-credit-analyst-small-medium-enterprises-at-dbs-bank-4497800074 | DBS Bank | Analyst, Credit Analyst, Small Medium Enterprises | Mumbai, Maharashtra, India | posted: 2026-12-02 | note: via LinkedIn
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210813163 | JPMorgan Chase | Asset Management - Fund Controller - Associate | Bengaluru, Karnataka, India | posted: 2026-12-02
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-cengage-4489008500 | Cengage | Financial Analyst | Noida, Uttar Pradesh, India | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/asset-wealth-management-wis-quantitative-equity-solutions-client-portfolio-management-associate-bengaluru-at-goldman-sachs-4427495217 | Goldman Sachs | Asset & Wealth Management- WIS Quantitative Equity Solutions Client Portfolio Management- Associate-Bengaluru | Bengaluru, Karnataka, India | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantitative-researcher-early-career-india-at-trexquant-investment-lp-4317149828 | Trexquant Investment LP | Quantitative Researcher - Early Career (INDIA) | Gurugram, Haryana, India | posted: 2026-12-02 | note: via LinkedIn
+
 ## Processed

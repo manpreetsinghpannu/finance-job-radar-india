@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T17:50:29.682Z",
+ "generated_at": "2026-12-02T18:46:46.330Z",
  "order": [
   "finance",
   "credit",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 65,
+   "matching": 66,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -188,7 +188,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 51,
+   "matching": 52,
    "picks": [
     {
      "title": "Property Accountant, Commercial Real Estate",
@@ -221,7 +221,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 52,
+   "matching": 53,
    "picks": [
     {
      "title": "Fund Accounting or Reporting Analyst",
@@ -3942,11 +3942,6 @@
    "cv": "Credit CV",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/junior-financial-analyst-at-graystone-capital-4494279413": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 16
-  },
   "https://www.linkedin.com/jobs/view/cost-accountant-vadodara-guj-at-trelleborg-sealing-solutions-4476283609": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4566,6 +4561,26 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 19
+  },
+  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210813163": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-at-cengage-4489008500": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/asset-wealth-management-wis-quantitative-equity-solutions-client-portfolio-management-associate-bengaluru-at-goldman-sachs-4427495217": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/quantitative-researcher-early-career-india-at-trexquant-investment-lp-4317149828": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
