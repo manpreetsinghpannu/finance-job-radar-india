@@ -1308,5 +1308,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/supervisor-hedge-fund-accounting-at-the-citco-group-limited-4495196258 | The Citco Group Limited | Supervisor - Hedge Fund Accounting | Maharashtra, India | posted: 2026-12-02 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/operations-analyst-treasury-operations-at-the-citco-group-limited-4495193338 | The Citco Group Limited | Operations Analyst-Treasury Operations | Pune Division, Maharashtra, India | posted: 2026-12-02 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/procure-to-pay-order-to-cash-and-financial-planning-and-analysis-analyst-at-tata-consultancy-services-4497279816 | Tata Consultancy Services | Procure to Pay, Order To cash, and Financial planning and analysis- Analyst | Chennai, Tamil Nadu, India | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-and-analysis-specialist-at-career-crafterz-4497294454 | Career Crafterz | Financial Planning and Analysis Specialist | Coimbatore, Tamil Nadu, India | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/research-analyst-%E2%80%93-indian-equities-pre-ipo-sme-mid-cap-research-2-4-years-mumbai-at-risk-inn-4496698812 | Risk Inn | Research Analyst – Indian Equities | Pre-IPO, SME & Mid-Cap Research | 2-4 Years | Mumbai | Mumbai, Maharashtra, India | posted: 2026-12-02 | note: via LinkedIn
 
 ## Processed

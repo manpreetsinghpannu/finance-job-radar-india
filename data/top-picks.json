@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T12:48:13.809Z",
+ "generated_at": "2026-12-02T13:45:04.592Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 188,
+   "matching": 187,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 117,
+   "matching": 116,
    "picks": [
     {
      "title": "Investment Banking Analyst - CA, Debt Syndication, Private Equity",
@@ -3467,11 +3467,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/credit-analyst-african-markets-at-intellectual-capital-hr-consulting-pvt-ltd-4493489772": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 17
-  },
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811553": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -3681,11 +3676,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/investment-banking-associate-at-client-associates-4495094087": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/specialist-fp-a-at-3m-4493875731": {
    "id": "finance",
@@ -4527,10 +4517,10 @@
    "cv": "Finance (FP&A) CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/procure-to-pay-order-to-cash-and-financial-planning-and-analysis-analyst-at-tata-consultancy-services-4497279816": {
+  "https://www.linkedin.com/jobs/view/financial-planning-and-analysis-specialist-at-career-crafterz-4497294454": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 18
+   "score": 8
   }
  }
 }
