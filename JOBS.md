@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 2 Dec, 19:47** (UK time) · **866 open roles** at 464 firms · the radar checks every board about once an hour.
+Updated **Wed 2 Dec, 20:49** (UK time) · **866 open roles** at 464 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 2 Dec, 19:41** · hourly scan · checked 100 boards · **1 new role**
+**Wed 2 Dec, 20:42** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-02 | [FP&A & Financial Modelling Analyst – Group Finance](https://www.linkedin.com/jobs/view/fp-a-financial-modelling-analyst-%E2%80%93-group-finance-at-huntingcube-4497824064) | HuntingCube | Noida, Uttar Pradesh, India |
+Nothing new this time. The last scan that found something was **Wed 2 Dec, 19:41** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 2 December
+
+<sub>Nothing new at: 20:42</sub>
 
 <details>
 <summary><b>19:41</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1853,7 +1851,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Wednesday 25 November
 
-<sub>Nothing new at: 23:37, 22:47, 21:38, 20:39</sub>
+<sub>Nothing new at: 23:37, 22:47, 21:38</sub>
 
 ## All open roles by CV
 
@@ -2768,7 +2766,7 @@ Everything matched so far, newest first within each CV: [Finance (360)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>101 roles taken off the list because the firm closed the posting</summary>
+<summary>99 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2871,7 +2869,5 @@ Everything matched so far, newest first within each CV: [Finance (360)](#finance
 | Thu 26 Nov, 08:43 | Financial Analyst | Finclubing |
 | Thu 26 Nov, 02:43 | Equity Research Analyst | ANR Business Consulting |
 | Wed 25 Nov, 22:50 | Management Consultant | Sion Advisors |
-| Wed 25 Nov, 20:43 | Financial Analyst | Precision For Medicine |
-| Wed 25 Nov, 20:42 | M&A- Integration and Separation | KPMG India |
 
 </details>
