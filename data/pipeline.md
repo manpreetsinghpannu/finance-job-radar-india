@@ -1311,4 +1311,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-and-analysis-specialist-at-career-crafterz-4497294454 | Career Crafterz | Financial Planning and Analysis Specialist | Coimbatore, Tamil Nadu, India | posted: 2026-12-02 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/research-analyst-%E2%80%93-indian-equities-pre-ipo-sme-mid-cap-research-2-4-years-mumbai-at-risk-inn-4496698812 | Risk Inn | Research Analyst – Indian Equities | Pre-IPO, SME & Mid-Cap Research | 2-4 Years | Mumbai | Mumbai, Maharashtra, India | posted: 2026-12-02 | note: via LinkedIn
 
+- [ ] https://www.kkr.com/careers/career-opportunities/post?gh_jid=6275183004 | KKR | Fund Controller - Credit Fund Controllership - Associate | Gurugram | posted: 2026-12-02
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-at-climate-fund-managers-4497664308 | Climate Fund Managers | Investment Associate | New Delhi, Delhi, India | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/property-valuation-specialist-4494867480 | The Arch Valuation & Advisory | Property Valuation Specialist | Greater Kolkata Area | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/central-fund-accountant-bl-ct-mu-cl-at-amicorp-group-4497664170 | Amicorp Group | Central Fund Accountant - BL, CT, MU, CL | Bengaluru East, Karnataka, India | posted: 2026-12-02 | note: via LinkedIn
+
 ## Processed
