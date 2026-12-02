@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 2 Dec, 08:53** (UK time) · **843 open roles** at 460 firms · the radar checks every board about once an hour.
+Updated **Wed 2 Dec, 09:17** (UK time) · **842 open roles** at 461 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 2 Dec, 08:42** · hourly scan · checked 100 boards · **5 new roles**
-
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-02 | [Procure to Pay, Order To cash, and Financial planning and analysis- Analyst](https://www.linkedin.com/jobs/view/procure-to-pay-order-to-cash-and-financial-planning-and-analysis-analyst-at-tata-consultancy-services-4497279816) | Tata Consultancy Services | Chennai, Tamil Nadu, India |
-| 2026-12-02 | [Structured Finance Associate](https://www.linkedin.com/jobs/view/structured-finance-associate-at-deutsche-bank-4495150872) | Deutsche Bank | Mumbai, Maharashtra, India |
+**Wed 2 Dec, 09:04** · hourly scan · checked 100 boards · **4 new roles**
 
 ### Credit CV: 1
 
@@ -25,12 +18,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 |---|---|---|---|
 | 2026-12-02 | [Corporate Credit Analyst](https://www.linkedin.com/jobs/view/corporate-credit-analyst-at-career-update-4497298721) | Career Update | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 2
+### Investment (IB / PE) CV: 3
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-02 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-g-mohandas-and-associates-4497295770) | G Mohandas and Associates | Chennai, Tamil Nadu, India |
+| 2026-12-02 | [Consultant - Business Valuation](https://www.linkedin.com/jobs/view/consultant-business-valuation-at-grant-thornton-bharat-llp-4495169316) | Grant Thornton Bharat LLP | Gurugram, Haryana, India |
 | 2026-12-02 | [AM - Investment Banking](https://www.linkedin.com/jobs/view/am-investment-banking-at-dna-growth-4495158489) | DNA Growth | Mohali district, India |
+| 2026-12-02 | [1. Finance & Accounts Executive/ 2. Capital Markets Executive](https://www.linkedin.com/jobs/view/1-finance-accounts-executive-2-capital-markets-executive-4495157837) | Oswal Computers & Consultants Pvt. Ltd | Indore, Madhya Pradesh, India |
 
 ## Top picks for each CV
 
@@ -41,7 +35,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
 
-**Credit CV** (183 matching)
+**Credit CV** (182 matching)
 
 1. [Wholesale Credit Risk Analyst](https://www.linkedin.com/jobs/view/wholesale-credit-risk-analyst-at-jpmorganchase-4490184706) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Credit Analyst – Risk & Digital Lending](https://www.linkedin.com/jobs/view/credit-analyst-%E2%80%93-risk-digital-lending-at-carcred-4494243672) · CarCred · Raipur, Chhattisgarh, India · posted 2026-11-28
@@ -78,14 +72,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Wednesday 2 December
 
 <details>
-<summary><b>08:42</b> · hourly scan · <b>5 new</b> → Finance 2 · Credit 1 · Investment 2</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-02 | [Procure to Pay, Order To cash, and Financial planning and analysis- Analyst](https://www.linkedin.com/jobs/view/procure-to-pay-order-to-cash-and-financial-planning-and-analysis-analyst-at-tata-consultancy-services-4497279816) | Tata Consultancy Services | Chennai, Tamil Nadu, India |
-| 2026-12-02 | [Structured Finance Associate](https://www.linkedin.com/jobs/view/structured-finance-associate-at-deutsche-bank-4495150872) | Deutsche Bank | Mumbai, Maharashtra, India |
+<summary><b>09:04</b> · hourly scan · <b>4 new</b> → Credit 1 · Investment 3</summary>
 
 #### Credit CV: 1
 
@@ -93,12 +80,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|
 | 2026-12-02 | [Corporate Credit Analyst](https://www.linkedin.com/jobs/view/corporate-credit-analyst-at-career-update-4497298721) | Career Update | Chennai, Tamil Nadu, India |
 
-#### Investment (IB / PE) CV: 2
+#### Investment (IB / PE) CV: 3
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-02 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-g-mohandas-and-associates-4497295770) | G Mohandas and Associates | Chennai, Tamil Nadu, India |
+| 2026-12-02 | [Consultant - Business Valuation](https://www.linkedin.com/jobs/view/consultant-business-valuation-at-grant-thornton-bharat-llp-4495169316) | Grant Thornton Bharat LLP | Gurugram, Haryana, India |
 | 2026-12-02 | [AM - Investment Banking](https://www.linkedin.com/jobs/view/am-investment-banking-at-dna-growth-4495158489) | DNA Growth | Mohali district, India |
+| 2026-12-02 | [1. Finance & Accounts Executive/ 2. Capital Markets Executive](https://www.linkedin.com/jobs/view/1-finance-accounts-executive-2-capital-markets-executive-4495157837) | Oswal Computers & Consultants Pvt. Ltd | Indore, Madhya Pradesh, India |
 
 </details>
 
@@ -1877,7 +1865,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (358)](#finance-fpa-cv-358) · [Credit (202)](#credit-cv-202) · [Equity (57)](#equity-cv-57) · [Investment (104)](#investment-ib--pe-cv-104) · [Consulting (33)](#consulting-cv-33) · [Real Estate (15)](#real-estate-cv-15) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (32)](#other-fits-no-cv-closely-may-still-be-worth-a-look-32)
+Everything matched so far, newest first within each CV: [Finance (356)](#finance-fpa-cv-356) · [Credit (202)](#credit-cv-202) · [Equity (57)](#equity-cv-57) · [Investment (105)](#investment-ib--pe-cv-105) · [Consulting (33)](#consulting-cv-33) · [Real Estate (15)](#real-estate-cv-15) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (32)](#other-fits-no-cv-closely-may-still-be-worth-a-look-32)
 
 ### Finance (FP&A) CV: 358
 
@@ -2511,13 +2499,15 @@ Everything matched so far, newest first within each CV: [Finance (358)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 104
+### Investment (IB / PE) CV: 105
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-02 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-g-mohandas-and-associates-4497295770) | G Mohandas and Associates | Chennai, Tamil Nadu, India |
 | 2026-12-02 | [CA Article - Investment Banking](https://www.linkedin.com/jobs/view/ca-article-investment-banking-at-finsmart-advisory-4495150565) | Finsmart Advisory | South Delhi, Delhi, India |
+| 2026-12-02 | [Consultant - Business Valuation](https://www.linkedin.com/jobs/view/consultant-business-valuation-at-grant-thornton-bharat-llp-4495169316) | Grant Thornton Bharat LLP | Gurugram, Haryana, India |
 | 2026-12-02 | [AM - Investment Banking](https://www.linkedin.com/jobs/view/am-investment-banking-at-dna-growth-4495158489) | DNA Growth | Mohali district, India |
+| 2026-12-02 | [1. Finance & Accounts Executive/ 2. Capital Markets Executive](https://www.linkedin.com/jobs/view/1-finance-accounts-executive-2-capital-markets-executive-4495157837) | Oswal Computers & Consultants Pvt. Ltd | Indore, Madhya Pradesh, India |
 | 2026-12-01 | [Valuation Governance, Tech & Ops, Associate](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Mumbai-India/Valuation-Governance--Tech---Ops--Associate_R267301) | BlackRock | Mumbai, India |
 | 2026-12-01 | [Associate – Corporate Finance CoE](https://www.linkedin.com/jobs/view/associate-%E2%80%93-corporate-finance-coe-at-bain-company-4488146568) | Bain & Company | Gurugram, Haryana, India |
 | 2026-12-01 | [Corporate Credit Underwriting - Leveraged Finance - Officer](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Corporate-Credit-Underwriting---Leveraged-Finance---Officer_261013514) | Citi | Mumbai Maharashtra India |
@@ -2769,7 +2759,7 @@ Everything matched so far, newest first within each CV: [Finance (358)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Wed 2 Dec, 08:50 | S&C GN - Tech Strategy & Transformation - Tech M&A - Consultant | Accenture services Pvt Ltd |
+| Wed 2 Dec, 09:13 | S&C GN - Tech Strategy & Transformation - Tech M&A - Consultant | Accenture services Pvt Ltd |
 | Wed 2 Dec, 00:43 | Wholesale Credit Risk Sanctioning - LevFin - Analyst | Barclays |
 | Wed 2 Dec, 00:43 | Analyst - Hospitality Advisory, Feasibility & Valuation | Zipped Hospitality |
 | Wed 2 Dec, 00:41 | Financial Planning Analyst | NEXTHIRE |

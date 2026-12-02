@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T08:53:11.939Z",
+ "generated_at": "2026-12-02T09:17:10.002Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 183,
+   "matching": 182,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -4447,25 +4447,20 @@
    "cv": "Credit CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/am-investment-banking-at-dna-growth-4495158489": {
+  "https://www.linkedin.com/jobs/view/1-finance-accounts-executive-2-capital-markets-executive-4495157837": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/consultant-business-valuation-at-grant-thornton-bharat-llp-4495169316": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/structured-finance-associate-at-deutsche-bank-4495150872": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/valuation-analyst-at-g-mohandas-and-associates-4497295770": {
+  "https://www.linkedin.com/jobs/view/am-investment-banking-at-dna-growth-4495158489": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/procure-to-pay-order-to-cash-and-financial-planning-and-analysis-analyst-at-tata-consultancy-services-4497279816": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
+   "score": 14
   }
  }
 }
