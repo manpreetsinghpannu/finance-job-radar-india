@@ -1385,4 +1385,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-novotech-4498137532 | Novotech | Treasury Analyst | Bengaluru, Karnataka, India | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/ah-taxation-treasury-ar-at-aditya-birla-group-4498134837 | Aditya Birla Group | AH Taxation,Treasury, & AR | Andhra Pradesh, India | posted: 2026-12-03 | note: via LinkedIn
 
+- [ ] https://www.tower-research.com/open-positions/?gh_jid=8441554 | Tower Research Capital | Quantitative Analyst | Gift City | posted: 2026-12-03
+- [ ] https://www.linkedin.com/jobs/view/strategic-finance-financial-advisory-at-dna-growth-4497149718 | DNA Growth | Strategic Finance & Financial Advisory | Mohali district, India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-financial-modelling-valuation-at-acuity-analytics-4495490402 | Acuity Analytics | Associate - Financial Modelling & Valuation | Gurugram, Haryana, India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accounting-reporting-at-deutsche-bank-4498142981 | Deutsche Bank | Fund Accounting & Reporting | Bengaluru, Karnataka, India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-fund-accountant-at-csc-4495468961 | CSC | Associate Fund Accountant | Chennai, Tamil Nadu, India | posted: 2026-12-03 | note: via LinkedIn
+
 ## Processed
