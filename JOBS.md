@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 3 Dec, 16:49** (UK time) · **907 open roles** at 487 firms · the radar checks every board about once an hour.
+Updated **Thu 3 Dec, 17:10** (UK time) · **907 open roles** at 487 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,20 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 3 Dec, 16:41** · hourly scan · checked 100 boards · **3 new roles**
+**Thu 3 Dec, 17:00** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-03 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-anr-business-consulting-4497306554) | ANR Business Consulting | Noida, Uttar Pradesh, India |
-| 2026-12-03 | [Commercial and Financial Planning & Analysis Specialist](https://www.linkedin.com/jobs/view/commercial-and-financial-planning-analysis-specialist-at-toll-group-4495706143) | Toll Group | Chennai, Tamil Nadu, India |
-
-### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-03 | [Counterparty Credit Risk (Analyst)](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Mumbai-Nirlon-Knowledge-Park-BX-9th--11-12-floor/Counterparty-Credit-Risk--Analyst-_JR-0000140471) | Barclays | Mumbai, Nirlon Knowledge Park (BX) 9th & 11-12 flo |
+Nothing new this time. The last scan that found something was **Thu 3 Dec, 16:41** (3: Finance 2 · Credit 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -69,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 3 December
+
+<sub>Nothing new at: 17:00</sub>
 
 <details>
 <summary><b>16:41</b> · hourly scan · <b>3 new</b> → Finance 2 · Credit 1</summary>
