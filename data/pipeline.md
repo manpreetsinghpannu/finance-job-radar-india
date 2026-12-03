@@ -1348,4 +1348,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-professional-remote-at-crewlia-4497895820 | Crewlia | Investment Banking Professional (Remote) | India | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-expert-remote-at-crewlia-4498112084 | Crewlia | Investment Banking Expert (Remote) | India | posted: 2026-12-03 | note: via LinkedIn
 
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268608 | Kotak Mahindra Bank | Credit Analyst-MM_SUPPORT SERVICES_0140_2618_1066872 | Ahmedabad, Gujarat, India | posted: 2026-12-03
+- [ ] https://www.linkedin.com/jobs/view/controllership-financial-analyst-at-hp-4498110412 | HP | Controllership-Financial Analyst | Bengaluru, Karnataka, India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-pahal-financial-services-pvt-ltd-4495473000 | Pahal Financial Services Pvt. Ltd. | Credit Analyst | Ahmedabad, Gujarat, India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-sme-me-at-standard-chartered-india-4497101974 | Standard Chartered India | Credit Analyst - SME ME | Chennai, Tamil Nadu, India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/domain-researcher-finance-m-a-remote-at-crewlia-4498128325 | Crewlia | Domain Researcher, Finance (M&A) (Remote) | India | posted: 2026-12-03 | note: via LinkedIn
+
 ## Processed

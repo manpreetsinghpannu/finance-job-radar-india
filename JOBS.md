@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 3 Dec, 06:50** (UK time) · **876 open roles** at 470 firms · the radar checks every board about once an hour.
+Updated **Thu 3 Dec, 07:47** (UK time) · **881 open roles** at 471 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,26 +10,38 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 3 Dec, 06:41** · hourly scan · checked 100 boards · **3 new roles**
+**Thu 3 Dec, 07:39** · hourly scan · checked 100 boards · **5 new roles**
 
-### Investment (IB / PE) CV: 3
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-03 | [Mergers and Acquisitions Associate](https://www.linkedin.com/jobs/view/mergers-and-acquisitions-associate-at-stl-sterlite-technologies-limited-4497125152) | STL - Sterlite Technologies Limited | Mumbai, Maharashtra, India |
-| 2026-12-03 | [Investment Banking Professional (Remote)](https://www.linkedin.com/jobs/view/investment-banking-professional-remote-at-crewlia-4497895820) | Crewlia | India |
-| 2026-12-03 | [Investment Banking Expert (Remote)](https://www.linkedin.com/jobs/view/investment-banking-expert-remote-at-crewlia-4498112084) | Crewlia | India |
+| 2026-12-03 | [Controllership-Financial Analyst](https://www.linkedin.com/jobs/view/controllership-financial-analyst-at-hp-4498110412) | HP | Bengaluru, Karnataka, India |
+
+### Credit CV: 3
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-03 | [Credit Analyst-MM_SUPPORT SERVICES_0140_2618_1066872](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268608) | Kotak Mahindra Bank | Ahmedabad, Gujarat, India |
+| 2026-12-03 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-pahal-financial-services-pvt-ltd-4495473000) | Pahal Financial Services Pvt. Ltd. | Ahmedabad, Gujarat, India |
+| 2026-12-03 | [Credit Analyst - SME ME](https://www.linkedin.com/jobs/view/credit-analyst-sme-me-at-standard-chartered-india-4497101974) | Standard Chartered India | Chennai, Tamil Nadu, India |
+
+### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-03 | [Domain Researcher, Finance (M&A) (Remote)](https://www.linkedin.com/jobs/view/domain-researcher-finance-m-a-remote-at-crewlia-4498128325) | Crewlia | India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (344 matching)
+**Finance (FP&A) CV** (345 matching)
 
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Associate, Financial Planning and Analysis (FP&A) - Mumbai](https://www.linkedin.com/jobs/view/associate-financial-planning-and-analysis-fp-a-mumbai-at-galaxy-4479202197) · Galaxy · Mumbai, Maharashtra, India · posted 2026-11-25
 
-**Credit CV** (186 matching)
+**Credit CV** (189 matching)
 
 1. [Wholesale Credit Risk Analyst](https://www.linkedin.com/jobs/view/wholesale-credit-risk-analyst-at-jpmorganchase-4490184706) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Credit Analyst – Risk & Digital Lending](https://www.linkedin.com/jobs/view/credit-analyst-%E2%80%93-risk-digital-lending-at-carcred-4494243672) · CarCred · Raipur, Chhattisgarh, India · posted 2026-11-28
@@ -39,7 +51,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-edelweiss-financial-services-limited-4496595019) · Edelweiss Financial Services Limited · Mumbai, Maharashtra, India · posted 2026-12-01
 2. [Investment Research Analyst](https://www.linkedin.com/jobs/view/investment-research-analyst-at-axanoun-investments-4494819313) · Axanoun Investments · Surat, Gujarat, India · posted 2026-12-01
 
-**Investment (IB / PE) CV** (113 matching)
+**Investment (IB / PE) CV** (114 matching)
 
 1. [Investment Banking Analyst - CA, Debt Syndication, Private Equity](https://www.linkedin.com/jobs/view/investment-banking-analyst-ca-debt-syndication-private-equity-at-prp-professional-edge-associates-pvt-ltd-4491133079) · PRP Professional Edge Associates Pvt Ltd · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate](https://www.linkedin.com/jobs/view/assurance-financial-markets-valuation-private-equity-private-credit-associate-at-pwc-acceleration-center-india-4491920264) · PwC Acceleration Center India · Kolkata, West Bengal, India · posted 2026-11-20
@@ -64,6 +76,31 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 3 December
+
+<details>
+<summary><b>07:39</b> · hourly scan · <b>5 new</b> → Finance 1 · Credit 3 · Investment 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-03 | [Controllership-Financial Analyst](https://www.linkedin.com/jobs/view/controllership-financial-analyst-at-hp-4498110412) | HP | Bengaluru, Karnataka, India |
+
+#### Credit CV: 3
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-03 | [Credit Analyst-MM_SUPPORT SERVICES_0140_2618_1066872](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268608) | Kotak Mahindra Bank | Ahmedabad, Gujarat, India |
+| 2026-12-03 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-pahal-financial-services-pvt-ltd-4495473000) | Pahal Financial Services Pvt. Ltd. | Ahmedabad, Gujarat, India |
+| 2026-12-03 | [Credit Analyst - SME ME](https://www.linkedin.com/jobs/view/credit-analyst-sme-me-at-standard-chartered-india-4497101974) | Standard Chartered India | Chennai, Tamil Nadu, India |
+
+#### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-03 | [Domain Researcher, Finance (M&A) (Remote)](https://www.linkedin.com/jobs/view/domain-researcher-finance-m-a-remote-at-crewlia-4498128325) | Crewlia | India |
+
+</details>
 
 <details>
 <summary><b>06:41</b> · hourly scan · <b>3 new</b> → Investment 3</summary>
@@ -1850,30 +1887,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>07:38</b> · hourly scan · <b>2 new</b> → Other 2</summary>
-
-#### Other (fits no CV closely, may still be worth a look): 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-26 | [TCIO Product Controller Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811561) | JPMorgan Chase | Mumbai, Maharashtra, India |
-| 2026-11-26 | [Analyst - Quant Analytics - Analytics Centre of Excellence](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811901) | JPMorgan Chase | Mumbai, Maharashtra, India |
-
-<sub>3 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (362)](#finance-fpa-cv-362) · [Credit (213)](#credit-cv-213) · [Equity (59)](#equity-cv-59) · [Investment (108)](#investment-ib--pe-cv-108) · [Consulting (33)](#consulting-cv-33) · [Real Estate (21)](#real-estate-cv-21) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (35)](#other-fits-no-cv-closely-may-still-be-worth-a-look-35)
+Everything matched so far, newest first within each CV: [Finance (363)](#finance-fpa-cv-363) · [Credit (216)](#credit-cv-216) · [Equity (59)](#equity-cv-59) · [Investment (109)](#investment-ib--pe-cv-109) · [Consulting (33)](#consulting-cv-33) · [Real Estate (21)](#real-estate-cv-21) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (35)](#other-fits-no-cv-closely-may-still-be-worth-a-look-35)
 
-### Finance (FP&A) CV: 362
+### Finance (FP&A) CV: 363
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-03 | [Junior Financial Analyst (m/f)](https://www.linkedin.com/jobs/view/junior-financial-analyst-m-f-at-hp-4498117161) | HP | Bengaluru, Karnataka, India |
 | 2026-12-03 | [Associate FP&A Analyst](https://www.linkedin.com/jobs/view/associate-fp-a-analyst-at-boeing-4495452658) | Boeing | Delhi, Delhi, India |
+| 2026-12-03 | [Controllership-Financial Analyst](https://www.linkedin.com/jobs/view/controllership-financial-analyst-at-hp-4498110412) | HP | Bengaluru, Karnataka, India |
 | 2026-12-02 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-syneos-health-4497251677) | Syneos Health | Gurgaon, Haryana, India |
 | 2026-12-02 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-lear-corporation-4497287422) | Lear Corporation | Pune/Pimpri-Chinchwad Area |
 | 2026-12-02 | [R2R Finance Analyst](https://jobs.bt.com/job/R2R-Finance-Analyst/64414-en_GB) | BT Group | Gurugram IQ, Gurugram, India, |
@@ -2235,12 +2259,15 @@ Everything matched so far, newest first within each CV: [Finance (362)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 213
+### Credit CV: 216
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-03 | [IB Counterparty Credit Risk Stress Testing Analyst](https://www.linkedin.com/jobs/view/ib-counterparty-credit-risk-stress-testing-analyst-at-ubs-4497101800) | UBS | Pune Division, Maharashtra, India |
 | 2026-12-03 | [Coorperate Credit Analyst](https://www.linkedin.com/jobs/view/coorperate-credit-analyst-at-blueberry-infratech-pvt-ltd-4495463291) | Blueberry Infratech Pvt. Ltd. | Hyderabad, Telangana, India |
+| 2026-12-03 | [Credit Analyst-MM_SUPPORT SERVICES_0140_2618_1066872](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268608) | Kotak Mahindra Bank | Ahmedabad, Gujarat, India |
+| 2026-12-03 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-pahal-financial-services-pvt-ltd-4495473000) | Pahal Financial Services Pvt. Ltd. | Ahmedabad, Gujarat, India |
+| 2026-12-03 | [Credit Analyst - SME ME](https://www.linkedin.com/jobs/view/credit-analyst-sme-me-at-standard-chartered-india-4497101974) | Standard Chartered India | Chennai, Tamil Nadu, India |
 | 2026-12-03 | [Credit Executive](https://www.linkedin.com/jobs/view/credit-executive-at-rdk-global-finance-pvt-limited-4495453624) | RDK Global Finance PVT. Limited | Raipur, Chhattisgarh, India |
 | 2026-12-03 | [Credit & Collection/ AR / Order management](https://www.linkedin.com/jobs/view/credit-collection-ar-order-management-at-quess-global-recruitment-services-4498109228) | Quess Global Recruitment Services | Pune City, Maharashtra, India |
 | 2026-12-02 | [Analyst, Credit Analyst, Small Medium Enterprises](https://www.linkedin.com/jobs/view/analyst-credit-analyst-small-medium-enterprises-at-dbs-bank-4497800074) | DBS Bank | Mumbai, Maharashtra, India |
@@ -2517,12 +2544,13 @@ Everything matched so far, newest first within each CV: [Finance (362)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 108
+### Investment (IB / PE) CV: 109
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-03 | [Mergers and Acquisitions Associate](https://www.linkedin.com/jobs/view/mergers-and-acquisitions-associate-at-stl-sterlite-technologies-limited-4497125152) | STL - Sterlite Technologies Limited | Mumbai, Maharashtra, India |
 | 2026-12-03 | [Investment Banking Professional (Remote)](https://www.linkedin.com/jobs/view/investment-banking-professional-remote-at-crewlia-4497895820) | Crewlia | India |
+| 2026-12-03 | [Domain Researcher, Finance (M&A) (Remote)](https://www.linkedin.com/jobs/view/domain-researcher-finance-m-a-remote-at-crewlia-4498128325) | Crewlia | India |
 | 2026-12-03 | [Investment Banking Expert (Remote)](https://www.linkedin.com/jobs/view/investment-banking-expert-remote-at-crewlia-4498112084) | Crewlia | India |
 | 2026-12-02 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-g-mohandas-and-associates-4497295770) | G Mohandas and Associates | Chennai, Tamil Nadu, India |
 | 2026-12-02 | [Risk Analytics Consultant - Product & Valuation Control Analyst](https://www.linkedin.com/jobs/view/risk-analytics-consultant-product-valuation-control-analyst-at-wells-fargo-4497629606) | Wells Fargo | Bengaluru, Karnataka, India |
