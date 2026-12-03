@@ -1337,5 +1337,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-analyst-at-favcy-venture-builders-4495147827 | Favcy Venture Builders | Investment Analyst | Delhi, India | posted: 2026-12-02 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/solar-asset-management-associate-ii-portfolio-associate-ii-at-radian-generation-4497864408 | Radian Generation | Solar Asset Management Associate II (Portfolio Associate II) | Chennai, Tamil Nadu, India | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/solar-asset-management-associate-i-portfolio-associate-i-at-radian-generation-4497862539 | Radian Generation | Solar Asset Management Associate I (Portfolio Associate I) | Chennai, Tamil Nadu, India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-financial-analyst-m-f-at-hp-4498117161 | HP | Junior Financial Analyst (m/f) | Bengaluru, Karnataka, India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-fp-a-analyst-at-boeing-4495452658 | Boeing | Associate FP&A Analyst | Delhi, Delhi, India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/cost-accountant-analyst-m-f-at-hp-4497298118 | HP | Cost Accountant / Analyst (m/f) | Bengaluru, Karnataka, India | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-executive-at-rdk-global-finance-pvt-limited-4495453624 | RDK Global Finance PVT. Limited | Credit Executive | Raipur, Chhattisgarh, India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-collection-ar-order-management-at-quess-global-recruitment-services-4498109228 | Quess Global Recruitment Services | Credit & Collection/ AR / Order management | Pune City, Maharashtra, India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/ib-counterparty-credit-risk-stress-testing-analyst-at-ubs-4497101800 | UBS | IB Counterparty Credit Risk Stress Testing Analyst | Pune Division, Maharashtra, India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/coorperate-credit-analyst-at-blueberry-infratech-pvt-ltd-4495463291 | Blueberry Infratech Pvt. Ltd. | Coorperate Credit Analyst | Hyderabad, Telangana, India | posted: 2026-12-03 | note: via LinkedIn
 
 ## Processed
