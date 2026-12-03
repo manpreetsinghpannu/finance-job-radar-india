@@ -1332,5 +1332,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/fp-a-financial-modelling-analyst-%E2%80%93-group-finance-at-huntingcube-4497824064 | HuntingCube | FP&A & Financial Modelling Analyst – Group Finance | Noida, Uttar Pradesh, India | posted: 2026-12-02 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/buy-side-equity-research-analyst-2-5-years-mumbai-at-risk-inn-4496972042 | Risk Inn | Buy-Side Equity Research Analyst | 2-5 Years | Mumbai | Mumbai, Maharashtra, India | posted: 2026-12-02 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/research-analyst-%E2%80%93-technology-ai-investment-research-mumbai-at-risk-inn-4496978560 | Risk Inn | Research Analyst – Technology & AI | Investment Research | Mumbai | Mumbai, Maharashtra, India | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-dcm-%E2%80%93-debt-portfolio-management-lifecycle-execution-at-revantage-a-blackstone-portfolio-company-4497652074 | Revantage, A Blackstone Portfolio Company | Associate, DCM – Debt Portfolio Management & Lifecycle Execution | Bengaluru, Karnataka, India | posted: 2026-12-02 | note: via LinkedIn
 
 ## Processed
