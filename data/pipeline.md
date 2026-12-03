@@ -1390,5 +1390,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/associate-financial-modelling-valuation-at-acuity-analytics-4495490402 | Acuity Analytics | Associate - Financial Modelling & Valuation | Gurugram, Haryana, India | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/fund-accounting-reporting-at-deutsche-bank-4498142981 | Deutsche Bank | Fund Accounting & Reporting | Bengaluru, Karnataka, India | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/associate-fund-accountant-at-csc-4495468961 | CSC | Associate Fund Accountant | Chennai, Tamil Nadu, India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-careedge-group-4495478961 | CareEdge Group | Credit Analyst | Maharashtra, India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/subject-matter-expert-fund-accounting-at-hsbc-4498154619 | HSBC | Subject Matter Expert - Fund Accounting | Kolkata, West Bengal, India | posted: 2026-12-03 | note: via LinkedIn
 
 ## Processed

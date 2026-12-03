@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T12:49:48.911Z",
+ "generated_at": "2026-12-03T13:51:31.461Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 194,
+   "matching": 195,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -221,7 +221,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 55,
+   "matching": 56,
    "picks": [
     {
      "title": "Fund Accounting or Reporting Analyst",
@@ -4766,6 +4766,16 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/credit-analyst-at-careedge-group-4495478961": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/subject-matter-expert-fund-accounting-at-hsbc-4498154619": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 8
   }
  }
 }
