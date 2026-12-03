@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 3 Dec, 13:51** (UK time) · **905 open roles** at 484 firms · the radar checks every board about once an hour.
+Updated **Thu 3 Dec, 14:49** (UK time) · **905 open roles** at 485 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,25 +10,20 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 3 Dec, 13:41** · hourly scan · checked 100 boards · **2 new roles**
+**Thu 3 Dec, 14:41** · hourly scan · checked 100 boards · **2 new roles**
 
-### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-03 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-careedge-group-4495478961) | CareEdge Group | Maharashtra, India |
-
-### Fund CV (written for India; tweak the header for UK roles): 1
+### Equity CV: 2
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-03 | [Subject Matter Expert - Fund Accounting](https://www.linkedin.com/jobs/view/subject-matter-expert-fund-accounting-at-hsbc-4498154619) | HSBC | Kolkata, West Bengal, India |
+| 2026-12-03 | [Institutional Equity Research Analyst- Defence](https://www.linkedin.com/jobs/view/institutional-equity-research-analyst-defence-at-moneylicious-investments-and-consulting-services-private-limited-4498172450) | MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED | Mumbai, Maharashtra, India |
+| 2026-12-03 | [Technical Research Analyst (Forex/Comex)](https://www.linkedin.com/jobs/view/technical-research-analyst-forex-comex-at-techturtle-consultant-4495486800) | TechTurtle Consultant | Indore, Madhya Pradesh, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (352 matching)
+**Finance (FP&A) CV** (350 matching)
 
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
@@ -38,10 +33,10 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Wholesale Credit Risk Analyst](https://www.linkedin.com/jobs/view/wholesale-credit-risk-analyst-at-jpmorganchase-4490184706) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Credit Analyst – Risk & Digital Lending](https://www.linkedin.com/jobs/view/credit-analyst-%E2%80%93-risk-digital-lending-at-carcred-4494243672) · CarCred · Raipur, Chhattisgarh, India · posted 2026-11-28
 
-**Equity CV** (69 matching)
+**Equity CV** (71 matching)
 
-1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-edelweiss-financial-services-limited-4496595019) · Edelweiss Financial Services Limited · Mumbai, Maharashtra, India · posted 2026-12-01
-2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-teamlease-edtech-4497123910) · TeamLease Edtech · Delhi, India · posted 2026-12-03
+1. [Institutional Equity Research Analyst- Defence](https://www.linkedin.com/jobs/view/institutional-equity-research-analyst-defence-at-moneylicious-investments-and-consulting-services-private-limited-4498172450) · MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED · Mumbai, Maharashtra, India · posted 2026-12-03
+2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-edelweiss-financial-services-limited-4496595019) · Edelweiss Financial Services Limited · Mumbai, Maharashtra, India · posted 2026-12-01
 
 **Investment (IB / PE) CV** (117 matching)
 
@@ -68,6 +63,18 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 3 December
+
+<details>
+<summary><b>14:41</b> · hourly scan · <b>2 new</b> → Equity 2</summary>
+
+#### Equity CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-03 | [Institutional Equity Research Analyst- Defence](https://www.linkedin.com/jobs/view/institutional-equity-research-analyst-defence-at-moneylicious-investments-and-consulting-services-private-limited-4498172450) | MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED | Mumbai, Maharashtra, India |
+| 2026-12-03 | [Technical Research Analyst (Forex/Comex)](https://www.linkedin.com/jobs/view/technical-research-analyst-forex-comex-at-techturtle-consultant-4495486800) | TechTurtle Consultant | Indore, Madhya Pradesh, India |
+
+</details>
 
 <details>
 <summary><b>13:41</b> · hourly scan · <b>2 new</b> → Credit 1 · Fund 1</summary>
@@ -723,13 +730,12 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>12:42</b> · hourly scan · <b>8 new</b> → Finance 3 · Credit 3 · Equity 1 · Investment 1</summary>
+<summary><b>12:42</b> · hourly scan · <b>7 new</b> → Finance 2 · Credit 3 · Equity 1 · Investment 1</summary>
 
-#### Finance (FP&A) CV: 3
+#### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-01 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-hewlett-packard-enterprise-4496719803) | Hewlett Packard Enterprise | Bengaluru, Karnataka, India |
 | 2026-12-01 | [Walkin-drive- Wealth Accountant (ACCA Qualified or with 10 papers completed) 03 Dec 26](https://www.linkedin.com/jobs/view/walkin-drive-wealth-accountant-acca-qualified-or-with-10-papers-completed-03-dec-26-at-eton-solutions-lp-4496297362) | Eton Solutions LP | Bengaluru, Karnataka, India |
 | 2026-12-01 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-franklin-templeton-4487218101) | Franklin Templeton | Greater Hyderabad Area |
 
@@ -752,6 +758,8 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-01 | [Associate – Corporate Finance CoE](https://www.linkedin.com/jobs/view/associate-%E2%80%93-corporate-finance-coe-at-bain-company-4488146568) | Bain & Company | Gurugram, Haryana, India |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1878,28 +1886,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 15:06</sub>
 
-<details>
-<summary><b>14:38</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-26 | [Financial Planning and Analyst](https://www.linkedin.com/jobs/view/financial-planning-and-analyst-at-johnson-matthey-4483451025) | Johnson Matthey | Bawal, Haryana, India |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-26 | [AO/Quantitative Researcher](https://www.linkedin.com/jobs/view/ao-quantitative-researcher-at-alliancebernstein-4479543214) | AllianceBernstein | Pune Division, Maharashtra, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (369)](#finance-fpa-cv-369) · [Credit (222)](#credit-cv-222) · [Equity (62)](#equity-cv-62) · [Investment (112)](#investment-ib--pe-cv-112) · [Consulting (33)](#consulting-cv-33) · [Real Estate (22)](#real-estate-cv-22) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (36)](#other-fits-no-cv-closely-may-still-be-worth-a-look-36)
+Everything matched so far, newest first within each CV: [Finance (367)](#finance-fpa-cv-367) · [Credit (222)](#credit-cv-222) · [Equity (64)](#equity-cv-64) · [Investment (112)](#investment-ib--pe-cv-112) · [Consulting (33)](#consulting-cv-33) · [Real Estate (22)](#real-estate-cv-22) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (36)](#other-fits-no-cv-closely-may-still-be-worth-a-look-36)
 
-### Finance (FP&A) CV: 369
+### Finance (FP&A) CV: 367
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1934,7 +1925,6 @@ Everything matched so far, newest first within each CV: [Finance (369)](#finance
 | 2026-12-01 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-planify-capital-limited-4496258406) | Planify Capital Limited | Gurugram, Haryana, India |
 | 2026-12-01 | [Ralph Lauren Financial Analyst, Fixed Assets](https://www.linkedin.com/jobs/view/ralph-lauren-financial-analyst-fixed-assets-at-bof-careers-4496255601) | BoF Careers | Bangalore Urban, Karnataka, India |
 | 2026-12-01 | [Finance Analyst for Chennai](https://www.linkedin.com/jobs/view/finance-analyst-for-chennai-at-green-start-management-consultancy-4494805992) | Green Start Management Consultancy | Chennai, Tamil Nadu, India |
-| 2026-12-01 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-hewlett-packard-enterprise-4496719803) | Hewlett Packard Enterprise | Bengaluru, Karnataka, India |
 | 2026-12-01 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-nch-4496755556) | NCH | Hyderabad, Telangana, India |
 | 2026-12-01 | [Jr. Financial Analyst](https://www.linkedin.com/jobs/view/jr-financial-analyst-at-caclubindia-4497036927) | CAclubindia | Delhi, Delhi, India |
 | 2026-12-01 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-greystar-4496599671) | Greystar | Bengaluru, Karnataka, India |
@@ -2067,7 +2057,6 @@ Everything matched so far, newest first within each CV: [Finance (369)](#finance
 | 2026-11-24 | [Treasury Specialist](https://www.linkedin.com/jobs/view/treasury-specialist-at-sulzer-4433442780) | Sulzer | Pune Division, Maharashtra, India |
 | 2026-11-23 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-mott-macdonald-4493603859) | Mott MacDonald | Bengaluru, Karnataka, India |
 | 2026-11-23 | [OR Finance Analyst](https://jobs.bt.com/job/OR-Finance-Analyst/64042-en_GB) | BT Group | Gurugram IQ, Gurugram, India, |
-| 2026-11-23 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-startup-stambh-private-limited-4492398432) | Startup Stambh Private Limited | Ahmedabad, Gujarat, India |
 | 2026-11-23 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-cleantech-industry-resources-cir-4399865536) | Cleantech Industry Resources | Noida, Uttar Pradesh, India |
 | 2026-11-23 | [Financial Analyst - Corporate Development](https://www.linkedin.com/jobs/view/financial-analyst-corporate-development-at-highradius-4492624357) | HighRadius | Hyderabad, Telangana, India |
 | 2026-11-23 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-cisco-4485986613) | Cisco | Bengaluru, Karnataka, India |
@@ -2500,12 +2489,14 @@ Everything matched so far, newest first within each CV: [Finance (369)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 62
+### Equity CV: 64
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-03 | [Institutional Equity Research Analyst- Defence](https://www.linkedin.com/jobs/view/institutional-equity-research-analyst-defence-at-moneylicious-investments-and-consulting-services-private-limited-4498172450) | MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED | Mumbai, Maharashtra, India |
 | 2026-12-03 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-teamlease-edtech-4497123910) | TeamLease Edtech | Delhi, India |
 | 2026-12-03 | [Systematic Equity Active, Research Analyst, Officer](https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/AQE-Research-Analyst--Officer_R-794210) | State Street | Bangalore, India |
+| 2026-12-03 | [Technical Research Analyst (Forex/Comex)](https://www.linkedin.com/jobs/view/technical-research-analyst-forex-comex-at-techturtle-consultant-4495486800) | TechTurtle Consultant | Indore, Madhya Pradesh, India |
 | 2026-12-03 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-4497128836) | ZAP INDIA TECHNOLOGIES | Bengaluru, Karnataka, India |
 | 2026-12-02 | [Portfolio Analyst-Program & Loyalty](https://www.linkedin.com/jobs/view/portfolio-analyst-program-loyalty-at-idfc-first-bank-4481101141) | IDFC FIRST Bank | Mumbai, Maharashtra, India |
 | 2026-12-02 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-favcy-venture-builders-4495147827) | Favcy Venture Builders | Delhi, India |
@@ -2847,10 +2838,12 @@ Everything matched so far, newest first within each CV: [Finance (369)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>100 roles taken off the list because the firm closed the posting</summary>
+<summary>101 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 3 Dec, 14:44 | Financial Analyst | Hewlett Packard Enterprise |
+| Thu 3 Dec, 14:43 | Financial Analyst | Startup Stambh Private Limited |
 | Thu 3 Dec, 10:39 | Investment Associate | Route78° |
 | Thu 3 Dec, 09:51 | Finance Analyst | Perfint Healthcare Pvt Ltd. |
 | Thu 3 Dec, 05:46 | Jr. Financial Analyst _ Immediate Joiners | NetApp |
@@ -2950,6 +2943,5 @@ Everything matched so far, newest first within each CV: [Finance (369)](#finance
 | Thu 26 Nov, 17:42 | Investment Associate | Asiana Alternative Investment Fund |
 | Thu 26 Nov, 15:48 | Financial Planning & Analysis (FP&A) Analyst | VRecruitFirst |
 | Thu 26 Nov, 15:12 | Fund Accountant | Spera Management Group |
-| Thu 26 Nov, 14:40 | Analyst - Treasury PC | Barclays |
 
 </details>

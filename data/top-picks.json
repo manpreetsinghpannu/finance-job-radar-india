@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T13:51:31.461Z",
+ "generated_at": "2026-12-03T14:49:58.065Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 352,
+   "matching": 350,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -91,14 +91,14 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 69,
+   "matching": 71,
    "picks": [
     {
-     "title": "Equity Research Analyst",
-     "company": "Edelweiss Financial Services Limited",
+     "title": "Institutional Equity Research Analyst- Defence",
+     "company": "MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED",
      "location": "Mumbai, Maharashtra, India",
-     "posted": "2026-12-01",
-     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-at-edelweiss-financial-services-limited-4496595019",
+     "posted": "2026-12-03",
+     "url": "https://www.linkedin.com/jobs/view/institutional-equity-research-analyst-defence-at-moneylicious-investments-and-consulting-services-private-limited-4498172450",
      "score": 29,
      "why": [
       "Equity Research",
@@ -108,11 +108,11 @@
     },
     {
      "title": "Equity Research Analyst",
-     "company": "TeamLease Edtech",
-     "location": "Delhi, India",
-     "posted": "2026-12-03",
-     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-at-teamlease-edtech-4497123910",
-     "score": 28,
+     "company": "Edelweiss Financial Services Limited",
+     "location": "Mumbai, Maharashtra, India",
+     "posted": "2026-12-01",
+     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-at-edelweiss-financial-services-limited-4496595019",
+     "score": 29,
      "why": [
       "Equity Research",
       "Research Analyst"
@@ -2832,11 +2832,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-startup-stambh-private-limited-4492398432": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/research-analyst-at-oakwiz-capital-llp-4491158023": {
    "id": "equity",
    "cv": "Equity CV",
@@ -4212,11 +4207,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 16
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-hewlett-packard-enterprise-4496719803": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/credit-analyst-at-ashland-4496739084": {
    "id": "credit",
    "cv": "Credit CV",
@@ -4776,6 +4766,16 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/institutional-equity-research-analyst-defence-at-moneylicious-investments-and-consulting-services-private-limited-4498172450": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 29
+  },
+  "https://www.linkedin.com/jobs/view/technical-research-analyst-forex-comex-at-techturtle-consultant-4495486800": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 18
   }
  }
 }
