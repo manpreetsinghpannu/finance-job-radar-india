@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T08:48:24.053Z",
+ "generated_at": "2026-12-03T09:51:14.552Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 190,
+   "matching": 192,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -188,7 +188,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 53,
+   "matching": 54,
    "picks": [
     {
      "title": "Property Accountant, Commercial Real Estate",
@@ -221,7 +221,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 50,
+   "matching": 51,
    "picks": [
     {
      "title": "Fund Accounting or Reporting Analyst",
@@ -2792,11 +2792,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/finance-analyst-at-perfint-healthcare-pvt-ltd-4493716531": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://eofh.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/57804": {
    "id": "credit",
    "cv": "Credit CV",
@@ -4666,6 +4661,26 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/management-trainee-credit-housing-at-ujjivan-small-finance-bank-4497133228": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/management-trainee-credit-msme-working-capital-at-ujjivan-small-finance-bank-4497127469": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/fund-accounting-operations-at-greenland-investment-management-4498130280": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/treasury-operations-analyst-intercompany-funding-settlements-at-american-efird-4495459818": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
   }
  }
 }

@@ -1355,5 +1355,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/domain-researcher-finance-m-a-remote-at-crewlia-4498128325 | Crewlia | Domain Researcher, Finance (M&A) (Remote) | India | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-and-valuation-associate-fresher-at-hiteshi-infotech-pvt-ltd-4495465461 | Hiteshi Infotech Pvt. Ltd. | Investment and Valuation Associate (Fresher) | Indore, Madhya Pradesh, India | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/equity-credit-research-expert-remote-at-crewlia-4498129309 | Crewlia | Equity & Credit Research Expert (Remote) | India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-trainee-credit-housing-at-ujjivan-small-finance-bank-4497133228 | Ujjivan Small Finance Bank | Management Trainee-Credit Housing | Pune City, Maharashtra, India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-trainee-credit-msme-working-capital-at-ujjivan-small-finance-bank-4497127469 | Ujjivan Small Finance Bank | Management Trainee - Credit MSME Working Capital | Bengaluru, Karnataka, India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accounting-operations-at-greenland-investment-management-4498130280 | Greenland Investment Management | Fund Accounting & Operations | Mumbai, Maharashtra, India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-operations-analyst-intercompany-funding-settlements-at-american-efird-4495459818 | American & Efird | Treasury Operations Analyst - Intercompany Funding & Settlements | Gandhinagar, Gujarat, India | posted: 2026-12-03 | note: via LinkedIn
 
 ## Processed
