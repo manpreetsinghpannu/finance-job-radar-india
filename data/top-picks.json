@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T18:49:52.281Z",
+ "generated_at": "2026-12-03T19:51:08.852Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 195,
+   "matching": 194,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -996,11 +996,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/credit-analyst-working-capital-at-ech-aar-manpower-solutions-4489086537": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/specialist-financial-planning-and-analysis-hyderabad-at-deloitte-4452754536": {
    "id": "finance",

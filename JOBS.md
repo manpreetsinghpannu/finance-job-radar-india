@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 3 Dec, 18:49** (UK time) · **906 open roles** at 486 firms · the radar checks every board about once an hour.
+Updated **Thu 3 Dec, 19:51** (UK time) · **905 open roles** at 485 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 3 Dec, 18:41** · hourly scan · checked 100 boards · **0 new roles**
+**Thu 3 Dec, 19:41** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Thu 3 Dec, 17:41** (1: Fund 1); open it in the scan log below.
 
@@ -23,7 +23,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
 
-**Credit CV** (195 matching)
+**Credit CV** (194 matching)
 
 1. [Wholesale Credit Risk Analyst](https://www.linkedin.com/jobs/view/wholesale-credit-risk-analyst-at-jpmorganchase-4490184706) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Credit Analyst – Risk & Digital Lending](https://www.linkedin.com/jobs/view/credit-analyst-%E2%80%93-risk-digital-lending-at-carcred-4494243672) · CarCred · Raipur, Chhattisgarh, India · posted 2026-11-28
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Thursday 3 December
 
-<sub>Nothing new at: 18:41</sub>
+<sub>Nothing new at: 19:41, 18:41</sub>
 
 <details>
 <summary><b>17:41</b> · hourly scan · <b>1 new</b> → Fund 1</summary>
@@ -1817,20 +1817,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>19:39</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-26 | [Analyst, Restructuring India](https://www.linkedin.com/jobs/view/analyst-restructuring-india-at-kroll-4459572680) | Kroll | New Delhi, Delhi, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (369)](#finance-fpa-cv-369) · [Credit (221)](#credit-cv-221) · [Equity (64)](#equity-cv-64) · [Investment (111)](#investment-ib--pe-cv-111) · [Consulting (33)](#consulting-cv-33) · [Real Estate (22)](#real-estate-cv-22) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (36)](#other-fits-no-cv-closely-may-still-be-worth-a-look-36)
+Everything matched so far, newest first within each CV: [Finance (369)](#finance-fpa-cv-369) · [Credit (220)](#credit-cv-220) · [Equity (64)](#equity-cv-64) · [Investment (111)](#investment-ib--pe-cv-111) · [Consulting (33)](#consulting-cv-33) · [Real Estate (22)](#real-estate-cv-22) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (36)](#other-fits-no-cv-closely-may-still-be-worth-a-look-36)
 
 ### Finance (FP&A) CV: 369
 
@@ -2206,7 +2195,7 @@ Everything matched so far, newest first within each CV: [Finance (369)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 221
+### Credit CV: 220
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2379,7 +2368,6 @@ Everything matched so far, newest first within each CV: [Finance (369)](#finance
 | 2026-11-12 | [Wholesale Credit Risk Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210808196) | JPMorgan Chase | Mumbai, Maharashtra, India |
 | 2026-11-12 | [Corporate & Investment Bank Credit Risk Analyst](https://www.linkedin.com/jobs/view/corporate-investment-bank-credit-risk-analyst-at-jpmorganchase-4473706100) | JPMorganChase | Mumbai, Maharashtra, India |
 | 2026-11-12 | [Credit Risk Associate - C&SI Middle Market Corporate](https://www.linkedin.com/jobs/view/credit-risk-associate-c-si-middle-market-corporate-at-jpmorganchase-4440828991) | JPMorganChase | Bengaluru, Karnataka, India |
-| 2026-11-12 | [Credit Analyst - Working Capital](https://www.linkedin.com/jobs/view/credit-analyst-working-capital-at-ech-aar-manpower-solutions-4489086537) | ecH-aaR Manpower Solutions | Bengaluru, Karnataka, India |
 | 2026-11-12 | [Credit Research - Banking Analyst](https://www.linkedin.com/jobs/view/credit-research-banking-analyst-at-acuity-analytics-4480033723) | Acuity Analytics | Pune Division, Maharashtra, India |
 | — | [Industrial Trainee - SaT - National - SaT - TCF - Capital and Debt Advisory - Mumbai](https://careers.ey.com/ey/job/Mumbai-Industrial-Trainee-SaT-National-SaT-TCF-Capital-and-Debt-Advisory-Mumbai-MH-400028/1427139833/) | EY | Mumbai |
 | 2026-11-12 | [Credit Executive](https://www.linkedin.com/jobs/view/credit-executive-at-vinmar-international-4472115447) | Vinmar International | Mumbai Metropolitan Region |
@@ -2785,6 +2773,7 @@ Everything matched so far, newest first within each CV: [Finance (369)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 3 Dec, 19:43 | Credit Analyst - Working Capital | ecH-aaR Manpower Solutions |
 | Thu 3 Dec, 18:46 | Associate - Investment Banking | Emkay Global Financial Services Ltd |
 | Thu 3 Dec, 17:43 | Financial Analyst | TekWissen India |
 | Thu 3 Dec, 16:43 | Risk Analyst – Data Science & Analytics | Experian |
@@ -2885,6 +2874,5 @@ Everything matched so far, newest first within each CV: [Finance (369)](#finance
 | Thu 26 Nov, 23:57 | Fund Accountant | Second Street Partners |
 | Thu 26 Nov, 21:41 | CA - Management Trainee FP&A | Nuvama Group |
 | Thu 26 Nov, 21:40 | Mid Office Treasury Risk - 7 to 12 Yrs - upto 40 L - Immediate Joiner | Employee Forums |
-| Thu 26 Nov, 19:40 | Financial Analyst, GFS FP&A | Amazon |
 
 </details>
