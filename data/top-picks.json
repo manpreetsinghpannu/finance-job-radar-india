@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T11:36:36.680Z",
+ "generated_at": "2026-12-03T11:55:38.026Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 351,
+   "matching": 350,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 69,
+   "matching": 68,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -4677,20 +4677,10 @@
    "cv": "Finance (FP&A) CV",
    "score": 12
   },
-  "https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/AQE-Research-Analyst--Officer_R-794210": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 22
-  },
   "https://www.linkedin.com/jobs/view/financial-planning-associate-at-hdfc-securities-4495468621": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 16
-  },
-  "https://www.linkedin.com/jobs/view/risk-analyst-stress-testing-portfolio-analytics-at-ubs-4497144410": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 13
   },
   "https://www.linkedin.com/jobs/view/in-senior-associate-irda-debt-debt-advisory-gurugram-at-pwc-india-4495472541": {
    "id": "credit",
@@ -4706,11 +4696,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/finance-associate-at-scoutit-4497131633": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
   },
   "https://www.linkedin.com/jobs/view/investment-banking-associate-remote-at-crewlia-4498123488": {
    "id": "investment",
@@ -4741,6 +4726,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/risk-analyst-stress-testing-portfolio-analytics-at-ubs-4497144410": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
   }
  }
 }
