@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 3 Dec, 20:50** (UK time) · **906 open roles** at 486 firms · the radar checks every board about once an hour.
+Updated **Thu 3 Dec, 21:48** (UK time) · **906 open roles** at 486 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 3 Dec, 20:42** · hourly scan · checked 100 boards · **1 new role**
+**Thu 3 Dec, 21:40** · hourly scan · checked 100 boards · **0 new roles**
 
-### Real Estate CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-03 | [CRE Analyst – US Real Estate Investments & Asset Management](https://www.linkedin.com/jobs/view/cre-analyst-%E2%80%93-us-real-estate-investments-asset-management-at-magma-consultancy-4495730009) | Magma Consultancy | India |
+Nothing new this time. The last scan that found something was **Thu 3 Dec, 20:42** (1: Real Estate 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 3 December
+
+<sub>Nothing new at: 21:40</sub>
 
 <details>
 <summary><b>20:42</b> · hourly scan · <b>1 new</b> → Real Estate 1</summary>
@@ -1819,7 +1817,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 22:36, 21:36</sub>
+<sub>Nothing new at: 22:36</sub>
 
 ## All open roles by CV
 
@@ -2774,7 +2772,7 @@ Everything matched so far, newest first within each CV: [Finance (369)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>101 roles taken off the list because the firm closed the posting</summary>
+<summary>99 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2877,7 +2875,5 @@ Everything matched so far, newest first within each CV: [Finance (369)](#finance
 | Fri 27 Nov, 02:41 | Financial Planning Analyst | Vittly Consultants |
 | Fri 27 Nov, 01:42 | GBS Financial Planning & Analyst (FP&A) | SGS |
 | Thu 26 Nov, 23:57 | Fund Accountant | Second Street Partners |
-| Thu 26 Nov, 21:41 | CA - Management Trainee FP&A | Nuvama Group |
-| Thu 26 Nov, 21:40 | Mid Office Treasury Risk - 7 to 12 Yrs - upto 40 L - Immediate Joiner | Employee Forums |
 
 </details>
