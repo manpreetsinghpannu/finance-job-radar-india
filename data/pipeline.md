@@ -1402,5 +1402,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/ca-fresher-fund-accounting-bangalore-at-csc-4495473841 | CSC | CA Fresher - Fund Accounting - Bangalore | Bengaluru, Karnataka, India | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/cre-analyst-%E2%80%93-us-real-estate-investments-asset-management-at-magma-consultancy-4495730009 | Magma Consultancy | CRE Analyst – US Real Estate Investments & Asset Management | India | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/global-markets-services-fp-a-digital-transformation-analyst-at-ge-healthcare-4498241874 | GE HealthCare | Global Markets Services FP&A - Digital Transformation Analyst | Bengaluru, Karnataka, India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-chevron-4486232758 | Chevron | Risk Analyst | Bengaluru, Karnataka, India | posted: 2026-12-03 | note: via LinkedIn
 
 ## Processed

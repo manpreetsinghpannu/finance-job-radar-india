@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 3 Dec, 22:51** (UK time) · **907 open roles** at 487 firms · the radar checks every board about once an hour.
+Updated **Thu 3 Dec, 23:50** (UK time) · **907 open roles** at 487 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 3 Dec, 22:41** · hourly scan · checked 100 boards · **1 new role**
+**Thu 3 Dec, 23:41** · hourly scan · checked 100 boards · **1 new role**
 
-### Finance (FP&A) CV: 1
+### Credit CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-03 | [Global Markets Services FP&A - Digital Transformation Analyst](https://www.linkedin.com/jobs/view/global-markets-services-fp-a-digital-transformation-analyst-at-ge-healthcare-4498241874) | GE HealthCare | Bengaluru, Karnataka, India |
+| 2026-12-03 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-chevron-4486232758) | Chevron | Bengaluru, Karnataka, India |
 
 ## Top picks for each CV
 
@@ -27,12 +27,12 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
 
-**Credit CV** (194 matching)
+**Credit CV** (195 matching)
 
 1. [Wholesale Credit Risk Analyst](https://www.linkedin.com/jobs/view/wholesale-credit-risk-analyst-at-jpmorganchase-4490184706) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Credit Analyst – Risk & Digital Lending](https://www.linkedin.com/jobs/view/credit-analyst-%E2%80%93-risk-digital-lending-at-carcred-4494243672) · CarCred · Raipur, Chhattisgarh, India · posted 2026-11-28
 
-**Equity CV** (71 matching)
+**Equity CV** (70 matching)
 
 1. [Institutional Equity Research Analyst- Defence](https://www.linkedin.com/jobs/view/institutional-equity-research-analyst-defence-at-moneylicious-investments-and-consulting-services-private-limited-4498172450) · MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED · Mumbai, Maharashtra, India · posted 2026-12-03
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-edelweiss-financial-services-limited-4496595019) · Edelweiss Financial Services Limited · Mumbai, Maharashtra, India · posted 2026-12-01
@@ -62,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 3 December
+
+<details>
+<summary><b>23:41</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-03 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-chevron-4486232758) | Chevron | Bengaluru, Karnataka, India |
+
+</details>
 
 <details>
 <summary><b>22:41</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1834,7 +1845,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (370)](#finance-fpa-cv-370) · [Credit (220)](#credit-cv-220) · [Equity (64)](#equity-cv-64) · [Investment (111)](#investment-ib--pe-cv-111) · [Consulting (33)](#consulting-cv-33) · [Real Estate (23)](#real-estate-cv-23) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (36)](#other-fits-no-cv-closely-may-still-be-worth-a-look-36)
+Everything matched so far, newest first within each CV: [Finance (370)](#finance-fpa-cv-370) · [Credit (221)](#credit-cv-221) · [Equity (63)](#equity-cv-63) · [Investment (111)](#investment-ib--pe-cv-111) · [Consulting (33)](#consulting-cv-33) · [Real Estate (23)](#real-estate-cv-23) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (36)](#other-fits-no-cv-closely-may-still-be-worth-a-look-36)
 
 ### Finance (FP&A) CV: 370
 
@@ -2211,7 +2222,7 @@ Everything matched so far, newest first within each CV: [Finance (370)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 220
+### Credit CV: 221
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2226,6 +2237,7 @@ Everything matched so far, newest first within each CV: [Finance (370)](#finance
 | 2026-12-03 | [Credit Executive](https://www.linkedin.com/jobs/view/credit-executive-at-rdk-global-finance-pvt-limited-4495453624) | RDK Global Finance PVT. Limited | Raipur, Chhattisgarh, India |
 | 2026-12-03 | [Management Trainee-Credit Housing](https://www.linkedin.com/jobs/view/management-trainee-credit-housing-at-ujjivan-small-finance-bank-4497133228) | Ujjivan Small Finance Bank | Pune City, Maharashtra, India |
 | 2026-12-03 | [Management Trainee - Credit MSME Working Capital](https://www.linkedin.com/jobs/view/management-trainee-credit-msme-working-capital-at-ujjivan-small-finance-bank-4497127469) | Ujjivan Small Finance Bank | Bengaluru, Karnataka, India |
+| 2026-12-03 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-chevron-4486232758) | Chevron | Bengaluru, Karnataka, India |
 | 2026-12-03 | [Credit & Collection/ AR / Order management](https://www.linkedin.com/jobs/view/credit-collection-ar-order-management-at-quess-global-recruitment-services-4498109228) | Quess Global Recruitment Services | Pune City, Maharashtra, India |
 | 2026-12-03 | [Equity & Credit Research Expert (Remote)](https://www.linkedin.com/jobs/view/equity-credit-research-expert-remote-at-crewlia-4498129309) | Crewlia | India |
 | 2026-12-03 | [IN_Senior Associate_ IRDA-Debt_ Debt - Advisory_Gurugram](https://www.linkedin.com/jobs/view/in-senior-associate-irda-debt-debt-advisory-gurugram-at-pwc-india-4495472541) | PwC India | Gurugram, Haryana, India |
@@ -2436,7 +2448,7 @@ Everything matched so far, newest first within each CV: [Finance (370)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 64
+### Equity CV: 63
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2473,7 +2485,6 @@ Everything matched so far, newest first within each CV: [Finance (370)](#finance
 | 2026-11-24 | [Securities Research Associate](https://www.linkedin.com/jobs/view/securities-research-associate-at-wells-fargo-4494109801) | Wells Fargo | Bengaluru, Karnataka, India |
 | 2026-11-24 | [Equity Index Quant Research Specialist](https://www.linkedin.com/jobs/view/equity-index-quant-research-specialist-at-msci-inc-4476021681) | MSCI Inc. | Mumbai Metropolitan Region |
 | 2026-11-23 | [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-cokaco-4492622264) | CoKaCo | Mumbai, Maharashtra, India |
-| 2026-11-23 | [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-oakwiz-capital-llp-4491158023) | Oakwiz Capital LLP | Delhi, India |
 | 2026-11-23 | [Equity Research (Banking & Insurance Sector)](https://www.linkedin.com/jobs/view/equity-research-banking-insurance-sector-at-acuity-analytics-4492613641) | Acuity Analytics | Bengaluru, Karnataka, India |
 | 2026-11-22 | [Equity Research Analyst — Energy Transition Focus](https://www.linkedin.com/jobs/view/equity-research-analyst-%E2%80%94-energy-transition-focus-at-kanou-capital-llp-4493183781) | Kanou Capital LLP | Greater Delhi Area |
 | 2026-11-22 | [Medical Tourism Research Analyst](https://www.linkedin.com/jobs/view/medical-tourism-research-analyst-4493151712) | Ash s med | Jaipur, Rajasthan, India |
@@ -2786,10 +2797,11 @@ Everything matched so far, newest first within each CV: [Finance (370)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>99 roles taken off the list because the firm closed the posting</summary>
+<summary>100 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 3 Dec, 23:45 | Research Analyst | Oakwiz Capital LLP |
 | Thu 3 Dec, 19:43 | Credit Analyst - Working Capital | ecH-aaR Manpower Solutions |
 | Thu 3 Dec, 18:46 | Associate - Investment Banking | Emkay Global Financial Services Ltd |
 | Thu 3 Dec, 17:43 | Financial Analyst | TekWissen India |

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T22:51:00.185Z",
+ "generated_at": "2026-12-03T23:50:37.218Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 194,
+   "matching": 195,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 71,
+   "matching": 70,
    "picks": [
     {
      "title": "Institutional Equity Research Analyst- Defence",
@@ -2817,11 +2817,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/research-analyst-at-oakwiz-capital-llp-4491158023": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/associate-accounting-financial-reporting-team-at-houlihan-lokey-4383320762": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4786,6 +4781,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/risk-analyst-at-chevron-4486232758": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
   }
  }
 }
