@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T17:10:18.391Z",
+ "generated_at": "2026-12-03T17:49:11.293Z",
  "order": [
   "finance",
   "credit",
@@ -221,7 +221,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 56,
+   "matching": 57,
    "picks": [
     {
      "title": "Fund Accounting or Reporting Analyst",
@@ -575,11 +575,6 @@
   "https://www.linkedin.com/jobs/view/holt-production-model-research-analyst-at-ubs-4487947088": {
    "id": "equity",
    "cv": "Equity CV",
-   "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-tekwissen-india-4485601341": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
    "score": 14
   },
   "https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-Tagetik-Bengaluru-Finance-Transformation-Business-Finance/59673744/": {
@@ -4786,6 +4781,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/ca-fresher-fund-accounting-bangalore-at-csc-4495473841": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 14
   }
  }
 }
