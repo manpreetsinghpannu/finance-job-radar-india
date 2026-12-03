@@ -1353,5 +1353,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-pahal-financial-services-pvt-ltd-4495473000 | Pahal Financial Services Pvt. Ltd. | Credit Analyst | Ahmedabad, Gujarat, India | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-analyst-sme-me-at-standard-chartered-india-4497101974 | Standard Chartered India | Credit Analyst - SME ME | Chennai, Tamil Nadu, India | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/domain-researcher-finance-m-a-remote-at-crewlia-4498128325 | Crewlia | Domain Researcher, Finance (M&A) (Remote) | India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-and-valuation-associate-fresher-at-hiteshi-infotech-pvt-ltd-4495465461 | Hiteshi Infotech Pvt. Ltd. | Investment and Valuation Associate (Fresher) | Indore, Madhya Pradesh, India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-credit-research-expert-remote-at-crewlia-4498129309 | Crewlia | Equity & Credit Research Expert (Remote) | India | posted: 2026-12-03 | note: via LinkedIn
 
 ## Processed
