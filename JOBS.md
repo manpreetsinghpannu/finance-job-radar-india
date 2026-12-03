@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 3 Dec, 01:45** (UK time) · **869 open roles** at 467 firms · the radar checks every board about once an hour.
+Updated **Thu 3 Dec, 02:47** (UK time) · **869 open roles** at 467 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,26 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 3 Dec, 01:38** · hourly scan · checked 100 boards · **4 new roles**
+**Thu 3 Dec, 02:39** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-02 | [Finance Business Partner – Global Functions (Technology & Central Functions)](https://www.linkedin.com/jobs/view/finance-business-partner-%E2%80%93-global-functions-technology-central-functions-at-castrol-4497623043) | Castrol | Mumbai, Maharashtra, India |
-
-### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-02 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-favcy-venture-builders-4495147827) | Favcy Venture Builders | Delhi, India |
-
-### Real Estate CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-03 | [Solar Asset Management Associate II (Portfolio Associate II)](https://www.linkedin.com/jobs/view/solar-asset-management-associate-ii-portfolio-associate-ii-at-radian-generation-4497864408) | Radian Generation | Chennai, Tamil Nadu, India |
-| 2026-12-03 | [Solar Asset Management Associate I (Portfolio Associate I)](https://www.linkedin.com/jobs/view/solar-asset-management-associate-i-portfolio-associate-i-at-radian-generation-4497862539) | Radian Generation | Chennai, Tamil Nadu, India |
+Nothing new this time. The last scan that found something was **Thu 3 Dec, 01:38** (4: Finance 1 · Equity 1 · Real Estate 2); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -75,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 3 December
+
+<sub>Nothing new at: 02:39</sub>
 
 <details>
 <summary><b>01:38</b> · hourly scan · <b>4 new</b> → Finance 1 · Equity 1 · Real Estate 2</summary>
@@ -1877,7 +1862,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 03:37, 02:40</sub>
+<sub>Nothing new at: 03:37</sub>
 
 ## All open roles by CV
 
@@ -2795,7 +2780,7 @@ Everything matched so far, newest first within each CV: [Finance (361)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>100 roles taken off the list because the firm closed the posting</summary>
+<summary>99 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2898,6 +2883,5 @@ Everything matched so far, newest first within each CV: [Finance (361)](#finance
 | Thu 26 Nov, 09:42 | Chartered Financial Analyst | Vastu Vihar |
 | Thu 26 Nov, 09:41 | Product Controller - Associate | JPMorgan Chase |
 | Thu 26 Nov, 08:43 | Financial Analyst | Finclubing |
-| Thu 26 Nov, 02:43 | Equity Research Analyst | ANR Business Consulting |
 
 </details>
