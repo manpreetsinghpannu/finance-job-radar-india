@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 3 Dec, 17:49** (UK time) · **907 open roles** at 486 firms · the radar checks every board about once an hour.
+Updated **Thu 3 Dec, 18:49** (UK time) · **906 open roles** at 486 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 3 Dec, 17:41** · hourly scan · checked 100 boards · **1 new role**
+**Thu 3 Dec, 18:41** · hourly scan · checked 100 boards · **0 new roles**
 
-### Fund CV (written for India; tweak the header for UK roles): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-03 | [CA Fresher - Fund Accounting - Bangalore](https://www.linkedin.com/jobs/view/ca-fresher-fund-accounting-bangalore-at-csc-4495473841) | CSC | Bengaluru, Karnataka, India |
+Nothing new this time. The last scan that found something was **Thu 3 Dec, 17:41** (1: Fund 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -37,7 +33,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Institutional Equity Research Analyst- Defence](https://www.linkedin.com/jobs/view/institutional-equity-research-analyst-defence-at-moneylicious-investments-and-consulting-services-private-limited-4498172450) · MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED · Mumbai, Maharashtra, India · posted 2026-12-03
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-edelweiss-financial-services-limited-4496595019) · Edelweiss Financial Services Limited · Mumbai, Maharashtra, India · posted 2026-12-01
 
-**Investment (IB / PE) CV** (117 matching)
+**Investment (IB / PE) CV** (116 matching)
 
 1. [Investment Banking Analyst - CA, Debt Syndication, Private Equity](https://www.linkedin.com/jobs/view/investment-banking-analyst-ca-debt-syndication-private-equity-at-prp-professional-edge-associates-pvt-ltd-4491133079) · PRP Professional Edge Associates Pvt Ltd · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate](https://www.linkedin.com/jobs/view/assurance-financial-markets-valuation-private-equity-private-credit-associate-at-pwc-acceleration-center-india-4491920264) · PwC Acceleration Center India · Kolkata, West Bengal, India · posted 2026-11-20
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 3 December
+
+<sub>Nothing new at: 18:41</sub>
 
 <details>
 <summary><b>17:41</b> · hourly scan · <b>1 new</b> → Fund 1</summary>
@@ -516,7 +514,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>11:40</b> · hourly scan · <b>4 new</b> → Credit 2 · Investment 2</summary>
+<summary><b>11:40</b> · hourly scan · <b>3 new</b> → Credit 2 · Investment 1</summary>
 
 #### Credit CV: 2
 
@@ -525,12 +523,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-02 | [Credit Analyst-MM_SUPPORT SERVICES_0140_8087_1069842](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278260) | Kotak Mahindra Bank | Bangalore, Karnataka, India |
 | 2026-12-02 | [Credit Analyst_SUPPORT SERVICES_0211_0132_1095810](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278262) | Kotak Mahindra Bank | Raipur, Chhattisgarh, India |
 
-#### Investment (IB / PE) CV: 2
+#### Investment (IB / PE) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-02 | [Associate - Investment Banking](https://www.linkedin.com/jobs/view/associate-investment-banking-at-emkay-global-financial-services-ltd-4495190192) | Emkay Global Financial Services Ltd | Mumbai Metropolitan Region |
 | 2026-12-02 | [Investment Associate (New Delhi, India) - Hybrid](https://www.linkedin.com/jobs/view/investment-associate-new-delhi-india-hybrid-at-climate-fund-managers-4497638215) | Climate Fund Managers | New Delhi, Delhi, India |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1829,43 +1828,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>18:41</b> · hourly scan · <b>7 new</b> → Finance 4 · Consulting 1 · Fund 1 · Other 1</summary>
-
-#### Finance (FP&A) CV: 4
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-26 | [Analyst- FP&A](https://www.linkedin.com/jobs/view/analyst-fp-a-at-boston-consulting-group-bcg-4495050093) | Boston Consulting Group | Gurgaon, Haryana, India |
-| 2026-11-26 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-palo-alto-networks-4493842248) | Palo Alto Networks | Bengaluru East, Karnataka, India |
-| 2026-11-26 | [Treasury/ Payment Application Support - Swift/TRAX/Quantum – 2-4 Yrs – 24/5 Rotational Shift – Pune](https://www.linkedin.com/jobs/view/treasury-payment-application-support-swift-trax-quantum%C2%A0%E2%80%93-2-4-yrs-%E2%80%93-24-5-rotational-shift-%E2%80%93-pune-at-fis-4470989059) | FIS | Pune/Pimpri-Chinchwad Area |
-| 2026-11-26 | [Treasury/ Payment Application Support - Swift/TRAX/Quantum – 4-8 Yrs – 24/5 Rotational Shift – Pune](https://www.linkedin.com/jobs/view/treasury-payment-application-support-swift-trax-quantum%C2%A0%E2%80%93-4-8-yrs-%E2%80%93-24-5-rotational-shift-%E2%80%93-pune-at-fis-4470970866) | FIS | Pune/Pimpri-Chinchwad Area |
-
-#### Consulting CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| — | [Consultant / Oracle - EPBCS / Ahmedabad / Finance Transformation / Business Finance](https://southasiacareers.deloitte.com/job/Ahmedabad-Consultant-Oracle-EPBCS-Ahmedabad-Finance-Transformation-Business-Finance/61884244/) | Deloitte India | Ahmedabad |
-
-#### Fund CV (written for India; tweak the header for UK roles): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-26 | [Fund Accounting & Reporting, AS](https://www.linkedin.com/jobs/view/fund-accounting-reporting-as-at-deutsche-bank-4495545199) | Deutsche Bank | Bengaluru, Karnataka, India |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-26 | [Quantitative Researcher (Model Portfolio Solutions), Multi-Asset Solutions (MASS), Associate](https://www.linkedin.com/jobs/view/quantitative-researcher-model-portfolio-solutions-multi-asset-solutions-mass-associate-at-blackrock-4487743036) | BlackRock | Gurgaon, Haryana, India |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (369)](#finance-fpa-cv-369) · [Credit (221)](#credit-cv-221) · [Equity (64)](#equity-cv-64) · [Investment (112)](#investment-ib--pe-cv-112) · [Consulting (33)](#consulting-cv-33) · [Real Estate (22)](#real-estate-cv-22) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (36)](#other-fits-no-cv-closely-may-still-be-worth-a-look-36)
+Everything matched so far, newest first within each CV: [Finance (369)](#finance-fpa-cv-369) · [Credit (221)](#credit-cv-221) · [Equity (64)](#equity-cv-64) · [Investment (111)](#investment-ib--pe-cv-111) · [Consulting (33)](#consulting-cv-33) · [Real Estate (22)](#real-estate-cv-22) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (36)](#other-fits-no-cv-closely-may-still-be-worth-a-look-36)
 
 ### Finance (FP&A) CV: 369
 
@@ -2536,7 +2501,7 @@ Everything matched so far, newest first within each CV: [Finance (369)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 112
+### Investment (IB / PE) CV: 111
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2550,7 +2515,6 @@ Everything matched so far, newest first within each CV: [Finance (369)](#finance
 | 2026-12-03 | [Strategic Finance & Financial Advisory](https://www.linkedin.com/jobs/view/strategic-finance-financial-advisory-at-dna-growth-4497149718) | DNA Growth | Mohali district, India |
 | 2026-12-02 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-g-mohandas-and-associates-4497295770) | G Mohandas and Associates | Chennai, Tamil Nadu, India |
 | 2026-12-02 | [Risk Analytics Consultant - Product & Valuation Control Analyst](https://www.linkedin.com/jobs/view/risk-analytics-consultant-product-valuation-control-analyst-at-wells-fargo-4497629606) | Wells Fargo | Bengaluru, Karnataka, India |
-| 2026-12-02 | [Associate - Investment Banking](https://www.linkedin.com/jobs/view/associate-investment-banking-at-emkay-global-financial-services-ltd-4495190192) | Emkay Global Financial Services Ltd | Mumbai Metropolitan Region |
 | 2026-12-02 | [Investment Banking Associate - Deal Origination & Execution](https://www.linkedin.com/jobs/view/investment-banking-associate-deal-origination-execution-at-truework-capital-4495179649) | Truework Capital | Mumbai, Maharashtra, India |
 | 2026-12-02 | [CA Article - Investment Banking](https://www.linkedin.com/jobs/view/ca-article-investment-banking-at-finsmart-advisory-4495150565) | Finsmart Advisory | South Delhi, Delhi, India |
 | 2026-12-02 | [Consultant - Business Valuation](https://www.linkedin.com/jobs/view/consultant-business-valuation-at-grant-thornton-bharat-llp-4495169316) | Grant Thornton Bharat LLP | Gurugram, Haryana, India |
@@ -2817,10 +2781,11 @@ Everything matched so far, newest first within each CV: [Finance (369)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>100 roles taken off the list because the firm closed the posting</summary>
+<summary>101 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 3 Dec, 18:46 | Associate - Investment Banking | Emkay Global Financial Services Ltd |
 | Thu 3 Dec, 17:43 | Financial Analyst | TekWissen India |
 | Thu 3 Dec, 16:43 | Risk Analyst – Data Science & Analytics | Experian |
 | Thu 3 Dec, 15:45 | Corporate Credit Analyst | Career Update |
