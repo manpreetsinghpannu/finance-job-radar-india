@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T09:51:14.552Z",
+ "generated_at": "2026-12-03T10:43:00.906Z",
  "order": [
   "finance",
   "credit",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 115,
+   "matching": 114,
    "picks": [
     {
      "title": "Investment Banking Analyst - CA, Debt Syndication, Private Equity",
@@ -3251,11 +3251,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 7
-  },
-  "https://www.linkedin.com/jobs/view/investment-associate-at-route78%C2%B0-4493095758": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/fp-a-analyst-at-milestone-technologies-inc-4493405424": {
    "id": "finance",
