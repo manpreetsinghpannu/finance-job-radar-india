@@ -1400,5 +1400,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-anr-business-consulting-4497306554 | ANR Business Consulting | Financial Analyst | Noida, Uttar Pradesh, India | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/commercial-and-financial-planning-analysis-specialist-at-toll-group-4495706143 | Toll Group | Commercial and Financial Planning & Analysis Specialist | Chennai, Tamil Nadu, India | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/ca-fresher-fund-accounting-bangalore-at-csc-4495473841 | CSC | CA Fresher - Fund Accounting - Bangalore | Bengaluru, Karnataka, India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/cre-analyst-%E2%80%93-us-real-estate-investments-asset-management-at-magma-consultancy-4495730009 | Magma Consultancy | CRE Analyst – US Real Estate Investments & Asset Management | India | posted: 2026-12-03 | note: via LinkedIn
 
 ## Processed

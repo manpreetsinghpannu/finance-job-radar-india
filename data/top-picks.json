@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T19:51:08.852Z",
+ "generated_at": "2026-12-03T20:50:37.149Z",
  "order": [
   "finance",
   "credit",
@@ -188,8 +188,21 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 57,
+   "matching": 58,
    "picks": [
+    {
+     "title": "CRE Analyst – US Real Estate Investments & Asset Management",
+     "company": "Magma Consultancy",
+     "location": "India",
+     "posted": "2026-12-03",
+     "url": "https://www.linkedin.com/jobs/view/cre-analyst-%E2%80%93-us-real-estate-investments-asset-management-at-magma-consultancy-4495730009",
+     "score": 22,
+     "why": [
+      "Real Estate",
+      "Asset Management"
+     ],
+     "sponsor": null
+    },
     {
      "title": "Property Accountant, Commercial Real Estate",
      "company": "Versatile Club Employer of Record",
@@ -200,19 +213,6 @@
      "why": [
       "Real Estate",
       "Property"
-     ],
-     "sponsor": null
-    },
-    {
-     "title": "Asset & Wealth Management (Private)– Real Estate Asset Management Analyst - Bengaluru",
-     "company": "Goldman Sachs",
-     "location": "Bengaluru, Karnataka, India",
-     "posted": "2026-11-13",
-     "url": "https://www.linkedin.com/jobs/view/asset-wealth-management-private-%E2%80%93-real-estate-asset-management-analyst-bengaluru-at-goldman-sachs-4463871045",
-     "score": 18,
-     "why": [
-      "Real Estate",
-      "Asset Management"
      ],
      "sponsor": null
     }
@@ -4776,6 +4776,11 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/cre-analyst-%E2%80%93-us-real-estate-investments-asset-management-at-magma-consultancy-4495730009": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 22
   }
  }
 }
