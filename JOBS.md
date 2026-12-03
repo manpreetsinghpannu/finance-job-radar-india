@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 3 Dec, 03:45** (UK time) · **869 open roles** at 467 firms · the radar checks every board about once an hour.
+Updated **Thu 3 Dec, 04:50** (UK time) · **868 open roles** at 466 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 3 Dec, 03:38** · hourly scan · checked 100 boards · **0 new roles**
+**Thu 3 Dec, 04:42** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Thu 3 Dec, 01:38** (4: Finance 1 · Equity 1 · Real Estate 2); open it in the scan log below.
 
@@ -18,7 +18,7 @@ Nothing new this time. The last scan that found something was **Thu 3 Dec, 01:38
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (343 matching)
+**Finance (FP&A) CV** (342 matching)
 
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Associate, Financial Planning and Analysis (FP&A) - Mumbai](https://www.linkedin.com/jobs/view/associate-financial-planning-and-analysis-fp-a-mumbai-at-galaxy-4479202197) · Galaxy · Mumbai, Maharashtra, India · posted 2026-11-25
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Thursday 3 December
 
-<sub>Nothing new at: 03:38, 02:39</sub>
+<sub>Nothing new at: 04:42, 03:38, 02:39</sub>
 
 <details>
 <summary><b>01:38</b> · hourly scan · <b>4 new</b> → Finance 1 · Equity 1 · Real Estate 2</summary>
@@ -735,14 +735,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>17:43</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+<summary><b>17:43</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
 
-#### Finance (FP&A) CV: 2
+#### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-11-30 | [Financial Analyst - Accounting](https://www.linkedin.com/jobs/view/financial-analyst-accounting-at-input-zero-technologies-4496372750) | Input Zero Technologies | Gurugram, Haryana, India |
-| 2026-11-30 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-zepcruit-4496367339) | Zepcruit | Chennai, Tamil Nadu, India |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1849,24 +1850,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>04:39</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-26 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-accelon-consulting-4495255201) | Accelon Consulting | Bengaluru, Karnataka, India |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (361)](#finance-fpa-cv-361) · [Credit (209)](#credit-cv-209) · [Equity (59)](#equity-cv-59) · [Investment (106)](#investment-ib--pe-cv-106) · [Consulting (33)](#consulting-cv-33) · [Real Estate (21)](#real-estate-cv-21) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (35)](#other-fits-no-cv-closely-may-still-be-worth-a-look-35)
+Everything matched so far, newest first within each CV: [Finance (360)](#finance-fpa-cv-360) · [Credit (209)](#credit-cv-209) · [Equity (59)](#equity-cv-59) · [Investment (106)](#investment-ib--pe-cv-106) · [Consulting (33)](#consulting-cv-33) · [Real Estate (21)](#real-estate-cv-21) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (35)](#other-fits-no-cv-closely-may-still-be-worth-a-look-35)
 
-### Finance (FP&A) CV: 361
+### Finance (FP&A) CV: 360
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1913,7 +1901,6 @@ Everything matched so far, newest first within each CV: [Finance (361)](#finance
 | 2026-11-30 | [Accountant (CA Inter or Final)](https://www.linkedin.com/jobs/view/accountant-ca-inter-or-final-at-navalt-4495693078) | Navalt | Kochi, Kerala, India |
 | 2026-11-30 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-duruper-4494226955) | Duruper | Bengaluru, Karnataka, India |
 | 2026-11-30 | [Plant Accountant](https://www.linkedin.com/jobs/view/plant-accountant-at-exide-industries-limited-4495906756) | Exide Industries Limited | Kolkata, West Bengal, India |
-| 2026-11-30 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-zepcruit-4496367339) | Zepcruit | Chennai, Tamil Nadu, India |
 | 2026-11-29 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-ecolibrium-4494291220) | Ecolibrium | Bangalore Urban, Karnataka, India |
 | 2026-11-29 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-plastic-bank-4494500294) | Plastic Bank | Greater Bengaluru Area |
 | 2026-11-29 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-flexing-it%C2%AE-4496096211) | Flexing It® | Mumbai, Maharashtra, India |
@@ -2778,10 +2765,11 @@ Everything matched so far, newest first within each CV: [Finance (361)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>99 roles taken off the list because the firm closed the posting</summary>
+<summary>100 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 3 Dec, 04:45 | Accountant | Zepcruit |
 | Thu 3 Dec, 00:41 | Associate Consultant- M&A | KPMG India |
 | Wed 2 Dec, 22:46 | SPE-Asset Mgmt Capital Markets | Cognizant |
 | Wed 2 Dec, 19:44 | Financial Analyst - Drop out CA | Arthtattva |

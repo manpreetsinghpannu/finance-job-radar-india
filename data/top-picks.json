@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T03:45:03.564Z",
+ "generated_at": "2026-12-03T04:50:37.055Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 343,
+   "matching": 342,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -4126,11 +4126,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/accountant-at-zepcruit-4496367339": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-ii-inops-finance-at-amazon-4496507144": {
    "id": "finance",
