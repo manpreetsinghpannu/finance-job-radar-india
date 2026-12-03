@@ -1344,5 +1344,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-collection-ar-order-management-at-quess-global-recruitment-services-4498109228 | Quess Global Recruitment Services | Credit & Collection/ AR / Order management | Pune City, Maharashtra, India | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/ib-counterparty-credit-risk-stress-testing-analyst-at-ubs-4497101800 | UBS | IB Counterparty Credit Risk Stress Testing Analyst | Pune Division, Maharashtra, India | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/coorperate-credit-analyst-at-blueberry-infratech-pvt-ltd-4495463291 | Blueberry Infratech Pvt. Ltd. | Coorperate Credit Analyst | Hyderabad, Telangana, India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/mergers-and-acquisitions-associate-at-stl-sterlite-technologies-limited-4497125152 | STL - Sterlite Technologies Limited | Mergers and Acquisitions Associate | Mumbai, Maharashtra, India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-professional-remote-at-crewlia-4497895820 | Crewlia | Investment Banking Professional (Remote) | India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-expert-remote-at-crewlia-4498112084 | Crewlia | Investment Banking Expert (Remote) | India | posted: 2026-12-03 | note: via LinkedIn
 
 ## Processed

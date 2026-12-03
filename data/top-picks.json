@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T05:50:15.130Z",
+ "generated_at": "2026-12-03T06:50:24.057Z",
  "order": [
   "finance",
   "credit",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 110,
+   "matching": 113,
    "picks": [
     {
      "title": "Investment Banking Analyst - CA, Debt Syndication, Private Equity",
@@ -4616,6 +4616,21 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/mergers-and-acquisitions-associate-at-stl-sterlite-technologies-limited-4497125152": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-professional-remote-at-crewlia-4497895820": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-expert-remote-at-crewlia-4498112084": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 8
   }
  }
 }
