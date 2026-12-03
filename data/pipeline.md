@@ -1394,5 +1394,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/subject-matter-expert-fund-accounting-at-hsbc-4498154619 | HSBC | Subject Matter Expert - Fund Accounting | Kolkata, West Bengal, India | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/institutional-equity-research-analyst-defence-at-moneylicious-investments-and-consulting-services-private-limited-4498172450 | MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED | Institutional Equity Research Analyst- Defence | Mumbai, Maharashtra, India | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/technical-research-analyst-forex-comex-at-techturtle-consultant-4495486800 | TechTurtle Consultant | Technical Research Analyst (Forex/Comex) | Indore, Madhya Pradesh, India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-4497670219 | Cyient | Financial Analyst | Wanaparthy, Telangana, India | posted: 2026-12-03 | note: via LinkedIn
 
 ## Processed
