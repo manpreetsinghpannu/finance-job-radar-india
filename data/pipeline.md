@@ -1396,4 +1396,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/technical-research-analyst-forex-comex-at-techturtle-consultant-4495486800 | TechTurtle Consultant | Technical Research Analyst (Forex/Comex) | Indore, Madhya Pradesh, India | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-4497670219 | Cyient | Financial Analyst | Wanaparthy, Telangana, India | posted: 2026-12-03 | note: via LinkedIn
 
+- [ ] https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Mumbai-Nirlon-Knowledge-Park-BX-9th--11-12-floor/Counterparty-Credit-Risk--Analyst-_JR-0000140471 | Barclays | Counterparty Credit Risk (Analyst) | Mumbai, Nirlon Knowledge Park (BX) 9th & 11-12 floor | posted: 2026-12-03
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-anr-business-consulting-4497306554 | ANR Business Consulting | Financial Analyst | Noida, Uttar Pradesh, India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-and-financial-planning-analysis-specialist-at-toll-group-4495706143 | Toll Group | Commercial and Financial Planning & Analysis Specialist | Chennai, Tamil Nadu, India | posted: 2026-12-03 | note: via LinkedIn
+
 ## Processed
