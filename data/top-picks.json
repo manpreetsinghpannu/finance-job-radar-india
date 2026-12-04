@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T06:52:22.731Z",
+ "generated_at": "2026-12-04T07:53:07.312Z",
  "order": [
   "finance",
   "credit",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 106,
+   "matching": 107,
    "picks": [
     {
      "title": "Investment Banking Analyst - CA, Debt Syndication, Private Equity",
@@ -157,7 +157,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 47,
+   "matching": 48,
    "picks": [
     {
      "title": "Corporate Strategy Analyst",
@@ -4392,11 +4392,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/financial-planning-and-analysis-specialist-at-career-crafterz-4497294454": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
   "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6275183004": {
    "id": "credit",
    "cv": "Credit CV",
@@ -4791,6 +4786,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-business-financial-advisory-4495793057": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
   }
  }
 }

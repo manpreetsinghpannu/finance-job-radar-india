@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 4 Dec, 06:52** (UK time) · **908 open roles** at 487 firms · the radar checks every board about once an hour.
+Updated **Fri 4 Dec, 07:53** (UK time) · **908 open roles** at 487 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 4 Dec, 06:41** · hourly scan · checked 100 boards · **2 new roles**
+**Fri 4 Dec, 07:41** · hourly scan · checked 100 boards · **1 new role**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-04 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-check-point-software-4498298466) | Check Point Software | Bengaluru, Karnataka, India |
-
-### Consulting CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-04 | [Associate - Quantitative Insights Analytics & Advisory (QIAA)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210812842) | JPMorgan Chase | Mumbai, Maharashtra, India |
+| 2026-12-04 | [Chartered Accountant – Business & Financial Advisory](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-business-financial-advisory-4495793057) | Prosperion Consulting | Mumbai, Maharashtra, India |
 
 ## Top picks for each CV
 
@@ -43,12 +37,12 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Institutional Equity Research Analyst- Defence](https://www.linkedin.com/jobs/view/institutional-equity-research-analyst-defence-at-moneylicious-investments-and-consulting-services-private-limited-4498172450) · MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED · Mumbai, Maharashtra, India · posted 2026-12-03
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-edelweiss-financial-services-limited-4496595019) · Edelweiss Financial Services Limited · Mumbai, Maharashtra, India · posted 2026-12-01
 
-**Investment (IB / PE) CV** (106 matching)
+**Investment (IB / PE) CV** (107 matching)
 
 1. [Investment Banking Analyst - CA, Debt Syndication, Private Equity](https://www.linkedin.com/jobs/view/investment-banking-analyst-ca-debt-syndication-private-equity-at-prp-professional-edge-associates-pvt-ltd-4491133079) · PRP Professional Edge Associates Pvt Ltd · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate](https://www.linkedin.com/jobs/view/assurance-financial-markets-valuation-private-equity-private-credit-associate-at-pwc-acceleration-center-india-4491920264) · PwC Acceleration Center India · Kolkata, West Bengal, India · posted 2026-11-20
 
-**Consulting CV** (47 matching)
+**Consulting CV** (48 matching)
 
 1. [Corporate Strategy Analyst](https://www.linkedin.com/jobs/view/corporate-strategy-analyst-at-erm-4494246012) · ERM · Greater Kolkata Area · posted 2026-11-28
 2. [Operations & Strategy Analyst](https://www.linkedin.com/jobs/view/operations-strategy-analyst-at-samarthya-financial-services-pvt-ltd-4493880505) · Samarthya Financial Services Pvt Ltd · Hyderabad, Telangana, India · posted 2026-11-27
@@ -68,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 4 December
+
+<details>
+<summary><b>07:41</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-04 | [Chartered Accountant – Business & Financial Advisory](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-business-financial-advisory-4495793057) | Prosperion Consulting | Mumbai, Maharashtra, India |
+
+</details>
 
 <details>
 <summary><b>06:41</b> · hourly scan · <b>2 new</b> → Finance 1 · Consulting 1</summary>
@@ -568,18 +573,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>13:39</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-02 | [Financial Planning and Analysis Specialist](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-specialist-at-career-crafterz-4497294454) | Career Crafterz | Coimbatore, Tamil Nadu, India |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
+<sub>Nothing new at: 13:39</sub>
 
 <details>
 <summary><b>12:40</b> · hourly scan · <b>7 new</b> → Finance 1 · Credit 2 · Investment 2 · Fund 2</summary>
@@ -1846,7 +1840,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 08:39, 08:12, 07:41</sub>
+<sub>Nothing new at: 08:39, 08:12</sub>
 
 ## All open roles by CV
 
@@ -1858,6 +1852,7 @@ Everything matched so far, newest first within each CV: [Finance (373)](#finance
 |---|---|---|---|
 | 2026-12-04 | [Contra Financial Analyst EMEA (m/f)](https://www.linkedin.com/jobs/view/contra-financial-analyst-emea-m-f-at-hp-4498281830) | HP | Bengaluru, Karnataka, India |
 | 2026-12-04 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-check-point-software-4498298466) | Check Point Software | Bengaluru, Karnataka, India |
+| 2026-12-04 | [Chartered Accountant – Business & Financial Advisory](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-business-financial-advisory-4495793057) | Prosperion Consulting | Mumbai, Maharashtra, India |
 | 2026-12-04 | [Chartered Accountant -( Finance & accounts, and Credit & Risk Analysis)](https://www.linkedin.com/jobs/view/chartered-accountant-finance-accounts-and-credit-risk-analysis-at-sree-murali-mohana-boiled-raw-rice-mill-private-limited-4495776352) | Sree Murali Mohana Boiled & Raw Rice Mill Private Limited | Kakinada, Andhra Pradesh, India |
 | 2026-12-03 | [Junior Financial Analyst (m/f)](https://www.linkedin.com/jobs/view/junior-financial-analyst-m-f-at-hp-4498117161) | HP | Bengaluru, Karnataka, India |
 | 2026-12-03 | [Associate FP&A Analyst](https://www.linkedin.com/jobs/view/associate-fp-a-analyst-at-boeing-4495452658) | Boeing | Delhi, Delhi, India |
@@ -1887,7 +1882,6 @@ Everything matched so far, newest first within each CV: [Finance (373)](#finance
 | — | [Management Accountant - Supervising Associate](https://careers.ey.com/ey/job/Kochi-Management-Accountant-Supervising-Associate-KL-682313/1462403033/) | EY | Kochi |
 | 2026-12-02 | [Structured Finance Associate](https://www.linkedin.com/jobs/view/structured-finance-associate-at-deutsche-bank-4495150872) | Deutsche Bank | Mumbai, Maharashtra, India |
 | 2026-12-02 | [International Finance & Treasury](https://www.linkedin.com/jobs/view/international-finance-treasury-at-emotorad-4497290938) | EMotorad | Pune/Pimpri-Chinchwad Area |
-| 2026-12-02 | [Financial Planning and Analysis Specialist](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-specialist-at-career-crafterz-4497294454) | Career Crafterz | Coimbatore, Tamil Nadu, India |
 | 2026-12-02 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-millennium-4488660500) | Millennium | Bengaluru, Karnataka, India |
 | 2026-12-02 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-adani-global-capability-centre-4497299118) | Adani Global Capability Centre | Ahmedabad, Gujarat, India |
 | 2026-12-01 | [Credit & Financial Analyst – CMA Data, Project Reports (DPR) & MSME Loans](https://www.linkedin.com/jobs/view/credit-financial-analyst-%E2%80%93-cma-data-project-reports-dpr-msme-loans-at-techdome-4496233917) | Techdome | Hyderabad, Telangana, India |
@@ -2807,6 +2801,7 @@ Everything matched so far, newest first within each CV: [Finance (373)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 4 Dec, 07:42 | Financial Planning and Analysis Specialist | Career Crafterz |
 | Fri 4 Dec, 05:45 | Research Analyst | Weekday |
 | Fri 4 Dec, 05:44 | Investment and Valuation Associate (Fresher) | Hiteshi Infotech Pvt. Ltd. |
 | Fri 4 Dec, 04:45 | Equity Research Analyst | Allvest |
@@ -2907,6 +2902,5 @@ Everything matched so far, newest first within each CV: [Finance (373)](#finance
 | Fri 27 Nov, 09:43 | Financial Analyst | TalentConnect |
 | Fri 27 Nov, 08:45 | Full-time Accountant | Conserve India |
 | Fri 27 Nov, 08:13 | Finance Management Trainee | Wealthy |
-| Fri 27 Nov, 07:42 | Growthally Advisors - Investment Banking Analyst | GrowthAlly Advisors Private Limited |
 
 </details>

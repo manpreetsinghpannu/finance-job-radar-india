@@ -1412,5 +1412,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210812842 | JPMorgan Chase | Associate - Quantitative Insights Analytics & Advisory (QIAA) | Mumbai, Maharashtra, India | posted: 2026-12-04
 - [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-check-point-software-4498298466 | Check Point Software | Treasury Analyst | Bengaluru, Karnataka, India | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-business-financial-advisory-4495793057 | Prosperion Consulting | Chartered Accountant – Business & Financial Advisory | Mumbai, Maharashtra, India | posted: 2026-12-04 | note: via LinkedIn
 
 ## Processed
