@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T20:50:45.112Z",
+ "generated_at": "2026-12-04T21:50:20.389Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 191,
+   "matching": 190,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -4280,11 +4280,6 @@
   "https://www.linkedin.com/jobs/view/ca-article-investment-banking-at-finsmart-advisory-4495150565": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/credit-portfolio-risk-at-saaki-argus-and-averil-consulting-4497602567": {
-   "id": "credit",
-   "cv": "Credit CV",
    "score": 14
   },
   "https://www.linkedin.com/jobs/view/international-finance-treasury-at-emotorad-4497290938": {
