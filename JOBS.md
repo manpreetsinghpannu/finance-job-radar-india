@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 4 Dec, 16:51** (UK time) · **922 open roles** at 491 firms · the radar checks every board about once an hour.
+Updated **Fri 4 Dec, 17:10** (UK time) · **924 open roles** at 491 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,14 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 4 Dec, 16:42** · hourly scan · checked 100 boards · **1 new role**
+**Fri 4 Dec, 17:02** · hourly scan · checked 100 boards · **3 new roles**
+
+### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-04 | [Finance Analyst – Global Cost Sharing & Enterprise Structure](https://www.linkedin.com/jobs/view/finance-analyst-%E2%80%93-global-cost-sharing-enterprise-structure-at-boston-consulting-group-bcg-4497524242) | Boston Consulting Group | Gurgaon, Haryana, India |
+| 2026-12-04 | [Assurance – Financial Market - Treasury – Associate 2](https://www.linkedin.com/jobs/view/assurance-%E2%80%93-financial-market-treasury-%E2%80%93-associate-2-at-pwc-acceleration-center-india-4425790036) | PwC Acceleration Center India | Kolkata, West Bengal, India |
 
 ### Credit CV: 1
 
@@ -22,7 +29,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (338 matching)
+**Finance (FP&A) CV** (340 matching)
 
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
@@ -64,7 +71,14 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Friday 4 December
 
 <details>
-<summary><b>16:42</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
+<summary><b>17:02</b> · hourly scan · <b>3 new</b> → Finance 2 · Credit 1</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-04 | [Finance Analyst – Global Cost Sharing & Enterprise Structure](https://www.linkedin.com/jobs/view/finance-analyst-%E2%80%93-global-cost-sharing-enterprise-structure-at-boston-consulting-group-bcg-4497524242) | Boston Consulting Group | Gurgaon, Haryana, India |
+| 2026-12-04 | [Assurance – Financial Market - Treasury – Associate 2](https://www.linkedin.com/jobs/view/assurance-%E2%80%93-financial-market-treasury-%E2%80%93-associate-2-at-pwc-acceleration-center-india-4425790036) | PwC Acceleration Center India | Kolkata, West Bengal, India |
 
 #### Credit CV: 1
 
@@ -1847,18 +1861,20 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (377)](#finance-fpa-cv-377) · [Credit (228)](#credit-cv-228) · [Equity (61)](#equity-cv-61) · [Investment (113)](#investment-ib--pe-cv-113) · [Consulting (35)](#consulting-cv-35) · [Real Estate (23)](#real-estate-cv-23) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (37)](#other-fits-no-cv-closely-may-still-be-worth-a-look-37)
+Everything matched so far, newest first within each CV: [Finance (379)](#finance-fpa-cv-379) · [Credit (228)](#credit-cv-228) · [Equity (61)](#equity-cv-61) · [Investment (113)](#investment-ib--pe-cv-113) · [Consulting (35)](#consulting-cv-35) · [Real Estate (23)](#real-estate-cv-23) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (37)](#other-fits-no-cv-closely-may-still-be-worth-a-look-37)
 
-### Finance (FP&A) CV: 377
+### Finance (FP&A) CV: 379
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-04 | [Contra Financial Analyst EMEA (m/f)](https://www.linkedin.com/jobs/view/contra-financial-analyst-emea-m-f-at-hp-4498281830) | HP | Bengaluru, Karnataka, India |
 | 2026-12-04 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-jsvp-and-co-chartered-accountants-4496107801) | JSVP AND CO CHARTERED ACCOUNTANTS | Faridabad, Haryana, India |
+| 2026-12-04 | [Finance Analyst – Global Cost Sharing & Enterprise Structure](https://www.linkedin.com/jobs/view/finance-analyst-%E2%80%93-global-cost-sharing-enterprise-structure-at-boston-consulting-group-bcg-4497524242) | Boston Consulting Group | Gurgaon, Haryana, India |
 | 2026-12-04 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-check-point-software-4498298466) | Check Point Software | Bengaluru, Karnataka, India |
 | 2026-12-04 | [Chartered Accountant – Business & Financial Advisory](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-business-financial-advisory-4495793057) | Prosperion Consulting | Mumbai, Maharashtra, India |
 | 2026-12-04 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-aritra-partners-4496110033) | Aritra Partners | Mumbai, Maharashtra, India |
 | 2026-12-04 | [Treasury Payments & Reconciliations - Mumbai](https://www.linkedin.com/jobs/view/treasury-payments-reconciliations-mumbai-at-interpolitan-money-4498531129) | Interpolitan Money | Mumbai Metropolitan Region |
+| 2026-12-04 | [Assurance – Financial Market - Treasury – Associate 2](https://www.linkedin.com/jobs/view/assurance-%E2%80%93-financial-market-treasury-%E2%80%93-associate-2-at-pwc-acceleration-center-india-4425790036) | PwC Acceleration Center India | Kolkata, West Bengal, India |
 | 2026-12-04 | [Chartered Accountant -( Finance & accounts, and Credit & Risk Analysis)](https://www.linkedin.com/jobs/view/chartered-accountant-finance-accounts-and-credit-risk-analysis-at-sree-murali-mohana-boiled-raw-rice-mill-private-limited-4495776352) | Sree Murali Mohana Boiled & Raw Rice Mill Private Limited | Kakinada, Andhra Pradesh, India |
 | — | [Associate-Treasury Support](https://careers.ey.com/ey/job/Kochi-Associate-Treasury-Support-KL-682313/1463308533/) | EY | Kochi |
 | 2026-12-04 | [Group Treasury - L&F Management and Forecasting Specialist](https://www.linkedin.com/jobs/view/group-treasury-l-f-management-and-forecasting-specialist-at-ubs-4497509771) | UBS | Pune Division, Maharashtra, India |
