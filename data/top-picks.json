@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T14:53:18.731Z",
+ "generated_at": "2026-12-04T15:54:09.556Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 189,
+   "matching": 190,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -4851,6 +4851,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/credit-management-at-exl-4446577569": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 8
   }
  }
 }
