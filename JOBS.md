@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 4 Dec, 00:49** (UK time) · **908 open roles** at 488 firms · the radar checks every board about once an hour.
+Updated **Fri 4 Dec, 01:48** (UK time) · **907 open roles** at 488 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 4 Dec, 00:40** · hourly scan · checked 100 boards · **1 new role**
+**Fri 4 Dec, 01:40** · hourly scan · checked 100 boards · **0 new roles**
 
-### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-03 | [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-amplio-invest-4495456829) | Amplio Invest | Mumbai, Maharashtra, India |
+Nothing new this time. The last scan that found something was **Fri 4 Dec, 00:40** (1: Credit 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 4 December
+
+<sub>Nothing new at: 01:40</sub>
 
 <details>
 <summary><b>00:40</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -1841,11 +1839,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 01:40</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (370)](#finance-fpa-cv-370) · [Credit (222)](#credit-cv-222) · [Equity (63)](#equity-cv-63) · [Investment (111)](#investment-ib--pe-cv-111) · [Consulting (33)](#consulting-cv-33) · [Real Estate (23)](#real-estate-cv-23) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (36)](#other-fits-no-cv-closely-may-still-be-worth-a-look-36)
+Everything matched so far, newest first within each CV: [Finance (370)](#finance-fpa-cv-370) · [Credit (222)](#credit-cv-222) · [Equity (63)](#equity-cv-63) · [Investment (111)](#investment-ib--pe-cv-111) · [Consulting (33)](#consulting-cv-33) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (36)](#other-fits-no-cv-closely-may-still-be-worth-a-look-36)
 
 ### Finance (FP&A) CV: 370
 
@@ -2699,7 +2695,7 @@ Everything matched so far, newest first within each CV: [Finance (370)](#finance
 | — | [AM-Asset Management](https://careers.nomura.com/Nomura/job/Gurugram-AM-Asset-Management/1437613200/) | Nomura | Gurugram |
 | — | [Analyst/Associate, Real Estate Debt](https://careers.gic.com.sg/job/London-AnalystAssociate%2C-Real-Estate-Debt/1369516266/) | GIC |  |
 
-### Fund CV (written for India; tweak the header for UK roles): 50
+### Fund CV (written for India; tweak the header for UK roles): 49
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2751,7 +2747,6 @@ Everything matched so far, newest first within each CV: [Finance (370)](#finance
 | 2026-11-09 | [Operations Team Member_Capital Market Operation-Fund Accounting_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/274517) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | — | [Associate, Fund Accounting (Public Credit)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Senior-Associate--Fund-Accounting--Public-Credit-_R8303) | Ares Management | Mumbai, India |
 | — | [Associate, Fund Accounting ( Strategic Partnership)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Fund-Accounting---Strategic-Partnership-_R8560) | Ares Management | Mumbai, India |
-| — | [Associate, Fund Accounting (Alternative Credit)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Fund-Accounting--Alternative-Credit-_R8158) | Ares Management | Mumbai, India |
 | 2026-11-05 | [Fund Accounting Analyst](https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Fund-Accounting-Analyst_261001424) | Citi | Pune Maharashtra India |
 
 ### Other (fits no CV closely, may still be worth a look): 36
@@ -2802,6 +2797,7 @@ Everything matched so far, newest first within each CV: [Finance (370)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 4 Dec, 01:43 | Associate, Fund Accounting (Alternative Credit) | Ares Management |
 | Thu 3 Dec, 23:45 | Research Analyst | Oakwiz Capital LLP |
 | Thu 3 Dec, 19:43 | Credit Analyst - Working Capital | ecH-aaR Manpower Solutions |
 | Thu 3 Dec, 18:46 | Associate - Investment Banking | Emkay Global Financial Services Ltd |
@@ -2900,6 +2896,5 @@ Everything matched so far, newest first within each CV: [Finance (370)](#finance
 | Fri 27 Nov, 03:24 | Financial Analyst - CA | Taglynk |
 | Fri 27 Nov, 03:23 | Growthally Advisors - Analyst - M&amp;A Advisory | GrowthAlly Advisors Private Limited |
 | Fri 27 Nov, 02:41 | Financial Planning Analyst | Vittly Consultants |
-| Fri 27 Nov, 01:42 | GBS Financial Planning & Analyst (FP&A) | SGS |
 
 </details>
