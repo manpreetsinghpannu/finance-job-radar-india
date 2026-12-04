@@ -1423,4 +1423,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/m-a-integration-and-separation-mumbai-chennai-bangalore-at-kpmg-india-4498517333 | KPMG India | M&A- Integration and Separation | Mumbai | Chennai | Bangalore | Mumbai, Maharashtra, India | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/group-treasury-l-f-management-and-forecasting-specialist-at-ubs-4497509771 | UBS | Group Treasury - L&F Management and Forecasting Specialist | Pune Division, Maharashtra, India | posted: 2026-12-04 | note: via LinkedIn
 
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Banking-Operations-Analyst--Credit-Bureau-Dispute_26990751 | Citi | Banking Operations Analyst -Credit Bureau Dispute | Pune Maharashtra India | posted: 2026-12-04
+- [ ] https://www.linkedin.com/jobs/view/chartered-accountant-at-aritra-partners-4496110033 | Aritra Partners | Chartered Accountant | Mumbai, Maharashtra, India | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-payments-reconciliations-mumbai-at-interpolitan-money-4498531129 | Interpolitan Money | Treasury Payments & Reconciliations - Mumbai | Mumbai Metropolitan Region | posted: 2026-12-04 | note: via LinkedIn
+
 ## Processed
