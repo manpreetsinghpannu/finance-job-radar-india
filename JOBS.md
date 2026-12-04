@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 4 Dec, 13:51** (UK time) · **920 open roles** at 490 firms · the radar checks every board about once an hour.
+Updated **Fri 4 Dec, 14:53** (UK time) · **920 open roles** at 490 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,27 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 4 Dec, 13:42** · hourly scan · checked 100 boards · **5 new roles**
+**Fri 4 Dec, 14:42** · hourly scan · checked 100 boards · **1 new role**
 
-### Investment (IB / PE) CV: 3
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-04 | [Analyst - M&A (Remote)](https://www.linkedin.com/jobs/view/analyst-m-a-remote-at-joblet-ai-4496116333) | Joblet-AI | Bangalore Urban, Karnataka, India |
-| 2026-12-04 | [Private Equity Fund Accounting - Immediate Joiners](https://www.linkedin.com/jobs/view/private-equity-fund-accounting-immediate-joiners-at-ces-4497681117) | CES | Hyderabad, Telangana, India |
-| 2026-12-04 | [Corporate Finance Specialist](https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-beta-4497532262) | BETA | Tiruvallur, Tamil Nadu, India |
-
-### Fund CV (written for India; tweak the header for UK roles): 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-04 | [Fund Accountant - CITCO Institutional Services](https://www.linkedin.com/jobs/view/fund-accountant-citco-institutional-services-at-the-citco-group-limited-4496100703) | The Citco Group Limited | Maharashtra, India |
-
-### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-04 | [Cryptocurrency Trader](https://www.linkedin.com/jobs/view/cryptocurrency-trader-at-pipraiser-4496102786) | Pipraiser | India |
+| 2026-12-04 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-jsvp-and-co-chartered-accountants-4496107801) | JSVP AND CO CHARTERED ACCOUNTANTS | Faridabad, Haryana, India |
 
 ## Top picks for each CV
 
@@ -66,7 +52,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [CRE Analyst – US Real Estate Investments & Asset Management](https://www.linkedin.com/jobs/view/cre-analyst-%E2%80%93-us-real-estate-investments-asset-management-at-magma-consultancy-4495730009) · Magma Consultancy · India · posted 2026-12-03
 2. [Property Accountant, Commercial Real Estate](https://www.linkedin.com/jobs/view/property-accountant-commercial-real-estate-at-versatile-club-employer-of-record-4493750532) · Versatile Club Employer of Record · India · posted 2026-11-23
 
-**Fund CV (written for India; tweak the header for UK roles)** (55 matching)
+**Fund CV (written for India; tweak the header for UK roles)** (54 matching)
 
 1. [Fund Accounting or Reporting Analyst](https://www.linkedin.com/jobs/view/fund-accounting-or-reporting-analyst-at-deutsche-bank-4490124473) · Deutsche Bank · Jaipur, Rajasthan, India · posted 2026-11-16
 2. [Fund Accounting & Operations](https://www.linkedin.com/jobs/view/fund-accounting-operations-at-greenland-investment-management-4498130280) · Greenland Investment Management · Mumbai, Maharashtra, India · posted 2026-12-03
@@ -76,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 4 December
+
+<details>
+<summary><b>14:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-04 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-jsvp-and-co-chartered-accountants-4496107801) | JSVP AND CO CHARTERED ACCOUNTANTS | Faridabad, Haryana, India |
+
+</details>
 
 <details>
 <summary><b>13:42</b> · hourly scan · <b>5 new</b> → Investment 3 · Fund 1 · Other 1</summary>
@@ -1850,27 +1847,16 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>14:40</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-27 | [Data / Financial Analyst (Microsoft Dynamics GP) - Remote](https://www.linkedin.com/jobs/view/data-financial-analyst-microsoft-dynamics-gp-remote-at-kake-4493898437) | Kake | Hyderabad, Telangana, India |
-| 2026-11-27 | [Global Trading Market Risk - Product Control Advisor](https://www.linkedin.com/jobs/view/global-trading-market-risk-product-control-advisor-at-exxonmobil-india-careers-4426310244) | ExxonMobil India Careers | Bengaluru, Karnataka, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (376)](#finance-fpa-cv-376) · [Credit (226)](#credit-cv-226) · [Equity (61)](#equity-cv-61) · [Investment (113)](#investment-ib--pe-cv-113) · [Consulting (35)](#consulting-cv-35) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (37)](#other-fits-no-cv-closely-may-still-be-worth-a-look-37)
+Everything matched so far, newest first within each CV: [Finance (377)](#finance-fpa-cv-377) · [Credit (226)](#credit-cv-226) · [Equity (61)](#equity-cv-61) · [Investment (113)](#investment-ib--pe-cv-113) · [Consulting (35)](#consulting-cv-35) · [Real Estate (23)](#real-estate-cv-23) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (37)](#other-fits-no-cv-closely-may-still-be-worth-a-look-37)
 
-### Finance (FP&A) CV: 376
+### Finance (FP&A) CV: 377
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-04 | [Contra Financial Analyst EMEA (m/f)](https://www.linkedin.com/jobs/view/contra-financial-analyst-emea-m-f-at-hp-4498281830) | HP | Bengaluru, Karnataka, India |
+| 2026-12-04 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-jsvp-and-co-chartered-accountants-4496107801) | JSVP AND CO CHARTERED ACCOUNTANTS | Faridabad, Haryana, India |
 | 2026-12-04 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-check-point-software-4498298466) | Check Point Software | Bengaluru, Karnataka, India |
 | 2026-12-04 | [Chartered Accountant – Business & Financial Advisory](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-business-financial-advisory-4495793057) | Prosperion Consulting | Mumbai, Maharashtra, India |
 | 2026-12-04 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-aritra-partners-4496110033) | Aritra Partners | Mumbai, Maharashtra, India |
@@ -2730,7 +2716,7 @@ Everything matched so far, newest first within each CV: [Finance (376)](#finance
 | — | [AM-Asset Management](https://careers.nomura.com/Nomura/job/Gurugram-AM-Asset-Management/1437613200/) | Nomura | Gurugram |
 | — | [Analyst/Associate, Real Estate Debt](https://careers.gic.com.sg/job/London-AnalystAssociate%2C-Real-Estate-Debt/1369516266/) | GIC |  |
 
-### Fund CV (written for India; tweak the header for UK roles): 49
+### Fund CV (written for India; tweak the header for UK roles): 48
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2761,7 +2747,6 @@ Everything matched so far, newest first within each CV: [Finance (376)](#finance
 | 2026-11-19 | [Associate- Fund Accounting](https://www.linkedin.com/jobs/view/associate-fund-accounting-at-acuity-analytics-4484913475) | Acuity Analytics | Gurugram, Haryana, India |
 | 2026-11-19 | [Associate - Fund Accounting](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Bengaluru-India/Associate---Fund-Accounting_R266780) | BlackRock | Bengaluru, India |
 | 2026-11-19 | [AM- Fund Accounting](https://www.linkedin.com/jobs/view/am-fund-accounting-at-bnp-paribas-4492415248) | BNP Paribas | Tamil Nadu, India |
-| 2026-11-18 | [Hedge Fund Accountant](https://www.linkedin.com/jobs/view/hedge-fund-accountant-at-apex-group-ltd-india-branch-4491829740) | Apex Group Ltd | Bengaluru, Karnataka, India |
 | 2026-11-18 | [Hedge Fund Accountant](https://www.linkedin.com/jobs/view/hedge-fund-accountant-at-thoughtfocus-4491839830) | ThoughtFocus | Bengaluru, Karnataka, India |
 | 2026-11-17 | [Fund Accountant - Executive](https://www.linkedin.com/jobs/view/fund-accountant-executive-at-tmf-group-4490408755) | TMF Group | Mumbai Metropolitan Region |
 | 2026-11-17 | [Operations Team Member_Capital Market Operation-Fund Accounting_Thane](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/275535) | Kotak Mahindra Bank | Thane, Maharashtra, India |
@@ -2829,10 +2814,11 @@ Everything matched so far, newest first within each CV: [Finance (376)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>94 roles taken off the list because the firm closed the posting</summary>
+<summary>92 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 4 Dec, 14:43 | Hedge Fund Accountant | Apex Group Ltd |
 | Fri 4 Dec, 13:45 | Mergers and Acquisitions Associate | STL - Sterlite Technologies Limited |
 | Fri 4 Dec, 13:44 | Financial Analyst | ANR Business Consulting |
 | Fri 4 Dec, 09:49 | Finance Associate | Scoutit |
@@ -2924,8 +2910,5 @@ Everything matched so far, newest first within each CV: [Finance (376)](#finance
 | Fri 27 Nov, 18:18 | Financial analyst - Fund Administration | ONE BCG - ONE Business Consulting Group |
 | Fri 27 Nov, 18:17 | Consultant - Financial Planning & Analysis | Flexing It® |
 | Fri 27 Nov, 18:17 | Business Finance Analyst | Tempsens Instruments (India) Limited |
-| Fri 27 Nov, 14:47 | Credit Portfolio Analytics - Existing Customer Management - Analyst I | Citi |
-| Fri 27 Nov, 14:43 | Investor Services/ Fund Accounting | The HIRD |
-| Fri 27 Nov, 14:42 | Analyst – International Valuations | LoTechPro |
 
 </details>

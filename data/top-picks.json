@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T13:51:42.465Z",
+ "generated_at": "2026-12-04T14:53:18.731Z",
  "order": [
   "finance",
   "credit",
@@ -221,7 +221,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 55,
+   "matching": 54,
    "picks": [
     {
      "title": "Fund Accounting or Reporting Analyst",
@@ -1901,11 +1901,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/hedge-fund-accountant-at-apex-group-ltd-india-branch-4491829740": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/process-executive-credit-risk-at-bunge-4411307645": {
    "id": "credit",
@@ -4851,6 +4846,11 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-at-jsvp-and-co-chartered-accountants-4496107801": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }
