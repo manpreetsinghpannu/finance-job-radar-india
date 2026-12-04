@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T09:35:49.439Z",
+ "generated_at": "2026-12-04T09:55:42.620Z",
  "order": [
   "finance",
   "credit",
@@ -4661,11 +4661,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 22
-  },
-  "https://www.linkedin.com/jobs/view/finance-associate-at-scoutit-4497131633": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
   },
   "https://www.tower-research.com/open-positions/?gh_jid=8441554": {
    "id": "other",

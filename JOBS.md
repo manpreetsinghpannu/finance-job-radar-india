@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 4 Dec, 09:35** (UK time) · **913 open roles** at 487 firms · the radar checks every board about once an hour.
+Updated **Fri 4 Dec, 09:55** (UK time) · **912 open roles** at 486 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 4 Dec, 09:26** · hourly scan · checked 100 boards · **3 new roles**
+**Fri 4 Dec, 09:47** · hourly scan · checked 100 boards · **3 new roles**
 
 ### Finance (FP&A) CV: 1
 
@@ -76,7 +76,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Friday 4 December
 
 <details>
-<summary><b>09:26</b> · hourly scan · <b>3 new</b> → Finance 1 · Credit 1 · Consulting 1</summary>
+<summary><b>09:47</b> · hourly scan · <b>3 new</b> → Finance 1 · Credit 1 · Consulting 1</summary>
 
 #### Finance (FP&A) CV: 1
 
@@ -1879,22 +1879,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>09:41</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-27 | [Credit and Collection Executive](https://www.linkedin.com/jobs/view/credit-and-collection-executive-at-salarype-ai-4495080688) | Salarype Ai | Ahmedabad, Gujarat, India |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (375)](#finance-fpa-cv-375) · [Credit (225)](#credit-cv-225) · [Equity (61)](#equity-cv-61) · [Investment (110)](#investment-ib--pe-cv-110) · [Consulting (35)](#consulting-cv-35) · [Real Estate (23)](#real-estate-cv-23) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (36)](#other-fits-no-cv-closely-may-still-be-worth-a-look-36)
+Everything matched so far, newest first within each CV: [Finance (374)](#finance-fpa-cv-374) · [Credit (225)](#credit-cv-225) · [Equity (61)](#equity-cv-61) · [Investment (110)](#investment-ib--pe-cv-110) · [Consulting (35)](#consulting-cv-35) · [Real Estate (23)](#real-estate-cv-23) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (36)](#other-fits-no-cv-closely-may-still-be-worth-a-look-36)
 
 ### Finance (FP&A) CV: 375
 
@@ -1917,7 +1904,6 @@ Everything matched so far, newest first within each CV: [Finance (375)](#finance
 | 2026-12-03 | [Treasury Operations Analyst - Intercompany Funding & Settlements](https://www.linkedin.com/jobs/view/treasury-operations-analyst-intercompany-funding-settlements-at-american-efird-4495459818) | American & Efird | Gandhinagar, Gujarat, India |
 | 2026-12-03 | [PPP Expert / Financial Analyst](https://www.linkedin.com/jobs/view/ppp-expert-financial-analyst-at-assystem-4424851729) | Assystem | Hyderabad, Telangana, India |
 | 2026-12-03 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-novotech-4498137532) | Novotech | Bengaluru, Karnataka, India |
-| 2026-12-03 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-scoutit-4497131633) | Scoutit | Bengaluru, Karnataka, India |
 | 2026-12-03 | [AH Taxation,Treasury, & AR](https://www.linkedin.com/jobs/view/ah-taxation-treasury-ar-at-aditya-birla-group-4498134837) | Aditya Birla Group | Andhra Pradesh, India |
 | 2026-12-03 | [Commercial and Financial Planning & Analysis Specialist](https://www.linkedin.com/jobs/view/commercial-and-financial-planning-analysis-specialist-at-toll-group-4495706143) | Toll Group | Chennai, Tamil Nadu, India |
 | 2026-12-02 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-syneos-health-4497251677) | Syneos Health | Gurgaon, Haryana, India |
@@ -2856,6 +2842,7 @@ Everything matched so far, newest first within each CV: [Finance (375)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 4 Dec, 09:49 | Finance Associate | Scoutit |
 | Fri 4 Dec, 08:06 | Financial Planning and Analysis Specialist | Career Crafterz |
 | Fri 4 Dec, 05:45 | Research Analyst | Weekday |
 | Fri 4 Dec, 05:44 | Investment and Valuation Associate (Fresher) | Hiteshi Infotech Pvt. Ltd. |
@@ -2954,6 +2941,5 @@ Everything matched so far, newest first within each CV: [Finance (375)](#finance
 | Fri 27 Nov, 12:42 | Private Equity -Portfolio Monitoring - Valuation reporting | MNC |
 | Fri 27 Nov, 12:42 | FP&A -Mid level - MANUFACTURING EXPEREINCE MUST | Client of TALENTSGET |
 | Fri 27 Nov, 11:40 | Valuation Control - Associate | JPMorgan Chase |
-| Fri 27 Nov, 09:43 | Financial Analyst | TalentConnect |
 
 </details>
