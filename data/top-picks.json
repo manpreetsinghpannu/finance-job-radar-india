@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T17:10:40.164Z",
+ "generated_at": "2026-12-04T17:50:35.863Z",
  "order": [
   "finance",
   "credit",
@@ -157,7 +157,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 49,
+   "matching": 50,
    "picks": [
     {
      "title": "Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739",
@@ -4871,6 +4871,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/associate-quantitative-insights-analytics-advisory-qiaa-at-jpmorganchase-4498554880": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 10
   }
  }
 }
