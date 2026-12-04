@@ -1433,5 +1433,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/private-equity-fund-accounting-immediate-joiners-at-ces-4497681117 | CES | Private Equity Fund Accounting - Immediate Joiners | Hyderabad, Telangana, India | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-jsvp-and-co-chartered-accountants-4496107801 | JSVP AND CO CHARTERED ACCOUNTANTS | Financial Analyst | Faridabad, Haryana, India | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-management-at-exl-4446577569 | EXL | Credit Management | Noida, Uttar Pradesh, India | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-ii-at-kimberly-clark-4496135026 | Kimberly-Clark | Credit Analyst II | Pune Division, Maharashtra, India | posted: 2026-12-04 | note: via LinkedIn
 
 ## Processed

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T15:54:09.556Z",
+ "generated_at": "2026-12-04T16:51:22.246Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 190,
+   "matching": 191,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -4856,6 +4856,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/credit-analyst-ii-at-kimberly-clark-4496135026": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 18
   }
  }
 }
