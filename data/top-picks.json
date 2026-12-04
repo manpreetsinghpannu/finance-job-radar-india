@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T19:05:32.687Z",
+ "generated_at": "2026-12-04T19:53:58.196Z",
  "order": [
   "finance",
   "credit",
@@ -351,11 +351,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": -2
-  },
-  "https://www.linkedin.com/jobs/view/risk-analyst-structured-finance-at-jpmorganchase-4452005709": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 13
   },
   "https://www.linkedin.com/jobs/view/credit-officer-housing-tamil-nadu-kerala-at-ujjivan-small-finance-bank-4488490001": {
    "id": "credit",
