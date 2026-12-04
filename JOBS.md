@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 4 Dec, 17:50** (UK time) · **925 open roles** at 491 firms · the radar checks every board about once an hour.
+Updated **Fri 4 Dec, 18:44** (UK time) · **925 open roles** at 491 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 4 Dec, 17:41** · hourly scan · checked 100 boards · **1 new role**
+**Fri 4 Dec, 18:30** · hourly scan · checked 100 boards · **0 new roles**
 
-### Consulting CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-04 | [Associate - Quantitative Insights Analytics & Advisory (QIAA)](https://www.linkedin.com/jobs/view/associate-quantitative-insights-analytics-advisory-qiaa-at-jpmorganchase-4498554880) | JPMorganChase | Mumbai, Maharashtra, India |
+Nothing new this time. The last scan that found something was **Fri 4 Dec, 17:41** (1: Consulting 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 4 December
+
+<sub>Nothing new at: 18:30</sub>
 
 <details>
 <summary><b>17:41</b> · hourly scan · <b>1 new</b> → Consulting 1</summary>
@@ -1824,26 +1822,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>18:39</b> · hourly scan · <b>3 new</b> → Credit 1 · Investment 2</summary>
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-27 | [Corporate Credit Analysis - Greater China Coverage - Officer](https://www.linkedin.com/jobs/view/corporate-credit-analysis-greater-china-coverage-officer-at-citi-4486906771) | Citi | Mumbai, Maharashtra, India |
-
-#### Investment (IB / PE) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-27 | [Investment Banking Analyst (Front office) - Officer](https://www.linkedin.com/jobs/view/investment-banking-analyst-front-office-officer-at-citi-4486902954) | Citi | Mumbai, Maharashtra, India |
-| 2026-11-27 | [Leveraged Finance Credit Underwriting - Officer](https://www.linkedin.com/jobs/view/leveraged-finance-credit-underwriting-officer-at-citi-4486919687) | Citi | Mumbai, Maharashtra, India |
-
-</details>
-
-<sub>Nothing new at: 18:15</sub>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (379)](#finance-fpa-cv-379) · [Credit (228)](#credit-cv-228) · [Equity (61)](#equity-cv-61) · [Investment (113)](#investment-ib--pe-cv-113) · [Consulting (36)](#consulting-cv-36) · [Real Estate (23)](#real-estate-cv-23) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (37)](#other-fits-no-cv-closely-may-still-be-worth-a-look-37)
@@ -2816,7 +2794,7 @@ Everything matched so far, newest first within each CV: [Finance (379)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>92 roles taken off the list because the firm closed the posting</summary>
+<summary>88 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2908,9 +2886,5 @@ Everything matched so far, newest first within each CV: [Finance (379)](#finance
 | Sat 28 Nov, 07:42 | Equity Research Analyst | Risevestors Institute |
 | Sat 28 Nov, 07:41 | SMSF Accountant-Surat | Auzin Advisory Private Limited |
 | Sat 28 Nov, 05:44 | Asset Management - Lux Product Administration - Alternative Funds Oversight | JPMorgan Chase |
-| Fri 27 Nov, 18:39 | Private Credit Investment Specialist | JPMorgan Chase |
-| Fri 27 Nov, 18:18 | Financial analyst - Fund Administration | ONE BCG - ONE Business Consulting Group |
-| Fri 27 Nov, 18:17 | Consultant - Financial Planning & Analysis | Flexing It® |
-| Fri 27 Nov, 18:17 | Business Finance Analyst | Tempsens Instruments (India) Limited |
 
 </details>
