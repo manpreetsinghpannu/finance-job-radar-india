@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 4 Dec, 08:51** (UK time) · **910 open roles** at 487 firms · the radar checks every board about once an hour.
+Updated **Fri 4 Dec, 09:35** (UK time) · **913 open roles** at 487 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,24 +10,36 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 4 Dec, 08:42** · hourly scan · checked 100 boards · **1 new role**
+**Fri 4 Dec, 09:26** · hourly scan · checked 100 boards · **3 new roles**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-03 | [Corporate Finance Analyst (Remote)](https://www.linkedin.com/jobs/view/corporate-finance-analyst-remote-at-crewlia-4498131682) | Crewlia | India |
+| — | [Associate-Treasury Support](https://careers.ey.com/ey/job/Kochi-Associate-Treasury-Support-KL-682313/1463308533/) | EY | Kochi |
+
+### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-03 | [Management Trainee - Credit MSME Working Capital Project metadata](https://www.linkedin.com/jobs/view/management-trainee-credit-msme-working-capital-project-metadata-at-ujjivan-small-finance-bank-4497131377) | Ujjivan Small Finance Bank | New Delhi, Delhi, India |
+
+### Consulting CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-04 | [Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268549) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (335 matching)
+**Finance (FP&A) CV** (336 matching)
 
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
 
-**Credit CV** (187 matching)
+**Credit CV** (188 matching)
 
 1. [Wholesale Credit Risk Analyst](https://www.linkedin.com/jobs/view/wholesale-credit-risk-analyst-at-jpmorganchase-4490184706) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Credit Analyst – Risk & Digital Lending](https://www.linkedin.com/jobs/view/credit-analyst-%E2%80%93-risk-digital-lending-at-carcred-4494243672) · CarCred · Raipur, Chhattisgarh, India · posted 2026-11-28
@@ -42,10 +54,10 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Investment Banking Analyst - CA, Debt Syndication, Private Equity](https://www.linkedin.com/jobs/view/investment-banking-analyst-ca-debt-syndication-private-equity-at-prp-professional-edge-associates-pvt-ltd-4491133079) · PRP Professional Edge Associates Pvt Ltd · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate](https://www.linkedin.com/jobs/view/assurance-financial-markets-valuation-private-equity-private-credit-associate-at-pwc-acceleration-center-india-4491920264) · PwC Acceleration Center India · Kolkata, West Bengal, India · posted 2026-11-20
 
-**Consulting CV** (48 matching)
+**Consulting CV** (49 matching)
 
-1. [Corporate Strategy Analyst](https://www.linkedin.com/jobs/view/corporate-strategy-analyst-at-erm-4494246012) · ERM · Greater Kolkata Area · posted 2026-11-28
-2. [Operations & Strategy Analyst](https://www.linkedin.com/jobs/view/operations-strategy-analyst-at-samarthya-financial-services-pvt-ltd-4493880505) · Samarthya Financial Services Pvt Ltd · Hyderabad, Telangana, India · posted 2026-11-27
+1. [Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268549) · Kotak Mahindra Bank · Mumbai, Maharashtra, India · posted 2026-12-04
+2. [Corporate Strategy Analyst](https://www.linkedin.com/jobs/view/corporate-strategy-analyst-at-erm-4494246012) · ERM · Greater Kolkata Area · posted 2026-11-28
 
 **Real Estate CV** (54 matching)
 
@@ -62,6 +74,29 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 4 December
+
+<details>
+<summary><b>09:26</b> · hourly scan · <b>3 new</b> → Finance 1 · Credit 1 · Consulting 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| — | [Associate-Treasury Support](https://careers.ey.com/ey/job/Kochi-Associate-Treasury-Support-KL-682313/1463308533/) | EY | Kochi |
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-03 | [Management Trainee - Credit MSME Working Capital Project metadata](https://www.linkedin.com/jobs/view/management-trainee-credit-msme-working-capital-project-metadata-at-ujjivan-small-finance-bank-4497131377) | Ujjivan Small Finance Bank | New Delhi, Delhi, India |
+
+#### Consulting CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-04 | [Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268549) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
+
+</details>
 
 <details>
 <summary><b>08:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1859,9 +1894,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (374)](#finance-fpa-cv-374) · [Credit (224)](#credit-cv-224) · [Equity (61)](#equity-cv-61) · [Investment (110)](#investment-ib--pe-cv-110) · [Consulting (34)](#consulting-cv-34) · [Real Estate (23)](#real-estate-cv-23) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (36)](#other-fits-no-cv-closely-may-still-be-worth-a-look-36)
+Everything matched so far, newest first within each CV: [Finance (375)](#finance-fpa-cv-375) · [Credit (225)](#credit-cv-225) · [Equity (61)](#equity-cv-61) · [Investment (110)](#investment-ib--pe-cv-110) · [Consulting (35)](#consulting-cv-35) · [Real Estate (23)](#real-estate-cv-23) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (36)](#other-fits-no-cv-closely-may-still-be-worth-a-look-36)
 
-### Finance (FP&A) CV: 374
+### Finance (FP&A) CV: 375
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1869,6 +1904,7 @@ Everything matched so far, newest first within each CV: [Finance (374)](#finance
 | 2026-12-04 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-check-point-software-4498298466) | Check Point Software | Bengaluru, Karnataka, India |
 | 2026-12-04 | [Chartered Accountant – Business & Financial Advisory](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-business-financial-advisory-4495793057) | Prosperion Consulting | Mumbai, Maharashtra, India |
 | 2026-12-04 | [Chartered Accountant -( Finance & accounts, and Credit & Risk Analysis)](https://www.linkedin.com/jobs/view/chartered-accountant-finance-accounts-and-credit-risk-analysis-at-sree-murali-mohana-boiled-raw-rice-mill-private-limited-4495776352) | Sree Murali Mohana Boiled & Raw Rice Mill Private Limited | Kakinada, Andhra Pradesh, India |
+| — | [Associate-Treasury Support](https://careers.ey.com/ey/job/Kochi-Associate-Treasury-Support-KL-682313/1463308533/) | EY | Kochi |
 | 2026-12-03 | [Junior Financial Analyst (m/f)](https://www.linkedin.com/jobs/view/junior-financial-analyst-m-f-at-hp-4498117161) | HP | Bengaluru, Karnataka, India |
 | 2026-12-03 | [Associate FP&A Analyst](https://www.linkedin.com/jobs/view/associate-fp-a-analyst-at-boeing-4495452658) | Boeing | Delhi, Delhi, India |
 | 2026-12-03 | [Controllership-Financial Analyst](https://www.linkedin.com/jobs/view/controllership-financial-analyst-at-hp-4498110412) | HP | Bengaluru, Karnataka, India |
@@ -2240,7 +2276,7 @@ Everything matched so far, newest first within each CV: [Finance (374)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 224
+### Credit CV: 225
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2259,6 +2295,7 @@ Everything matched so far, newest first within each CV: [Finance (374)](#finance
 | 2026-12-03 | [Management Trainee-Credit Housing](https://www.linkedin.com/jobs/view/management-trainee-credit-housing-at-ujjivan-small-finance-bank-4497133228) | Ujjivan Small Finance Bank | Pune City, Maharashtra, India |
 | 2026-12-03 | [Management Trainee - Credit MSME Working Capital](https://www.linkedin.com/jobs/view/management-trainee-credit-msme-working-capital-at-ujjivan-small-finance-bank-4497127469) | Ujjivan Small Finance Bank | Bengaluru, Karnataka, India |
 | 2026-12-03 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-chevron-4486232758) | Chevron | Bengaluru, Karnataka, India |
+| 2026-12-03 | [Management Trainee - Credit MSME Working Capital Project metadata](https://www.linkedin.com/jobs/view/management-trainee-credit-msme-working-capital-project-metadata-at-ujjivan-small-finance-bank-4497131377) | Ujjivan Small Finance Bank | New Delhi, Delhi, India |
 | 2026-12-03 | [Credit & Collection/ AR / Order management](https://www.linkedin.com/jobs/view/credit-collection-ar-order-management-at-quess-global-recruitment-services-4498109228) | Quess Global Recruitment Services | Pune City, Maharashtra, India |
 | 2026-12-03 | [Equity & Credit Research Expert (Remote)](https://www.linkedin.com/jobs/view/equity-credit-research-expert-remote-at-crewlia-4498129309) | Crewlia | India |
 | 2026-12-03 | [IN_Senior Associate_ IRDA-Debt_ Debt - Advisory_Gurugram](https://www.linkedin.com/jobs/view/in-senior-associate-irda-debt-debt-advisory-gurugram-at-pwc-india-4495472541) | PwC India | Gurugram, Haryana, India |
@@ -2650,10 +2687,11 @@ Everything matched so far, newest first within each CV: [Finance (374)](#finance
 | 2026-11-07 | [Consultant, Valuation Services](https://www.linkedin.com/jobs/view/consultant-valuation-services-at-kroll-4469776072) | Kroll | Mumbai Metropolitan Region |
 | — | [Associate/Senior Associate, Private Equity Capital Solutions (Based in New York)](https://jobs.temasek.com.sg/job/New-York-AssociateSenior-Associate%2C-Private-Equity-Capital-Solutions-%28Based-in-New-York%29-NY-10152/1374510657/) | Temasek |  |
 
-### Consulting CV: 34
+### Consulting CV: 35
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-04 | [Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268549) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | 2026-12-04 | [Associate - Quantitative Insights Analytics & Advisory (QIAA)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210812842) | JPMorgan Chase | Mumbai, Maharashtra, India |
 | 2026-11-28 | [Corporate Strategy Analyst](https://www.linkedin.com/jobs/view/corporate-strategy-analyst-at-erm-4494246012) | ERM | Greater Kolkata Area |
 | 2026-11-27 | [Operations & Strategy Analyst](https://www.linkedin.com/jobs/view/operations-strategy-analyst-at-samarthya-financial-services-pvt-ltd-4493880505) | Samarthya Financial Services Pvt Ltd | Hyderabad, Telangana, India |

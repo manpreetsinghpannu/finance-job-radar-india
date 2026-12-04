@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T08:51:48.450Z",
+ "generated_at": "2026-12-04T09:35:49.439Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 335,
+   "matching": 336,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 187,
+   "matching": 188,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -157,26 +157,26 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 48,
+   "matching": 49,
    "picks": [
     {
-     "title": "Corporate Strategy Analyst",
-     "company": "ERM",
-     "location": "Greater Kolkata Area",
-     "posted": "2026-11-28",
-     "url": "https://www.linkedin.com/jobs/view/corporate-strategy-analyst-at-erm-4494246012",
-     "score": 16,
+     "title": "Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739",
+     "company": "Kotak Mahindra Bank",
+     "location": "Mumbai, Maharashtra, India",
+     "posted": "2026-12-04",
+     "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268549",
+     "score": 19,
      "why": [
       "Strategy Analyst"
      ],
      "sponsor": null
     },
     {
-     "title": "Operations & Strategy Analyst",
-     "company": "Samarthya Financial Services Pvt Ltd",
-     "location": "Hyderabad, Telangana, India",
-     "posted": "2026-11-27",
-     "url": "https://www.linkedin.com/jobs/view/operations-strategy-analyst-at-samarthya-financial-services-pvt-ltd-4493880505",
+     "title": "Corporate Strategy Analyst",
+     "company": "ERM",
+     "location": "Greater Kolkata Area",
+     "posted": "2026-11-28",
+     "url": "https://www.linkedin.com/jobs/view/corporate-strategy-analyst-at-erm-4494246012",
      "score": 16,
      "why": [
       "Strategy Analyst"
@@ -4801,6 +4801,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://careers.ey.com/ey/job/Kochi-Associate-Treasury-Support-KL-682313/1463308533/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 5
+  },
+  "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268549": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/management-trainee-credit-msme-working-capital-project-metadata-at-ujjivan-small-finance-bank-4497131377": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
   }
  }
 }
