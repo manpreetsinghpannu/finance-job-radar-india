@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T23:50:37.218Z",
+ "generated_at": "2026-12-04T00:49:11.065Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 354,
+   "matching": 331,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 195,
+   "matching": 184,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 70,
+   "matching": 68,
    "picks": [
     {
      "title": "Institutional Equity Research Analyst- Defence",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 116,
+   "matching": 107,
    "picks": [
     {
      "title": "Investment Banking Analyst - CA, Debt Syndication, Private Equity",
@@ -157,7 +157,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 56,
+   "matching": 46,
    "picks": [
     {
      "title": "Corporate Strategy Analyst",
@@ -188,7 +188,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 58,
+   "matching": 54,
    "picks": [
     {
      "title": "CRE Analyst – US Real Estate Investments & Asset Management",
@@ -221,7 +221,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 57,
+   "matching": 54,
    "picks": [
     {
      "title": "Fund Accounting or Reporting Analyst",
@@ -4786,6 +4786,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/credit-risk-analyst-at-amplio-invest-4495456829": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 23
   }
  }
 }
