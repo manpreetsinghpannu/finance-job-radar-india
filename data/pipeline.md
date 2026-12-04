@@ -1404,5 +1404,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/global-markets-services-fp-a-digital-transformation-analyst-at-ge-healthcare-4498241874 | GE HealthCare | Global Markets Services FP&A - Digital Transformation Analyst | Bengaluru, Karnataka, India | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-chevron-4486232758 | Chevron | Risk Analyst | Bengaluru, Karnataka, India | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-risk-analyst-at-amplio-invest-4495456829 | Amplio Invest | Credit Risk Analyst | Mumbai, Maharashtra, India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/branch-credit-officer-at-aye-finance-ltd-4495765623 | Aye Finance Ltd | Branch credit officer | Madhupur, Jharkhand, India | posted: 2026-12-04 | note: via LinkedIn
 
 ## Processed
