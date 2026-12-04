@@ -1410,4 +1410,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/chartered-accountant-finance-accounts-and-credit-risk-analysis-at-sree-murali-mohana-boiled-raw-rice-mill-private-limited-4495776352 | Sree Murali Mohana Boiled & Raw Rice Mill Private Limited | Chartered Accountant -( Finance & accounts, and Credit & Risk Analysis) | Kakinada, Andhra Pradesh, India | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/contra-financial-analyst-emea-m-f-at-hp-4498281830 | HP | Contra Financial Analyst EMEA (m/f) | Bengaluru, Karnataka, India | posted: 2026-12-04 | note: via LinkedIn
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210812842 | JPMorgan Chase | Associate - Quantitative Insights Analytics & Advisory (QIAA) | Mumbai, Maharashtra, India | posted: 2026-12-04
+- [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-check-point-software-4498298466 | Check Point Software | Treasury Analyst | Bengaluru, Karnataka, India | posted: 2026-12-04 | note: via LinkedIn
+
 ## Processed
