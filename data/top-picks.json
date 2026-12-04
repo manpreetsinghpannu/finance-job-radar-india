@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T07:53:07.312Z",
+ "generated_at": "2026-12-04T08:13:27.855Z",
  "order": [
   "finance",
   "credit",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 65,
+   "matching": 66,
    "picks": [
     {
      "title": "Institutional Equity Research Analyst- Defence",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 107,
+   "matching": 108,
    "picks": [
     {
      "title": "Investment Banking Analyst - CA, Debt Syndication, Private Equity",
@@ -4786,6 +4786,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/private-equity-analyst-at-magma-consultancy-4495785503": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 18
   },
   "https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-business-financial-advisory-4495793057": {
    "id": "finance",
