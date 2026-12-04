@@ -1406,4 +1406,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-risk-analyst-at-amplio-invest-4495456829 | Amplio Invest | Credit Risk Analyst | Mumbai, Maharashtra, India | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/branch-credit-officer-at-aye-finance-ltd-4495765623 | Aye Finance Ltd | Branch credit officer | Madhupur, Jharkhand, India | posted: 2026-12-04 | note: via LinkedIn
 
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278618 | Kotak Mahindra Bank | Credit Analyst_CORPORATE REAL ESTATE (CRE)_0140_4598_1111414 | Delhi, India | posted: 2026-12-04
+- [ ] https://www.linkedin.com/jobs/view/chartered-accountant-finance-accounts-and-credit-risk-analysis-at-sree-murali-mohana-boiled-raw-rice-mill-private-limited-4495776352 | Sree Murali Mohana Boiled & Raw Rice Mill Private Limited | Chartered Accountant -( Finance & accounts, and Credit & Risk Analysis) | Kakinada, Andhra Pradesh, India | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/contra-financial-analyst-emea-m-f-at-hp-4498281830 | HP | Contra Financial Analyst EMEA (m/f) | Bengaluru, Karnataka, India | posted: 2026-12-04 | note: via LinkedIn
+
 ## Processed
