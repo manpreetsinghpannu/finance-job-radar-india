@@ -1419,5 +1419,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://careers.ey.com/ey/job/Kochi-Associate-Treasury-Support-KL-682313/1463308533/ | EY | Associate-Treasury Support | Kochi
 - [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268549 | Kotak Mahindra Bank | Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739 | Mumbai, Maharashtra, India | posted: 2026-12-04
 - [ ] https://www.linkedin.com/jobs/view/management-trainee-credit-msme-working-capital-project-metadata-at-ujjivan-small-finance-bank-4497131377 | Ujjivan Small Finance Bank | Management Trainee - Credit MSME Working Capital Project metadata | New Delhi, Delhi, India | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-pe-vc-remote-at-magma-consultancy-4495782876 | Magma Consultancy | Investment Banking Associate | PE/VC | Remote | India | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/m-a-integration-and-separation-mumbai-chennai-bangalore-at-kpmg-india-4498517333 | KPMG India | M&A- Integration and Separation | Mumbai | Chennai | Bangalore | Mumbai, Maharashtra, India | posted: 2026-12-04 | note: via LinkedIn
 
 ## Processed
