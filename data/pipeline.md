@@ -1414,5 +1414,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-check-point-software-4498298466 | Check Point Software | Treasury Analyst | Bengaluru, Karnataka, India | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/private-equity-analyst-at-magma-consultancy-4495785503 | Magma Consultancy | Private Equity Analyst | India | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-business-financial-advisory-4495793057 | Prosperion Consulting | Chartered Accountant – Business & Financial Advisory | Mumbai, Maharashtra, India | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/corporate-finance-analyst-remote-at-crewlia-4498131682 | Crewlia | Corporate Finance Analyst (Remote) | India | posted: 2026-12-03 | note: via LinkedIn
 
 ## Processed
