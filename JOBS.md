@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 4 Dec, 12:49** (UK time) · **917 open roles** at 488 firms · the radar checks every board about once an hour.
+Updated **Fri 4 Dec, 13:51** (UK time) · **920 open roles** at 490 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,20 +10,27 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 4 Dec, 12:42** · hourly scan · checked 100 boards · **3 new roles**
+**Fri 4 Dec, 13:42** · hourly scan · checked 100 boards · **5 new roles**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-04 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-aritra-partners-4496110033) | Aritra Partners | Mumbai, Maharashtra, India |
-| 2026-12-04 | [Treasury Payments & Reconciliations - Mumbai](https://www.linkedin.com/jobs/view/treasury-payments-reconciliations-mumbai-at-interpolitan-money-4498531129) | Interpolitan Money | Mumbai Metropolitan Region |
-
-### Credit CV: 1
+### Investment (IB / PE) CV: 3
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-04 | [Banking Operations Analyst -Credit Bureau Dispute](https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Banking-Operations-Analyst--Credit-Bureau-Dispute_26990751) | Citi | Pune Maharashtra India |
+| 2026-12-04 | [Analyst - M&A (Remote)](https://www.linkedin.com/jobs/view/analyst-m-a-remote-at-joblet-ai-4496116333) | Joblet-AI | Bangalore Urban, Karnataka, India |
+| 2026-12-04 | [Private Equity Fund Accounting - Immediate Joiners](https://www.linkedin.com/jobs/view/private-equity-fund-accounting-immediate-joiners-at-ces-4497681117) | CES | Hyderabad, Telangana, India |
+| 2026-12-04 | [Corporate Finance Specialist](https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-beta-4497532262) | BETA | Tiruvallur, Tamil Nadu, India |
+
+### Fund CV (written for India; tweak the header for UK roles): 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-04 | [Fund Accountant - CITCO Institutional Services](https://www.linkedin.com/jobs/view/fund-accountant-citco-institutional-services-at-the-citco-group-limited-4496100703) | The Citco Group Limited | Maharashtra, India |
+
+### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-04 | [Cryptocurrency Trader](https://www.linkedin.com/jobs/view/cryptocurrency-trader-at-pipraiser-4496102786) | Pipraiser | India |
 
 ## Top picks for each CV
 
@@ -39,12 +46,12 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Wholesale Credit Risk Analyst](https://www.linkedin.com/jobs/view/wholesale-credit-risk-analyst-at-jpmorganchase-4490184706) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Credit Analyst – Risk & Digital Lending](https://www.linkedin.com/jobs/view/credit-analyst-%E2%80%93-risk-digital-lending-at-carcred-4494243672) · CarCred · Raipur, Chhattisgarh, India · posted 2026-11-28
 
-**Equity CV** (66 matching)
+**Equity CV** (67 matching)
 
 1. [Institutional Equity Research Analyst- Defence](https://www.linkedin.com/jobs/view/institutional-equity-research-analyst-defence-at-moneylicious-investments-and-consulting-services-private-limited-4498172450) · MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED · Mumbai, Maharashtra, India · posted 2026-12-03
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-teamlease-edtech-4497123910) · TeamLease Edtech · Delhi, India · posted 2026-12-03
 
-**Investment (IB / PE) CV** (110 matching)
+**Investment (IB / PE) CV** (112 matching)
 
 1. [Investment Banking Analyst - CA, Debt Syndication, Private Equity](https://www.linkedin.com/jobs/view/investment-banking-analyst-ca-debt-syndication-private-equity-at-prp-professional-edge-associates-pvt-ltd-4491133079) · PRP Professional Edge Associates Pvt Ltd · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate](https://www.linkedin.com/jobs/view/assurance-financial-markets-valuation-private-equity-private-credit-associate-at-pwc-acceleration-center-india-4491920264) · PwC Acceleration Center India · Kolkata, West Bengal, India · posted 2026-11-20
@@ -59,7 +66,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [CRE Analyst – US Real Estate Investments & Asset Management](https://www.linkedin.com/jobs/view/cre-analyst-%E2%80%93-us-real-estate-investments-asset-management-at-magma-consultancy-4495730009) · Magma Consultancy · India · posted 2026-12-03
 2. [Property Accountant, Commercial Real Estate](https://www.linkedin.com/jobs/view/property-accountant-commercial-real-estate-at-versatile-club-employer-of-record-4493750532) · Versatile Club Employer of Record · India · posted 2026-11-23
 
-**Fund CV (written for India; tweak the header for UK roles)** (53 matching)
+**Fund CV (written for India; tweak the header for UK roles)** (55 matching)
 
 1. [Fund Accounting or Reporting Analyst](https://www.linkedin.com/jobs/view/fund-accounting-or-reporting-analyst-at-deutsche-bank-4490124473) · Deutsche Bank · Jaipur, Rajasthan, India · posted 2026-11-16
 2. [Fund Accounting & Operations](https://www.linkedin.com/jobs/view/fund-accounting-operations-at-greenland-investment-management-4498130280) · Greenland Investment Management · Mumbai, Maharashtra, India · posted 2026-12-03
@@ -69,6 +76,31 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 4 December
+
+<details>
+<summary><b>13:42</b> · hourly scan · <b>5 new</b> → Investment 3 · Fund 1 · Other 1</summary>
+
+#### Investment (IB / PE) CV: 3
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-04 | [Analyst - M&A (Remote)](https://www.linkedin.com/jobs/view/analyst-m-a-remote-at-joblet-ai-4496116333) | Joblet-AI | Bangalore Urban, Karnataka, India |
+| 2026-12-04 | [Private Equity Fund Accounting - Immediate Joiners](https://www.linkedin.com/jobs/view/private-equity-fund-accounting-immediate-joiners-at-ces-4497681117) | CES | Hyderabad, Telangana, India |
+| 2026-12-04 | [Corporate Finance Specialist](https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-beta-4497532262) | BETA | Tiruvallur, Tamil Nadu, India |
+
+#### Fund CV (written for India; tweak the header for UK roles): 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-04 | [Fund Accountant - CITCO Institutional Services](https://www.linkedin.com/jobs/view/fund-accountant-citco-institutional-services-at-the-citco-group-limited-4496100703) | The Citco Group Limited | Maharashtra, India |
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-04 | [Cryptocurrency Trader](https://www.linkedin.com/jobs/view/cryptocurrency-trader-at-pipraiser-4496102786) | Pipraiser | India |
+
+</details>
 
 <details>
 <summary><b>12:42</b> · hourly scan · <b>3 new</b> → Finance 2 · Credit 1</summary>
@@ -275,13 +307,12 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 <sub>Nothing new at: 17:00</sub>
 
 <details>
-<summary><b>16:41</b> · hourly scan · <b>3 new</b> → Finance 2 · Credit 1</summary>
+<summary><b>16:41</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
 
-#### Finance (FP&A) CV: 2
+#### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-03 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-anr-business-consulting-4497306554) | ANR Business Consulting | Noida, Uttar Pradesh, India |
 | 2026-12-03 | [Commercial and Financial Planning & Analysis Specialist](https://www.linkedin.com/jobs/view/commercial-and-financial-planning-analysis-specialist-at-toll-group-4495706143) | Toll Group | Chennai, Tamil Nadu, India |
 
 #### Credit CV: 1
@@ -289,6 +320,8 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-03 | [Counterparty Credit Risk (Analyst)](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Mumbai-Nirlon-Knowledge-Park-BX-9th--11-12-floor/Counterparty-Credit-Risk--Analyst-_JR-0000140471) | Barclays | Mumbai, Nirlon Knowledge Park (BX) 9th & 11-12 flo |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -463,15 +496,16 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>06:41</b> · hourly scan · <b>3 new</b> → Investment 3</summary>
+<summary><b>06:41</b> · hourly scan · <b>2 new</b> → Investment 2</summary>
 
-#### Investment (IB / PE) CV: 3
+#### Investment (IB / PE) CV: 2
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-03 | [Mergers and Acquisitions Associate](https://www.linkedin.com/jobs/view/mergers-and-acquisitions-associate-at-stl-sterlite-technologies-limited-4497125152) | STL - Sterlite Technologies Limited | Mumbai, Maharashtra, India |
 | 2026-12-03 | [Investment Banking Professional (Remote)](https://www.linkedin.com/jobs/view/investment-banking-professional-remote-at-crewlia-4497895820) | Crewlia | India |
 | 2026-12-03 | [Investment Banking Expert (Remote)](https://www.linkedin.com/jobs/view/investment-banking-expert-remote-at-crewlia-4498112084) | Crewlia | India |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1828,24 +1862,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>13:41</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-27 | [Plant Finance Analyst](https://www.linkedin.com/jobs/view/plant-finance-analyst-at-mondel%C4%93z-international-4480348368) | Mondelēz International | Gwalior, Madhya Pradesh, India |
-
-</details>
-
-<sub>Nothing new at: 13:14</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (377)](#finance-fpa-cv-377) · [Credit (226)](#credit-cv-226) · [Equity (61)](#equity-cv-61) · [Investment (111)](#investment-ib--pe-cv-111) · [Consulting (35)](#consulting-cv-35) · [Real Estate (23)](#real-estate-cv-23) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (36)](#other-fits-no-cv-closely-may-still-be-worth-a-look-36)
+Everything matched so far, newest first within each CV: [Finance (376)](#finance-fpa-cv-376) · [Credit (226)](#credit-cv-226) · [Equity (61)](#equity-cv-61) · [Investment (113)](#investment-ib--pe-cv-113) · [Consulting (35)](#consulting-cv-35) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (37)](#other-fits-no-cv-closely-may-still-be-worth-a-look-37)
 
-### Finance (FP&A) CV: 377
+### Finance (FP&A) CV: 376
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1861,7 +1882,6 @@ Everything matched so far, newest first within each CV: [Finance (377)](#finance
 | 2026-12-03 | [Associate FP&A Analyst](https://www.linkedin.com/jobs/view/associate-fp-a-analyst-at-boeing-4495452658) | Boeing | Delhi, Delhi, India |
 | 2026-12-03 | [Controllership-Financial Analyst](https://www.linkedin.com/jobs/view/controllership-financial-analyst-at-hp-4498110412) | HP | Bengaluru, Karnataka, India |
 | 2026-12-03 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-4497670219) | Cyient | Wanaparthy, Telangana, India |
-| 2026-12-03 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-anr-business-consulting-4497306554) | ANR Business Consulting | Noida, Uttar Pradesh, India |
 | 2026-12-03 | [Global Markets Services FP&A - Digital Transformation Analyst](https://www.linkedin.com/jobs/view/global-markets-services-fp-a-digital-transformation-analyst-at-ge-healthcare-4498241874) | GE HealthCare | Bengaluru, Karnataka, India |
 | 2026-12-03 | [Corporate Finance Analyst (Remote)](https://www.linkedin.com/jobs/view/corporate-finance-analyst-remote-at-crewlia-4498131682) | Crewlia | India |
 | 2026-12-03 | [Financial Planning Associate](https://www.linkedin.com/jobs/view/financial-planning-associate-at-hdfc-securities-4495468621) | HDFC securities | Mumbai, Maharashtra, India |
@@ -2524,12 +2544,14 @@ Everything matched so far, newest first within each CV: [Finance (377)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 111
+### Investment (IB / PE) CV: 113
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-04 | [Analyst - M&A (Remote)](https://www.linkedin.com/jobs/view/analyst-m-a-remote-at-joblet-ai-4496116333) | Joblet-AI | Bangalore Urban, Karnataka, India |
 | 2026-12-04 | [M&A- Integration and Separation](https://www.linkedin.com/jobs/view/m-a-integration-and-separation-mumbai-chennai-bangalore-at-kpmg-india-4498517333) | KPMG India | Mumbai |
-| 2026-12-03 | [Mergers and Acquisitions Associate](https://www.linkedin.com/jobs/view/mergers-and-acquisitions-associate-at-stl-sterlite-technologies-limited-4497125152) | STL - Sterlite Technologies Limited | Mumbai, Maharashtra, India |
+| 2026-12-04 | [Private Equity Fund Accounting - Immediate Joiners](https://www.linkedin.com/jobs/view/private-equity-fund-accounting-immediate-joiners-at-ces-4497681117) | CES | Hyderabad, Telangana, India |
+| 2026-12-04 | [Corporate Finance Specialist](https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-beta-4497532262) | BETA | Tiruvallur, Tamil Nadu, India |
 | 2026-12-03 | [Investment Banking Associate (Remote)](https://www.linkedin.com/jobs/view/investment-banking-associate-remote-at-crewlia-4498123488) | Crewlia | India |
 | 2026-12-03 | [Associate - Financial Modelling & Valuation](https://www.linkedin.com/jobs/view/associate-financial-modelling-valuation-at-acuity-analytics-4495490402) | Acuity Analytics | Gurugram, Haryana, India |
 | 2026-12-03 | [Investment Banking Professional (Remote)](https://www.linkedin.com/jobs/view/investment-banking-professional-remote-at-crewlia-4497895820) | Crewlia | India |
@@ -2708,10 +2730,11 @@ Everything matched so far, newest first within each CV: [Finance (377)](#finance
 | — | [AM-Asset Management](https://careers.nomura.com/Nomura/job/Gurugram-AM-Asset-Management/1437613200/) | Nomura | Gurugram |
 | — | [Analyst/Associate, Real Estate Debt](https://careers.gic.com.sg/job/London-AnalystAssociate%2C-Real-Estate-Debt/1369516266/) | GIC |  |
 
-### Fund CV (written for India; tweak the header for UK roles): 48
+### Fund CV (written for India; tweak the header for UK roles): 49
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-04 | [Fund Accountant - CITCO Institutional Services](https://www.linkedin.com/jobs/view/fund-accountant-citco-institutional-services-at-the-citco-group-limited-4496100703) | The Citco Group Limited | Maharashtra, India |
 | 2026-12-03 | [Fund Accounting & Operations](https://www.linkedin.com/jobs/view/fund-accounting-operations-at-greenland-investment-management-4498130280) | Greenland Investment Management | Mumbai, Maharashtra, India |
 | 2026-12-03 | [Associate Fund Accountant](https://www.linkedin.com/jobs/view/associate-fund-accountant-at-csc-4495468961) | CSC | Chennai, Tamil Nadu, India |
 | 2026-12-03 | [Fund Accounting & Reporting](https://www.linkedin.com/jobs/view/fund-accounting-reporting-at-deutsche-bank-4498142981) | Deutsche Bank | Bengaluru, Karnataka, India |
@@ -2761,10 +2784,11 @@ Everything matched so far, newest first within each CV: [Finance (377)](#finance
 | — | [Associate, Fund Accounting ( Strategic Partnership)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Fund-Accounting---Strategic-Partnership-_R8560) | Ares Management | Mumbai, India |
 | 2026-11-05 | [Fund Accounting Analyst](https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Fund-Accounting-Analyst_261001424) | Citi | Pune Maharashtra India |
 
-### Other (fits no CV closely, may still be worth a look): 36
+### Other (fits no CV closely, may still be worth a look): 37
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-04 | [Cryptocurrency Trader](https://www.linkedin.com/jobs/view/cryptocurrency-trader-at-pipraiser-4496102786) | Pipraiser | India |
 | 2026-12-03 | [Quantitative Analyst](https://www.tower-research.com/open-positions/?gh_jid=8441554) | Tower Research Capital | Gift City |
 | 2026-12-02 | [Risk & Quantitative Strats, Public Markets , Associate](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Mumbai-India/Risk---Quantitative-Strats--Public-Markets---Associate_R267275) | BlackRock | Mumbai, India |
 | 2026-12-02 | [Quantitative Researcher](https://www.linkedin.com/jobs/view/quantitative-researcher-at-groww-4496913931) | Groww | Bengaluru, Karnataka, India |
@@ -2805,10 +2829,12 @@ Everything matched so far, newest first within each CV: [Finance (377)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>96 roles taken off the list because the firm closed the posting</summary>
+<summary>94 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 4 Dec, 13:45 | Mergers and Acquisitions Associate | STL - Sterlite Technologies Limited |
+| Fri 4 Dec, 13:44 | Financial Analyst | ANR Business Consulting |
 | Fri 4 Dec, 09:49 | Finance Associate | Scoutit |
 | Fri 4 Dec, 08:06 | Financial Planning and Analysis Specialist | Career Crafterz |
 | Fri 4 Dec, 05:45 | Research Analyst | Weekday |
@@ -2901,9 +2927,5 @@ Everything matched so far, newest first within each CV: [Finance (377)](#finance
 | Fri 27 Nov, 14:47 | Credit Portfolio Analytics - Existing Customer Management - Analyst I | Citi |
 | Fri 27 Nov, 14:43 | Investor Services/ Fund Accounting | The HIRD |
 | Fri 27 Nov, 14:42 | Analyst – International Valuations | LoTechPro |
-| Fri 27 Nov, 13:45 | Traded Risk Analyst | TechWise Digital |
-| Fri 27 Nov, 13:43 | Finance Associate | Youtube For Brands |
-| Fri 27 Nov, 13:43 | Financial Research Analyst | Money Purse Finserv |
-| Fri 27 Nov, 13:42 | Credit Analyst_SUPPORT SERVICES_0140_8087_1051570 | Kotak Mahindra Bank |
 
 </details>

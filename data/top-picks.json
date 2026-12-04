@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T12:49:46.055Z",
+ "generated_at": "2026-12-04T13:51:42.465Z",
  "order": [
   "finance",
   "credit",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 66,
+   "matching": 67,
    "picks": [
     {
      "title": "Institutional Equity Research Analyst- Defence",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 110,
+   "matching": 112,
    "picks": [
     {
      "title": "Investment Banking Analyst - CA, Debt Syndication, Private Equity",
@@ -221,7 +221,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 53,
+   "matching": 55,
    "picks": [
     {
      "title": "Fund Accounting or Reporting Analyst",
@@ -4537,11 +4537,6 @@
    "cv": "Credit CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/mergers-and-acquisitions-associate-at-stl-sterlite-technologies-limited-4497125152": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 16
-  },
   "https://www.linkedin.com/jobs/view/investment-banking-professional-remote-at-crewlia-4497895820": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -4717,11 +4712,6 @@
    "cv": "Credit CV",
    "score": 23
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-anr-business-consulting-4497306554": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/commercial-and-financial-planning-analysis-specialist-at-toll-group-4495706143": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4836,6 +4826,31 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-beta-4497532262": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/cryptocurrency-trader-at-pipraiser-4496102786": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/analyst-m-a-remote-at-joblet-ai-4496116333": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/fund-accountant-citco-institutional-services-at-the-citco-group-limited-4496100703": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/private-equity-fund-accounting-immediate-joiners-at-ces-4497681117": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 14
   }
  }
 }

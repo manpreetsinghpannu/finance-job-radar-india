@@ -1426,5 +1426,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Banking-Operations-Analyst--Credit-Bureau-Dispute_26990751 | Citi | Banking Operations Analyst -Credit Bureau Dispute | Pune Maharashtra India | posted: 2026-12-04
 - [ ] https://www.linkedin.com/jobs/view/chartered-accountant-at-aritra-partners-4496110033 | Aritra Partners | Chartered Accountant | Mumbai, Maharashtra, India | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-payments-reconciliations-mumbai-at-interpolitan-money-4498531129 | Interpolitan Money | Treasury Payments & Reconciliations - Mumbai | Mumbai Metropolitan Region | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-beta-4497532262 | BETA | Corporate Finance Specialist | Tiruvallur, Tamil Nadu, India | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/cryptocurrency-trader-at-pipraiser-4496102786 | Pipraiser | Cryptocurrency Trader | India | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/analyst-m-a-remote-at-joblet-ai-4496116333 | Joblet-AI | Analyst - M&A (Remote) | Bangalore Urban, Karnataka, India | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accountant-citco-institutional-services-at-the-citco-group-limited-4496100703 | The Citco Group Limited | Fund Accountant - CITCO Institutional Services | Maharashtra, India | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/private-equity-fund-accounting-immediate-joiners-at-ces-4497681117 | CES | Private Equity Fund Accounting - Immediate Joiners | Hyderabad, Telangana, India | posted: 2026-12-04 | note: via LinkedIn
 
 ## Processed
