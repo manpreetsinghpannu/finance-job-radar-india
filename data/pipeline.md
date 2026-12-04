@@ -1437,5 +1437,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-analyst-ii-at-kimberly-clark-4496135026 | Kimberly-Clark | Credit Analyst II | Pune Division, Maharashtra, India | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assurance-%E2%80%93-financial-market-treasury-%E2%80%93-associate-2-at-pwc-acceleration-center-india-4425790036 | PwC Acceleration Center India | Assurance – Financial Market - Treasury – Associate 2 | Kolkata, West Bengal, India | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/associate-quantitative-insights-analytics-advisory-qiaa-at-jpmorganchase-4498554880 | JPMorganChase | Associate - Quantitative Insights Analytics & Advisory (QIAA) | Mumbai, Maharashtra, India | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/operations-analyst-middle-office-collaterals-cash-settlement-treasury-trade-confirmations-swift-payments-at-the-citco-group-limited-4496143226 | The Citco Group Limited | Operations Analyst - Middle Office - Collaterals / Cash Settlement / Treasury / Trade Confirmations / Swift Payments | Pune Division, Maharashtra, India | posted: 2026-12-04 | note: via LinkedIn
 
 ## Processed

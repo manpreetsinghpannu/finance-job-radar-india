@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T18:44:29.201Z",
+ "generated_at": "2026-12-04T19:05:32.687Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 340,
+   "matching": 341,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -221,7 +221,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 54,
+   "matching": 55,
    "picks": [
     {
      "title": "Fund Accounting or Reporting Analyst",
@@ -4876,6 +4876,11 @@
    "id": "consulting",
    "cv": "Consulting CV",
    "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/operations-analyst-middle-office-collaterals-cash-settlement-treasury-trade-confirmations-swift-payments-at-the-citco-group-limited-4496143226": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
   }
  }
 }
