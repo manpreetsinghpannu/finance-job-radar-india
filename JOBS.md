@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 4 Dec, 02:51** (UK time) · **905 open roles** at 487 firms · the radar checks every board about once an hour.
+Updated **Fri 4 Dec, 03:47** (UK time) · **905 open roles** at 487 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 4 Dec, 02:40** · hourly scan · checked 100 boards · **0 new roles**
+**Fri 4 Dec, 03:40** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 4 Dec, 00:40** (1: Credit 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 4 December
 
-<sub>Nothing new at: 02:40, 01:40</sub>
+<sub>Nothing new at: 03:40, 02:40, 01:40</sub>
 
 <details>
 <summary><b>00:40</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -1826,7 +1826,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 04:38, 03:37, 03:22</sub>
+<sub>Nothing new at: 04:38</sub>
 
 ## All open roles by CV
 
@@ -2780,7 +2780,7 @@ Everything matched so far, newest first within each CV: [Finance (370)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>100 roles taken off the list because the firm closed the posting</summary>
+<summary>98 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2882,7 +2882,5 @@ Everything matched so far, newest first within each CV: [Finance (370)](#finance
 | Fri 27 Nov, 08:45 | Full-time Accountant | Conserve India |
 | Fri 27 Nov, 08:13 | Finance Management Trainee | Wealthy |
 | Fri 27 Nov, 07:42 | Growthally Advisors - Investment Banking Analyst | GrowthAlly Advisors Private Limited |
-| Fri 27 Nov, 03:24 | Financial Analyst - CA | Taglynk |
-| Fri 27 Nov, 03:23 | Growthally Advisors - Analyst - M&amp;A Advisory | GrowthAlly Advisors Private Limited |
 
 </details>
