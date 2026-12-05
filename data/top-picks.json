@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T00:07:46.310Z",
+ "generated_at": "2026-12-05T00:52:09.931Z",
  "order": [
   "finance",
   "credit",
@@ -3332,6 +3332,11 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
+  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-accelon-consulting-4495255201": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
   "https://www.linkedin.com/jobs/view/investment-banking-analyst-at-pesh-group-4493484617": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -4496,6 +4501,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/coorperate-credit-analyst-at-blueberry-infratech-pvt-ltd-4495463291": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 18
   },
   "https://www.linkedin.com/jobs/view/investment-banking-professional-remote-at-crewlia-4497895820": {
    "id": "investment",
