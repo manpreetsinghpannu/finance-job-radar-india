@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T19:16:23.467Z",
+ "generated_at": "2026-12-05T19:49:51.934Z",
  "order": [
   "finance",
   "credit",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 110,
+   "matching": 109,
    "picks": [
     {
      "title": "Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate",
@@ -4450,11 +4450,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 22
-  },
-  "https://www.linkedin.com/jobs/view/investment-banking-professional-remote-at-crewlia-4497895820": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/investment-banking-expert-remote-at-crewlia-4498112084": {
    "id": "investment",
