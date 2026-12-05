@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 5 Dec, 10:08** (UK time) · **921 open roles** at 488 firms · the radar checks every board about once an hour.
+Updated **Sat 5 Dec, 10:50** (UK time) · **920 open roles** at 488 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 5 Dec, 10:00** · hourly scan · checked 100 boards · **1 new role**
+**Sat 5 Dec, 10:41** · hourly scan · checked 100 boards · **0 new roles**
 
-### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-05 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-sthapatya-evaluators-actuaries-4497725642) | Sthapatya Evaluators & Actuaries | Delhi, India |
+Nothing new this time. The last scan that found something was **Sat 5 Dec, 10:00** (1: Investment 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -47,7 +43,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268549) · Kotak Mahindra Bank · Mumbai, Maharashtra, India · posted 2026-12-04
 2. [Corporate Strategy Analyst](https://www.linkedin.com/jobs/view/corporate-strategy-analyst-at-erm-4494246012) · ERM · Greater Kolkata Area · posted 2026-11-28
 
-**Real Estate CV** (53 matching)
+**Real Estate CV** (52 matching)
 
 1. [CRE Analyst – US Real Estate Investments & Asset Management](https://www.linkedin.com/jobs/view/cre-analyst-%E2%80%93-us-real-estate-investments-asset-management-at-magma-consultancy-4495730009) · Magma Consultancy · India · posted 2026-12-03
 2. [Property Accountant, Commercial Real Estate](https://www.linkedin.com/jobs/view/property-accountant-commercial-real-estate-at-versatile-club-employer-of-record-4493750532) · Versatile Club Employer of Record · India · posted 2026-11-23
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 5 December
+
+<sub>Nothing new at: 10:41</sub>
 
 <details>
 <summary><b>10:00</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
@@ -1792,18 +1790,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 10:41, 10:18</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (378)](#finance-fpa-cv-378) · [Credit (224)](#credit-cv-224) · [Equity (62)](#equity-cv-62) · [Investment (113)](#investment-ib--pe-cv-113) · [Consulting (35)](#consulting-cv-35) · [Real Estate (23)](#real-estate-cv-23) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (38)](#other-fits-no-cv-closely-may-still-be-worth-a-look-38)
+Everything matched so far, newest first within each CV: [Finance (378)](#finance-fpa-cv-378) · [Credit (224)](#credit-cv-224) · [Equity (62)](#equity-cv-62) · [Investment (113)](#investment-ib--pe-cv-113) · [Consulting (35)](#consulting-cv-35) · [Real Estate (22)](#real-estate-cv-22) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (38)](#other-fits-no-cv-closely-may-still-be-worth-a-look-38)
 
 ### Finance (FP&A) CV: 378
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-05 | [Financial analyst trainee](https://www.linkedin.com/jobs/view/financial-analyst-trainee-at-vinayaka-mission-super-speciality-hospitals-private-limited-4495771759) | VINAYAKA MISSION SUPER SPECIALITY HOSPITALS PRIVATE LIMITED | Erode, Tamil Nadu, India |
-| 2026-12-05 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-u-b-g-company-4498887501) | U B G & Company | Mumbai, Maharashtra, India |
 | 2026-12-04 | [Contra Financial Analyst EMEA (m/f)](https://www.linkedin.com/jobs/view/contra-financial-analyst-emea-m-f-at-hp-4498281830) | HP | Bengaluru, Karnataka, India |
 | 2026-12-04 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-jsvp-and-co-chartered-accountants-4496107801) | JSVP AND CO CHARTERED ACCOUNTANTS | Faridabad, Haryana, India |
 | 2026-12-04 | [Finance Analyst – Global Cost Sharing & Enterprise Structure](https://www.linkedin.com/jobs/view/finance-analyst-%E2%80%93-global-cost-sharing-enterprise-structure-at-boston-consulting-group-bcg-4497524242) | Boston Consulting Group | Gurgaon, Haryana, India |
@@ -1814,7 +1809,6 @@ Everything matched so far, newest first within each CV: [Finance (378)](#finance
 | 2026-12-04 | [Treasury Payments & Reconciliations - Mumbai](https://www.linkedin.com/jobs/view/treasury-payments-reconciliations-mumbai-at-interpolitan-money-4498531129) | Interpolitan Money | Mumbai Metropolitan Region |
 | 2026-12-04 | [Assurance – Financial Market - Treasury – Associate 2](https://www.linkedin.com/jobs/view/assurance-%E2%80%93-financial-market-treasury-%E2%80%93-associate-2-at-pwc-acceleration-center-india-4425790036) | PwC Acceleration Center India | Kolkata, West Bengal, India |
 | 2026-12-04 | [Chartered Accountant -( Finance & accounts, and Credit & Risk Analysis)](https://www.linkedin.com/jobs/view/chartered-accountant-finance-accounts-and-credit-risk-analysis-at-sree-murali-mohana-boiled-raw-rice-mill-private-limited-4495776352) | Sree Murali Mohana Boiled & Raw Rice Mill Private Limited | Kakinada, Andhra Pradesh, India |
-| 2026-12-04 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4496110637) | Natvar properties pvt ltd | Ahmedabad, Gujarat, India |
 | — | [Associate-Treasury Support](https://careers.ey.com/ey/job/Kochi-Associate-Treasury-Support-KL-682313/1463308533/) | EY | Kochi |
 | 2026-12-04 | [Group Treasury - L&F Management and Forecasting Specialist](https://www.linkedin.com/jobs/view/group-treasury-l-f-management-and-forecasting-specialist-at-ubs-4497509771) | UBS | Pune Division, Maharashtra, India |
 | 2026-12-03 | [Junior Financial Analyst (m/f)](https://www.linkedin.com/jobs/view/junior-financial-analyst-m-f-at-hp-4498117161) | HP | Bengaluru, Karnataka, India |
@@ -2637,7 +2631,7 @@ Everything matched so far, newest first within each CV: [Finance (378)](#finance
 | — | [Consultant / Anaplan / Kolkata / Finance Transformation / Business Finance](https://southasiacareers.deloitte.com/job/Kolkata-Consultant-Anaplan-Kolkata-Finance-Transformation-Business-Finance/61240244/) | Deloitte India | Kolkata |
 | — | [Consultant / Oracle - EPBCS / Pune / Finance Transformation / Business Finance](https://southasiacareers.deloitte.com/job/Pune-Consultant-Oracle-EPBCS-Pune-Finance-Transformation-Business-Finance/59463644/) | Deloitte India | Pune |
 
-### Real Estate CV: 23
+### Real Estate CV: 22
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2652,7 +2646,6 @@ Everything matched so far, newest first within each CV: [Finance (378)](#finance
 | 2026-11-27 | [Associate - Asset Management Client Institutional Reporting](https://www.linkedin.com/jobs/view/associate-asset-management-client-institutional-reporting-at-bnp-paribas-4495805111) | BNP Paribas | Dewas, Madhya Pradesh, India |
 | 2026-11-23 | [Property Accountant, Commercial Real Estate](https://www.linkedin.com/jobs/view/property-accountant-commercial-real-estate-at-versatile-club-employer-of-record-4493750532) | Versatile Club Employer of Record | India |
 | 2026-11-20 | [Associate - Asset Management Performance Attribution Reporting](https://www.linkedin.com/jobs/view/associate-asset-management-performance-attribution-reporting-at-bnp-paribas-4442506785) | BNP Paribas | Chennai, Tamil Nadu, India |
-| 2026-11-19 | [Asset Management - Client Services Platform Analytics](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210809946) | JPMorgan Chase | Mumbai, Maharashtra, India |
 | 2026-11-19 | [Associate - Asset Management Reporting Data Services](https://www.linkedin.com/jobs/view/associate-asset-management-reporting-data-services-at-bnp-paribas-4492451986) | BNP Paribas | Tamil Nadu, India |
 | — | [Associate, Real Estate Valuation, Other Assurance](https://careers.ey.com/ey/job/Associate%2C-Real-Estate-Valuation%2C-Other-Assurance-048583/1137543501/) | EY |  |
 | 2026-11-18 | [SME - Hardware Asset Management](https://careers.hcltech.com/job/SME-Hardware-Asset-Management/194690-en_US) | HCLTech |  |
@@ -2764,10 +2757,11 @@ Everything matched so far, newest first within each CV: [Finance (378)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>93 roles taken off the list because the firm closed the posting</summary>
+<summary>94 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 5 Dec, 10:41 | Asset Management - Client Services Platform Analytics | JPMorgan Chase |
 | Sat 5 Dec, 10:04 | FP&A Analyst | Accelon Consulting |
 | Sat 5 Dec, 10:03 | Coorperate Credit Analyst | Blueberry Infratech Pvt. Ltd. |
 | Sat 5 Dec, 06:43 | Specialist Financial Analyst | Oracle |

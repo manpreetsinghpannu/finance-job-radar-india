@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T10:08:56.314Z",
+ "generated_at": "2026-12-05T10:50:27.710Z",
  "order": [
   "finance",
   "credit",
@@ -187,7 +187,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 53,
+   "matching": 52,
    "picks": [
     {
      "title": "CRE Analyst – US Real Estate Investments & Asset Management",
@@ -2080,11 +2080,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210809946": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/excutive-credit-vetting-analyst-at-vois-4491619860": {
    "id": "credit",
