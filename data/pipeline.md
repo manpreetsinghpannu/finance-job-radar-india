@@ -1440,5 +1440,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/operations-analyst-middle-office-collaterals-cash-settlement-treasury-trade-confirmations-swift-payments-at-the-citco-group-limited-4496143226 | The Citco Group Limited | Operations Analyst - Middle Office - Collaterals / Cash Settlement / Treasury / Trade Confirmations / Swift Payments | Pune Division, Maharashtra, India | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-trainee-at-vinayaka-mission-super-speciality-hospitals-private-limited-4495771759 | VINAYAKA MISSION SUPER SPECIALITY HOSPITALS PRIVATE LIMITED | Financial analyst trainee | Erode, Tamil Nadu, India | posted: 2026-12-05 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/article-trainee-valuations-at-asa-4498866469 | ASA | Article Trainee - Valuations | Mumbai Metropolitan Region | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/research-analyst-at-fairminds-4497717392 | Fairminds | Research Analyst | Noida, Uttar Pradesh, India | posted: 2026-12-05 | note: via LinkedIn
 
 ## Processed

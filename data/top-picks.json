@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T04:50:35.588Z",
+ "generated_at": "2026-12-05T05:50:54.513Z",
  "order": [
   "finance",
   "credit",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 64,
+   "matching": 65,
    "picks": [
     {
      "title": "Institutional Equity Research Analyst- Defence",
@@ -4860,6 +4860,11 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/research-analyst-at-fairminds-4497717392": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 18
   }
  }
 }
