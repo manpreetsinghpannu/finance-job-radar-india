@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T05:50:54.513Z",
+ "generated_at": "2026-12-05T06:51:52.322Z",
  "order": [
   "finance",
   "credit",
@@ -795,11 +795,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/specialist-financial-analyst-at-oracle-4487865055": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/associate-supplier-risk-analyst-tprm-operations-at-bnp-paribas-4489607120": {
    "id": "credit",
