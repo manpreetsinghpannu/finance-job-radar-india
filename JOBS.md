@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 5 Dec, 13:53** (UK time) · **922 open roles** at 490 firms · the radar checks every board about once an hour.
+Updated **Sat 5 Dec, 14:50** (UK time) · **922 open roles** at 490 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 5 Dec, 13:42** · hourly scan · checked 100 boards · **1 new role**
+**Sat 5 Dec, 14:41** · hourly scan · checked 100 boards · **0 new roles**
 
-### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-05 | [Investment Banking AI Research Contributor](https://www.linkedin.com/jobs/view/investment-banking-ai-research-contributor-at-aptura-4472336627) | Aptura | India |
+Nothing new this time. The last scan that found something was **Sat 5 Dec, 13:42** (1: Investment 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 5 December
+
+<sub>Nothing new at: 14:41</sub>
 
 <details>
 <summary><b>13:42</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
@@ -1786,19 +1784,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 14:40</sub>
-
-<details>
-<summary><b>14:07</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-28 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-4495367762) | Global Giant In Construction Space | Noida, Uttar Pradesh, India |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (379)](#finance-fpa-cv-379) · [Credit (224)](#credit-cv-224) · [Equity (62)](#equity-cv-62) · [Investment (114)](#investment-ib--pe-cv-114) · [Consulting (35)](#consulting-cv-35) · [Real Estate (22)](#real-estate-cv-22) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (38)](#other-fits-no-cv-closely-may-still-be-worth-a-look-38)
@@ -2768,7 +2753,7 @@ Everything matched so far, newest first within each CV: [Finance (379)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>96 roles taken off the list because the firm closed the posting</summary>
+<summary>95 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2867,6 +2852,5 @@ Everything matched so far, newest first within each CV: [Finance (379)](#finance
 | Sat 28 Nov, 23:45 | Wholesale Credit Risk Support Intermediate Analyst | Citi |
 | Sat 28 Nov, 23:45 | Fund Accounting Specialist | Citi |
 | Sat 28 Nov, 20:43 | Fund Accounting Supervisor | Intellectual Capital HR Consulting Pvt. Ltd. |
-| Sat 28 Nov, 14:47 | Investment Banking Expert - Remote | YO HR Consultancy |
 
 </details>
