@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 5 Dec, 22:52** (UK time) · **922 open roles** at 491 firms · the radar checks every board about once an hour.
+Updated **Sat 5 Dec, 23:22** (UK time) · **921 open roles** at 490 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 5 Dec, 22:42** · hourly scan · checked 100 boards · **0 new roles**
+**Sat 5 Dec, 23:13** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 5 Dec, 20:41** (2: Investment 1 · Consulting 1); open it in the scan log below.
 
@@ -18,7 +18,7 @@ Nothing new this time. The last scan that found something was **Sat 5 Dec, 20:41
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (331 matching)
+**Finance (FP&A) CV** (330 matching)
 
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 5 December
 
-<sub>Nothing new at: 22:42, 21:41</sub>
+<sub>Nothing new at: 23:13, 22:42, 21:41</sub>
 
 <details>
 <summary><b>20:41</b> · hourly scan · <b>2 new</b> → Investment 1 · Consulting 1</summary>
@@ -1752,9 +1752,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (381)](#finance-fpa-cv-381) · [Credit (222)](#credit-cv-222) · [Equity (61)](#equity-cv-61) · [Investment (114)](#investment-ib--pe-cv-114) · [Consulting (36)](#consulting-cv-36) · [Real Estate (22)](#real-estate-cv-22) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (38)](#other-fits-no-cv-closely-may-still-be-worth-a-look-38)
+Everything matched so far, newest first within each CV: [Finance (380)](#finance-fpa-cv-380) · [Credit (222)](#credit-cv-222) · [Equity (61)](#equity-cv-61) · [Investment (114)](#investment-ib--pe-cv-114) · [Consulting (36)](#consulting-cv-36) · [Real Estate (22)](#real-estate-cv-22) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (38)](#other-fits-no-cv-closely-may-still-be-worth-a-look-38)
 
-### Finance (FP&A) CV: 381
+### Finance (FP&A) CV: 380
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2046,7 +2046,6 @@ Everything matched so far, newest first within each CV: [Finance (381)](#finance
 | 2026-11-16 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-4490272098) | Mahalakshmi Profiles Pvt. Ltd. | Patna, Bihar, India |
 | 2026-11-16 | [Finance Analyst II-6](https://www.linkedin.com/jobs/view/finance-analyst-ii-6-at-caterpillar-inc-4490299211) | Caterpillar Inc. | Bengaluru East, Karnataka, India |
 | 2026-11-16 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-signify-4490614096) | Signify | Pune Division, Maharashtra, India |
-| 2026-11-16 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-equiniti-4490295990) | Equiniti | Chennai, Tamil Nadu, India |
 | 2026-11-16 | [ISC PC FP&A Analyst](https://www.linkedin.com/jobs/view/isc-pc-fp-a-analyst-at-akzonobel-4489762391) | AkzoNobel | Pune Division, Maharashtra, India |
 | 2026-11-16 | [Financial Analyst-Business Finance](https://www.linkedin.com/jobs/view/financial-analyst-business-finance-at-hp-4490909175) | HP | Gurugram, Haryana, India |
 | 2026-11-16 | [Financial Analyst II](https://www.linkedin.com/jobs/view/financial-analyst-ii-at-icon-plc-4490117675) | ICON plc | Chennai, Tamil Nadu, India |
@@ -2719,10 +2718,11 @@ Everything matched so far, newest first within each CV: [Finance (381)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>101 roles taken off the list because the firm closed the posting</summary>
+<summary>102 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 5 Dec, 23:17 | FP&A Analyst | Equiniti |
 | Sat 5 Dec, 19:42 | Investment Banking Professional (Remote) | Crewlia |
 | Sat 5 Dec, 18:46 | Technical Research Analyst (Forex/Comex) | TechTurtle Consultant |
 | Sat 5 Dec, 17:45 | Credit Analyst – Risk & Digital Lending | CarCred |
