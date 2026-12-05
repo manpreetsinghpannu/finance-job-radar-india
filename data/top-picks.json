@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T00:52:09.931Z",
+ "generated_at": "2026-12-05T01:40:27.238Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 183,
+   "matching": 182,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 65,
+   "matching": 64,
    "picks": [
     {
      "title": "Institutional Equity Research Analyst- Defence",
@@ -124,21 +124,8 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 109,
+   "matching": 108,
    "picks": [
-    {
-     "title": "Investment Banking Analyst - CA, Debt Syndication, Private Equity",
-     "company": "PRP Professional Edge Associates Pvt Ltd",
-     "location": "Mumbai, Maharashtra, India",
-     "posted": "2026-11-17",
-     "url": "https://www.linkedin.com/jobs/view/investment-banking-analyst-ca-debt-syndication-private-equity-at-prp-professional-edge-associates-pvt-ltd-4491133079",
-     "score": 25,
-     "why": [
-      "Investment Banking",
-      "Private Equity"
-     ],
-     "sponsor": null
-    },
     {
      "title": "Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate",
      "company": "PwC Acceleration Center India",
@@ -148,6 +135,18 @@
      "score": 21,
      "why": [
       "Valuation",
+      "Private Equity"
+     ],
+     "sponsor": null
+    },
+    {
+     "title": "Private Equity Analyst",
+     "company": "Magma Consultancy",
+     "location": "India",
+     "posted": "2026-12-04",
+     "url": "https://www.linkedin.com/jobs/view/private-equity-analyst-at-magma-consultancy-4495785503",
+     "score": 18,
+     "why": [
       "Private Equity"
      ],
      "sponsor": null
@@ -1701,11 +1700,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/investment-banking-analyst-ca-debt-syndication-private-equity-at-prp-professional-edge-associates-pvt-ltd-4491133079": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 25
   },
   "https://careers.ey.com/ey/job/Pune-FIS-QuantumIntegrity-Treasury-Application-Specialist-MH-411014/1419691233/": {
    "id": "finance",
