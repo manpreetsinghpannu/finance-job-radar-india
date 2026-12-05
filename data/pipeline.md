@@ -1445,5 +1445,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-servicenow-4498886724 | ServiceNow | FP&A Analyst | Hyderabad, Telangana, India | posted: 2026-12-05 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/analyst-fp-a-at-empower-india-4497740178 | Empower India | Analyst FP&A | Bengaluru, Karnataka, India | posted: 2026-12-05 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-officer-4497726942 | Singhal vyapar pvt ltd | Credit Officer | Gurugram, Haryana, India | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-ai-research-contributor-at-aptura-4472336627 | Aptura | Investment Banking AI Research Contributor | India | posted: 2026-12-05 | note: via LinkedIn
 
 ## Processed
