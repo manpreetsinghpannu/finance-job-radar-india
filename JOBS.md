@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 4 Dec, 23:49** (UK time) · **920 open roles** at 486 firms · the radar checks every board about once an hour.
+Updated **Sat 5 Dec, 00:07** (UK time) · **921 open roles** at 487 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 4 Dec, 23:41** · hourly scan · checked 100 boards · **0 new roles**
+**Fri 4 Dec, 23:59** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 4 Dec, 18:55** (1: Finance 1); open it in the scan log below.
 
@@ -18,37 +18,37 @@ Nothing new this time. The last scan that found something was **Fri 4 Dec, 18:55
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (339 matching)
+**Finance (FP&A) CV** (326 matching)
 
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
 
-**Credit CV** (188 matching)
+**Credit CV** (183 matching)
 
 1. [Wholesale Credit Risk Analyst](https://www.linkedin.com/jobs/view/wholesale-credit-risk-analyst-at-jpmorganchase-4490184706) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Credit Analyst – Risk & Digital Lending](https://www.linkedin.com/jobs/view/credit-analyst-%E2%80%93-risk-digital-lending-at-carcred-4494243672) · CarCred · Raipur, Chhattisgarh, India · posted 2026-11-28
 
-**Equity CV** (67 matching)
+**Equity CV** (65 matching)
 
 1. [Institutional Equity Research Analyst- Defence](https://www.linkedin.com/jobs/view/institutional-equity-research-analyst-defence-at-moneylicious-investments-and-consulting-services-private-limited-4498172450) · MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED · Mumbai, Maharashtra, India · posted 2026-12-03
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-teamlease-edtech-4497123910) · TeamLease Edtech · Delhi, India · posted 2026-12-03
 
-**Investment (IB / PE) CV** (112 matching)
+**Investment (IB / PE) CV** (109 matching)
 
 1. [Investment Banking Analyst - CA, Debt Syndication, Private Equity](https://www.linkedin.com/jobs/view/investment-banking-analyst-ca-debt-syndication-private-equity-at-prp-professional-edge-associates-pvt-ltd-4491133079) · PRP Professional Edge Associates Pvt Ltd · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate](https://www.linkedin.com/jobs/view/assurance-financial-markets-valuation-private-equity-private-credit-associate-at-pwc-acceleration-center-india-4491920264) · PwC Acceleration Center India · Kolkata, West Bengal, India · posted 2026-11-20
 
-**Consulting CV** (50 matching)
+**Consulting CV** (47 matching)
 
 1. [Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268549) · Kotak Mahindra Bank · Mumbai, Maharashtra, India · posted 2026-12-04
 2. [Corporate Strategy Analyst](https://www.linkedin.com/jobs/view/corporate-strategy-analyst-at-erm-4494246012) · ERM · Greater Kolkata Area · posted 2026-11-28
 
-**Real Estate CV** (54 matching)
+**Real Estate CV** (52 matching)
 
 1. [CRE Analyst – US Real Estate Investments & Asset Management](https://www.linkedin.com/jobs/view/cre-analyst-%E2%80%93-us-real-estate-investments-asset-management-at-magma-consultancy-4495730009) · Magma Consultancy · India · posted 2026-12-03
 2. [Property Accountant, Commercial Real Estate](https://www.linkedin.com/jobs/view/property-accountant-commercial-real-estate-at-versatile-club-employer-of-record-4493750532) · Versatile Club Employer of Record · India · posted 2026-11-23
 
-**Fund CV (written for India; tweak the header for UK roles)** (55 matching)
+**Fund CV (written for India; tweak the header for UK roles)** (50 matching)
 
 1. [Fund Accounting or Reporting Analyst](https://www.linkedin.com/jobs/view/fund-accounting-or-reporting-analyst-at-deutsche-bank-4490124473) · Deutsche Bank · Jaipur, Rajasthan, India · posted 2026-11-16
 2. [Fund Accounting & Operations](https://www.linkedin.com/jobs/view/fund-accounting-operations-at-greenland-investment-management-4498130280) · Greenland Investment Management · Mumbai, Maharashtra, India · posted 2026-12-03
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 4 December
 
-<sub>Nothing new at: 23:41, 22:42, 21:40, 20:42, 19:42</sub>
+<sub>Nothing new at: 23:59, 22:42, 21:40, 20:42, 19:42</sub>
 
 <details>
 <summary><b>18:55</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -556,7 +556,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>05:43</b> · hourly scan · <b>5 new</b> → Finance 3 · Credit 2</summary>
+<summary><b>05:43</b> · hourly scan · <b>6 new</b> → Finance 3 · Credit 3</summary>
 
 #### Finance (FP&A) CV: 3
 
@@ -566,14 +566,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-03 | [Associate FP&A Analyst](https://www.linkedin.com/jobs/view/associate-fp-a-analyst-at-boeing-4495452658) | Boeing | Delhi, Delhi, India |
 | 2026-12-02 | [Cost Accountant / Analyst (m/f)](https://www.linkedin.com/jobs/view/cost-accountant-analyst-m-f-at-hp-4497298118) | HP | Bengaluru, Karnataka, India |
 
-#### Credit CV: 2
+#### Credit CV: 3
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-03 | [IB Counterparty Credit Risk Stress Testing Analyst](https://www.linkedin.com/jobs/view/ib-counterparty-credit-risk-stress-testing-analyst-at-ubs-4497101800) | UBS | Pune Division, Maharashtra, India |
+| 2026-12-03 | [Coorperate Credit Analyst](https://www.linkedin.com/jobs/view/coorperate-credit-analyst-at-blueberry-infratech-pvt-ltd-4495463291) | Blueberry Infratech Pvt. Ltd. | Hyderabad, Telangana, India |
 | 2026-12-03 | [Credit & Collection/ AR / Order management](https://www.linkedin.com/jobs/view/credit-collection-ar-order-management-at-quess-global-recruitment-services-4498109228) | Quess Global Recruitment Services | Pune City, Maharashtra, India |
 
-<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1810,7 +1811,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (378)](#finance-fpa-cv-378) · [Credit (224)](#credit-cv-224) · [Equity (61)](#equity-cv-61) · [Investment (113)](#investment-ib--pe-cv-113) · [Consulting (36)](#consulting-cv-36) · [Real Estate (23)](#real-estate-cv-23) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (37)](#other-fits-no-cv-closely-may-still-be-worth-a-look-37)
+Everything matched so far, newest first within each CV: [Finance (379)](#finance-fpa-cv-379) · [Credit (225)](#credit-cv-225) · [Equity (61)](#equity-cv-61) · [Investment (113)](#investment-ib--pe-cv-113) · [Consulting (35)](#consulting-cv-35) · [Real Estate (23)](#real-estate-cv-23) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (37)](#other-fits-no-cv-closely-may-still-be-worth-a-look-37)
 
 ### Finance (FP&A) CV: 378
 
@@ -2195,7 +2196,7 @@ Everything matched so far, newest first within each CV: [Finance (378)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 224
+### Credit CV: 225
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2608,7 +2609,7 @@ Everything matched so far, newest first within each CV: [Finance (378)](#finance
 | 2026-11-07 | [Consultant, Valuation Services](https://www.linkedin.com/jobs/view/consultant-valuation-services-at-kroll-4469776072) | Kroll | Mumbai Metropolitan Region |
 | — | [Associate/Senior Associate, Private Equity Capital Solutions (Based in New York)](https://jobs.temasek.com.sg/job/New-York-AssociateSenior-Associate%2C-Private-Equity-Capital-Solutions-%28Based-in-New-York%29-NY-10152/1374510657/) | Temasek |  |
 
-### Consulting CV: 36
+### Consulting CV: 35
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2619,7 +2620,6 @@ Everything matched so far, newest first within each CV: [Finance (378)](#finance
 | 2026-11-27 | [Operations & Strategy Analyst](https://www.linkedin.com/jobs/view/operations-strategy-analyst-at-samarthya-financial-services-pvt-ltd-4493880505) | Samarthya Financial Services Pvt Ltd | Hyderabad, Telangana, India |
 | — | [Consultant / Oracle - ARCS / Ahmedabad / Finance Transformation / Business Finance](https://southasiacareers.deloitte.com/job/Ahmedabad-Consultant-Oracle-ARCS-Ahmedabad-Finance-Transformation-Business-Finance/61096144/) | Deloitte India | Ahmedabad |
 | — | [Consultant / Oracle - EPBCS / Ahmedabad / Finance Transformation / Business Finance](https://southasiacareers.deloitte.com/job/Ahmedabad-Consultant-Oracle-EPBCS-Ahmedabad-Finance-Transformation-Business-Finance/61884244/) | Deloitte India | Ahmedabad |
-| 2026-11-24 | [Client Consulting Analyst(Data Science exp in Portfolio Analytics mandate)](https://visa.wd5.myworkdayjobs.com/visa/job/IN---Bengaluru-India/Portfolio-Specialist_REF089167W) | Visa | IN - Bengaluru, India |
 | — | [Consultant / Oracle Consolidation / Bengaluru / Finance Transformation / Business Finance](https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-Oracle-Consolidation-Bengaluru-Finance-Transformation-Business-Finance/59276244/) | Deloitte India | Bengaluru |
 | — | [Consultant / Financial Services / Bengaluru / Finance Transformation / Finance Strategy](https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-Financial-Services-Bengaluru-Finance-Transformation-Finance-Strategy/60055544/) | Deloitte India | Bengaluru |
 | — | [Consultant / APM: IT PM / Bengaluru / Finance Transformation / Finance Strategy](https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-APM-IT-PM-Bengaluru-Finance-Transformation-Finance-Strategy/61726644/) | Deloitte India | Bengaluru |
@@ -2775,13 +2775,12 @@ Everything matched so far, newest first within each CV: [Finance (378)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>94 roles taken off the list because the firm closed the posting</summary>
+<summary>93 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Fri 4 Dec, 23:43 | FP&A Analyst | Accelon Consulting |
-| Fri 4 Dec, 23:43 | Coorperate Credit Analyst | Blueberry Infratech Pvt. Ltd. |
-| Fri 4 Dec, 23:43 | Credit Executive | RDK Global Finance PVT. Limited |
+| Sat 5 Dec, 00:01 | Client Consulting Analyst(Data Science exp in Portfolio Analytics mandate) | Visa |
+| Sat 5 Dec, 00:00 | Credit Executive | RDK Global Finance PVT. Limited |
 | Fri 4 Dec, 22:43 | Financial Analyst | TalenTeam |
 | Fri 4 Dec, 21:44 | Credit Portfolio Risk | Saaki Argus and Averil Consulting |
 | Fri 4 Dec, 19:44 | Risk Analyst Structured Finance | JPMorganChase |
