@@ -1447,5 +1447,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-officer-4497726942 | Singhal vyapar pvt ltd | Credit Officer | Gurugram, Haryana, India | posted: 2026-12-05 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-ai-research-contributor-at-aptura-4472336627 | Aptura | Investment Banking AI Research Contributor | India | posted: 2026-12-05 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/chartered-accountant-at-u-b-g-company-4498887501 | U B G & Company | Chartered Accountant | Mumbai, Maharashtra, India | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-4495778557 | SHAH AND ASSOCIATES | Accountant | Vadodara, Gujarat, India | posted: 2026-12-05 | note: via LinkedIn
 
 ## Processed

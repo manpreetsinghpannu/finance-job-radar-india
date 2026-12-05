@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T17:23:36.673Z",
+ "generated_at": "2026-12-05T17:52:27.573Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 328,
+   "matching": 329,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 181,
+   "matching": 179,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -74,15 +74,15 @@
      "sponsor": null
     },
     {
-     "title": "Credit Analyst – Risk & Digital Lending",
-     "company": "CarCred",
-     "location": "Raipur, Chhattisgarh, India",
-     "posted": "2026-11-28",
-     "url": "https://www.linkedin.com/jobs/view/credit-analyst-%E2%80%93-risk-digital-lending-at-carcred-4494243672",
-     "score": 26,
+     "title": "Counterparty Credit Risk (Analyst)",
+     "company": "Barclays",
+     "location": "Mumbai, Nirlon Knowledge Park (BX) 9th & 11-12 floor",
+     "posted": "2026-12-03",
+     "url": "https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Mumbai-Nirlon-Knowledge-Park-BX-9th--11-12-floor/Counterparty-Credit-Risk--Analyst-_JR-0000140471",
+     "score": 23,
      "why": [
-      "Credit Analyst",
-      "Lending"
+      "Credit Risk",
+      "Counterparty"
      ],
      "sponsor": null
     }
@@ -187,7 +187,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 51,
+   "matching": 50,
    "picks": [
     {
      "title": "CRE Analyst – US Real Estate Investments & Asset Management",
@@ -335,11 +335,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/finance-analyst-contra-revenue-at-hp-4488499191": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-ii-foaa-leo-at-amazon-4471886962": {
    "id": "finance",
@@ -3741,11 +3736,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/credit-analyst-%E2%80%93-risk-digital-lending-at-carcred-4494243672": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 26
-  },
   "https://www.linkedin.com/jobs/view/financial-planning-analyst-4495367762": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4721,11 +4711,6 @@
    "cv": "Consulting CV",
    "score": 19
   },
-  "https://www.linkedin.com/jobs/view/management-trainee-credit-msme-working-capital-project-metadata-at-ujjivan-small-finance-bank-4497131377": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 12
-  },
   "https://www.linkedin.com/jobs/view/m-a-integration-and-separation-mumbai-chennai-bangalore-at-kpmg-india-4498517333": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -4855,6 +4840,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/accountant-4495778557": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
