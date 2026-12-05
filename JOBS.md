@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 5 Dec, 10:50** (UK time) · **920 open roles** at 488 firms · the radar checks every board about once an hour.
+Updated **Sat 5 Dec, 11:50** (UK time) · **922 open roles** at 490 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,20 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 5 Dec, 10:41** · hourly scan · checked 100 boards · **0 new roles**
+**Sat 5 Dec, 11:39** · hourly scan · checked 100 boards · **2 new roles**
 
-Nothing new this time. The last scan that found something was **Sat 5 Dec, 10:00** (1: Investment 1); open it in the scan log below.
+### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-05 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-servicenow-4498886724) | ServiceNow | Hyderabad, Telangana, India |
+| 2026-12-05 | [Analyst FP&A](https://www.linkedin.com/jobs/view/analyst-fp-a-at-empower-india-4497740178) | Empower India | Bengaluru, Karnataka, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (326 matching)
+**Finance (FP&A) CV** (328 matching)
 
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
@@ -58,6 +63,18 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 5 December
+
+<details>
+<summary><b>11:39</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-05 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-servicenow-4498886724) | ServiceNow | Hyderabad, Telangana, India |
+| 2026-12-05 | [Analyst FP&A](https://www.linkedin.com/jobs/view/analyst-fp-a-at-empower-india-4497740178) | Empower India | Bengaluru, Karnataka, India |
+
+</details>
 
 <sub>Nothing new at: 10:41</sub>
 
@@ -1779,26 +1796,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>11:41</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-28 | [Trust Accountant](https://www.linkedin.com/jobs/view/trust-accountant-at-freadom-edu-4495373361) | Freadom Edu | Gurugram, Haryana, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (378)](#finance-fpa-cv-378) · [Credit (224)](#credit-cv-224) · [Equity (62)](#equity-cv-62) · [Investment (113)](#investment-ib--pe-cv-113) · [Consulting (35)](#consulting-cv-35) · [Real Estate (22)](#real-estate-cv-22) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (38)](#other-fits-no-cv-closely-may-still-be-worth-a-look-38)
+Everything matched so far, newest first within each CV: [Finance (380)](#finance-fpa-cv-380) · [Credit (224)](#credit-cv-224) · [Equity (62)](#equity-cv-62) · [Investment (113)](#investment-ib--pe-cv-113) · [Consulting (35)](#consulting-cv-35) · [Real Estate (22)](#real-estate-cv-22) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (38)](#other-fits-no-cv-closely-may-still-be-worth-a-look-38)
 
-### Finance (FP&A) CV: 378
+### Finance (FP&A) CV: 380
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-05 | [Financial analyst trainee](https://www.linkedin.com/jobs/view/financial-analyst-trainee-at-vinayaka-mission-super-speciality-hospitals-private-limited-4495771759) | VINAYAKA MISSION SUPER SPECIALITY HOSPITALS PRIVATE LIMITED | Erode, Tamil Nadu, India |
+| 2026-12-05 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-servicenow-4498886724) | ServiceNow | Hyderabad, Telangana, India |
+| 2026-12-05 | [Analyst FP&A](https://www.linkedin.com/jobs/view/analyst-fp-a-at-empower-india-4497740178) | Empower India | Bengaluru, Karnataka, India |
 | 2026-12-04 | [Contra Financial Analyst EMEA (m/f)](https://www.linkedin.com/jobs/view/contra-financial-analyst-emea-m-f-at-hp-4498281830) | HP | Bengaluru, Karnataka, India |
 | 2026-12-04 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-jsvp-and-co-chartered-accountants-4496107801) | JSVP AND CO CHARTERED ACCOUNTANTS | Faridabad, Haryana, India |
 | 2026-12-04 | [Finance Analyst – Global Cost Sharing & Enterprise Structure](https://www.linkedin.com/jobs/view/finance-analyst-%E2%80%93-global-cost-sharing-enterprise-structure-at-boston-consulting-group-bcg-4497524242) | Boston Consulting Group | Gurgaon, Haryana, India |

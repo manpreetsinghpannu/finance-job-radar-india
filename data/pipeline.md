@@ -1442,5 +1442,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/article-trainee-valuations-at-asa-4498866469 | ASA | Article Trainee - Valuations | Mumbai Metropolitan Region | posted: 2026-12-05 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/research-analyst-at-fairminds-4497717392 | Fairminds | Research Analyst | Noida, Uttar Pradesh, India | posted: 2026-12-05 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/valuation-analyst-at-sthapatya-evaluators-actuaries-4497725642 | Sthapatya Evaluators & Actuaries | Valuation Analyst | Delhi, India | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-servicenow-4498886724 | ServiceNow | FP&A Analyst | Hyderabad, Telangana, India | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/analyst-fp-a-at-empower-india-4497740178 | Empower India | Analyst FP&A | Bengaluru, Karnataka, India | posted: 2026-12-05 | note: via LinkedIn
 
 ## Processed

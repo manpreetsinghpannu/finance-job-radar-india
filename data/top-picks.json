@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T10:50:27.710Z",
+ "generated_at": "2026-12-05T11:50:57.825Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 326,
+   "matching": 328,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -4849,6 +4849,16 @@
   "https://www.linkedin.com/jobs/view/valuation-analyst-at-sthapatya-evaluators-actuaries-4497725642": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-servicenow-4498886724": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/analyst-fp-a-at-empower-india-4497740178": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
    "score": 18
   }
  }
