@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 5 Dec, 07:41** (UK time) · **921 open roles** at 489 firms · the radar checks every board about once an hour.
+Updated **Sat 5 Dec, 08:00** (UK time) · **922 open roles** at 489 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 5 Dec, 07:34** · hourly scan · checked 100 boards · **0 new roles**
+**Sat 5 Dec, 07:50** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 5 Dec, 05:41** (1: Equity 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 5 December
 
-<sub>Nothing new at: 07:34, 06:41</sub>
+<sub>Nothing new at: 07:50, 06:41</sub>
 
 <details>
 <summary><b>05:41</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
@@ -2748,7 +2748,7 @@ Everything matched so far, newest first within each CV: [Finance (378)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>95 roles taken off the list because the firm closed the posting</summary>
+<summary>91 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2844,8 +2844,5 @@ Everything matched so far, newest first within each CV: [Finance (378)](#finance
 | Sat 28 Nov, 23:45 | Fund Accounting Specialist | Citi |
 | Sat 28 Nov, 20:43 | Fund Accounting Supervisor | Intellectual Capital HR Consulting Pvt. Ltd. |
 | Sat 28 Nov, 14:47 | Investment Banking Expert - Remote | YO HR Consultancy |
-| Sat 28 Nov, 07:43 | Investment Banking Associate | Educore |
-| Sat 28 Nov, 07:42 | Equity Research Analyst | Risevestors Institute |
-| Sat 28 Nov, 07:41 | SMSF Accountant-Surat | Auzin Advisory Private Limited |
 
 </details>
