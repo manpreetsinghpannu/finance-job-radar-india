@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 5 Dec, 11:50** (UK time) · **922 open roles** at 490 firms · the radar checks every board about once an hour.
+Updated **Sat 5 Dec, 12:49** (UK time) · **922 open roles** at 490 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 5 Dec, 11:39** · hourly scan · checked 100 boards · **2 new roles**
+**Sat 5 Dec, 12:39** · hourly scan · checked 100 boards · **1 new role**
 
-### Finance (FP&A) CV: 2
+### Credit CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-05 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-servicenow-4498886724) | ServiceNow | Hyderabad, Telangana, India |
-| 2026-12-05 | [Analyst FP&A](https://www.linkedin.com/jobs/view/analyst-fp-a-at-empower-india-4497740178) | Empower India | Bengaluru, Karnataka, India |
+| 2026-12-05 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-4497726942) | Singhal vyapar pvt ltd | Gurugram, Haryana, India |
 
 ## Top picks for each CV
 
@@ -63,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 5 December
+
+<details>
+<summary><b>12:39</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-05 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-4497726942) | Singhal vyapar pvt ltd | Gurugram, Haryana, India |
+
+</details>
 
 <details>
 <summary><b>11:39</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -937,8 +947,8 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-02 | [Financial Controller - Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210716618) | JPMorgan Chase | Mumbai, Maharashtra, India |
 | — | [Management Accountant - Supervising Associate](https://careers.ey.com/ey/job/Kochi-Management-Accountant-Supervising-Associate-KL-682313/1462403033/) | EY | Kochi |
+| 2026-12-02 | [Financial Controller - Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210716618) | JPMorgan Chase | Mumbai, Maharashtra, India |
 
 #### Investment (IB / PE) CV: 1
 
@@ -1760,8 +1770,8 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-11-27 | [Credit Analysis & Valuation – Officer](https://www.linkedin.com/jobs/view/credit-analysis-valuation-%E2%80%93-officer-at-citi-4486907751) | Citi | Mumbai, Maharashtra, India |
 | 2026-11-28 | [Team Member - Valuation & IFRS](https://www.linkedin.com/jobs/view/team-member-valuation-ifrs-at-aditya-birla-health-insurance-company-limited-4463351993) | Aditya Birla Health Insurance Company Limited | Maharashtra, India |
+| 2026-11-27 | [Credit Analysis & Valuation – Officer](https://www.linkedin.com/jobs/view/credit-analysis-valuation-%E2%80%93-officer-at-citi-4486907751) | Citi | Mumbai, Maharashtra, India |
 
 </details>
 
@@ -1775,24 +1785,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-11-28 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-4495367762) | Global Giant In Construction Space | Noida, Uttar Pradesh, India |
-
-</details>
-
-<details>
-<summary><b>12:43</b> · hourly scan · <b>3 new</b> → Finance 2 · Credit 1</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-27 | [Specialist, Financial Planning & Analysis Representative](https://www.linkedin.com/jobs/view/specialist-financial-planning-analysis-representative-at-bny-4479792198) | BNY | Pune/Pimpri-Chinchwad Area |
-| 2026-11-28 | [Officer, Specialist, Operations, Trns Svcs-Treasury/Cash Mgmt, Corporate Banking (BL0158)](https://www.linkedin.com/jobs/view/officer-specialist-operations-trns-svcs-treasury-cash-mgmt-corporate-banking-bl0158-at-dbs-bank-4443365576) | DBS Bank | Chennai, Tamil Nadu, India |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-28 | [Credit Analyst – Risk & Digital Lending](https://www.linkedin.com/jobs/view/credit-analyst-%E2%80%93-risk-digital-lending-at-carcred-4494243672) | CarCred | Raipur, Chhattisgarh, India |
 
 </details>
 
@@ -1839,11 +1831,11 @@ Everything matched so far, newest first within each CV: [Finance (380)](#finance
 | 2026-12-02 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-cengage-4489008500) | Cengage | Noida, Uttar Pradesh, India |
 | 2026-12-02 | [FP&A & Financial Modelling Analyst – Group Finance](https://www.linkedin.com/jobs/view/fp-a-financial-modelling-analyst-%E2%80%93-group-finance-at-huntingcube-4497824064) | HuntingCube | Noida, Uttar Pradesh, India |
 | 2026-12-02 | [Finance Business Partner – Global Functions (Technology & Central Functions)](https://www.linkedin.com/jobs/view/finance-business-partner-%E2%80%93-global-functions-technology-central-functions-at-castrol-4497623043) | Castrol | Mumbai, Maharashtra, India |
+| — | [Management Accountant - Supervising Associate](https://careers.ey.com/ey/job/Kochi-Management-Accountant-Supervising-Associate-KL-682313/1462403033/) | EY | Kochi |
 | 2026-12-02 | [Financial Controller - Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210716618) | JPMorgan Chase | Mumbai, Maharashtra, India |
 | 2026-12-02 | [Operations Analyst-Treasury Operations](https://www.linkedin.com/jobs/view/operations-analyst-treasury-operations-at-the-citco-group-limited-4495193338) | The Citco Group Limited | Pune Division, Maharashtra, India |
 | 2026-12-02 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-valethi-technologies-4496921401) | Valethi Technologies | Noida, Uttar Pradesh, India |
 | 2026-12-02 | [Cost Accountant / Analyst (m/f)](https://www.linkedin.com/jobs/view/cost-accountant-analyst-m-f-at-hp-4497298118) | HP | Bengaluru, Karnataka, India |
-| — | [Management Accountant - Supervising Associate](https://careers.ey.com/ey/job/Kochi-Management-Accountant-Supervising-Associate-KL-682313/1462403033/) | EY | Kochi |
 | 2026-12-02 | [Structured Finance Associate](https://www.linkedin.com/jobs/view/structured-finance-associate-at-deutsche-bank-4495150872) | Deutsche Bank | Mumbai, Maharashtra, India |
 | 2026-12-02 | [International Finance & Treasury](https://www.linkedin.com/jobs/view/international-finance-treasury-at-emotorad-4497290938) | EMotorad | Pune/Pimpri-Chinchwad Area |
 | 2026-12-02 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-millennium-4488660500) | Millennium | Bengaluru, Karnataka, India |
@@ -2189,6 +2181,7 @@ Everything matched so far, newest first within each CV: [Finance (380)](#finance
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-05 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-4497726942) | Singhal vyapar pvt ltd | Gurugram, Haryana, India |
 | 2026-12-04 | [Credit Analyst_CORPORATE REAL ESTATE (CRE)_0140_4598_1111414](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278618) | Kotak Mahindra Bank | Delhi, India |
 | 2026-12-04 | [Credit Analyst II](https://www.linkedin.com/jobs/view/credit-analyst-ii-at-kimberly-clark-4496135026) | Kimberly-Clark | Pune Division, Maharashtra, India |
 | 2026-12-04 | [Banking Operations Analyst -Credit Bureau Dispute](https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Banking-Operations-Analyst--Credit-Bureau-Dispute_26990751) | Citi | Pune Maharashtra India |
@@ -2243,7 +2236,6 @@ Everything matched so far, newest first within each CV: [Finance (380)](#finance
 | 2026-11-28 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-4495367155) | Axis Bank | Davangere, Karnataka, India |
 | 2026-11-28 | [Credit and Collections Specialist](https://www.linkedin.com/jobs/view/credit-and-collections-specialist-at-kroll-4477718299) | Kroll | Mumbai Metropolitan Region |
 | 2026-11-28 | [Carbon Credit Management Expert](https://www.linkedin.com/jobs/view/carbon-credit-management-expert-at-ag-horizon-pvt-ltd-4495365606) | AG Horizon Pvt. Ltd. | Gurugram, Haryana, India |
-| 2026-11-27 | [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-saraswat-bank-4495092243) | Saraswat Bank | Mumbai, Maharashtra, India |
 | 2026-11-27 | [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-fiserv-4495311804) | Fiserv | Thane, Maharashtra, India |
 | 2026-11-27 | [Credit and Collection Executive](https://www.linkedin.com/jobs/view/credit-and-collection-executive-at-salarype-ai-4495080688) | Salarype Ai | Ahmedabad, Gujarat, India |
 | 2026-11-27 | [Procurement Risk Analyst](https://www.linkedin.com/jobs/view/procurement-risk-analyst-at-cummins-india-4433246482) | Cummins India | Pune Division, Maharashtra, India |
@@ -2765,10 +2757,11 @@ Everything matched so far, newest first within each CV: [Finance (380)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>94 roles taken off the list because the firm closed the posting</summary>
+<summary>95 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 5 Dec, 12:42 | Credit Risk Analyst | Saraswat Bank |
 | Sat 5 Dec, 10:41 | Asset Management - Client Services Platform Analytics | JPMorgan Chase |
 | Sat 5 Dec, 10:04 | FP&A Analyst | Accelon Consulting |
 | Sat 5 Dec, 10:03 | Coorperate Credit Analyst | Blueberry Infratech Pvt. Ltd. |
