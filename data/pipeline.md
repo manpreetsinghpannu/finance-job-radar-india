@@ -1441,5 +1441,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-trainee-at-vinayaka-mission-super-speciality-hospitals-private-limited-4495771759 | VINAYAKA MISSION SUPER SPECIALITY HOSPITALS PRIVATE LIMITED | Financial analyst trainee | Erode, Tamil Nadu, India | posted: 2026-12-05 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/article-trainee-valuations-at-asa-4498866469 | ASA | Article Trainee - Valuations | Mumbai Metropolitan Region | posted: 2026-12-05 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/research-analyst-at-fairminds-4497717392 | Fairminds | Research Analyst | Noida, Uttar Pradesh, India | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/valuation-analyst-at-sthapatya-evaluators-actuaries-4497725642 | Sthapatya Evaluators & Actuaries | Valuation Analyst | Delhi, India | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/chartered-accountant-at-u-b-g-company-4498887501 | U B G & Company | Chartered Accountant | Mumbai, Maharashtra, India | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-4496110637 | Natvar properties pvt ltd | Accountant | Ahmedabad, Gujarat, India | posted: 2026-12-04 | note: via LinkedIn
 
 ## Processed

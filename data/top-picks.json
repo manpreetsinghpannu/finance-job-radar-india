@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T08:50:36.422Z",
+ "generated_at": "2026-12-05T09:50:30.869Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 327,
+   "matching": 328,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 182,
+   "matching": 181,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 108,
+   "matching": 109,
    "picks": [
     {
      "title": "Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate",
@@ -140,14 +140,14 @@
      "sponsor": null
     },
     {
-     "title": "Private Equity Analyst",
-     "company": "Magma Consultancy",
-     "location": "India",
-     "posted": "2026-12-04",
-     "url": "https://www.linkedin.com/jobs/view/private-equity-analyst-at-magma-consultancy-4495785503",
+     "title": "Valuation Analyst",
+     "company": "Sthapatya Evaluators & Actuaries",
+     "location": "Delhi, India",
+     "posted": "2026-12-05",
+     "url": "https://www.linkedin.com/jobs/view/valuation-analyst-at-sthapatya-evaluators-actuaries-4497725642",
      "score": 18,
      "why": [
-      "Private Equity"
+      "Valuation"
      ],
      "sponsor": null
     }
@@ -187,7 +187,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 52,
+   "matching": 53,
    "picks": [
     {
      "title": "CRE Analyst – US Real Estate Investments & Asset Management",
@@ -3321,11 +3321,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-accelon-consulting-4495255201": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/investment-banking-analyst-at-pesh-group-4493484617": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -4491,11 +4486,6 @@
    "cv": "Credit CV",
    "score": 22
   },
-  "https://www.linkedin.com/jobs/view/coorperate-credit-analyst-at-blueberry-infratech-pvt-ltd-4495463291": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/investment-banking-professional-remote-at-crewlia-4497895820": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -4860,6 +4850,21 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/valuation-analyst-at-sthapatya-evaluators-actuaries-4497725642": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/chartered-accountant-at-u-b-g-company-4498887501": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/accountant-4496110637": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
