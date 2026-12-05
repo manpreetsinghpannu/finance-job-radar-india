@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 5 Dec, 21:50** (UK time) · **922 open roles** at 491 firms · the radar checks every board about once an hour.
+Updated **Sat 5 Dec, 22:52** (UK time) · **922 open roles** at 491 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 5 Dec, 21:41** · hourly scan · checked 100 boards · **0 new roles**
+**Sat 5 Dec, 22:42** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 5 Dec, 20:41** (2: Investment 1 · Consulting 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 5 December
 
-<sub>Nothing new at: 21:41</sub>
+<sub>Nothing new at: 22:42, 21:41</sub>
 
 <details>
 <summary><b>20:41</b> · hourly scan · <b>2 new</b> → Investment 1 · Consulting 1</summary>
@@ -1749,17 +1749,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Saturday 28 November
 
 <sub>Nothing new at: 23:42</sub>
-
-<details>
-<summary><b>22:43</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-28 | [Carbon Credit Management Expert](https://www.linkedin.com/jobs/view/carbon-credit-management-expert-at-ag-horizon-pvt-ltd-4495365606) | AG Horizon Pvt. Ltd. | Gurugram, Haryana, India |
-
-</details>
 
 ## All open roles by CV
 
