@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 5 Dec, 18:52** (UK time) · **921 open roles** at 491 firms · the radar checks every board about once an hour.
+Updated **Sat 5 Dec, 19:16** (UK time) · **921 open roles** at 491 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,20 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 5 Dec, 18:42** · hourly scan · checked 100 boards · **3 new roles**
+**Sat 5 Dec, 19:07** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-05 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-asian-hires-4497731467) | Asian Hires | Vadodara, Gujarat, India |
-| 2026-12-05 | [Global Finance Business Partner G&A](https://www.linkedin.com/jobs/view/global-finance-business-partner-g-a-at-syngenta-4497735933) | Syngenta | Pune/Pimpri-Chinchwad Area |
-
-### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-05 | [Property Research Analyst](https://www.linkedin.com/jobs/view/property-research-analyst-at-practomind-4498913397) | PractoMind | Bhubaneswar, Odisha, India |
+Nothing new this time. The last scan that found something was **Sat 5 Dec, 18:42** (3: Finance 2 · Equity 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -69,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 5 December
+
+<sub>Nothing new at: 19:07</sub>
 
 <details>
 <summary><b>18:42</b> · hourly scan · <b>3 new</b> → Finance 2 · Equity 1</summary>
@@ -1773,29 +1764,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-11-28 | [Associate Senior Financial Reporting Analyst](https://www.linkedin.com/jobs/view/associate-senior-financial-reporting-analyst-at-burns-mcdonnell-india-4470325038) | Burns & McDonnell India | Mumbai Metropolitan Region |
-
-</details>
-
-<details>
-<summary><b>19:01</b> · hourly scan · <b>3 new</b> → Finance 1 · Credit 1 · Other 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-28 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-vk-taneja-associates-4495373071) | VK TANEJA & ASSOCIATES | South Delhi, Delhi, India |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-28 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-abc-aditya-birla-housing-finance-limited-4463353657) | ABC - Aditya Birla Housing Finance Limited | Maharashtra, India |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-28 | [Monitoring and Evaluation Officer, South Asia Hub – Health Systems (Learning and Impact)](https://www.linkedin.com/jobs/view/monitoring-and-evaluation-officer-south-asia-hub-%E2%80%93-health-systems-learning-and-impact-at-path-4483333221) | PATH | Greater Delhi Area |
 
 </details>
 
