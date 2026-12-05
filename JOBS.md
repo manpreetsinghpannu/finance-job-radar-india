@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 5 Dec, 19:49** (UK time) · **920 open roles** at 491 firms · the radar checks every board about once an hour.
+Updated **Sat 5 Dec, 20:49** (UK time) · **922 open roles** at 491 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 5 Dec, 19:41** · hourly scan · checked 100 boards · **0 new roles**
+**Sat 5 Dec, 20:41** · hourly scan · checked 100 boards · **2 new roles**
 
-Nothing new this time. The last scan that found something was **Sat 5 Dec, 18:42** (3: Finance 2 · Equity 1); open it in the scan log below.
+### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-05 | [Private Equity AI Research Contributor](https://www.linkedin.com/jobs/view/private-equity-ai-research-contributor-at-aptura-4472334578) | Aptura | India |
+
+### Consulting CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-05 | [Financial Services Consulting Associate](https://www.linkedin.com/jobs/view/financial-services-consulting-associate-at-eide-bailly-4463907685) | Eide Bailly | Mumbai Metropolitan Region |
 
 ## Top picks for each CV
 
@@ -28,17 +38,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Wholesale Credit Risk Analyst](https://www.linkedin.com/jobs/view/wholesale-credit-risk-analyst-at-jpmorganchase-4490184706) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Counterparty Credit Risk (Analyst)](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Mumbai-Nirlon-Knowledge-Park-BX-9th--11-12-floor/Counterparty-Credit-Risk--Analyst-_JR-0000140471) · Barclays · Mumbai, Nirlon Knowledge Park (BX) 9th & · posted 2026-12-03
 
-**Equity CV** (64 matching)
+**Equity CV** (65 matching)
 
 1. [Institutional Equity Research Analyst- Defence](https://www.linkedin.com/jobs/view/institutional-equity-research-analyst-defence-at-moneylicious-investments-and-consulting-services-private-limited-4498172450) · MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED · Mumbai, Maharashtra, India · posted 2026-12-03
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-teamlease-edtech-4497123910) · TeamLease Edtech · Delhi, India · posted 2026-12-03
 
-**Investment (IB / PE) CV** (109 matching)
+**Investment (IB / PE) CV** (110 matching)
 
 1. [Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate](https://www.linkedin.com/jobs/view/assurance-financial-markets-valuation-private-equity-private-credit-associate-at-pwc-acceleration-center-india-4491920264) · PwC Acceleration Center India · Kolkata, West Bengal, India · posted 2026-11-20
 2. [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-sthapatya-evaluators-actuaries-4497725642) · Sthapatya Evaluators & Actuaries · Delhi, India · posted 2026-12-05
 
-**Consulting CV** (47 matching)
+**Consulting CV** (48 matching)
 
 1. [Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268549) · Kotak Mahindra Bank · Mumbai, Maharashtra, India · posted 2026-12-04
 2. [Corporate Strategy Analyst](https://www.linkedin.com/jobs/view/corporate-strategy-analyst-at-erm-4494246012) · ERM · Greater Kolkata Area · posted 2026-11-28
@@ -58,6 +68,23 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 5 December
+
+<details>
+<summary><b>20:41</b> · hourly scan · <b>2 new</b> → Investment 1 · Consulting 1</summary>
+
+#### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-05 | [Private Equity AI Research Contributor](https://www.linkedin.com/jobs/view/private-equity-ai-research-contributor-at-aptura-4472334578) | Aptura | India |
+
+#### Consulting CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-05 | [Financial Services Consulting Associate](https://www.linkedin.com/jobs/view/financial-services-consulting-associate-at-eide-bailly-4463907685) | Eide Bailly | Mumbai Metropolitan Region |
+
+</details>
 
 <sub>Nothing new at: 19:41, 19:07</sub>
 
@@ -1753,11 +1780,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 20:42</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (381)](#finance-fpa-cv-381) · [Credit (222)](#credit-cv-222) · [Equity (61)](#equity-cv-61) · [Investment (113)](#investment-ib--pe-cv-113) · [Consulting (35)](#consulting-cv-35) · [Real Estate (22)](#real-estate-cv-22) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (38)](#other-fits-no-cv-closely-may-still-be-worth-a-look-38)
+Everything matched so far, newest first within each CV: [Finance (381)](#finance-fpa-cv-381) · [Credit (222)](#credit-cv-222) · [Equity (61)](#equity-cv-61) · [Investment (114)](#investment-ib--pe-cv-114) · [Consulting (36)](#consulting-cv-36) · [Real Estate (22)](#real-estate-cv-22) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (38)](#other-fits-no-cv-closely-may-still-be-worth-a-look-38)
 
 ### Finance (FP&A) CV: 381
 
@@ -2438,12 +2463,13 @@ Everything matched so far, newest first within each CV: [Finance (381)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 113
+### Investment (IB / PE) CV: 114
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-05 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-sthapatya-evaluators-actuaries-4497725642) | Sthapatya Evaluators & Actuaries | Delhi, India |
 | 2026-12-05 | [Investment Banking AI Research Contributor](https://www.linkedin.com/jobs/view/investment-banking-ai-research-contributor-at-aptura-4472336627) | Aptura | India |
+| 2026-12-05 | [Private Equity AI Research Contributor](https://www.linkedin.com/jobs/view/private-equity-ai-research-contributor-at-aptura-4472334578) | Aptura | India |
 | 2026-12-04 | [Analyst - M&A (Remote)](https://www.linkedin.com/jobs/view/analyst-m-a-remote-at-joblet-ai-4496116333) | Joblet-AI | Bangalore Urban, Karnataka, India |
 | 2026-12-04 | [M&A- Integration and Separation](https://www.linkedin.com/jobs/view/m-a-integration-and-separation-mumbai-chennai-bangalore-at-kpmg-india-4498517333) | KPMG India | Mumbai |
 | 2026-12-04 | [Private Equity Fund Accounting - Immediate Joiners](https://www.linkedin.com/jobs/view/private-equity-fund-accounting-immediate-joiners-at-ces-4497681117) | CES | Hyderabad, Telangana, India |
@@ -2556,10 +2582,11 @@ Everything matched so far, newest first within each CV: [Finance (381)](#finance
 | 2026-11-07 | [Consultant, Valuation Services](https://www.linkedin.com/jobs/view/consultant-valuation-services-at-kroll-4469776072) | Kroll | Mumbai Metropolitan Region |
 | — | [Associate/Senior Associate, Private Equity Capital Solutions (Based in New York)](https://jobs.temasek.com.sg/job/New-York-AssociateSenior-Associate%2C-Private-Equity-Capital-Solutions-%28Based-in-New-York%29-NY-10152/1374510657/) | Temasek |  |
 
-### Consulting CV: 35
+### Consulting CV: 36
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-05 | [Financial Services Consulting Associate](https://www.linkedin.com/jobs/view/financial-services-consulting-associate-at-eide-bailly-4463907685) | Eide Bailly | Mumbai Metropolitan Region |
 | 2026-12-04 | [Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268549) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | 2026-12-04 | [Associate - Quantitative Insights Analytics & Advisory (QIAA)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210812842) | JPMorgan Chase | Mumbai, Maharashtra, India |
 | 2026-12-04 | [Associate - Quantitative Insights Analytics & Advisory (QIAA)](https://www.linkedin.com/jobs/view/associate-quantitative-insights-analytics-advisory-qiaa-at-jpmorganchase-4498554880) | JPMorganChase | Mumbai, Maharashtra, India |
@@ -2722,7 +2749,7 @@ Everything matched so far, newest first within each CV: [Finance (381)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>102 roles taken off the list because the firm closed the posting</summary>
+<summary>101 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2827,6 +2854,5 @@ Everything matched so far, newest first within each CV: [Finance (381)](#finance
 | Sun 29 Nov, 05:49 | Chartered Accountant | HAIR RAP BY YOYO |
 | Sat 28 Nov, 23:45 | Wholesale Credit Risk Support Intermediate Analyst | Citi |
 | Sat 28 Nov, 23:45 | Fund Accounting Specialist | Citi |
-| Sat 28 Nov, 20:43 | Fund Accounting Supervisor | Intellectual Capital HR Consulting Pvt. Ltd. |
 
 </details>

@@ -1451,5 +1451,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/global-finance-business-partner-g-a-at-syngenta-4497735933 | Syngenta | Global Finance Business Partner G&A | Pune/Pimpri-Chinchwad Area | posted: 2026-12-05 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/property-research-analyst-at-practomind-4498913397 | PractoMind | Property Research Analyst | Bhubaneswar, Odisha, India | posted: 2026-12-05 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-asian-hires-4497731467 | Asian Hires | Financial Analyst | Vadodara, Gujarat, India | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-services-consulting-associate-at-eide-bailly-4463907685 | Eide Bailly | Financial Services Consulting Associate | Mumbai Metropolitan Region | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/private-equity-ai-research-contributor-at-aptura-4472334578 | Aptura | Private Equity AI Research Contributor | India | posted: 2026-12-05 | note: via LinkedIn
 
 ## Processed

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T19:49:51.934Z",
+ "generated_at": "2026-12-05T20:49:12.262Z",
  "order": [
   "finance",
   "credit",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 64,
+   "matching": 65,
    "picks": [
     {
      "title": "Institutional Equity Research Analyst- Defence",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 109,
+   "matching": 110,
    "picks": [
     {
      "title": "Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate",
@@ -156,7 +156,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 47,
+   "matching": 48,
    "picks": [
     {
      "title": "Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739",
@@ -4850,6 +4850,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/financial-services-consulting-associate-at-eide-bailly-4463907685": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/private-equity-ai-research-contributor-at-aptura-4472334578": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 14
   }
  }
 }
