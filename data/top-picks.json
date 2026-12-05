@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T17:52:27.573Z",
+ "generated_at": "2026-12-05T18:52:41.536Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 329,
+   "matching": 331,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -187,7 +187,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 50,
+   "matching": 51,
    "picks": [
     {
      "title": "CRE Analyst – US Real Estate Investments & Asset Management",
@@ -4611,11 +4611,6 @@
    "cv": "Equity CV",
    "score": 29
   },
-  "https://www.linkedin.com/jobs/view/technical-research-analyst-forex-comex-at-techturtle-consultant-4495486800": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/financial-analyst-4497670219": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4845,6 +4840,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/global-finance-business-partner-g-a-at-syngenta-4497735933": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/property-research-analyst-at-practomind-4498913397": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-at-asian-hires-4497731467": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }
