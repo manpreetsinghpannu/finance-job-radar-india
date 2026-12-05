@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 5 Dec, 23:22** (UK time) · **921 open roles** at 490 firms · the radar checks every board about once an hour.
+Updated **Sat 5 Dec, 23:54** (UK time) · **919 open roles** at 490 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 5 Dec, 23:13** · hourly scan · checked 100 boards · **0 new roles**
+**Sat 5 Dec, 23:43** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 5 Dec, 20:41** (2: Investment 1 · Consulting 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 5 December
 
-<sub>Nothing new at: 23:13, 22:42, 21:41</sub>
+<sub>Nothing new at: 23:43, 23:13, 22:42, 21:41</sub>
 
 <details>
 <summary><b>20:41</b> · hourly scan · <b>2 new</b> → Investment 1 · Consulting 1</summary>
@@ -1746,13 +1746,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 00:56</sub>
 
-### Saturday 28 November
-
-<sub>Nothing new at: 23:42</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (380)](#finance-fpa-cv-380) · [Credit (222)](#credit-cv-222) · [Equity (61)](#equity-cv-61) · [Investment (114)](#investment-ib--pe-cv-114) · [Consulting (36)](#consulting-cv-36) · [Real Estate (22)](#real-estate-cv-22) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (38)](#other-fits-no-cv-closely-may-still-be-worth-a-look-38)
+Everything matched so far, newest first within each CV: [Finance (380)](#finance-fpa-cv-380) · [Credit (220)](#credit-cv-220) · [Equity (61)](#equity-cv-61) · [Investment (114)](#investment-ib--pe-cv-114) · [Consulting (36)](#consulting-cv-36) · [Real Estate (22)](#real-estate-cv-22) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (38)](#other-fits-no-cv-closely-may-still-be-worth-a-look-38)
 
 ### Finance (FP&A) CV: 380
 
@@ -2139,7 +2135,7 @@ Everything matched so far, newest first within each CV: [Finance (380)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 222
+### Credit CV: 220
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2322,14 +2318,12 @@ Everything matched so far, newest first within each CV: [Finance (380)](#finance
 | 2026-11-12 | [Credit Executive_Tractors and Farm Equipments (TFE)-Credit_Thane](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/274963) | Kotak Mahindra Bank | Thane, Maharashtra, India |
 | 2026-11-12 | [Quantitative Analytics Market Risk Modeler](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Mumbai-Nirlon-Knowledge-Park-BX-9th--11-12-floor/Quantitative-Analytics-Market-Risk-Modeler_JR-0000128143-1) | Barclays | Mumbai, Nirlon Knowledge Park (BX) 9th & 11-12 flo |
 | 2026-11-12 | [Associate Consultant - Debt](https://www.linkedin.com/jobs/view/associate-consultant-debt-at-kpmg-india-4472328250) | KPMG India | Gurgaon, Haryana, India |
-| 2026-11-12 | [Market Risk Officer](https://www.linkedin.com/jobs/view/market-risk-officer-at-bnp-paribas-4490360717) | BNP Paribas | Mumbai, Maharashtra, India |
 | 2026-11-12 | [Liquidity Risk Reporting - BA4](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Chennai-DLF-IT-Park/Liquidity-Risk-Reporting---BA4_JR-0000137572) | Barclays | Chennai, DLF IT Park |
 | 2026-11-11 | [Credit Analyst - SME BWC](https://www.linkedin.com/jobs/view/credit-analyst-sme-bwc-at-standard-chartered-india-4488655744) | Standard Chartered India | Mumbai Metropolitan Region |
 | 2026-11-11 | [Credit Analyst-FIG](https://careers.idfcfirst.bank.in/global/en/job/P-231313/Credit-Analyst-FIG) | IDFC FIRST Bank | Mumbai, Maharashtra, India |
 | 2026-11-11 | [Credit Analyst_Support Services-Credit_New Delhi](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/274782) | Kotak Mahindra Bank | Delhi, India |
 | 2026-11-11 | [Post-Trade Services & Risk Analyst– India](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Bangalore---Bagmane-Tridib/Post-Trade-Services---Risk-Analyst--India_34967-1) | CME Group | Bangalore - Bagmane Tridib |
 | 2026-11-11 | [Analyst - Credit Analysis](https://www.linkedin.com/jobs/view/analyst-credit-analysis-at-first-citizens-india-4489949406) | First Citizens India | Bengaluru, Karnataka, India |
-| 2026-11-11 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-swiss-re-4488683607) | Swiss Re | Bengaluru, Karnataka, India |
 | 2026-11-11 | [Associate - Credit Analysis + Hedge Funds](https://www.linkedin.com/jobs/view/associate-credit-analysis-%2B-hedge-funds-4489691679) | Company | Mumbai, Maharashtra, India |
 | 2026-11-11 | [Structured Credit](https://www.linkedin.com/jobs/view/structured-credit-at-tipsons-group-4489942074) | Tipsons Group | Mumbai, Maharashtra, India |
 | — | [FS - RC - FSRM - CSTC - CREDIT RISK MGMT _Wholesale Credit Quality Assurance- SENIOR_MUM](https://careers.ey.com/ey/job/Mumbai-FS-RC-FSRM-CSTC-CREDIT-RISK-MGMT-_Wholesale-Credit-Quality-Assurance-SENIOR_MUM-MH-400072/1436448233/) | EY | Mumbai |
@@ -2722,6 +2716,8 @@ Everything matched so far, newest first within each CV: [Finance (380)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 5 Dec, 23:53 | Risk Analyst | Swiss Re |
+| Sat 5 Dec, 23:46 | Market Risk Officer | BNP Paribas |
 | Sat 5 Dec, 23:17 | FP&A Analyst | Equiniti |
 | Sat 5 Dec, 19:42 | Investment Banking Professional (Remote) | Crewlia |
 | Sat 5 Dec, 18:46 | Technical Research Analyst (Forex/Comex) | TechTurtle Consultant |
@@ -2822,7 +2818,5 @@ Everything matched so far, newest first within each CV: [Finance (380)](#finance
 | Sun 29 Nov, 20:02 | Consultant-Finance Transformation Pune | KPMG India |
 | Sun 29 Nov, 15:43 | Product Research Analyst -1 to 3 years of experience in investment research, financial advisory - CA with CFA level 2&3( Nariman Point - Mumbai) | Talent Corner HR Services Pvt Ltd |
 | Sun 29 Nov, 05:49 | Chartered Accountant | HAIR RAP BY YOYO |
-| Sat 28 Nov, 23:45 | Wholesale Credit Risk Support Intermediate Analyst | Citi |
-| Sat 28 Nov, 23:45 | Fund Accounting Specialist | Citi |
 
 </details>

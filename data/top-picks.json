@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T23:22:34.560Z",
+ "generated_at": "2026-12-05T23:54:01.774Z",
  "order": [
   "finance",
   "credit",
@@ -856,11 +856,6 @@
    "cv": "Credit CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/risk-analyst-at-swiss-re-4488683607": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-gallagher-mohan-4482054940": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -1105,11 +1100,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/market-risk-officer-at-bnp-paribas-4490360717": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/financial-planning-and-analysis-analyst-at-abb-4490365454": {
    "id": "finance",
