@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 6 Dec, 04:11** (UK time) · **918 open roles** at 489 firms · the radar checks every board about once an hour.
+Updated **Sun 6 Dec, 04:50** (UK time) · **917 open roles** at 488 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 6 Dec, 04:01** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 6 Dec, 04:41** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 5 Dec, 20:41** (2: Investment 1 · Consulting 1); open it in the scan log below.
 
@@ -18,7 +18,7 @@ Nothing new this time. The last scan that found something was **Sat 5 Dec, 20:41
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (323 matching)
+**Finance (FP&A) CV** (322 matching)
 
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 6 December
 
-<sub>Nothing new at: 04:01, 02:41, 01:43, 00:42</sub>
+<sub>Nothing new at: 04:41, 04:01, 02:41, 01:43, 00:42</sub>
 
 ### Saturday 5 December
 
@@ -299,13 +299,12 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>12:42</b> · hourly scan · <b>3 new</b> → Finance 2 · Credit 1</summary>
+<summary><b>12:42</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
 
-#### Finance (FP&A) CV: 2
+#### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-04 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-aritra-partners-4496110033) | Aritra Partners | Mumbai, Maharashtra, India |
 | 2026-12-04 | [Treasury Payments & Reconciliations - Mumbai](https://www.linkedin.com/jobs/view/treasury-payments-reconciliations-mumbai-at-interpolitan-money-4498531129) | Interpolitan Money | Mumbai Metropolitan Region |
 
 #### Credit CV: 1
@@ -313,6 +312,8 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-04 | [Banking Operations Analyst -Credit Bureau Dispute](https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Banking-Operations-Analyst--Credit-Bureau-Dispute_26990751) | Citi | Pune Maharashtra India |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1724,13 +1725,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 09:42, 09:05, 07:41, 06:41, 05:42, 04:42</sub>
+<sub>Nothing new at: 09:42, 09:05, 07:41, 06:41, 05:42</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (380)](#finance-fpa-cv-380) · [Credit (219)](#credit-cv-219) · [Equity (61)](#equity-cv-61) · [Investment (114)](#investment-ib--pe-cv-114) · [Consulting (36)](#consulting-cv-36) · [Real Estate (22)](#real-estate-cv-22) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (38)](#other-fits-no-cv-closely-may-still-be-worth-a-look-38)
+Everything matched so far, newest first within each CV: [Finance (379)](#finance-fpa-cv-379) · [Credit (219)](#credit-cv-219) · [Equity (61)](#equity-cv-61) · [Investment (114)](#investment-ib--pe-cv-114) · [Consulting (36)](#consulting-cv-36) · [Real Estate (22)](#real-estate-cv-22) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (38)](#other-fits-no-cv-closely-may-still-be-worth-a-look-38)
 
-### Finance (FP&A) CV: 380
+### Finance (FP&A) CV: 379
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1747,7 +1748,6 @@ Everything matched so far, newest first within each CV: [Finance (380)](#finance
 | 2026-12-04 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-check-point-software-4498298466) | Check Point Software | Bengaluru, Karnataka, India |
 | 2026-12-04 | [Operations Analyst - Middle Office - Collaterals / Cash Settlement / Treasury / Trade Confirmations / Swift Payments](https://www.linkedin.com/jobs/view/operations-analyst-middle-office-collaterals-cash-settlement-treasury-trade-confirmations-swift-payments-at-the-citco-group-limited-4496143226) | The Citco Group Limited | Pune Division, Maharashtra, India |
 | 2026-12-04 | [Chartered Accountant – Business & Financial Advisory](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-business-financial-advisory-4495793057) | Prosperion Consulting | Mumbai, Maharashtra, India |
-| 2026-12-04 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-aritra-partners-4496110033) | Aritra Partners | Mumbai, Maharashtra, India |
 | 2026-12-04 | [Treasury Payments & Reconciliations - Mumbai](https://www.linkedin.com/jobs/view/treasury-payments-reconciliations-mumbai-at-interpolitan-money-4498531129) | Interpolitan Money | Mumbai Metropolitan Region |
 | 2026-12-04 | [Assurance – Financial Market - Treasury – Associate 2](https://www.linkedin.com/jobs/view/assurance-%E2%80%93-financial-market-treasury-%E2%80%93-associate-2-at-pwc-acceleration-center-india-4425790036) | PwC Acceleration Center India | Kolkata, West Bengal, India |
 | 2026-12-04 | [Chartered Accountant -( Finance & accounts, and Credit & Risk Analysis)](https://www.linkedin.com/jobs/view/chartered-accountant-finance-accounts-and-credit-risk-analysis-at-sree-murali-mohana-boiled-raw-rice-mill-private-limited-4495776352) | Sree Murali Mohana Boiled & Raw Rice Mill Private Limited | Kakinada, Andhra Pradesh, India |
@@ -2691,10 +2691,11 @@ Everything matched so far, newest first within each CV: [Finance (380)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>103 roles taken off the list because the firm closed the posting</summary>
+<summary>104 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 6 Dec, 04:43 | Chartered Accountant | Aritra Partners |
 | Sun 6 Dec, 04:09 | Credit Risk Modeler | Ford Motor Company |
 | Sat 5 Dec, 23:53 | Risk Analyst | Swiss Re |
 | Sat 5 Dec, 23:46 | Market Risk Officer | BNP Paribas |
