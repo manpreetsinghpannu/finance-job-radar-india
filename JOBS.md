@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 6 Dec, 12:53** (UK time) · **921 open roles** at 491 firms · the radar checks every board about once an hour.
+Updated **Sun 6 Dec, 13:31** (UK time) · **920 open roles** at 491 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 6 Dec, 12:41** · hourly scan · checked 100 boards · **1 new role**
+**Sun 6 Dec, 13:23** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-06 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-engie-india-4498968482) | ENGIE India | Pune City, Maharashtra, India |
+Nothing new this time. The last scan that found something was **Sun 6 Dec, 12:41** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 6 December
+
+<sub>Nothing new at: 13:23</sub>
 
 <details>
 <summary><b>12:41</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1722,7 +1720,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (382)](#finance-fpa-cv-382) · [Credit (219)](#credit-cv-219) · [Equity (61)](#equity-cv-61) · [Investment (114)](#investment-ib--pe-cv-114) · [Consulting (36)](#consulting-cv-36) · [Real Estate (22)](#real-estate-cv-22) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (39)](#other-fits-no-cv-closely-may-still-be-worth-a-look-39)
+Everything matched so far, newest first within each CV: [Finance (382)](#finance-fpa-cv-382) · [Credit (219)](#credit-cv-219) · [Equity (61)](#equity-cv-61) · [Investment (113)](#investment-ib--pe-cv-113) · [Consulting (36)](#consulting-cv-36) · [Real Estate (22)](#real-estate-cv-22) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (39)](#other-fits-no-cv-closely-may-still-be-worth-a-look-39)
 
 ### Finance (FP&A) CV: 382
 
@@ -2401,7 +2399,7 @@ Everything matched so far, newest first within each CV: [Finance (382)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 114
+### Investment (IB / PE) CV: 113
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2493,7 +2491,6 @@ Everything matched so far, newest first within each CV: [Finance (382)](#finance
 | 2026-11-13 | [Capital Markets Operations Analyst](https://www.linkedin.com/jobs/view/capital-markets-operations-analyst-at-accenture-in-india-4490736892) | Accenture in India | Bengaluru, Karnataka, India |
 | 2026-11-13 | [Capital Markets Operations Specialist](https://www.linkedin.com/jobs/view/capital-markets-operations-specialist-at-accenture-in-india-4490748429) | Accenture in India | Bengaluru, Karnataka, India |
 | — | [Associate - SaT - TMT - SaT - TCF - M&A Advisory - Mumbai](https://careers.ey.com/ey/job/Mumbai-Associate-SaT-TMT-SaT-TCF-M&A-Advisory-Mumbai-MH-400028/1456692633/) | EY | Mumbai |
-| 2026-11-12 | [Valuation Controller - Anayst](https://www.linkedin.com/jobs/view/valuation-controller-anayst-at-jpmorganchase-4482170388) | JPMorganChase | Mumbai, Maharashtra, India |
 | 2026-11-12 | [IN_Associate_FDD_Transaction Services_Advisory_Bangalore](https://www.linkedin.com/jobs/view/in-associate-fdd-transaction-services-advisory-bangalore-at-pwc-india-4490342228) | PwC India | Bengaluru, Karnataka, India |
 | 2026-11-12 | [BD and M&A (Roads)](https://www.linkedin.com/jobs/view/bd-and-m-a-roads-at-adani-group-4463044452) | Adani Group | Ahmedabad, Gujarat, India |
 | 2026-11-12 | [Capital Markets Operations Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Operations-Analyst_AIOC-S01674472-1) | Accenture | Bengaluru |
@@ -2688,10 +2685,11 @@ Everything matched so far, newest first within each CV: [Finance (382)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>104 roles taken off the list because the firm closed the posting</summary>
+<summary>105 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 6 Dec, 13:24 | Valuation Controller - Anayst | JPMorganChase |
 | Sun 6 Dec, 11:54 | Analyst 2 - Financial Planning & Analysis | Newmark |
 | Sun 6 Dec, 04:43 | Chartered Accountant | Aritra Partners |
 | Sun 6 Dec, 04:09 | Credit Risk Modeler | Ford Motor Company |

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T12:53:19.660Z",
+ "generated_at": "2026-12-06T13:31:24.782Z",
  "order": [
   "finance",
   "credit",
@@ -970,11 +970,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/valuation-controller-anayst-at-jpmorganchase-4482170388": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/financial-planning-and-analysis-analyst-at-imi-4473548161": {
    "id": "finance",
