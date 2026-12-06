@@ -1453,5 +1453,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-asian-hires-4497731467 | Asian Hires | Financial Analyst | Vadodara, Gujarat, India | posted: 2026-12-05 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-services-consulting-associate-at-eide-bailly-4463907685 | Eide Bailly | Financial Services Consulting Associate | Mumbai Metropolitan Region | posted: 2026-12-05 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/private-equity-ai-research-contributor-at-aptura-4472334578 | Aptura | Private Equity AI Research Contributor | India | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/cost-works-accountant-4497724763 | B. C. MISTRY & ASSOCIATES | Cost & Works Accountant | Gangrar, Rajasthan, India | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountants-executive-at-dawn-dusk-advisors-4497723911 | Dawn & Dusk Advisors | Accountants Executive | Gurugram, Haryana, India | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-4498879523 | Shanuga Spices Private Limited | Financial Accountant | Pune/Pimpri-Chinchwad Area | posted: 2026-12-06 | note: via LinkedIn
 
 ## Processed

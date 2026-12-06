@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T08:54:05.630Z",
+ "generated_at": "2026-12-06T09:47:41.335Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 322,
+   "matching": 324,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -4835,6 +4835,21 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/cost-works-accountant-4497724763": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/accountants-executive-at-dawn-dusk-advisors-4497723911": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/financial-accountant-4498879523": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
