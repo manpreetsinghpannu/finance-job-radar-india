@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 6 Dec, 04:50** (UK time) · **917 open roles** at 488 firms · the radar checks every board about once an hour.
+Updated **Sun 6 Dec, 05:50** (UK time) · **917 open roles** at 488 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 6 Dec, 04:41** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 6 Dec, 05:40** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 5 Dec, 20:41** (2: Investment 1 · Consulting 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 6 December
 
-<sub>Nothing new at: 04:41, 04:01, 02:41, 01:43, 00:42</sub>
+<sub>Nothing new at: 05:40, 04:41, 04:01, 02:41, 01:43, 00:42</sub>
 
 ### Saturday 5 December
 
@@ -1725,7 +1725,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 09:42, 09:05, 07:41, 06:41, 05:42</sub>
+<sub>Nothing new at: 09:42, 09:05, 07:41, 06:41</sub>
 
 ## All open roles by CV
 
@@ -2691,7 +2691,7 @@ Everything matched so far, newest first within each CV: [Finance (379)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>104 roles taken off the list because the firm closed the posting</summary>
+<summary>103 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2798,6 +2798,5 @@ Everything matched so far, newest first within each CV: [Finance (379)](#finance
 | Sun 29 Nov, 20:40 | Capital Markets Services Analyst | Accenture |
 | Sun 29 Nov, 20:02 | Consultant-Finance Transformation Pune | KPMG India |
 | Sun 29 Nov, 15:43 | Product Research Analyst -1 to 3 years of experience in investment research, financial advisory - CA with CFA level 2&3( Nariman Point - Mumbai) | Talent Corner HR Services Pvt Ltd |
-| Sun 29 Nov, 05:49 | Chartered Accountant | HAIR RAP BY YOYO |
 
 </details>
