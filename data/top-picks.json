@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T02:54:09.674Z",
+ "generated_at": "2026-12-06T03:50:31.988Z",
  "order": [
   "finance",
   "credit",
@@ -550,11 +550,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 6
-  },
-  "https://www.linkedin.com/jobs/view/credit-risk-modeler-at-ford-motor-company-4488893634": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/holt-production-model-research-analyst-at-ubs-4487947088": {
    "id": "equity",
