@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T15:52:41.414Z",
+ "generated_at": "2026-12-06T16:52:08.343Z",
  "order": [
   "finance",
   "credit",
@@ -4850,6 +4850,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/quantitative-analyst-at-godrej-asset-management-4496402728": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
