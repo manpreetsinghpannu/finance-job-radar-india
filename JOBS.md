@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 6 Dec, 13:31** (UK time) · **920 open roles** at 491 firms · the radar checks every board about once an hour.
+Updated **Sun 6 Dec, 13:53** (UK time) · **921 open roles** at 492 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,20 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 6 Dec, 13:23** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 6 Dec, 13:42** · hourly scan · checked 100 boards · **2 new roles**
 
-Nothing new this time. The last scan that found something was **Sun 6 Dec, 12:41** (1: Finance 1); open it in the scan log below.
+### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-06 | [Cost Accountant](https://www.linkedin.com/jobs/view/cost-accountant-at-buckman-4436828167) | Buckman | Chennai, Tamil Nadu, India |
+| 2026-12-06 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-clarivate-4469383596) | Clarivate | Noida, Uttar Pradesh, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (326 matching)
+**Finance (FP&A) CV** (327 matching)
 
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
@@ -60,6 +65,18 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Sunday 6 December
 
 <sub>Nothing new at: 13:23</sub>
+
+<details>
+<summary><b>13:42</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-06 | [Cost Accountant](https://www.linkedin.com/jobs/view/cost-accountant-at-buckman-4436828167) | Buckman | Chennai, Tamil Nadu, India |
+| 2026-12-06 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-clarivate-4469383596) | Clarivate | Noida, Uttar Pradesh, India |
+
+</details>
 
 <details>
 <summary><b>12:41</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1716,13 +1733,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 13:42</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (382)](#finance-fpa-cv-382) · [Credit (219)](#credit-cv-219) · [Equity (61)](#equity-cv-61) · [Investment (113)](#investment-ib--pe-cv-113) · [Consulting (36)](#consulting-cv-36) · [Real Estate (22)](#real-estate-cv-22) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (39)](#other-fits-no-cv-closely-may-still-be-worth-a-look-39)
+Everything matched so far, newest first within each CV: [Finance (383)](#finance-fpa-cv-383) · [Credit (219)](#credit-cv-219) · [Equity (61)](#equity-cv-61) · [Investment (113)](#investment-ib--pe-cv-113) · [Consulting (36)](#consulting-cv-36) · [Real Estate (22)](#real-estate-cv-22) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (39)](#other-fits-no-cv-closely-may-still-be-worth-a-look-39)
 
-### Finance (FP&A) CV: 382
+### Finance (FP&A) CV: 383
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1730,6 +1745,8 @@ Everything matched so far, newest first within each CV: [Finance (382)](#finance
 | 2026-12-06 | [Cost & Works Accountant](https://www.linkedin.com/jobs/view/cost-works-accountant-4497724763) | B. C. MISTRY & ASSOCIATES | Gangrar, Rajasthan, India |
 | 2026-12-06 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-4498879523) | Shanuga Spices Private Limited | Pune/Pimpri-Chinchwad Area |
 | 2026-12-06 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-pyne-co-4497783604) | Pyne & Co. | Kolkata metropolitan area, West Bengal, India |
+| 2026-12-06 | [Cost Accountant](https://www.linkedin.com/jobs/view/cost-accountant-at-buckman-4436828167) | Buckman | Chennai, Tamil Nadu, India |
+| 2026-12-06 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-clarivate-4469383596) | Clarivate | Noida, Uttar Pradesh, India |
 | 2026-12-05 | [Financial analyst trainee](https://www.linkedin.com/jobs/view/financial-analyst-trainee-at-vinayaka-mission-super-speciality-hospitals-private-limited-4495771759) | VINAYAKA MISSION SUPER SPECIALITY HOSPITALS PRIVATE LIMITED | Erode, Tamil Nadu, India |
 | 2026-12-05 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-servicenow-4498886724) | ServiceNow | Hyderabad, Telangana, India |
 | 2026-12-05 | [Analyst FP&A](https://www.linkedin.com/jobs/view/analyst-fp-a-at-empower-india-4497740178) | Empower India | Bengaluru, Karnataka, India |
@@ -1826,7 +1843,6 @@ Everything matched so far, newest first within each CV: [Finance (382)](#finance
 | 2026-11-27 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-american-express-4495093687) | American Express | Gurugram, Haryana, India |
 | 2026-11-27 | [Plant Finance Analyst](https://www.linkedin.com/jobs/view/plant-finance-analyst-at-mondel%C4%93z-international-4480348368) | Mondelēz International | Gwalior, Madhya Pradesh, India |
 | 2026-11-27 | [Data / Financial Analyst (Microsoft Dynamics GP) - Remote](https://www.linkedin.com/jobs/view/data-financial-analyst-microsoft-dynamics-gp-remote-at-kake-4493898437) | Kake | Hyderabad, Telangana, India |
-| 2026-11-27 | [Commercial & FP&A Analyst](https://www.linkedin.com/jobs/view/commercial-fp-a-analyst-at-cargo-players-4495326351) | Cargo Players | New Delhi, Delhi, India |
 | 2026-11-27 | [FP&A](https://www.linkedin.com/jobs/view/fp-a-at-done-4495072620) | &Done | Gurugram, Haryana, India |
 | 2026-11-27 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-cushman-wakefield-4495595415) | Cushman & Wakefield | Gurgaon, Haryana, India |
 | 2026-11-27 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-yum%21-brands-4485835589) | Yum! Brands | Gurugram, Haryana, India |
@@ -2685,11 +2701,12 @@ Everything matched so far, newest first within each CV: [Finance (382)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>105 roles taken off the list because the firm closed the posting</summary>
+<summary>106 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sun 6 Dec, 13:24 | Valuation Controller - Anayst | JPMorganChase |
+| Sun 6 Dec, 13:45 | Commercial & FP&A Analyst | Cargo Players |
+| Sun 6 Dec, 13:44 | Valuation Controller - Anayst | JPMorganChase |
 | Sun 6 Dec, 11:54 | Analyst 2 - Financial Planning & Analysis | Newmark |
 | Sun 6 Dec, 04:43 | Chartered Accountant | Aritra Partners |
 | Sun 6 Dec, 04:09 | Credit Risk Modeler | Ford Motor Company |

@@ -1458,5 +1458,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-4498879523 | Shanuga Spices Private Limited | Financial Accountant | Pune/Pimpri-Chinchwad Area | posted: 2026-12-06 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-pyne-co-4497783604 | Pyne & Co. | Accountant | Kolkata metropolitan area, West Bengal, India | posted: 2026-12-06 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-engie-india-4498968482 | ENGIE India | Financial Analyst | Pune City, Maharashtra, India | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/cost-accountant-at-buckman-4436828167 | Buckman | Cost Accountant | Chennai, Tamil Nadu, India | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-clarivate-4469383596 | Clarivate | Accountant | Noida, Uttar Pradesh, India | posted: 2026-12-06 | note: via LinkedIn
 
 ## Processed
