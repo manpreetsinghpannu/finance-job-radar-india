@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T19:53:45.747Z",
+ "generated_at": "2026-12-06T20:52:43.221Z",
  "order": [
   "finance",
   "credit",
@@ -187,21 +187,8 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 50,
+   "matching": 49,
    "picks": [
-    {
-     "title": "CRE Analyst – US Real Estate Investments & Asset Management",
-     "company": "Magma Consultancy",
-     "location": "India",
-     "posted": "2026-12-03",
-     "url": "https://www.linkedin.com/jobs/view/cre-analyst-%E2%80%93-us-real-estate-investments-asset-management-at-magma-consultancy-4495730009",
-     "score": 20,
-     "why": [
-      "Real Estate",
-      "Asset Management"
-     ],
-     "sponsor": null
-    },
     {
      "title": "Property Accountant, Commercial Real Estate",
      "company": "Versatile Club Employer of Record",
@@ -211,6 +198,18 @@
      "score": 20,
      "why": [
       "Real Estate",
+      "Property"
+     ],
+     "sponsor": null
+    },
+    {
+     "title": "Property Research Analyst",
+     "company": "PractoMind",
+     "location": "Bhubaneswar, Odisha, India",
+     "posted": "2026-12-05",
+     "url": "https://www.linkedin.com/jobs/view/property-research-analyst-at-practomind-4498913397",
+     "score": 18,
+     "why": [
       "Property"
      ],
      "sponsor": null
@@ -1022,11 +1021,6 @@
    "score": 15
   },
   "https://www.linkedin.com/jobs/view/fund-accountant-at-csc-4488522065": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/fund-accounting-analyst2-c10-at-citi-4489203496": {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 10
@@ -4580,11 +4574,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/cre-analyst-%E2%80%93-us-real-estate-investments-asset-management-at-magma-consultancy-4495730009": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 20
   },
   "https://www.linkedin.com/jobs/view/global-markets-services-fp-a-digital-transformation-analyst-at-ge-healthcare-4498241874": {
    "id": "finance",

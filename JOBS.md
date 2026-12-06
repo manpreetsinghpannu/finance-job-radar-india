@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 6 Dec, 19:53** (UK time) · **925 open roles** at 497 firms · the radar checks every board about once an hour.
+Updated **Sun 6 Dec, 20:52** (UK time) · **923 open roles** at 497 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 6 Dec, 19:42** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 6 Dec, 20:41** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sun 6 Dec, 18:47** (4: Finance 1 · Equity 2 · Consulting 1); open it in the scan log below.
 
@@ -43,10 +43,10 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268549) · Kotak Mahindra Bank · Mumbai, Maharashtra, India · posted 2026-12-04
 2. [Corporate Strategy Analyst](https://www.linkedin.com/jobs/view/corporate-strategy-analyst-at-erm-4494246012) · ERM · Greater Kolkata Area · posted 2026-11-28
 
-**Real Estate CV** (50 matching)
+**Real Estate CV** (49 matching)
 
-1. [CRE Analyst – US Real Estate Investments & Asset Management](https://www.linkedin.com/jobs/view/cre-analyst-%E2%80%93-us-real-estate-investments-asset-management-at-magma-consultancy-4495730009) · Magma Consultancy · India · posted 2026-12-03
-2. [Property Accountant, Commercial Real Estate](https://www.linkedin.com/jobs/view/property-accountant-commercial-real-estate-at-versatile-club-employer-of-record-4493750532) · Versatile Club Employer of Record · India · posted 2026-11-23
+1. [Property Accountant, Commercial Real Estate](https://www.linkedin.com/jobs/view/property-accountant-commercial-real-estate-at-versatile-club-employer-of-record-4493750532) · Versatile Club Employer of Record · India · posted 2026-11-23
+2. [Property Research Analyst](https://www.linkedin.com/jobs/view/property-research-analyst-at-practomind-4498913397) · PractoMind · Bhubaneswar, Odisha, India · posted 2026-12-05
 
 **Fund CV (written for India; tweak the header for UK roles)** (49 matching)
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 6 December
 
-<sub>Nothing new at: 19:42</sub>
+<sub>Nothing new at: 20:41, 19:42</sub>
 
 <details>
 <summary><b>18:47</b> · hourly scan · <b>4 new</b> → Finance 1 · Equity 2 · Consulting 1</summary>
@@ -555,20 +555,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 21:40</sub>
-
-<details>
-<summary><b>20:42</b> · hourly scan · <b>1 new</b> → Real Estate 1</summary>
-
-#### Real Estate CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-03 | [CRE Analyst – US Real Estate Investments & Asset Management](https://www.linkedin.com/jobs/view/cre-analyst-%E2%80%93-us-real-estate-investments-asset-management-at-magma-consultancy-4495730009) | Magma Consultancy | India |
-
-</details>
-
-<sub>Nothing new at: 19:41, 18:41</sub>
+<sub>Nothing new at: 21:40, 20:42, 19:41, 18:41</sub>
 
 <details>
 <summary><b>17:41</b> · hourly scan · <b>1 new</b> → Fund 1</summary>
@@ -1696,37 +1683,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 22:40, 21:43</sub>
 
-<details>
-<summary><b>20:40</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-29 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-flexing-it%C2%AE-4496096211) | Flexing It® | Mumbai, Maharashtra, India |
-
-</details>
-
-<details>
-<summary><b>20:00</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-29 | [Financial Reporting Analyst](https://www.linkedin.com/jobs/view/financial-reporting-analyst-at-bisways-consulting-group-4495610763) | BISWAYS CONSULTING GROUP | Chennai, Tamil Nadu, India |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-29 | [ACH- Credit - SME Retail - Hyderabad](https://www.linkedin.com/jobs/view/ach-credit-sme-retail-hyderabad-at-aditya-birla-capital-4463366381) | Aditya Birla Capital | Telangana, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (383)](#finance-fpa-cv-383) · [Credit (219)](#credit-cv-219) · [Equity (63)](#equity-cv-63) · [Investment (113)](#investment-ib--pe-cv-113) · [Consulting (37)](#consulting-cv-37) · [Real Estate (22)](#real-estate-cv-22) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
+Everything matched so far, newest first within each CV: [Finance (383)](#finance-fpa-cv-383) · [Credit (219)](#credit-cv-219) · [Equity (63)](#equity-cv-63) · [Investment (113)](#investment-ib--pe-cv-113) · [Consulting (37)](#consulting-cv-37) · [Real Estate (21)](#real-estate-cv-21) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
 
 ### Finance (FP&A) CV: 383
 
@@ -2568,11 +2527,10 @@ Everything matched so far, newest first within each CV: [Finance (383)](#finance
 | — | [Consultant / Anaplan / Kolkata / Finance Transformation / Business Finance](https://southasiacareers.deloitte.com/job/Kolkata-Consultant-Anaplan-Kolkata-Finance-Transformation-Business-Finance/61240244/) | Deloitte India | Kolkata |
 | — | [Consultant / Oracle - EPBCS / Pune / Finance Transformation / Business Finance](https://southasiacareers.deloitte.com/job/Pune-Consultant-Oracle-EPBCS-Pune-Finance-Transformation-Business-Finance/59463644/) | Deloitte India | Pune |
 
-### Real Estate CV: 22
+### Real Estate CV: 21
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-03 | [CRE Analyst – US Real Estate Investments & Asset Management](https://www.linkedin.com/jobs/view/cre-analyst-%E2%80%93-us-real-estate-investments-asset-management-at-magma-consultancy-4495730009) | Magma Consultancy | India |
 | 2026-12-03 | [Solar Asset Management Associate II (Portfolio Associate II)](https://www.linkedin.com/jobs/view/solar-asset-management-associate-ii-portfolio-associate-ii-at-radian-generation-4497864408) | Radian Generation | Chennai, Tamil Nadu, India |
 | 2026-12-03 | [Solar Asset Management Associate I (Portfolio Associate I)](https://www.linkedin.com/jobs/view/solar-asset-management-associate-i-portfolio-associate-i-at-radian-generation-4497862539) | Radian Generation | Chennai, Tamil Nadu, India |
 | 2026-12-03 | [Asset Management - Fund Controller - Associate](https://www.linkedin.com/jobs/view/asset-management-fund-controller-associate-at-jpmorganchase-4498131925) | JPMorganChase | Bengaluru, Karnataka, India |
@@ -2595,7 +2553,7 @@ Everything matched so far, newest first within each CV: [Finance (383)](#finance
 | — | [AM-Asset Management](https://careers.nomura.com/Nomura/job/Gurugram-AM-Asset-Management/1437613200/) | Nomura | Gurugram |
 | — | [Analyst/Associate, Real Estate Debt](https://careers.gic.com.sg/job/London-AnalystAssociate%2C-Real-Estate-Debt/1369516266/) | GIC |  |
 
-### Fund CV (written for India; tweak the header for UK roles): 47
+### Fund CV (written for India; tweak the header for UK roles): 46
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2638,7 +2596,6 @@ Everything matched so far, newest first within each CV: [Finance (383)](#finance
 | 2026-11-13 | [Fund Accounting_Director_Product Support & Services IM](https://morganstanley.eightfold.ai/careers?pid=549800817695&domain=morganstanley.com) | Morgan Stanley | Bengaluru, Karnataka, India |
 | 2026-11-12 | [Fund Accountant](https://www.linkedin.com/jobs/view/fund-accountant-at-sggg-fund-services-inc-4489095706) | SGGG Fund Services Inc. | Panchkula, Haryana, India |
 | 2026-11-12 | [Fund Accountant](https://www.linkedin.com/jobs/view/fund-accountant-at-csc-4488522065) | CSC | Bengaluru, Karnataka, India |
-| 2026-11-12 | [Fund Accounting Analyst2 - C10](https://www.linkedin.com/jobs/view/fund-accounting-analyst2-c10-at-citi-4489203496) | Citi | Pune Division, Maharashtra, India |
 | 2026-11-11 | [Fund Accountant](https://www.linkedin.com/jobs/view/fund-accountant-at-rrd-global-delivery-centers-4488696281) | RRD Global Delivery Centers | Chennai, Tamil Nadu, India |
 | 2026-11-10 | [Risk & Reporting Analyst – Alternative Investments, Portfolio Analytics & Excel/SQL](https://www.linkedin.com/jobs/view/risk-reporting-analyst-%E2%80%93-alternative-investments-portfolio-analytics-excel-sql-at-synechron-4488314129) | Synechron | Greater Hyderabad Area |
 | 2026-11-09 | [Institutional Equity Division - Associate, Fund Accounting (Bangalore)](https://morganstanley.eightfold.ai/careers?pid=549800758950&domain=morganstanley.com) | Morgan Stanley | Bengaluru, Karnataka, India |
@@ -2696,10 +2653,12 @@ Everything matched so far, newest first within each CV: [Finance (383)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>107 roles taken off the list because the firm closed the posting</summary>
+<summary>106 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 6 Dec, 20:46 | CRE Analyst – US Real Estate Investments & Asset Management | Magma Consultancy |
+| Sun 6 Dec, 20:45 | Fund Accounting Analyst2 - C10 | Citi |
 | Sun 6 Dec, 18:56 | Fund Services.Fund Accountant | The Citco Group Limited |
 | Sun 6 Dec, 15:46 | Finance Associate | VK TANEJA & ASSOCIATES |
 | Sun 6 Dec, 13:45 | Commercial & FP&A Analyst | Cargo Players |
@@ -2804,8 +2763,5 @@ Everything matched so far, newest first within each CV: [Finance (383)](#finance
 | Mon 30 Nov, 03:45 | Liquidity Risk Reporting - Analyst | Barclays |
 | Mon 30 Nov, 02:11 | Research Analyst (Remote) | Joblet-AI |
 | Sun 29 Nov, 23:43 | US SMB Underwriting Analyst | Flexiple |
-| Sun 29 Nov, 20:40 | Consultant - Portfolio Valuations (Equity Valuation) | KPMG India |
-| Sun 29 Nov, 20:40 | Capital Markets Services Analyst | Accenture |
-| Sun 29 Nov, 20:02 | Consultant-Finance Transformation Pune | KPMG India |
 
 </details>
