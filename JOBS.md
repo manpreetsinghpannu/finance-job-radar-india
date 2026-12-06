@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 6 Dec, 17:52** (UK time) · **922 open roles** at 493 firms · the radar checks every board about once an hour.
+Updated **Sun 6 Dec, 18:35** (UK time) · **923 open roles** at 495 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,25 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 6 Dec, 17:42** · hourly scan · checked 100 boards · **1 new role**
+**Sun 6 Dec, 18:23** · hourly scan · checked 100 boards · **2 new roles**
 
-### Other (fits no CV closely, may still be worth a look): 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-06 | [Trading Analyst](https://www.linkedin.com/jobs/view/trading-analyst-at-data-eminence-4498002381) | Data Eminence | India |
+| 2026-12-06 | [Financial Reporting and Controllership Analyst](https://www.linkedin.com/jobs/view/financial-reporting-and-controllership-analyst-at-cyient-semiconductors-4496197950) | Cyient Semiconductors | Hyderabad, Telangana, India |
+
+### Equity CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-06 | [Equity Research Analyst - Small-Cap, Mid-Cap & Pre-IPO](https://www.linkedin.com/jobs/view/equity-research-analyst-small-cap-mid-cap-pre-ipo-at-risk-inn-4498007242) | Risk Inn | Mumbai, Maharashtra, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (326 matching)
+**Finance (FP&A) CV** (327 matching)
 
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
@@ -32,10 +38,10 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Wholesale Credit Risk Analyst](https://www.linkedin.com/jobs/view/wholesale-credit-risk-analyst-at-jpmorganchase-4490184706) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Counterparty Credit Risk (Analyst)](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Mumbai-Nirlon-Knowledge-Park-BX-9th--11-12-floor/Counterparty-Credit-Risk--Analyst-_JR-0000140471) · Barclays · Mumbai, Nirlon Knowledge Park (BX) 9th & · posted 2026-12-03
 
-**Equity CV** (65 matching)
+**Equity CV** (66 matching)
 
-1. [Institutional Equity Research Analyst- Defence](https://www.linkedin.com/jobs/view/institutional-equity-research-analyst-defence-at-moneylicious-investments-and-consulting-services-private-limited-4498172450) · MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED · Mumbai, Maharashtra, India · posted 2026-12-03
-2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-edelweiss-financial-services-limited-4496595019) · Edelweiss Financial Services Limited · Mumbai, Maharashtra, India · posted 2026-12-01
+1. [Equity Research Analyst - Small-Cap, Mid-Cap & Pre-IPO](https://www.linkedin.com/jobs/view/equity-research-analyst-small-cap-mid-cap-pre-ipo-at-risk-inn-4498007242) · Risk Inn · Mumbai, Maharashtra, India · posted 2026-12-06
+2. [Institutional Equity Research Analyst- Defence](https://www.linkedin.com/jobs/view/institutional-equity-research-analyst-defence-at-moneylicious-investments-and-consulting-services-private-limited-4498172450) · MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED · Mumbai, Maharashtra, India · posted 2026-12-03
 
 **Investment (IB / PE) CV** (107 matching)
 
@@ -62,6 +68,23 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 6 December
+
+<details>
+<summary><b>18:23</b> · hourly scan · <b>2 new</b> → Finance 1 · Equity 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-06 | [Financial Reporting and Controllership Analyst](https://www.linkedin.com/jobs/view/financial-reporting-and-controllership-analyst-at-cyient-semiconductors-4496197950) | Cyient Semiconductors | Hyderabad, Telangana, India |
+
+#### Equity CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-06 | [Equity Research Analyst - Small-Cap, Mid-Cap & Pre-IPO](https://www.linkedin.com/jobs/view/equity-research-analyst-small-cap-mid-cap-pre-ipo-at-risk-inn-4498007242) | Risk Inn | Mumbai, Maharashtra, India |
+
+</details>
 
 <details>
 <summary><b>17:42</b> · hourly scan · <b>1 new</b> → Other 1</summary>
@@ -1713,32 +1736,16 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>18:00</b> · hourly scan · <b>2 new</b> → Finance 1 · Investment 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-29 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4495606691) | Rutway wellness pvt ltd | Ajmer, Rajasthan, India |
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-29 | [Investment Banking Associate](https://www.linkedin.com/jobs/view/investment-banking-associate-at-spa-merchant-bankers-ltd-4495610689) | SPA Merchant Bankers Ltd | Delhi, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (382)](#finance-fpa-cv-382) · [Credit (219)](#credit-cv-219) · [Equity (61)](#equity-cv-61) · [Investment (113)](#investment-ib--pe-cv-113) · [Consulting (36)](#consulting-cv-36) · [Real Estate (22)](#real-estate-cv-22) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
+Everything matched so far, newest first within each CV: [Finance (383)](#finance-fpa-cv-383) · [Credit (219)](#credit-cv-219) · [Equity (62)](#equity-cv-62) · [Investment (113)](#investment-ib--pe-cv-113) · [Consulting (36)](#consulting-cv-36) · [Real Estate (22)](#real-estate-cv-22) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
 
-### Finance (FP&A) CV: 382
+### Finance (FP&A) CV: 383
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-06 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-engie-india-4498968482) | ENGIE India | Pune City, Maharashtra, India |
+| 2026-12-06 | [Financial Reporting and Controllership Analyst](https://www.linkedin.com/jobs/view/financial-reporting-and-controllership-analyst-at-cyient-semiconductors-4496197950) | Cyient Semiconductors | Hyderabad, Telangana, India |
 | 2026-12-06 | [Cost & Works Accountant](https://www.linkedin.com/jobs/view/cost-works-accountant-4497724763) | B. C. MISTRY & ASSOCIATES | Gangrar, Rajasthan, India |
 | 2026-12-06 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-4498879523) | Shanuga Spices Private Limited | Pune/Pimpri-Chinchwad Area |
 | 2026-12-06 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-pyne-co-4497783604) | Pyne & Co. | Kolkata metropolitan area, West Bengal, India |
@@ -2345,10 +2352,11 @@ Everything matched so far, newest first within each CV: [Finance (382)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 61
+### Equity CV: 62
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-06 | [Equity Research Analyst - Small-Cap, Mid-Cap & Pre-IPO](https://www.linkedin.com/jobs/view/equity-research-analyst-small-cap-mid-cap-pre-ipo-at-risk-inn-4498007242) | Risk Inn | Mumbai, Maharashtra, India |
 | 2026-12-05 | [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-fairminds-4497717392) | Fairminds | Noida, Uttar Pradesh, India |
 | 2026-12-05 | [Property Research Analyst](https://www.linkedin.com/jobs/view/property-research-analyst-at-practomind-4498913397) | PractoMind | Bhubaneswar, Odisha, India |
 | 2026-12-04 | [Private Equity Analyst](https://www.linkedin.com/jobs/view/private-equity-analyst-at-magma-consultancy-4495785503) | Magma Consultancy | India |
@@ -2597,7 +2605,7 @@ Everything matched so far, newest first within each CV: [Finance (382)](#finance
 | — | [AM-Asset Management](https://careers.nomura.com/Nomura/job/Gurugram-AM-Asset-Management/1437613200/) | Nomura | Gurugram |
 | — | [Analyst/Associate, Real Estate Debt](https://careers.gic.com.sg/job/London-AnalystAssociate%2C-Real-Estate-Debt/1369516266/) | GIC |  |
 
-### Fund CV (written for India; tweak the header for UK roles): 48
+### Fund CV (written for India; tweak the header for UK roles): 47
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2638,7 +2646,6 @@ Everything matched so far, newest first within each CV: [Finance (382)](#finance
 | 2026-11-16 | [BPO PE and Fund accounting Advisor](https://www.linkedin.com/jobs/view/bpo-pe-and-fund-accounting-advisor-at-ntt-data-north-america-4411625336) | NTT DATA North America | Gurgaon, Haryana, India |
 | 2026-11-13 | [BPO PE and Fund Accounting Analyst](https://www.linkedin.com/jobs/view/bpo-pe-and-fund-accounting-analyst-at-ntt-data-north-america-4465675648) | NTT DATA North America | Gurgaon, Haryana, India |
 | 2026-11-13 | [Fund Accounting_Director_Product Support & Services IM](https://morganstanley.eightfold.ai/careers?pid=549800817695&domain=morganstanley.com) | Morgan Stanley | Bengaluru, Karnataka, India |
-| 2026-11-13 | [Fund Services.Fund Accountant](https://www.linkedin.com/jobs/view/fund-services-fund-accountant-at-the-citco-group-limited-4488924843) | The Citco Group Limited | Maharashtra, India |
 | 2026-11-12 | [Fund Accountant](https://www.linkedin.com/jobs/view/fund-accountant-at-sggg-fund-services-inc-4489095706) | SGGG Fund Services Inc. | Panchkula, Haryana, India |
 | 2026-11-12 | [Fund Accountant](https://www.linkedin.com/jobs/view/fund-accountant-at-csc-4488522065) | CSC | Bengaluru, Karnataka, India |
 | 2026-11-12 | [Fund Accounting Analyst2 - C10](https://www.linkedin.com/jobs/view/fund-accounting-analyst2-c10-at-citi-4489203496) | Citi | Pune Division, Maharashtra, India |
@@ -2699,10 +2706,11 @@ Everything matched so far, newest first within each CV: [Finance (382)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>106 roles taken off the list because the firm closed the posting</summary>
+<summary>107 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 6 Dec, 18:31 | Fund Services.Fund Accountant | The Citco Group Limited |
 | Sun 6 Dec, 15:46 | Finance Associate | VK TANEJA & ASSOCIATES |
 | Sun 6 Dec, 13:45 | Commercial & FP&A Analyst | Cargo Players |
 | Sun 6 Dec, 13:44 | Valuation Controller - Anayst | JPMorganChase |

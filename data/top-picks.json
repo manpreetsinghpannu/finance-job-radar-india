@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T17:52:54.023Z",
+ "generated_at": "2026-12-06T18:35:06.284Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 326,
+   "matching": 327,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -91,15 +91,15 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 65,
+   "matching": 66,
    "picks": [
     {
-     "title": "Institutional Equity Research Analyst- Defence",
-     "company": "MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED",
+     "title": "Equity Research Analyst - Small-Cap, Mid-Cap & Pre-IPO",
+     "company": "Risk Inn",
      "location": "Mumbai, Maharashtra, India",
-     "posted": "2026-12-03",
-     "url": "https://www.linkedin.com/jobs/view/institutional-equity-research-analyst-defence-at-moneylicious-investments-and-consulting-services-private-limited-4498172450",
-     "score": 27,
+     "posted": "2026-12-06",
+     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-small-cap-mid-cap-pre-ipo-at-risk-inn-4498007242",
+     "score": 29,
      "why": [
       "Equity Research",
       "Research Analyst"
@@ -107,11 +107,11 @@
      "sponsor": null
     },
     {
-     "title": "Equity Research Analyst",
-     "company": "Edelweiss Financial Services Limited",
+     "title": "Institutional Equity Research Analyst- Defence",
+     "company": "MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED",
      "location": "Mumbai, Maharashtra, India",
-     "posted": "2026-12-01",
-     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-at-edelweiss-financial-services-limited-4496595019",
+     "posted": "2026-12-03",
+     "url": "https://www.linkedin.com/jobs/view/institutional-equity-research-analyst-defence-at-moneylicious-investments-and-consulting-services-private-limited-4498172450",
      "score": 27,
      "why": [
       "Equity Research",
@@ -1225,11 +1225,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/fund-services-fund-accountant-at-the-citco-group-limited-4488924843": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/fund-services-fr-accountant-at-the-citco-group-limited-4488926784": {
    "id": "finance",
@@ -4860,6 +4855,16 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/financial-reporting-and-controllership-analyst-at-cyient-semiconductors-4496197950": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/equity-research-analyst-small-cap-mid-cap-pre-ipo-at-risk-inn-4498007242": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 29
   }
  }
 }
