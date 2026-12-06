@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T18:35:06.284Z",
+ "generated_at": "2026-12-06T18:59:24.988Z",
  "order": [
   "finance",
   "credit",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 66,
+   "matching": 67,
    "picks": [
     {
      "title": "Equity Research Analyst - Small-Cap, Mid-Cap & Pre-IPO",
@@ -156,7 +156,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 44,
+   "matching": 45,
    "picks": [
     {
      "title": "Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739",
@@ -4856,15 +4856,25 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
+  "https://www.linkedin.com/jobs/view/equity-research-analyst-small-cap-mid-cap-pre-ipo-at-risk-inn-4498007242": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 29
+  },
+  "https://www.linkedin.com/jobs/view/finance-research-analyst-at-incline-rise-4498007325": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 18
+  },
   "https://www.linkedin.com/jobs/view/financial-reporting-and-controllership-analyst-at-cyient-semiconductors-4496197950": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/equity-research-analyst-small-cap-mid-cap-pre-ipo-at-risk-inn-4498007242": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 29
+  "https://www.linkedin.com/jobs/view/management-consulting-expert-%E2%80%94-ai-training-evaluation-at-rise-data-labs-4496188927": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 2
   }
  }
 }
