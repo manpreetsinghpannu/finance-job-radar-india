@@ -1456,5 +1456,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/cost-works-accountant-4497724763 | B. C. MISTRY & ASSOCIATES | Cost & Works Accountant | Gangrar, Rajasthan, India | posted: 2026-12-06 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountants-executive-at-dawn-dusk-advisors-4497723911 | Dawn & Dusk Advisors | Accountants Executive | Gurugram, Haryana, India | posted: 2026-12-05 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-4498879523 | Shanuga Spices Private Limited | Financial Accountant | Pune/Pimpri-Chinchwad Area | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-pyne-co-4497783604 | Pyne & Co. | Accountant | Kolkata metropolitan area, West Bengal, India | posted: 2026-12-06 | note: via LinkedIn
 
 ## Processed

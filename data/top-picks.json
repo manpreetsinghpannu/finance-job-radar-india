@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T10:52:18.539Z",
+ "generated_at": "2026-12-06T11:54:27.529Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 324,
+   "matching": 325,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -1090,11 +1090,6 @@
    "id": "consulting",
    "cv": "Consulting CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/analyst-2-financial-planning-analysis-at-newmark-4489255715": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/financial-planning-and-analysis-analyst-at-abb-4490365454": {
    "id": "finance",
@@ -4847,6 +4842,11 @@
    "score": 0
   },
   "https://www.linkedin.com/jobs/view/financial-accountant-4498879523": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/accountant-at-pyne-co-4497783604": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
