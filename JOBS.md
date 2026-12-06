@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 6 Dec, 09:47** (UK time) · **920 open roles** at 491 firms · the radar checks every board about once an hour.
+Updated **Sun 6 Dec, 10:10** (UK time) · **917 open roles** at 488 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 6 Dec, 09:37** · hourly scan · checked 100 boards · **3 new roles**
+**Sun 6 Dec, 10:00** · hourly scan · checked 100 boards · **0 new roles**
 
 ### Finance (FP&A) CV: 2
 
@@ -70,25 +70,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 6 December
 
-<details>
-<summary><b>09:37</b> · hourly scan · <b>3 new</b> → Finance 2 · Other 1</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-06 | [Cost & Works Accountant](https://www.linkedin.com/jobs/view/cost-works-accountant-4497724763) | B. C. MISTRY & ASSOCIATES | Gangrar, Rajasthan, India |
-| 2026-12-06 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-4498879523) | Shanuga Spices Private Limited | Pune/Pimpri-Chinchwad Area |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-05 | [Accountants Executive](https://www.linkedin.com/jobs/view/accountants-executive-at-dawn-dusk-advisors-4497723911) | Dawn & Dusk Advisors | Gurugram, Haryana, India |
-
-</details>
-
-<sub>Nothing new at: 08:43, 07:42, 06:41, 05:40, 04:41, 04:01, 02:41, 01:43, 00:42</sub>
+<sub>Nothing new at: 10:00, 08:43, 07:42, 06:41, 05:40, 04:41, 04:01, 02:41, 01:43, 00:42</sub>
 
 ### Saturday 5 December
 
