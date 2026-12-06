@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 6 Dec, 01:32** (UK time) · **919 open roles** at 490 firms · the radar checks every board about once an hour.
+Updated **Sun 6 Dec, 01:52** (UK time) · **919 open roles** at 490 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 6 Dec, 01:22** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 6 Dec, 01:43** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 5 Dec, 20:41** (2: Investment 1 · Consulting 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 6 December
 
-<sub>Nothing new at: 01:22, 00:42</sub>
+<sub>Nothing new at: 01:43, 00:42</sub>
 
 ### Saturday 5 December
 
@@ -1734,17 +1734,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-11-28 | [Quant Model Risk Analyst](https://www.linkedin.com/jobs/view/quant-model-risk-analyst-at-jpmorganchase-4432452093) | JPMorganChase | Mumbai, Maharashtra, India |
-
-</details>
-
-<details>
-<summary><b>01:43</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-29 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-dashpute-and-associates-4494243867) | Dashpute and Associates | Pune Division, Maharashtra, India |
 
 </details>
 
