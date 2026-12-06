@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 6 Dec, 13:53** (UK time) · **921 open roles** at 492 firms · the radar checks every board about once an hour.
+Updated **Sun 6 Dec, 14:51** (UK time) · **921 open roles** at 492 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 6 Dec, 13:42** · hourly scan · checked 100 boards · **2 new roles**
+**Sun 6 Dec, 14:41** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-06 | [Cost Accountant](https://www.linkedin.com/jobs/view/cost-accountant-at-buckman-4436828167) | Buckman | Chennai, Tamil Nadu, India |
-| 2026-12-06 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-clarivate-4469383596) | Clarivate | Noida, Uttar Pradesh, India |
+Nothing new this time. The last scan that found something was **Sun 6 Dec, 13:42** (2: Finance 2); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -64,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 6 December
 
-<sub>Nothing new at: 13:23</sub>
+<sub>Nothing new at: 14:41</sub>
 
 <details>
 <summary><b>13:42</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -1719,17 +1714,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-11-29 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-ecolibrium-4494291220) | Ecolibrium | Bangalore Urban, Karnataka, India |
-
-</details>
-
-<details>
-<summary><b>14:41</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-29 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-at-sk-finance-ltd-4495602843) | SK Finance Ltd | Palwal, Haryana, India |
 
 </details>
 
