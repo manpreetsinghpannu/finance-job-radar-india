@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 6 Dec, 10:10** (UK time) · **917 open roles** at 488 firms · the radar checks every board about once an hour.
+Updated **Sun 6 Dec, 10:52** (UK time) · **920 open roles** at 491 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,20 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 6 Dec, 10:00** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 6 Dec, 10:41** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-06 | [Cost & Works Accountant](https://www.linkedin.com/jobs/view/cost-works-accountant-4497724763) | B. C. MISTRY & ASSOCIATES | Gangrar, Rajasthan, India |
-| 2026-12-06 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-4498879523) | Shanuga Spices Private Limited | Pune/Pimpri-Chinchwad Area |
-
-### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-05 | [Accountants Executive](https://www.linkedin.com/jobs/view/accountants-executive-at-dawn-dusk-advisors-4497723911) | Dawn & Dusk Advisors | Gurugram, Haryana, India |
+Nothing new this time. The last scan that found something was **Sat 5 Dec, 20:41** (2: Investment 1 · Consulting 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -70,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 6 December
 
-<sub>Nothing new at: 10:00, 08:43, 07:42, 06:41, 05:40, 04:41, 04:01, 02:41, 01:43, 00:42</sub>
+<sub>Nothing new at: 10:41, 10:00, 08:43, 07:42, 06:41, 05:40, 04:41, 04:01, 02:41, 01:43, 00:42</sub>
 
 ### Saturday 5 December
 
@@ -1723,18 +1712,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <sub>Nothing new at: 11:42, 11:10</sub>
-
-<details>
-<summary><b>10:45</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-29 | [Cost Accountant, Vadodara, GUJ](https://www.linkedin.com/jobs/view/cost-accountant-vadodara-guj-at-trelleborg-sealing-solutions-4476283609) | Trelleborg Sealing Solutions | Vadodara, Gujarat, India |
-| 2026-11-28 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-workday-4485843195) | Workday | Pune/Pimpri-Chinchwad Area |
-
-</details>
 
 ## All open roles by CV
 
