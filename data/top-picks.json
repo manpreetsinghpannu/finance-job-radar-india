@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T16:52:08.343Z",
+ "generated_at": "2026-12-06T17:52:54.023Z",
  "order": [
   "finance",
   "credit",
@@ -4852,6 +4852,11 @@
    "score": 8
   },
   "https://www.linkedin.com/jobs/view/quantitative-analyst-at-godrej-asset-management-4496402728": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/trading-analyst-at-data-eminence-4498002381": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0

@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 6 Dec, 16:52** (UK time) · **921 open roles** at 492 firms · the radar checks every board about once an hour.
+Updated **Sun 6 Dec, 17:52** (UK time) · **922 open roles** at 493 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 6 Dec, 16:41** · hourly scan · checked 100 boards · **1 new role**
+**Sun 6 Dec, 17:42** · hourly scan · checked 100 boards · **1 new role**
 
 ### Other (fits no CV closely, may still be worth a look): 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-06 | [Quantitative Analyst](https://www.linkedin.com/jobs/view/quantitative-analyst-at-godrej-asset-management-4496402728) | Godrej Asset Management | Mumbai, Maharashtra, India |
+| 2026-12-06 | [Trading Analyst](https://www.linkedin.com/jobs/view/trading-analyst-at-data-eminence-4498002381) | Data Eminence | India |
 
 ## Top picks for each CV
 
@@ -62,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 6 December
+
+<details>
+<summary><b>17:42</b> · hourly scan · <b>1 new</b> → Other 1</summary>
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-06 | [Trading Analyst](https://www.linkedin.com/jobs/view/trading-analyst-at-data-eminence-4498002381) | Data Eminence | India |
+
+</details>
 
 <details>
 <summary><b>16:41</b> · hourly scan · <b>1 new</b> → Other 1</summary>
@@ -1721,7 +1732,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (382)](#finance-fpa-cv-382) · [Credit (219)](#credit-cv-219) · [Equity (61)](#equity-cv-61) · [Investment (113)](#investment-ib--pe-cv-113) · [Consulting (36)](#consulting-cv-36) · [Real Estate (22)](#real-estate-cv-22) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (40)](#other-fits-no-cv-closely-may-still-be-worth-a-look-40)
+Everything matched so far, newest first within each CV: [Finance (382)](#finance-fpa-cv-382) · [Credit (219)](#credit-cv-219) · [Equity (61)](#equity-cv-61) · [Investment (113)](#investment-ib--pe-cv-113) · [Consulting (36)](#consulting-cv-36) · [Real Estate (22)](#real-estate-cv-22) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
 
 ### Finance (FP&A) CV: 382
 
@@ -2639,11 +2650,12 @@ Everything matched so far, newest first within each CV: [Finance (382)](#finance
 | — | [Associate, Fund Accounting ( Strategic Partnership)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Fund-Accounting---Strategic-Partnership-_R8560) | Ares Management | Mumbai, India |
 | 2026-11-05 | [Fund Accounting Analyst](https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Fund-Accounting-Analyst_261001424) | Citi | Pune Maharashtra India |
 
-### Other (fits no CV closely, may still be worth a look): 40
+### Other (fits no CV closely, may still be worth a look): 41
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-06 | [Quantitative Analyst](https://www.linkedin.com/jobs/view/quantitative-analyst-at-godrej-asset-management-4496402728) | Godrej Asset Management | Mumbai, Maharashtra, India |
+| 2026-12-06 | [Trading Analyst](https://www.linkedin.com/jobs/view/trading-analyst-at-data-eminence-4498002381) | Data Eminence | India |
 | 2026-12-05 | [Article Trainee - Valuations](https://www.linkedin.com/jobs/view/article-trainee-valuations-at-asa-4498866469) | ASA | Mumbai Metropolitan Region |
 | 2026-12-05 | [Accountants Executive](https://www.linkedin.com/jobs/view/accountants-executive-at-dawn-dusk-advisors-4497723911) | Dawn & Dusk Advisors | Gurugram, Haryana, India |
 | 2026-12-04 | [Cryptocurrency Trader](https://www.linkedin.com/jobs/view/cryptocurrency-trader-at-pipraiser-4496102786) | Pipraiser | India |

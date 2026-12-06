@@ -1461,5 +1461,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/cost-accountant-at-buckman-4436828167 | Buckman | Cost Accountant | Chennai, Tamil Nadu, India | posted: 2026-12-06 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-clarivate-4469383596 | Clarivate | Accountant | Noida, Uttar Pradesh, India | posted: 2026-12-06 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantitative-analyst-at-godrej-asset-management-4496402728 | Godrej Asset Management | Quantitative Analyst | Mumbai, Maharashtra, India | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/trading-analyst-at-data-eminence-4498002381 | Data Eminence | Trading Analyst | India | posted: 2026-12-06 | note: via LinkedIn
 
 ## Processed
