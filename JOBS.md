@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 6 Dec, 14:51** (UK time) · **921 open roles** at 492 firms · the radar checks every board about once an hour.
+Updated **Sun 6 Dec, 15:52** (UK time) · **920 open roles** at 491 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 6 Dec, 14:41** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 6 Dec, 15:43** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sun 6 Dec, 13:42** (2: Finance 2); open it in the scan log below.
 
@@ -18,7 +18,7 @@ Nothing new this time. The last scan that found something was **Sun 6 Dec, 13:42
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (327 matching)
+**Finance (FP&A) CV** (326 matching)
 
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 6 December
 
-<sub>Nothing new at: 14:41</sub>
+<sub>Nothing new at: 15:43, 14:41</sub>
 
 <details>
 <summary><b>13:42</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -1706,22 +1706,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 16:40</sub>
 
-<details>
-<summary><b>15:40</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-29 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-ecolibrium-4494291220) | Ecolibrium | Bangalore Urban, Karnataka, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (383)](#finance-fpa-cv-383) · [Credit (219)](#credit-cv-219) · [Equity (61)](#equity-cv-61) · [Investment (113)](#investment-ib--pe-cv-113) · [Consulting (36)](#consulting-cv-36) · [Real Estate (22)](#real-estate-cv-22) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (39)](#other-fits-no-cv-closely-may-still-be-worth-a-look-39)
+Everything matched so far, newest first within each CV: [Finance (382)](#finance-fpa-cv-382) · [Credit (219)](#credit-cv-219) · [Equity (61)](#equity-cv-61) · [Investment (113)](#investment-ib--pe-cv-113) · [Consulting (36)](#consulting-cv-36) · [Real Estate (22)](#real-estate-cv-22) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (39)](#other-fits-no-cv-closely-may-still-be-worth-a-look-39)
 
-### Finance (FP&A) CV: 383
+### Finance (FP&A) CV: 382
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1817,7 +1806,6 @@ Everything matched so far, newest first within each CV: [Finance (383)](#finance
 | 2026-11-28 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-rehbar-financial-services-4495379543) | Rehbar Financial Services | Bengaluru, Karnataka, India |
 | 2026-11-28 | [Finance Business Partner CDH](https://www.linkedin.com/jobs/view/finance-business-partner-cdh-at-erm-4494234509) | ERM | New Delhi, Delhi, India |
 | 2026-11-28 | [Associate Senior Financial Reporting Analyst](https://www.linkedin.com/jobs/view/associate-senior-financial-reporting-analyst-at-burns-mcdonnell-india-4470325038) | Burns & McDonnell India | Mumbai Metropolitan Region |
-| 2026-11-28 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-vk-taneja-associates-4495373071) | VK TANEJA & ASSOCIATES | South Delhi, Delhi, India |
 | 2026-11-28 | [MRGR Treasury- Associate](https://www.linkedin.com/jobs/view/mrgr-treasury-associate-at-jpmorganchase-4406809578) | JPMorganChase | Bengaluru, Karnataka, India |
 | 2026-11-28 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-workday-4485843195) | Workday | Pune/Pimpri-Chinchwad Area |
 | 2026-11-28 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-naxose-4495383678) | Naxose | Thrissur, Kerala, India |
@@ -2689,6 +2677,7 @@ Everything matched so far, newest first within each CV: [Finance (383)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 6 Dec, 15:46 | Finance Associate | VK TANEJA & ASSOCIATES |
 | Sun 6 Dec, 13:45 | Commercial & FP&A Analyst | Cargo Players |
 | Sun 6 Dec, 13:44 | Valuation Controller - Anayst | JPMorganChase |
 | Sun 6 Dec, 11:54 | Analyst 2 - Financial Planning & Analysis | Newmark |
@@ -2794,6 +2783,5 @@ Everything matched so far, newest first within each CV: [Finance (383)](#finance
 | Sun 29 Nov, 20:40 | Consultant - Portfolio Valuations (Equity Valuation) | KPMG India |
 | Sun 29 Nov, 20:40 | Capital Markets Services Analyst | Accenture |
 | Sun 29 Nov, 20:02 | Consultant-Finance Transformation Pune | KPMG India |
-| Sun 29 Nov, 15:43 | Product Research Analyst -1 to 3 years of experience in investment research, financial advisory - CA with CFA level 2&3( Nariman Point - Mumbai) | Talent Corner HR Services Pvt Ltd |
 
 </details>
