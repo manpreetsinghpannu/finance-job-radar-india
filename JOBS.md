@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 6 Dec, 22:52** (UK time) · **922 open roles** at 497 firms · the radar checks every board about once an hour.
+Updated **Sun 6 Dec, 23:56** (UK time) · **922 open roles** at 497 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 6 Dec, 22:42** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 6 Dec, 23:43** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sun 6 Dec, 18:47** (4: Finance 1 · Equity 2 · Consulting 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 6 December
 
-<sub>Nothing new at: 22:42, 22:03, 20:41, 19:42</sub>
+<sub>Nothing new at: 23:43, 22:42, 22:03, 20:41, 19:42</sub>
 
 <details>
 <summary><b>18:47</b> · hourly scan · <b>4 new</b> → Finance 1 · Equity 2 · Consulting 1</summary>
@@ -1664,19 +1664,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 00:42, 00:10</sub>
 
-### Sunday 29 November
-
-<details>
-<summary><b>23:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-29 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-plastic-bank-4494500294) | Plastic Bank | Greater Bengaluru Area |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (383)](#finance-fpa-cv-383) · [Credit (219)](#credit-cv-219) · [Equity (63)](#equity-cv-63) · [Investment (112)](#investment-ib--pe-cv-112) · [Consulting (37)](#consulting-cv-37) · [Real Estate (21)](#real-estate-cv-21) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
@@ -2646,7 +2633,7 @@ Everything matched so far, newest first within each CV: [Finance (383)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>108 roles taken off the list because the firm closed the posting</summary>
+<summary>107 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2757,6 +2744,5 @@ Everything matched so far, newest first within each CV: [Finance (383)](#finance
 | Mon 30 Nov, 03:45 | Analyst - SP Product Control | Barclays |
 | Mon 30 Nov, 03:45 | Liquidity Risk Reporting - Analyst | Barclays |
 | Mon 30 Nov, 02:11 | Research Analyst (Remote) | Joblet-AI |
-| Sun 29 Nov, 23:43 | US SMB Underwriting Analyst | Flexiple |
 
 </details>
