@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 6 Dec, 22:15** (UK time) · **923 open roles** at 497 firms · the radar checks every board about once an hour.
+Updated **Sun 6 Dec, 22:52** (UK time) · **922 open roles** at 497 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 6 Dec, 22:03** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 6 Dec, 22:42** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sun 6 Dec, 18:47** (4: Finance 1 · Equity 2 · Consulting 1); open it in the scan log below.
 
@@ -33,7 +33,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Equity Research Analyst - Small-Cap, Mid-Cap & Pre-IPO](https://www.linkedin.com/jobs/view/equity-research-analyst-small-cap-mid-cap-pre-ipo-at-risk-inn-4498007242) · Risk Inn · Mumbai, Maharashtra, India · posted 2026-12-06
 2. [Institutional Equity Research Analyst- Defence](https://www.linkedin.com/jobs/view/institutional-equity-research-analyst-defence-at-moneylicious-investments-and-consulting-services-private-limited-4498172450) · MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED · Mumbai, Maharashtra, India · posted 2026-12-03
 
-**Investment (IB / PE) CV** (107 matching)
+**Investment (IB / PE) CV** (106 matching)
 
 1. [Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate](https://www.linkedin.com/jobs/view/assurance-financial-markets-valuation-private-equity-private-credit-associate-at-pwc-acceleration-center-india-4491920264) · PwC Acceleration Center India · Kolkata, West Bengal, India · posted 2026-11-20
 2. [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-sthapatya-evaluators-actuaries-4497725642) · Sthapatya Evaluators & Actuaries · Delhi, India · posted 2026-12-05
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 6 December
 
-<sub>Nothing new at: 22:03, 20:41, 19:42</sub>
+<sub>Nothing new at: 22:42, 22:03, 20:41, 19:42</sub>
 
 <details>
 <summary><b>18:47</b> · hourly scan · <b>4 new</b> → Finance 1 · Equity 2 · Consulting 1</summary>
@@ -656,7 +656,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>11:47</b> · hourly scan · <b>11 new</b> → Finance 5 · Credit 2 · Equity 2 · Investment 1 · Real Estate 1</summary>
+<summary><b>11:47</b> · hourly scan · <b>10 new</b> → Finance 5 · Credit 2 · Equity 2 · Real Estate 1</summary>
 
 #### Finance (FP&A) CV: 5
 
@@ -682,17 +682,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-03 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-teamlease-edtech-4497123910) | TeamLease Edtech | Delhi, India |
 | 2026-12-03 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-4497128836) | ZAP INDIA TECHNOLOGIES | Bengaluru, Karnataka, India |
 
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-03 | [Investment Banking Associate (Remote)](https://www.linkedin.com/jobs/view/investment-banking-associate-remote-at-crewlia-4498123488) | Crewlia | India |
-
 #### Real Estate CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-03 | [Asset Management - Fund Controller - Associate](https://www.linkedin.com/jobs/view/asset-management-fund-controller-associate-at-jpmorganchase-4498131925) | JPMorganChase | Bengaluru, Karnataka, India |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1681,11 +1677,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 22:40</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (383)](#finance-fpa-cv-383) · [Credit (219)](#credit-cv-219) · [Equity (63)](#equity-cv-63) · [Investment (113)](#investment-ib--pe-cv-113) · [Consulting (37)](#consulting-cv-37) · [Real Estate (21)](#real-estate-cv-21) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
+Everything matched so far, newest first within each CV: [Finance (383)](#finance-fpa-cv-383) · [Credit (219)](#credit-cv-219) · [Equity (63)](#equity-cv-63) · [Investment (112)](#investment-ib--pe-cv-112) · [Consulting (37)](#consulting-cv-37) · [Real Estate (21)](#real-estate-cv-21) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
 
 ### Finance (FP&A) CV: 383
 
@@ -2367,7 +2361,7 @@ Everything matched so far, newest first within each CV: [Finance (383)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 113
+### Investment (IB / PE) CV: 112
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2378,7 +2372,6 @@ Everything matched so far, newest first within each CV: [Finance (383)](#finance
 | 2026-12-04 | [M&A- Integration and Separation](https://www.linkedin.com/jobs/view/m-a-integration-and-separation-mumbai-chennai-bangalore-at-kpmg-india-4498517333) | KPMG India | Mumbai |
 | 2026-12-04 | [Private Equity Fund Accounting - Immediate Joiners](https://www.linkedin.com/jobs/view/private-equity-fund-accounting-immediate-joiners-at-ces-4497681117) | CES | Hyderabad, Telangana, India |
 | 2026-12-04 | [Corporate Finance Specialist](https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-beta-4497532262) | BETA | Tiruvallur, Tamil Nadu, India |
-| 2026-12-03 | [Investment Banking Associate (Remote)](https://www.linkedin.com/jobs/view/investment-banking-associate-remote-at-crewlia-4498123488) | Crewlia | India |
 | 2026-12-03 | [Associate - Financial Modelling & Valuation](https://www.linkedin.com/jobs/view/associate-financial-modelling-valuation-at-acuity-analytics-4495490402) | Acuity Analytics | Gurugram, Haryana, India |
 | 2026-12-03 | [Domain Researcher, Finance (M&A) (Remote)](https://www.linkedin.com/jobs/view/domain-researcher-finance-m-a-remote-at-crewlia-4498128325) | Crewlia | India |
 | 2026-12-03 | [Investment Banking Expert (Remote)](https://www.linkedin.com/jobs/view/investment-banking-expert-remote-at-crewlia-4498112084) | Crewlia | India |
@@ -2653,10 +2646,12 @@ Everything matched so far, newest first within each CV: [Finance (383)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>106 roles taken off the list because the firm closed the posting</summary>
+<summary>108 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 6 Dec, 22:43 | Investment Banking Associate (Remote) | Crewlia |
+| Sun 6 Dec, 22:43 | Investment Banking Associate (Remote) | Crewlia |
 | Sun 6 Dec, 20:46 | CRE Analyst – US Real Estate Investments & Asset Management | Magma Consultancy |
 | Sun 6 Dec, 20:45 | Fund Accounting Analyst2 - C10 | Citi |
 | Sun 6 Dec, 18:56 | Fund Services.Fund Accountant | The Citco Group Limited |

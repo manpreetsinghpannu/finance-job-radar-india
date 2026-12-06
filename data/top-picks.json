@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T22:15:28.787Z",
+ "generated_at": "2026-12-06T22:52:20.384Z",
  "order": [
   "finance",
   "credit",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 107,
+   "matching": 106,
    "picks": [
     {
      "title": "Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate",
@@ -4474,11 +4474,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/investment-banking-associate-remote-at-crewlia-4498123488": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 13
   },
   "https://www.linkedin.com/jobs/view/ppp-expert-financial-analyst-at-assystem-4424851729": {
    "id": "finance",
