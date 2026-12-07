@@ -1501,4 +1501,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/alternatives-fund-accountant-hedge-funds-private-equity-at-ss-c-technologies-4499244366 | SS&C Technologies | Alternatives Fund Accountant (Hedge Funds/ Private Equity) | Gurgaon, Haryana, India | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/ea-resig-fund-accountant-at-eisneramper-india-4499254116 | EisnerAmper India | EA RESIG Fund Accountant | Bengaluru, Karnataka, India | posted: 2026-12-07 | note: via LinkedIn
 
+- [ ] https://jobs.bt.com/job/Financial-Reporting-Analyst/64894-en_GB | BT Group | Financial Reporting Analyst | Gurugram IQ, Gurugram, India, | posted: 2026-12-07
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210799199 | JPMorgan Chase | Treasury Research and Analytics-Associate | Bengaluru, Karnataka, India | posted: 2026-12-07
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analysis-fp-a-at-finteger-global-4496464131 | Finteger Global | Financial Planning & Analysis (FP&A) | Bengaluru, Karnataka, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/ratings-analyst-%E2%80%93-credit-risk-ratings-team-at-hdfc-bank-4496460235 | HDFC Bank | Ratings Analyst – Credit Risk Ratings Team | Kolkata, West Bengal, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/research-associate-at-hsbc-4499262263 | HSBC | Research Associate | Mumbai, Maharashtra, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/australian-smsf-accountant-at-workpaper-solutions-pty-ltd-4496446468 | Workpaper Solutions Pty Ltd | Australian SMSF Accountant | Ahmedabad, Gujarat, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-optimas-international-4491290466 | Optimas International | Treasury Analyst | Pune City, Maharashtra, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/business-treasury-analyst-at-nouryon-4499257168 | Nouryon | Business Treasury Analyst | Navi Mumbai, Maharashtra, India | posted: 2026-12-07 | note: via LinkedIn
+
 ## Processed
