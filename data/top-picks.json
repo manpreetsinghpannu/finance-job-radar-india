@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T09:52:42.173Z",
+ "generated_at": "2026-12-07T10:52:02.303Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 330,
+   "matching": 332,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 174,
+   "matching": 175,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -4913,6 +4913,26 @@
   "https://www.linkedin.com/jobs/view/investment-associate-analyst-at-satguru-builders-4496443391": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-xpressbees-busybees-logistics-solutions-pvt-ltd-4499243210": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/analyst-financial-research-market-intelligence-at-upl-4496459190": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/treasury-analyst-at-franklin-templeton-4499230892": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/risk-analyst-at-axa-xl-4499240647": {
+   "id": "credit",
+   "cv": "Credit CV",
    "score": 12
   }
  }

@@ -1488,5 +1488,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/quantitative-research-specialist-at-aaa-global-4499214888 | AAA Global | Quantitative Research Specialist | Gurugram, Haryana, India | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-u-s-operations-at-alviras-solutions-pvt-ltd-4498078940 | Alviras Solutions Pvt Ltd | Financial Analyst U.S Operations | Noida, Uttar Pradesh, India | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-associate-analyst-at-satguru-builders-4496443391 | SATGURU BUILDERS | Investment Associate/Analyst | Bandra, Maharashtra, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-xpressbees-busybees-logistics-solutions-pvt-ltd-4499243210 | Xpressbees (BusyBees Logistics Solutions Pvt. Ltd.) | Financial Planning Analyst | Pune District, Maharashtra, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/analyst-financial-research-market-intelligence-at-upl-4496459190 | UPL | Analyst - Financial Research & Market Intelligence | Mumbai, Maharashtra, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-franklin-templeton-4499230892 | Franklin Templeton | Treasury Analyst | Greater Hyderabad Area | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-axa-xl-4499240647 | AXA XL | Risk Analyst | Gurugram, Haryana, India | posted: 2026-12-07 | note: via LinkedIn
 
 ## Processed
