@@ -1509,5 +1509,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/australian-smsf-accountant-at-workpaper-solutions-pty-ltd-4496446468 | Workpaper Solutions Pty Ltd | Australian SMSF Accountant | Ahmedabad, Gujarat, India | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-optimas-international-4491290466 | Optimas International | Treasury Analyst | Pune City, Maharashtra, India | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/business-treasury-analyst-at-nouryon-4499257168 | Nouryon | Business Treasury Analyst | Navi Mumbai, Maharashtra, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-financial-analyst-ii-at-swiss-re-4498431255 | Swiss Re | Associate Financial Analyst II | Bengaluru, Karnataka, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-semi-ca-cma-at-arthtattva-4496458735 | Arthtattva | Financial Analyst - Semi CA/CMA | Bengaluru, Karnataka, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/eyp-m-a-deals-advance-analyst-at-ey-4498460887 | EY | EYP-M&A Deals-Advance Analyst | Pune City, Maharashtra, India | posted: 2026-12-07 | note: via LinkedIn
 
 ## Processed
