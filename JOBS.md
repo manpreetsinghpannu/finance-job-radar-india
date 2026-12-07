@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 7 Dec, 22:54** (UK time) · **962 open roles** at 522 firms · the radar checks every board about once an hour.
+Updated **Mon 7 Dec, 23:35** (UK time) · **961 open roles** at 522 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,15 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 7 Dec, 22:43** · hourly scan · checked 100 boards · **1 new role**
+**Mon 7 Dec, 23:25** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-07 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-zoca-4498410170) | Zoca | Bengaluru, Karnataka, India |
+Nothing new this time. The last scan that found something was **Mon 7 Dec, 22:43** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (349 matching)
+**Finance (FP&A) CV** (348 matching)
 
 1. [Financial Planning & Analysis (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analysis-fp-a-at-finteger-global-4496464131) · Finteger Global · Bengaluru, Karnataka, India · posted 2026-12-07
 2. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 7 December
+
+<sub>Nothing new at: 23:25</sub>
 
 <details>
 <summary><b>22:43</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1734,9 +1732,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (405)](#finance-fpa-cv-405) · [Credit (224)](#credit-cv-224) · [Equity (69)](#equity-cv-69) · [Investment (115)](#investment-ib--pe-cv-115) · [Consulting (40)](#consulting-cv-40) · [Real Estate (21)](#real-estate-cv-21) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
+Everything matched so far, newest first within each CV: [Finance (404)](#finance-fpa-cv-404) · [Credit (224)](#credit-cv-224) · [Equity (69)](#equity-cv-69) · [Investment (115)](#investment-ib--pe-cv-115) · [Consulting (40)](#consulting-cv-40) · [Real Estate (21)](#real-estate-cv-21) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
 
-### Finance (FP&A) CV: 405
+### Finance (FP&A) CV: 404
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1933,7 +1931,6 @@ Everything matched so far, newest first within each CV: [Finance (405)](#finance
 | 2026-11-24 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-livspace-4494331184) | Livspace | Bengaluru, Karnataka, India |
 | 2026-11-24 | [Trainee - Finance Associate](https://www.linkedin.com/jobs/view/trainee-finance-associate-at-himalaya-wellness-company-4494107479) | Himalaya Wellness Company | Bengaluru, Karnataka, India |
 | 2026-11-24 | [Data Management Financial Controller-Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811696) | JPMorgan Chase | Bengaluru, Karnataka, India |
-| 2026-11-24 | [Associate - Auto Treasury Finance](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210796416) | JPMorgan Chase | Bengaluru, Karnataka, India |
 | 2026-11-24 | [Associate – GMO Back Office Treasury](https://www.linkedin.com/jobs/view/associate-%E2%80%93-gmo-back-office-treasury-at-natixis-services-in-india-4494324028) | Natixis Services in India | Bengaluru, Karnataka, India |
 | 2026-11-24 | [Managed Services - Treasury Finance & Accounting- Associate 2](https://www.linkedin.com/jobs/view/managed-services-treasury-finance-accounting-associate-2-at-pwc-acceleration-center-india-4484383254) | PwC Acceleration Center India | Bengaluru, Karnataka, India |
 | 2026-11-24 | [Finance Specialist - FP&A](https://jobs.bt.com/job/Finance-Specialist-FP-A/64846-en_GB) | BT Group | Gurugram IQ, Gurugram, India, |
@@ -2741,10 +2738,11 @@ Everything matched so far, newest first within each CV: [Finance (405)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>106 roles taken off the list because the firm closed the posting</summary>
+<summary>107 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 7 Dec, 23:26 | Associate - Auto Treasury Finance | JPMorgan Chase |
 | Mon 7 Dec, 20:38 | Credit Risk Analyst | Amplio Invest |
 | Mon 7 Dec, 18:44 | Capital Markets Services Analyst | Accenture |
 | Mon 7 Dec, 17:46 | Wealth - Model Risk Management Intermediate Analyst | Citi |
