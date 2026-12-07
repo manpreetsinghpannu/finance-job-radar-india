@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 7 Dec, 09:16** (UK time) · **933 open roles** at 510 firms · the radar checks every board about once an hour.
+Updated **Mon 7 Dec, 09:52** (UK time) · **933 open roles** at 510 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 7 Dec, 09:07** · hourly scan · checked 100 boards · **2 new roles**
+**Mon 7 Dec, 09:42** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-07 | [Financial Analyst U.S Operations](https://www.linkedin.com/jobs/view/financial-analyst-u-s-operations-at-alviras-solutions-pvt-ltd-4498078940) | Alviras Solutions Pvt Ltd | Noida, Uttar Pradesh, India |
-
-### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-07 | [Investment Associate/Analyst](https://www.linkedin.com/jobs/view/investment-associate-analyst-at-satguru-builders-4496443391) | SATGURU BUILDERS | Bandra, Maharashtra, India |
+Nothing new this time. The last scan that found something was **Mon 7 Dec, 09:07** (2: Finance 1 · Investment 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -68,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 7 December
+
+<sub>Nothing new at: 09:42</sub>
 
 <details>
 <summary><b>09:07</b> · hourly scan · <b>2 new</b> → Finance 1 · Investment 1</summary>
@@ -1668,17 +1660,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>09:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-30 | [Finance Analyst - CRE](https://www.linkedin.com/jobs/view/finance-analyst-cre-at-clik-ai-4495913839) | Clik.ai | Gurugram, Haryana, India |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (388)](#finance-fpa-cv-388) · [Credit (219)](#credit-cv-219) · [Equity (66)](#equity-cv-66) · [Investment (113)](#investment-ib--pe-cv-113) · [Consulting (39)](#consulting-cv-39) · [Real Estate (21)](#real-estate-cv-21) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
@@ -2659,7 +2640,7 @@ Everything matched so far, newest first within each CV: [Finance (388)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>108 roles taken off the list because the firm closed the posting</summary>
+<summary>105 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2768,8 +2749,5 @@ Everything matched so far, newest first within each CV: [Finance (388)](#finance
 | Mon 30 Nov, 15:46 | Fund Accounting – Financial Reporting | Promaynov Advisory Services Pvt. Ltd |
 | Mon 30 Nov, 11:12 | ARM – Debt Syndication | GrowthAlly Advisors Private Limited |
 | Mon 30 Nov, 11:09 | Quant Analytics Associate | JPMorgan Chase |
-| Mon 30 Nov, 09:47 | Management Accountant | Others |
-| Mon 30 Nov, 09:44 | Analyst Macro Product control | Barclays |
-| Mon 30 Nov, 09:43 | Treasury Risk (Mid Office ) - 7 to 12 Yrs - upto 40 L - Immediate Joiner Mumbai | Employee Forums |
 
 </details>
