@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 7 Dec, 15:22** (UK time) · **955 open roles** at 520 firms · the radar checks every board about once an hour.
+Updated **Mon 7 Dec, 15:51** (UK time) · **955 open roles** at 520 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 7 Dec, 15:11** · hourly scan · checked 100 boards · **1 new role**
+**Mon 7 Dec, 15:42** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-07 | [General Ledger Accountant – India and EMEA](https://www.linkedin.com/jobs/view/general-ledger-accountant-%E2%80%93-india-and-emea-at-iss-stoxx-4446898880) | ISS STOXX | Mumbai Metropolitan Region |
+Nothing new this time. The last scan that found something was **Mon 7 Dec, 15:11** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 7 December
+
+<sub>Nothing new at: 15:42</sub>
 
 <details>
 <summary><b>15:11</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1720,17 +1718,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>15:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-30 | [Finance Analyst - Point of Care](https://www.linkedin.com/jobs/view/finance-analyst-point-of-care-at-siemens-healthineers-4484665444) | Siemens Healthineers | Bengaluru, Karnataka, India |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (399)](#finance-fpa-cv-399) · [Credit (224)](#credit-cv-224) · [Equity (69)](#equity-cv-69) · [Investment (114)](#investment-ib--pe-cv-114) · [Consulting (40)](#consulting-cv-40) · [Real Estate (21)](#real-estate-cv-21) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
@@ -2733,7 +2720,7 @@ Everything matched so far, newest first within each CV: [Finance (399)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>107 roles taken off the list because the firm closed the posting</summary>
+<summary>106 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2843,6 +2830,5 @@ Everything matched so far, newest first within each CV: [Finance (399)](#finance
 | Mon 30 Nov, 18:44 | Financial Analyst | Pivot Apparel |
 | Mon 30 Nov, 17:51 | Finance Associate | Barclays Partners |
 | Mon 30 Nov, 16:45 | Fund Accounting Settlement Operations | SKS Enterpprises - Human Resource Planning and Management |
-| Mon 30 Nov, 15:46 | Fund Accounting – Financial Reporting | Promaynov Advisory Services Pvt. Ltd |
 
 </details>
