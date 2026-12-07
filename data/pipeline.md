@@ -1516,4 +1516,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/quantitative-research-analyst-%E2%80%93-indian-equities-remote-%E2%80%93-stockfox-at-stockfox-4498468596 | StockFox | Quantitative Research Analyst – Indian Equities (Remote) – StockFox | Pune District, Maharashtra, India | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/general-ledger-accountant-%E2%80%93-india-and-emea-at-iss-stoxx-4446898880 | ISS STOXX | General Ledger Accountant – India and EMEA | Mumbai Metropolitan Region | posted: 2026-12-07 | note: via LinkedIn
 
+- [ ] https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/11073-Ameriprise-India---Noida---Embassy-Oxygen-Business-Park/Analyst-Financial-Advisory-Support_R26_3404 | Ameriprise Financial | Analyst Financial Advisory Support | 11073 Ameriprise India - Noida - Embassy Oxygen Business Park | posted: 2026-12-07
+- [ ] https://jobs.temasek.com.sg/job/Associate-Senior-Associate%2C-Treasury-%28Cash-Management%29-238891/1379443557/ | Temasek | Associate / Senior Associate, Treasury (Cash Management)
+
 ## Processed
