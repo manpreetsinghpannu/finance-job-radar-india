@@ -1468,4 +1468,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/management-consulting-expert-%E2%80%94-ai-training-evaluation-at-rise-data-labs-4496188927 | Rise Data Labs | Management Consulting Expert — AI Training & Evaluation | India | posted: 2026-12-06 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/strategy-analyst-in-chennai-delhi-kolkata-mumbai-bangalore-at-honhr-4499216106 | HONHR | Strategy Analyst in Chennai, Delhi, Kolkata, Mumbai, Bangalore | Greater Kolkata Area | posted: 2026-12-07 | note: via LinkedIn
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210813991 | JPMorgan Chase | Asset and Wealth Management - Treasury Associate | Mumbai, Maharashtra, India | posted: 2026-12-07
+- [ ] https://www.linkedin.com/jobs/view/fp-a-systems-analyst-at-rzr-4499225095 | RZR | FP&A Systems Analyst | Bengaluru, Karnataka, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-medgenome-4498065680 | MEDGENOME | Financial Planning Analyst | Bengaluru, Karnataka, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-incred-financial-services-4498062723 | InCred Financial Services | Financial Planning Analyst | Maharashtra, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-paper-trading-venture-scouting-%E2%80%93-india-us-markets-at-consultixs-4496421638 | Consultixs | Investment Analyst (Paper Trading & Venture Scouting – India & US Markets) | Hyderabad, Telangana, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-at-darkhorsestocks-4496441081 | DARKHORSESTOCKS | Equity Research Analyst | India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-investment-advisory-at-ithought-4498054931 | ithought | Financial Planning & Investment Advisory | Chennai, Tamil Nadu, India | posted: 2026-12-07 | note: via LinkedIn
+
 ## Processed

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T04:53:11.666Z",
+ "generated_at": "2026-12-07T05:55:05.511Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 321,
+   "matching": 326,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 173,
+   "matching": 172,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 67,
+   "matching": 69,
    "picks": [
     {
      "title": "Equity Research Analyst - Small-Cap, Mid-Cap & Pre-IPO",
@@ -107,12 +107,12 @@
      "sponsor": null
     },
     {
-     "title": "Institutional Equity Research Analyst- Defence",
-     "company": "MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED",
-     "location": "Mumbai, Maharashtra, India",
-     "posted": "2026-12-03",
-     "url": "https://www.linkedin.com/jobs/view/institutional-equity-research-analyst-defence-at-moneylicious-investments-and-consulting-services-private-limited-4498172450",
-     "score": 27,
+     "title": "Equity Research Analyst",
+     "company": "DARKHORSESTOCKS",
+     "location": "India",
+     "posted": "2026-12-07",
+     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-at-darkhorsestocks-4496441081",
+     "score": 28,
      "why": [
       "Equity Research",
       "Research Analyst"
@@ -156,7 +156,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 46,
+   "matching": 47,
    "picks": [
     {
      "title": "Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739",
@@ -187,7 +187,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 49,
+   "matching": 50,
    "picks": [
     {
      "title": "Property Accountant, Commercial Real Estate",
@@ -4005,11 +4005,6 @@
    "cv": "Credit CV",
    "score": 11
   },
-  "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278087": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 17
-  },
   "https://www.linkedin.com/jobs/view/associate-qual-quant-at-acuity-analytics-4496290305": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -4844,6 +4839,41 @@
    "id": "consulting",
    "cv": "Consulting CV",
    "score": 18
+  },
+  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210813991": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/fp-a-systems-analyst-at-rzr-4499225095": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-medgenome-4498065680": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-incred-financial-services-4498062723": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/investment-analyst-paper-trading-venture-scouting-%E2%80%93-india-us-markets-at-consultixs-4496421638": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/equity-research-analyst-at-darkhorsestocks-4496441081": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 28
+  },
+  "https://www.linkedin.com/jobs/view/financial-planning-investment-advisory-at-ithought-4498054931": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }
