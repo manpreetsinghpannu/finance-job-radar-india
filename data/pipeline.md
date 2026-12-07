@@ -1528,5 +1528,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Pune-Gera-Commerzone-SEZ/Analyst-Macro-Product-control_JR-0000139201 | Barclays | Analyst Macro Product control | 2 Locations | posted: 2026-12-07
 - [ ] https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Chennai-DLF-IT-Park/Analyst-Financial-Controller_JR-0000132699 | Barclays | Analyst-Financial Controller | Chennai, DLF IT Park | posted: 2026-12-07
+- [ ] https://www.linkedin.com/jobs/view/finance-associate-at-zoca-4498410170 | Zoca | Finance Associate | Bengaluru, Karnataka, India | posted: 2026-12-07 | note: via LinkedIn
 
 ## Processed
