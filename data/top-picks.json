@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T05:55:05.511Z",
+ "generated_at": "2026-12-07T06:52:51.624Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 326,
+   "matching": 327,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 172,
+   "matching": 173,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 69,
+   "matching": 70,
    "picks": [
     {
      "title": "Equity Research Analyst - Small-Cap, Mid-Cap & Pre-IPO",
@@ -1204,11 +1204,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/fund-services-fr-accountant-at-the-citco-group-limited-4488926784": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-JLN-Marg-STPI-Jaipur/Specialist---F-A---FP-A-4B_JR10034191": {
    "id": "finance",
@@ -4874,6 +4869,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/credit-analyst-at-juicyscore-4499228295": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/research-analyst-stock-broking-at-gretex-share-broking-limited-4496430557": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/chartered-accountant-at-wealthy-4498067053": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }

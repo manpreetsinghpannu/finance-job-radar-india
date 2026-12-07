@@ -1475,5 +1475,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-analyst-paper-trading-venture-scouting-%E2%80%93-india-us-markets-at-consultixs-4496421638 | Consultixs | Investment Analyst (Paper Trading & Venture Scouting – India & US Markets) | Hyderabad, Telangana, India | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-at-darkhorsestocks-4496441081 | DARKHORSESTOCKS | Equity Research Analyst | India | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-investment-advisory-at-ithought-4498054931 | ithought | Financial Planning & Investment Advisory | Chennai, Tamil Nadu, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-juicyscore-4499228295 | JuicyScore | Credit Analyst | Maharashtra, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/research-analyst-stock-broking-at-gretex-share-broking-limited-4496430557 | Gretex Share Broking Limited | Research Analyst (Stock Broking) | Mumbai, Maharashtra, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/chartered-accountant-at-wealthy-4498067053 | Wealthy | Chartered Accountant | Bangalore Urban, Karnataka, India | posted: 2026-12-07 | note: via LinkedIn
 
 ## Processed
