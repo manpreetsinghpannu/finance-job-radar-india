@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T19:54:18.181Z",
+ "generated_at": "2026-12-07T20:41:51.975Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 346,
+   "matching": 347,
    "picks": [
     {
      "title": "Financial Planning & Analysis (FP&A)",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 180,
+   "matching": 179,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -4531,11 +4531,6 @@
    "cv": "Credit CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/credit-risk-analyst-at-amplio-invest-4495456829": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 21
-  },
   "https://www.linkedin.com/jobs/view/branch-credit-officer-at-aye-finance-ltd-4495765623": {
    "id": "credit",
    "cv": "Credit CV",
@@ -5047,6 +5042,11 @@
    "score": 12
   },
   "https://www.linkedin.com/jobs/view/accountant-at-kbr-inc-4496497577": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/treasury-export-financing-at-huntingcube-4499249562": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8

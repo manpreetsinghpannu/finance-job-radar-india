@@ -1524,5 +1524,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-mufg-4499285130 | MUFG | Treasury_Analyst | Mumbai Metropolitan Region | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-collections-analyst-1-fin-at-oracle-4496805125 | Oracle | Credit & Collections Analyst 1-Fin | Bengaluru, Karnataka, India | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-kbr-inc-4496497577 | KBR, Inc. | Accountant | Chennai, Tamil Nadu, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-export-financing-at-huntingcube-4499249562 | HuntingCube | Treasury - Export Financing | Bengaluru, Karnataka, India | posted: 2026-12-07 | note: via LinkedIn
 
 ## Processed
