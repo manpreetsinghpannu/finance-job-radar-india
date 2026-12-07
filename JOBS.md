@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 7 Dec, 04:01** (UK time) · **920 open roles** at 496 firms · the radar checks every board about once an hour.
+Updated **Mon 7 Dec, 04:53** (UK time) · **919 open roles** at 496 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 7 Dec, 03:51** · hourly scan · checked 100 boards · **0 new roles**
+**Mon 7 Dec, 04:43** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Mon 7 Dec, 01:04** (1: Consulting 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Monday 7 December
 
-<sub>Nothing new at: 03:51, 02:40, 01:43</sub>
+<sub>Nothing new at: 04:43, 03:51, 02:40, 01:43</sub>
 
 <details>
 <summary><b>01:04</b> · hourly scan · <b>1 new</b> → Consulting 1</summary>
@@ -1648,13 +1648,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 04:41</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (383)](#finance-fpa-cv-383) · [Credit (218)](#credit-cv-218) · [Equity (63)](#equity-cv-63) · [Investment (111)](#investment-ib--pe-cv-111) · [Consulting (38)](#consulting-cv-38) · [Real Estate (21)](#real-estate-cv-21) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (40)](#other-fits-no-cv-closely-may-still-be-worth-a-look-40)
+Everything matched so far, newest first within each CV: [Finance (382)](#finance-fpa-cv-382) · [Credit (218)](#credit-cv-218) · [Equity (63)](#equity-cv-63) · [Investment (111)](#investment-ib--pe-cv-111) · [Consulting (38)](#consulting-cv-38) · [Real Estate (21)](#real-estate-cv-21) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (40)](#other-fits-no-cv-closely-may-still-be-worth-a-look-40)
 
-### Finance (FP&A) CV: 383
+### Finance (FP&A) CV: 382
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2038,7 +2036,6 @@ Everything matched so far, newest first within each CV: [Finance (383)](#finance
 | — | [Associate - Operations - Operations - CBS - FIN - FP&A Account Support - Bangalore](https://careers.ey.com/ey/job/Bengaluru-Associate-Operations-Operations-CBS-FIN-FP&A-Account-Support-Bangalore-KA-560001/1455368433/) | EY | Bengaluru |
 | 2026-11-07 | [Financial Reporting (Analyst) -Bengaluru](https://www.linkedin.com/jobs/view/financial-reporting-analyst-bengaluru-at-bnp-paribas-4480392493) | BNP Paribas | Bengaluru, Karnataka, India |
 | — | [FIN_Treasury_AS](https://careers.nomura.com/Nomura/job/Mumbai-FIN_Treasury_AS/1447114200/) | Nomura | Mumbai |
-| 2026-11-07 | [Treasury Research and Analytics-Associate](https://www.linkedin.com/jobs/view/treasury-research-and-analytics-associate-at-jpmorganchase-4480550953) | JPMorganChase | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
@@ -2617,10 +2614,11 @@ Everything matched so far, newest first within each CV: [Finance (383)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>107 roles taken off the list because the firm closed the posting</summary>
+<summary>106 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 7 Dec, 04:44 | Treasury Research and Analytics-Associate | JPMorganChase |
 | Mon 7 Dec, 03:53 | Analyst - M&A (Remote) | Joblet-AI |
 | Mon 7 Dec, 03:53 | Business Graduate Associate (Finance) | LSEG |
 | Mon 7 Dec, 03:52 | Commercial & Investment Bank Risk Associate - GHHN | JPMorganChase |
@@ -2726,7 +2724,5 @@ Everything matched so far, newest first within each CV: [Finance (383)](#finance
 | Mon 30 Nov, 09:43 | Treasury Risk (Mid Office ) - 7 to 12 Yrs - upto 40 L - Immediate Joiner Mumbai | Employee Forums |
 | Mon 30 Nov, 08:05 | Treasury and Risk Management (TRM) Analyst / Specialist | NTT DATA North America |
 | Mon 30 Nov, 07:42 | Associate, FP&A | Elanco |
-| Mon 30 Nov, 04:42 | Associate Consultant, Capital Markets Operations | Northern Trust |
-| Mon 30 Nov, 04:41 | Transaction Services - US Operations | Citi |
 
 </details>

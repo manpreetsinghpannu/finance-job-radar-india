@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T04:01:59.008Z",
+ "generated_at": "2026-12-07T04:53:11.666Z",
  "order": [
   "finance",
   "credit",
@@ -389,11 +389,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 24
-  },
-  "https://www.linkedin.com/jobs/view/treasury-research-and-analytics-associate-at-jpmorganchase-4480550953": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466": {
    "id": "finance",
