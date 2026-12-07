@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 7 Dec, 03:38** (UK time) · **921 open roles** at 497 firms · the radar checks every board about once an hour.
+Updated **Mon 7 Dec, 04:01** (UK time) · **920 open roles** at 496 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 7 Dec, 03:29** · hourly scan · checked 100 boards · **0 new roles**
+**Mon 7 Dec, 03:51** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Mon 7 Dec, 01:04** (1: Consulting 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Monday 7 December
 
-<sub>Nothing new at: 03:29, 02:40, 01:43</sub>
+<sub>Nothing new at: 03:51, 02:40, 01:43</sub>
 
 <details>
 <summary><b>01:04</b> · hourly scan · <b>1 new</b> → Consulting 1</summary>
@@ -1648,11 +1648,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 04:41, 03:43</sub>
+<sub>Nothing new at: 04:41</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (383)](#finance-fpa-cv-383) · [Credit (218)](#credit-cv-218) · [Equity (63)](#equity-cv-63) · [Investment (111)](#investment-ib--pe-cv-111) · [Consulting (38)](#consulting-cv-38) · [Real Estate (21)](#real-estate-cv-21) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
+Everything matched so far, newest first within each CV: [Finance (383)](#finance-fpa-cv-383) · [Credit (218)](#credit-cv-218) · [Equity (63)](#equity-cv-63) · [Investment (111)](#investment-ib--pe-cv-111) · [Consulting (38)](#consulting-cv-38) · [Real Estate (21)](#real-estate-cv-21) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (40)](#other-fits-no-cv-closely-may-still-be-worth-a-look-40)
 
 ### Finance (FP&A) CV: 383
 
@@ -2569,7 +2569,7 @@ Everything matched so far, newest first within each CV: [Finance (383)](#finance
 | — | [Associate, Fund Accounting ( Strategic Partnership)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Fund-Accounting---Strategic-Partnership-_R8560) | Ares Management | Mumbai, India |
 | 2026-11-05 | [Fund Accounting Analyst](https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Fund-Accounting-Analyst_261001424) | Citi | Pune Maharashtra India |
 
-### Other (fits no CV closely, may still be worth a look): 41
+### Other (fits no CV closely, may still be worth a look): 40
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2612,18 +2612,18 @@ Everything matched so far, newest first within each CV: [Finance (383)](#finance
 | 2026-11-09 | [Technical Analyst - Trader](https://www.linkedin.com/jobs/view/technical-analyst-trader-at-siho-research-4487683466) | SIHO Research | Noida, Uttar Pradesh, India |
 | 2026-11-08 | [Quantitative Researcher - Experienced Hires (India)](https://www.linkedin.com/jobs/view/quantitative-researcher-experienced-hires-india-at-trexquant-investment-lp-4444379680) | Trexquant Investment LP | Gurugram, Haryana, India |
 | — | [Quants](https://careers.nomura.com/Nomura/job/Mumbai-Quants-400076/1397978700/) | Nomura | Mumbai |
-| 2026-11-07 | [Business Graduate Associate (Finance)](https://www.linkedin.com/jobs/view/business-graduate-associate-finance-at-lseg-4487396615) | LSEG | Bengaluru, Karnataka, India |
 | — | [Associate/Senior Associate (12 months contract), Operations (Trading Assistant)](https://jobs.temasek.com.sg/job/AssociateSenior-Associate-%2812-months-contract%29%2C-Operations-%28Trading-Assistant%29-238891/1374307957/) | Temasek |  |
 
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>108 roles taken off the list because the firm closed the posting</summary>
+<summary>107 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Mon 7 Dec, 03:31 | Analyst - M&A (Remote) | Joblet-AI |
-| Mon 7 Dec, 03:30 | Commercial & Investment Bank Risk Associate - GHHN | JPMorganChase |
+| Mon 7 Dec, 03:53 | Analyst - M&A (Remote) | Joblet-AI |
+| Mon 7 Dec, 03:53 | Business Graduate Associate (Finance) | LSEG |
+| Mon 7 Dec, 03:52 | Commercial & Investment Bank Risk Associate - GHHN | JPMorganChase |
 | Sun 6 Dec, 22:43 | Investment Banking Associate (Remote) | Crewlia |
 | Sun 6 Dec, 22:43 | Investment Banking Associate (Remote) | Crewlia |
 | Sun 6 Dec, 20:46 | CRE Analyst – US Real Estate Investments & Asset Management | Magma Consultancy |
@@ -2728,7 +2728,5 @@ Everything matched so far, newest first within each CV: [Finance (383)](#finance
 | Mon 30 Nov, 07:42 | Associate, FP&A | Elanco |
 | Mon 30 Nov, 04:42 | Associate Consultant, Capital Markets Operations | Northern Trust |
 | Mon 30 Nov, 04:41 | Transaction Services - US Operations | Citi |
-| Mon 30 Nov, 03:45 | Analyst - SP Product Control | Barclays |
-| Mon 30 Nov, 03:45 | Liquidity Risk Reporting - Analyst | Barclays |
 
 </details>
