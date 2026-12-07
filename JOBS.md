@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 7 Dec, 20:48** (UK time) · **961 open roles** at 521 firms · the radar checks every board about once an hour.
+Updated **Mon 7 Dec, 21:52** (UK time) · **961 open roles** at 521 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 7 Dec, 20:48** · new firms added: roles already open at firms added this day (no alerts sent) · checked 100 boards · **1 new role**
+**Mon 7 Dec, 21:43** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-07 | [Analyst-Financial Controller](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Chennai-DLF-IT-Park/Analyst-Financial-Controller_JR-0000132699) | Barclays | Chennai, DLF IT Park |
+Nothing new this time. The last scan that found something was **Mon 7 Dec, 20:48** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 7 December
+
+<sub>Nothing new at: 21:43</sub>
 
 <details>
 <summary><b>20:48</b> · new firms added: roles already open at firms added this day (no alerts sent) · <b>1 new</b> → Finance 1</summary>
@@ -1721,7 +1719,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Monday 30 November
 
-<sub>Nothing new at: 22:41, 21:43</sub>
+<sub>Nothing new at: 22:41</sub>
 
 ## All open roles by CV
 
