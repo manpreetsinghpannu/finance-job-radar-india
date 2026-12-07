@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 7 Dec, 16:52** (UK time) · **957 open roles** at 520 firms · the radar checks every board about once an hour.
+Updated **Mon 7 Dec, 17:53** (UK time) · **959 open roles** at 521 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,25 +10,32 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 7 Dec, 16:42** · hourly scan · checked 100 boards · **2 new roles**
+**Mon 7 Dec, 17:43** · hourly scan · checked 100 boards · **4 new roles**
 
-### Finance (FP&A) CV: 1
+### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| — | [Associate / Senior Associate, Treasury (Cash Management)](https://jobs.temasek.com.sg/job/Associate-Senior-Associate%2C-Treasury-%28Cash-Management%29-238891/1379443557/) | Temasek |  |
+| 2026-12-07 | [Treasury_Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-mufg-4499285130) | MUFG | Mumbai Metropolitan Region |
+| 2026-12-07 | [Asset and Wealth Management - Treasury Associate](https://www.linkedin.com/jobs/view/asset-and-wealth-management-treasury-associate-at-jpmorganchase-4499278786) | JPMorganChase | Mumbai, Maharashtra, India |
+
+### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-07 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-wtw-4499271960) | WTW | Mumbai Metropolitan Region |
 
 ### Investment (IB / PE) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-07 | [Analyst Financial Advisory Support](https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/11073-Ameriprise-India---Noida---Embassy-Oxygen-Business-Park/Analyst-Financial-Advisory-Support_R26_3404) | Ameriprise Financial | 11073 Ameriprise India - Noida - Embassy Oxygen Bu |
+| 2026-12-07 | [Consultant, Portfolio Valuation](https://www.linkedin.com/jobs/view/consultant-portfolio-valuation-at-kroll-4496803136) | Kroll | Mumbai Metropolitan Region |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (344 matching)
+**Finance (FP&A) CV** (345 matching)
 
 1. [Financial Planning & Analysis (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analysis-fp-a-at-finteger-global-4496464131) · Finteger Global · Bengaluru, Karnataka, India · posted 2026-12-07
 2. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
@@ -43,17 +50,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Equity Research Analyst - Small-Cap, Mid-Cap & Pre-IPO](https://www.linkedin.com/jobs/view/equity-research-analyst-small-cap-mid-cap-pre-ipo-at-risk-inn-4498007242) · Risk Inn · Mumbai, Maharashtra, India · posted 2026-12-06
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-darkhorsestocks-4496441081) · DARKHORSESTOCKS · India · posted 2026-12-07
 
-**Investment (IB / PE) CV** (108 matching)
+**Investment (IB / PE) CV** (109 matching)
 
 1. [EYP-M&A Deals-Advance Analyst](https://www.linkedin.com/jobs/view/eyp-m-a-deals-advance-analyst-at-ey-4498460887) · EY · Pune City, Maharashtra, India · posted 2026-12-07
 2. [Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate](https://www.linkedin.com/jobs/view/assurance-financial-markets-valuation-private-equity-private-credit-associate-at-pwc-acceleration-center-india-4491920264) · PwC Acceleration Center India · Kolkata, West Bengal, India · posted 2026-11-20
 
-**Consulting CV** (49 matching)
+**Consulting CV** (50 matching)
 
 1. [Strategy Analyst in Chennai, Delhi, Kolkata, Mumbai, Bangalore](https://www.linkedin.com/jobs/view/strategy-analyst-in-chennai-delhi-kolkata-mumbai-bangalore-at-honhr-4499216106) · HONHR · Greater Kolkata Area · posted 2026-12-07
 2. [Associate Strategy Analyst [T500-31313]](https://www.linkedin.com/jobs/view/associate-strategy-analyst-t500-31313-at-officeworks-gcc-india-4499259035) · Officeworks GCC India · Bengaluru, Karnataka, India · posted 2026-12-07
 
-**Real Estate CV** (51 matching)
+**Real Estate CV** (52 matching)
 
 1. [Property Accountant, Commercial Real Estate](https://www.linkedin.com/jobs/view/property-accountant-commercial-real-estate-at-versatile-club-employer-of-record-4493750532) · Versatile Club Employer of Record · India · posted 2026-11-23
 2. [Property Research Analyst](https://www.linkedin.com/jobs/view/property-research-analyst-at-practomind-4498913397) · PractoMind · Bhubaneswar, Odisha, India · posted 2026-12-05
@@ -68,6 +75,30 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 7 December
+
+<details>
+<summary><b>17:43</b> · hourly scan · <b>4 new</b> → Finance 2 · Credit 1 · Investment 1</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-07 | [Treasury_Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-mufg-4499285130) | MUFG | Mumbai Metropolitan Region |
+| 2026-12-07 | [Asset and Wealth Management - Treasury Associate](https://www.linkedin.com/jobs/view/asset-and-wealth-management-treasury-associate-at-jpmorganchase-4499278786) | JPMorganChase | Mumbai, Maharashtra, India |
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-07 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-wtw-4499271960) | WTW | Mumbai Metropolitan Region |
+
+#### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-07 | [Consultant, Portfolio Valuation](https://www.linkedin.com/jobs/view/consultant-portfolio-valuation-at-kroll-4496803136) | Kroll | Mumbai Metropolitan Region |
+
+</details>
 
 <details>
 <summary><b>16:42</b> · hourly scan · <b>2 new</b> → Finance 1 · Investment 1</summary>
@@ -1554,13 +1585,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>11:03</b> · hourly scan · <b>4 new</b> → Finance 1 · Credit 1 · Fund 1 · Other 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-01 | [Yardi Accountant - Night Shift](https://www.linkedin.com/jobs/view/yardi-accountant-night-shift-at-rhc-india-4496700250) | RHC India | Ahmedabad, Gujarat, India |
+<summary><b>11:03</b> · hourly scan · <b>3 new</b> → Credit 1 · Fund 1 · Other 1</summary>
 
 #### Credit CV: 1
 
@@ -1580,7 +1605,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|
 | 2026-12-01 | [Associate- Qual/Quant](https://www.linkedin.com/jobs/view/associate-qual-quant-at-acuity-analytics-4496290305) | Acuity Analytics | Gurugram, Haryana, India |
 
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
+<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1719,24 +1744,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>17:43</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-30 | [Financial Analyst - Accounting](https://www.linkedin.com/jobs/view/financial-analyst-accounting-at-input-zero-technologies-4496372750) | Input Zero Technologies | Gurugram, Haryana, India |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (400)](#finance-fpa-cv-400) · [Credit (224)](#credit-cv-224) · [Equity (69)](#equity-cv-69) · [Investment (115)](#investment-ib--pe-cv-115) · [Consulting (40)](#consulting-cv-40) · [Real Estate (21)](#real-estate-cv-21) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
+Everything matched so far, newest first within each CV: [Finance (401)](#finance-fpa-cv-401) · [Credit (224)](#credit-cv-224) · [Equity (69)](#equity-cv-69) · [Investment (116)](#investment-ib--pe-cv-116) · [Consulting (40)](#consulting-cv-40) · [Real Estate (21)](#real-estate-cv-21) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
 
-### Finance (FP&A) CV: 400
+### Finance (FP&A) CV: 401
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1752,11 +1764,13 @@ Everything matched so far, newest first within each CV: [Finance (400)](#finance
 | 2026-12-07 | [Financial Planning & Investment Advisory](https://www.linkedin.com/jobs/view/financial-planning-investment-advisory-at-ithought-4498054931) | ithought | Chennai, Tamil Nadu, India |
 | 2026-12-07 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-career-crafterz-4499236213) | Career Crafterz | Gurugram, Haryana, India |
 | 2026-12-07 | [Business Treasury Analyst](https://www.linkedin.com/jobs/view/business-treasury-analyst-at-nouryon-4499257168) | Nouryon | Navi Mumbai, Maharashtra, India |
+| 2026-12-07 | [Treasury_Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-mufg-4499285130) | MUFG | Mumbai Metropolitan Region |
 | 2026-12-07 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-franklin-templeton-4499230892) | Franklin Templeton | Greater Hyderabad Area |
 | 2026-12-07 | [Treasury Liquidity Reporting Analyst](https://www.linkedin.com/jobs/view/treasury-liquidity-reporting-analyst-at-ubs-4499237944) | UBS | Pune Division, Maharashtra, India |
 | 2026-12-07 | [Financial Reporting Analyst](https://jobs.bt.com/job/Financial-Reporting-Analyst/64894-en_GB) | BT Group | Gurugram IQ, Gurugram, India, |
 | 2026-12-07 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-optimas-international-4491290466) | Optimas International | Pune City, Maharashtra, India |
 | 2026-12-07 | [Asset and Wealth Management - Treasury Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210813991) | JPMorgan Chase | Mumbai, Maharashtra, India |
+| 2026-12-07 | [Asset and Wealth Management - Treasury Associate](https://www.linkedin.com/jobs/view/asset-and-wealth-management-treasury-associate-at-jpmorganchase-4499278786) | JPMorganChase | Mumbai, Maharashtra, India |
 | 2026-12-07 | [Treasury Research and Analytics-Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210799199) | JPMorgan Chase | Bengaluru, Karnataka, India |
 | 2026-12-07 | [General Ledger Accountant – India and EMEA](https://www.linkedin.com/jobs/view/general-ledger-accountant-%E2%80%93-india-and-emea-at-iss-stoxx-4446898880) | ISS STOXX | Mumbai Metropolitan Region |
 | 2026-12-07 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-wealthy-4498067053) | Wealthy | Bangalore Urban, Karnataka, India |
@@ -1820,7 +1834,6 @@ Everything matched so far, newest first within each CV: [Finance (400)](#finance
 | 2026-12-01 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-nch-4496755556) | NCH | Hyderabad, Telangana, India |
 | 2026-12-01 | [Jr. Financial Analyst](https://www.linkedin.com/jobs/view/jr-financial-analyst-at-caclubindia-4497036927) | CAclubindia | Delhi, Delhi, India |
 | 2026-12-01 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-greystar-4496599671) | Greystar | Bengaluru, Karnataka, India |
-| 2026-12-01 | [Yardi Accountant - Night Shift](https://www.linkedin.com/jobs/view/yardi-accountant-night-shift-at-rhc-india-4496700250) | RHC India | Ahmedabad, Gujarat, India |
 | 2026-12-01 | [Walkin-drive- Wealth Accountant (ACCA Qualified or with 10 papers completed) 03 Dec 26](https://www.linkedin.com/jobs/view/walkin-drive-wealth-accountant-acca-qualified-or-with-10-papers-completed-03-dec-26-at-eton-solutions-lp-4496297362) | Eton Solutions LP | Bengaluru, Karnataka, India |
 | 2026-12-01 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-franklin-templeton-4487218101) | Franklin Templeton | Greater Hyderabad Area |
 | 2026-11-30 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-jivo-wellness-4495921533) | Jivo Wellness | New Delhi, Delhi, India |
@@ -2147,6 +2160,7 @@ Everything matched so far, newest first within each CV: [Finance (400)](#finance
 |---|---|---|---|
 | 2026-12-07 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-juicyscore-4499228295) | JuicyScore | Maharashtra, India |
 | 2026-12-07 | [Ratings Analyst – Credit Risk Ratings Team](https://www.linkedin.com/jobs/view/ratings-analyst-%E2%80%93-credit-risk-ratings-team-at-hdfc-bank-4496460235) | HDFC Bank | Kolkata, West Bengal, India |
+| 2026-12-07 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-wtw-4499271960) | WTW | Mumbai Metropolitan Region |
 | 2026-12-07 | [Analyst - Credit Underwriting](https://www.linkedin.com/jobs/view/analyst-credit-underwriting-at-blucognition-4499219580) | bluCognition | Pune City, Maharashtra, India |
 | 2026-12-07 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-axa-xl-4499240647) | AXA XL | Gurugram, Haryana, India |
 | 2026-12-07 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-people-at-turno-4496476171) | People at Turno | Bengaluru, Karnataka, India |
@@ -2210,7 +2224,6 @@ Everything matched so far, newest first within each CV: [Finance (400)](#finance
 | 2026-11-27 | [Analyst/ assistant RM - Japanese Corporate Banking Department](https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/India---New-Delhi-Branch/Analyst-Administrator_10080679-WD) | MUFG | India - New Delhi Branch |
 | 2026-11-27 | [Analyst/ assistant RM - Japanese Corporate Banking Department](https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/India---New-Delhi-Branch/Analyst-Administrator_10080678-WD) | MUFG | India - New Delhi Branch |
 | 2026-11-27 | [Wealth - Model Risk Management Analyst II](https://citi.wd5.myworkdayjobs.com/2/job/Gurugram-Haryana-India/Wealth---Model-Risk-Management-Analyst-II_261013045) | Citi | Gurugram Haryana India |
-| 2026-11-27 | [Wealth - Model Risk Management Intermediate Analyst](https://citi.wd5.myworkdayjobs.com/2/job/Gurugram-Haryana-India/Wealth---Model-Risk-Management-Intermediate-Analyst-_261013043) | Citi | Gurugram Haryana India |
 | 2026-11-27 | [Credit to Collections Analyst - VOIS](https://www.linkedin.com/jobs/view/credit-to-collections-analyst-vois-at-vois-4493895826) | VOIS | Pune Division, Maharashtra, India |
 | 2026-11-27 | [Credit Transaction Management (Credit Operations) - Associate](https://www.linkedin.com/jobs/view/credit-transaction-management-credit-operations-associate-at-bnp-paribas-4479838632) | BNP Paribas | Mumbai, Maharashtra, India |
 | 2026-11-27 | [Team Member - Credit Monitoring_SUPPORT SERVICES_0212_1288_1070410](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/277412) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
@@ -2444,12 +2457,13 @@ Everything matched so far, newest first within each CV: [Finance (400)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 115
+### Investment (IB / PE) CV: 116
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-07 | [EYP-M&A Deals-Advance Analyst](https://www.linkedin.com/jobs/view/eyp-m-a-deals-advance-analyst-at-ey-4498460887) | EY | Pune City, Maharashtra, India |
 | 2026-12-07 | [Chartered Accountant - Fresher for Valuation & vCFO](https://www.linkedin.com/jobs/view/chartered-accountant-fresher-for-valuation-vcfo-at-kretha-sphere-advisors-llp-4496422911) | Kretha Sphere Advisors LLP | Mumbai, Maharashtra, India |
+| 2026-12-07 | [Consultant, Portfolio Valuation](https://www.linkedin.com/jobs/view/consultant-portfolio-valuation-at-kroll-4496803136) | Kroll | Mumbai Metropolitan Region |
 | 2026-12-07 | [Alternatives Fund Accountant (Hedge Funds/ Private Equity)](https://www.linkedin.com/jobs/view/alternatives-fund-accountant-hedge-funds-private-equity-at-ss-c-technologies-4499244366) | SS&C Technologies | Gurgaon, Haryana, India |
 | 2026-12-07 | [Investment Associate/Analyst](https://www.linkedin.com/jobs/view/investment-associate-analyst-at-satguru-builders-4496443391) | SATGURU BUILDERS | Bandra, Maharashtra, India |
 | 2026-12-07 | [Analyst Financial Advisory Support](https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/11073-Ameriprise-India---Noida---Embassy-Oxygen-Business-Park/Analyst-Financial-Advisory-Support_R26_3404) | Ameriprise Financial | 11073 Ameriprise India - Noida - Embassy Oxygen Bu |
@@ -2736,10 +2750,12 @@ Everything matched so far, newest first within each CV: [Finance (400)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>105 roles taken off the list because the firm closed the posting</summary>
+<summary>106 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 7 Dec, 17:46 | Wealth - Model Risk Management Intermediate Analyst | Citi |
+| Mon 7 Dec, 17:44 | Yardi Accountant - Night Shift | RHC India |
 | Mon 7 Dec, 15:13 | Treasury Operations Analyst - Intercompany Funding & Settlements | American & Efird |
 | Mon 7 Dec, 13:47 | Deals - Deal Valuation - Specialist - CS - G | PwC India |
 | Mon 7 Dec, 13:46 | Cryptocurrency Trader | Pipraiser |
@@ -2844,6 +2860,5 @@ Everything matched so far, newest first within each CV: [Finance (400)](#finance
 | Tue 1 Dec, 00:44 | Analyst/Associate – Private Credit, Middle Office Operations | BlackRock |
 | Mon 30 Nov, 20:46 | Wholesale Credit Risk Analyst | JPMorgan Chase |
 | Mon 30 Nov, 18:44 | Financial Analyst | Pivot Apparel |
-| Mon 30 Nov, 17:51 | Finance Associate | Barclays Partners |
 
 </details>

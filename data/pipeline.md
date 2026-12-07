@@ -1518,5 +1518,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/11073-Ameriprise-India---Noida---Embassy-Oxygen-Business-Park/Analyst-Financial-Advisory-Support_R26_3404 | Ameriprise Financial | Analyst Financial Advisory Support | 11073 Ameriprise India - Noida - Embassy Oxygen Business Park | posted: 2026-12-07
 - [ ] https://jobs.temasek.com.sg/job/Associate-Senior-Associate%2C-Treasury-%28Cash-Management%29-238891/1379443557/ | Temasek | Associate / Senior Associate, Treasury (Cash Management)
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-wtw-4499271960 | WTW | Risk Analyst | Mumbai Metropolitan Region | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/consultant-portfolio-valuation-at-kroll-4496803136 | Kroll | Consultant, Portfolio Valuation | Mumbai Metropolitan Region | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/asset-and-wealth-management-treasury-associate-at-jpmorganchase-4499278786 | JPMorganChase | Asset and Wealth Management - Treasury Associate | Mumbai, Maharashtra, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-mufg-4499285130 | MUFG | Treasury_Analyst | Mumbai Metropolitan Region | posted: 2026-12-07 | note: via LinkedIn
 
 ## Processed

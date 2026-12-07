@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T16:52:47.999Z",
+ "generated_at": "2026-12-07T17:53:18.125Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 344,
+   "matching": 345,
    "picks": [
     {
      "title": "Financial Planning & Analysis (FP&A)",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 108,
+   "matching": 109,
    "picks": [
     {
      "title": "EYP-M&A Deals-Advance Analyst",
@@ -157,7 +157,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 49,
+   "matching": 50,
    "picks": [
     {
      "title": "Strategy Analyst in Chennai, Delhi, Kolkata, Mumbai, Bangalore",
@@ -188,7 +188,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 51,
+   "matching": 52,
    "picks": [
     {
      "title": "Property Accountant, Commercial Real Estate",
@@ -3581,11 +3581,6 @@
    "cv": "Credit CV",
    "score": 8
   },
-  "https://citi.wd5.myworkdayjobs.com/2/job/Gurugram-Haryana-India/Wealth---Model-Risk-Management-Intermediate-Analyst-_261013043": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/credit-to-collections-analyst-vois-at-vois-4493895826": {
    "id": "credit",
    "cv": "Credit CV",
@@ -4005,11 +4000,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 13
-  },
-  "https://www.linkedin.com/jobs/view/yardi-accountant-night-shift-at-rhc-india-4496700250": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
   },
   "https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Mumbai-India/Valuation-Governance--Tech---Ops--Associate_R267301": {
    "id": "investment",
@@ -5035,6 +5025,26 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 5
+  },
+  "https://www.linkedin.com/jobs/view/risk-analyst-at-wtw-4499271960": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/consultant-portfolio-valuation-at-kroll-4496803136": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/asset-and-wealth-management-treasury-associate-at-jpmorganchase-4499278786": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/treasury-analyst-at-mufg-4499285130": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 13
   }
  }
 }
