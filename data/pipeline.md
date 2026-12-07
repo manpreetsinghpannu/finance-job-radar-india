@@ -1479,4 +1479,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/research-analyst-stock-broking-at-gretex-share-broking-limited-4496430557 | Gretex Share Broking Limited | Research Analyst (Stock Broking) | Mumbai, Maharashtra, India | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/chartered-accountant-at-wealthy-4498067053 | Wealthy | Chartered Accountant | Bangalore Urban, Karnataka, India | posted: 2026-12-07 | note: via LinkedIn
 
+- [ ] https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052655 | KPMG India | Consultant -Finance Transformation Bangalore | Bangalore, Karnataka, India | posted: 2026-12-07
+- [ ] https://www.linkedin.com/jobs/view/analyst-credit-underwriting-at-blucognition-4499219580 | bluCognition | Analyst - Credit Underwriting | Pune City, Maharashtra, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-career-crafterz-4499236213 | Career Crafterz | Finance Business Partner | Gurugram, Haryana, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/chartered-accountant-fresher-for-valuation-vcfo-at-kretha-sphere-advisors-llp-4496422911 | Kretha Sphere Advisors LLP | Chartered Accountant - Fresher for Valuation & vCFO | Mumbai, Maharashtra, India | posted: 2026-12-07 | note: via LinkedIn
+
 ## Processed
