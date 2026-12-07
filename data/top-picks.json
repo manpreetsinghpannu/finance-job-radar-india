@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T07:50:23.983Z",
+ "generated_at": "2026-12-07T08:53:30.990Z",
  "order": [
   "finance",
   "credit",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 104,
+   "matching": 103,
    "picks": [
     {
      "title": "Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate",
@@ -4595,11 +4595,6 @@
    "cv": "Equity CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/corporate-finance-analyst-remote-at-crewlia-4498131682": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 16
-  },
   "https://careers.ey.com/ey/job/Kochi-Associate-Treasury-Support-KL-682313/1463308533/": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4899,6 +4894,16 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 15
+  },
+  "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-INFOSPACE-IT-PARK-TOWER--4-JHARSA-Gurgaon/Specialist---F-A---FP-A-4B_JR10039628": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/quantitative-research-specialist-at-aaa-global-4499214888": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
