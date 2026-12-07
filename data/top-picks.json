@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T00:53:23.931Z",
+ "generated_at": "2026-12-07T01:14:02.261Z",
  "order": [
   "finance",
   "credit",
@@ -156,7 +156,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 45,
+   "matching": 46,
    "picks": [
     {
      "title": "Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739",
@@ -171,12 +171,12 @@
      "sponsor": null
     },
     {
-     "title": "Corporate Strategy Analyst",
-     "company": "ERM",
+     "title": "Strategy Analyst in Chennai, Delhi, Kolkata, Mumbai, Bangalore",
+     "company": "HONHR",
      "location": "Greater Kolkata Area",
-     "posted": "2026-11-28",
-     "url": "https://www.linkedin.com/jobs/view/corporate-strategy-analyst-at-erm-4494246012",
-     "score": 14,
+     "posted": "2026-12-07",
+     "url": "https://www.linkedin.com/jobs/view/strategy-analyst-in-chennai-delhi-kolkata-mumbai-bangalore-at-honhr-4499216106",
+     "score": 18,
      "why": [
       "Strategy Analyst"
      ],
@@ -4859,6 +4859,11 @@
    "id": "consulting",
    "cv": "Consulting CV",
    "score": 2
+  },
+  "https://www.linkedin.com/jobs/view/strategy-analyst-in-chennai-delhi-kolkata-mumbai-bangalore-at-honhr-4499216106": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 18
   }
  }
 }

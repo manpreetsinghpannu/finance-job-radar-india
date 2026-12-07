@@ -1466,5 +1466,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-research-analyst-at-incline-rise-4498007325 | Incline Rise | Finance research analyst | Delhi, India | posted: 2026-12-06 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-reporting-and-controllership-analyst-at-cyient-semiconductors-4496197950 | Cyient Semiconductors | Financial Reporting and Controllership Analyst | Hyderabad, Telangana, India | posted: 2026-12-06 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/management-consulting-expert-%E2%80%94-ai-training-evaluation-at-rise-data-labs-4496188927 | Rise Data Labs | Management Consulting Expert — AI Training & Evaluation | India | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/strategy-analyst-in-chennai-delhi-kolkata-mumbai-bangalore-at-honhr-4499216106 | HONHR | Strategy Analyst in Chennai, Delhi, Kolkata, Mumbai, Bangalore | Greater Kolkata Area | posted: 2026-12-07 | note: via LinkedIn
 
 ## Processed
