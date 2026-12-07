@@ -1514,5 +1514,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/eyp-m-a-deals-advance-analyst-at-ey-4498460887 | EY | EYP-M&A Deals-Advance Analyst | Pune City, Maharashtra, India | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-people-at-turno-4496476171 | People at Turno | Risk Analyst | Bengaluru, Karnataka, India | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantitative-research-analyst-%E2%80%93-indian-equities-remote-%E2%80%93-stockfox-at-stockfox-4498468596 | StockFox | Quantitative Research Analyst – Indian Equities (Remote) – StockFox | Pune District, Maharashtra, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/general-ledger-accountant-%E2%80%93-india-and-emea-at-iss-stoxx-4446898880 | ISS STOXX | General Ledger Accountant – India and EMEA | Mumbai Metropolitan Region | posted: 2026-12-07 | note: via LinkedIn
 
 ## Processed

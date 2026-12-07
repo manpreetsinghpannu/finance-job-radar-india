@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 7 Dec, 14:52** (UK time) · **955 open roles** at 520 firms · the radar checks every board about once an hour.
+Updated **Mon 7 Dec, 15:22** (UK time) · **955 open roles** at 520 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 7 Dec, 14:42** · hourly scan · checked 100 boards · **2 new roles**
+**Mon 7 Dec, 15:11** · hourly scan · checked 100 boards · **1 new role**
 
-### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-07 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-people-at-turno-4496476171) | People at Turno | Bengaluru, Karnataka, India |
-
-### Equity CV: 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-07 | [Quantitative Research Analyst – Indian Equities (Remote) – StockFox](https://www.linkedin.com/jobs/view/quantitative-research-analyst-%E2%80%93-indian-equities-remote-%E2%80%93-stockfox-at-stockfox-4498468596) | StockFox | Pune District, Maharashtra, India |
+| 2026-12-07 | [General Ledger Accountant – India and EMEA](https://www.linkedin.com/jobs/view/general-ledger-accountant-%E2%80%93-india-and-emea-at-iss-stoxx-4446898880) | ISS STOXX | Mumbai Metropolitan Region |
 
 ## Top picks for each CV
 
@@ -68,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 7 December
+
+<details>
+<summary><b>15:11</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-07 | [General Ledger Accountant – India and EMEA](https://www.linkedin.com/jobs/view/general-ledger-accountant-%E2%80%93-india-and-emea-at-iss-stoxx-4446898880) | ISS STOXX | Mumbai Metropolitan Region |
+
+</details>
 
 <details>
 <summary><b>14:42</b> · hourly scan · <b>2 new</b> → Credit 1 · Equity 1</summary>
@@ -943,13 +948,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 <sub>Nothing new at: 10:35</sub>
 
 <details>
-<summary><b>09:42</b> · hourly scan · <b>4 new</b> → Finance 1 · Credit 2 · Fund 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-03 | [Treasury Operations Analyst - Intercompany Funding & Settlements](https://www.linkedin.com/jobs/view/treasury-operations-analyst-intercompany-funding-settlements-at-american-efird-4495459818) | American & Efird | Gandhinagar, Gujarat, India |
+<summary><b>09:42</b> · hourly scan · <b>3 new</b> → Credit 2 · Fund 1</summary>
 
 #### Credit CV: 2
 
@@ -963,6 +962,8 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-03 | [Fund Accounting & Operations](https://www.linkedin.com/jobs/view/fund-accounting-operations-at-greenland-investment-management-4498130280) | Greenland Investment Management | Mumbai, Maharashtra, India |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1756,6 +1757,7 @@ Everything matched so far, newest first within each CV: [Finance (399)](#finance
 | 2026-12-07 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-optimas-international-4491290466) | Optimas International | Pune City, Maharashtra, India |
 | 2026-12-07 | [Asset and Wealth Management - Treasury Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210813991) | JPMorgan Chase | Mumbai, Maharashtra, India |
 | 2026-12-07 | [Treasury Research and Analytics-Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210799199) | JPMorgan Chase | Bengaluru, Karnataka, India |
+| 2026-12-07 | [General Ledger Accountant – India and EMEA](https://www.linkedin.com/jobs/view/general-ledger-accountant-%E2%80%93-india-and-emea-at-iss-stoxx-4446898880) | ISS STOXX | Mumbai Metropolitan Region |
 | 2026-12-07 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-wealthy-4498067053) | Wealthy | Bangalore Urban, Karnataka, India |
 | 2026-12-07 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-INFOSPACE-IT-PARK-TOWER--4-JHARSA-Gurgaon/Specialist---F-A---FP-A-4B_JR10039628) | Genpact | 1401-G-India: INFOSPACE IT PARK, TOWER -4, JHARSA, |
 | 2026-12-07 | [Australian SMSF Accountant](https://www.linkedin.com/jobs/view/australian-smsf-accountant-at-workpaper-solutions-pty-ltd-4496446468) | Workpaper Solutions Pty Ltd | Ahmedabad, Gujarat, India |
@@ -1789,7 +1791,6 @@ Everything matched so far, newest first within each CV: [Finance (399)](#finance
 | 2026-12-03 | [Global Markets Services FP&A - Digital Transformation Analyst](https://www.linkedin.com/jobs/view/global-markets-services-fp-a-digital-transformation-analyst-at-ge-healthcare-4498241874) | GE HealthCare | Bengaluru, Karnataka, India |
 | 2026-12-03 | [Financial Planning Associate](https://www.linkedin.com/jobs/view/financial-planning-associate-at-hdfc-securities-4495468621) | HDFC securities | Mumbai, Maharashtra, India |
 | 2026-12-03 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-aleph-4497150010) | Aleph | Mumbai Metropolitan Region |
-| 2026-12-03 | [Treasury Operations Analyst - Intercompany Funding & Settlements](https://www.linkedin.com/jobs/view/treasury-operations-analyst-intercompany-funding-settlements-at-american-efird-4495459818) | American & Efird | Gandhinagar, Gujarat, India |
 | 2026-12-03 | [PPP Expert / Financial Analyst](https://www.linkedin.com/jobs/view/ppp-expert-financial-analyst-at-assystem-4424851729) | Assystem | Hyderabad, Telangana, India |
 | 2026-12-03 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-novotech-4498137532) | Novotech | Bengaluru, Karnataka, India |
 | 2026-12-03 | [AH Taxation,Treasury, & AR](https://www.linkedin.com/jobs/view/ah-taxation-treasury-ar-at-aditya-birla-group-4498134837) | Aditya Birla Group | Andhra Pradesh, India |
@@ -2732,10 +2733,11 @@ Everything matched so far, newest first within each CV: [Finance (399)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>106 roles taken off the list because the firm closed the posting</summary>
+<summary>107 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 7 Dec, 15:13 | Treasury Operations Analyst - Intercompany Funding & Settlements | American & Efird |
 | Mon 7 Dec, 13:47 | Deals - Deal Valuation - Specialist - CS - G | PwC India |
 | Mon 7 Dec, 13:46 | Cryptocurrency Trader | Pipraiser |
 | Mon 7 Dec, 11:45 | Financial Analyst | Asian Hires |

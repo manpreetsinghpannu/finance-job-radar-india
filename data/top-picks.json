@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T14:52:50.180Z",
+ "generated_at": "2026-12-07T15:22:20.239Z",
  "order": [
   "finance",
   "credit",
@@ -4421,11 +4421,6 @@
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/treasury-operations-analyst-intercompany-funding-settlements-at-american-efird-4495459818": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/financial-planning-associate-at-hdfc-securities-4495468621": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5025,6 +5020,11 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/general-ledger-accountant-%E2%80%93-india-and-emea-at-iss-stoxx-4446898880": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
   }
  }
 }
