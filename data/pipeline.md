@@ -1492,5 +1492,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/analyst-financial-research-market-intelligence-at-upl-4496459190 | UPL | Analyst - Financial Research & Market Intelligence | Mumbai, Maharashtra, India | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-franklin-templeton-4499230892 | Franklin Templeton | Treasury Analyst | Greater Hyderabad Area | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-axa-xl-4499240647 | AXA XL | Risk Analyst | Gurugram, Haryana, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-liquidity-reporting-analyst-at-ubs-4499237944 | UBS | Treasury Liquidity Reporting Analyst | Pune Division, Maharashtra, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-executive-%E2%80%93-fp-a-at-lykora-consulting-services-private-limited-4499243422 | Lykora Consulting Services Private Limited | Finance Executive – FP&A | Mumbai, Maharashtra, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/specialist-credit-at-first-abu-dhabi-bank-fab-4496465091 | First Abu Dhabi Bank (FAB) | Specialist, Credit | Mumbai Metropolitan Region | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/research-associate-internet-at-emkay-global-financial-services-ltd-4496448775 | Emkay Global Financial Services Ltd | Research Associate - Internet | Mumbai Metropolitan Region | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/securities-research-associate-corporate-banking-shift-timings-4-pm-to-2-am-at-wells-fargo-4499253107 | Wells Fargo | Securities Research Associate - Corporate Banking - Shift timings 4 PM to 2 AM | Greater Hyderabad Area | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-strategy-analyst-t500-31313-at-officeworks-gcc-india-4499259035 | Officeworks GCC India | Associate Strategy Analyst [T500-31313] | Bengaluru, Karnataka, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/alternatives-fund-accountant-hedge-funds-private-equity-at-ss-c-technologies-4499244366 | SS&C Technologies | Alternatives Fund Accountant (Hedge Funds/ Private Equity) | Gurgaon, Haryana, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/ea-resig-fund-accountant-at-eisneramper-india-4499254116 | EisnerAmper India | EA RESIG Fund Accountant | Bengaluru, Karnataka, India | posted: 2026-12-07 | note: via LinkedIn
 
 ## Processed
