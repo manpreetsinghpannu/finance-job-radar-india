@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 6 Dec, 23:56** (UK time) · **922 open roles** at 497 firms · the radar checks every board about once an hour.
+Updated **Mon 7 Dec, 00:53** (UK time) · **922 open roles** at 497 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 6 Dec, 23:43** · hourly scan · checked 100 boards · **0 new roles**
+**Mon 7 Dec, 00:42** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sun 6 Dec, 18:47** (4: Finance 1 · Equity 2 · Consulting 1); open it in the scan log below.
 
@@ -18,12 +18,12 @@ Nothing new this time. The last scan that found something was **Sun 6 Dec, 18:47
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (327 matching)
+**Finance (FP&A) CV** (321 matching)
 
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
 
-**Credit CV** (174 matching)
+**Credit CV** (173 matching)
 
 1. [Wholesale Credit Risk Analyst](https://www.linkedin.com/jobs/view/wholesale-credit-risk-analyst-at-jpmorganchase-4490184706) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Counterparty Credit Risk (Analyst)](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Mumbai-Nirlon-Knowledge-Park-BX-9th--11-12-floor/Counterparty-Credit-Risk--Analyst-_JR-0000140471) · Barclays · Mumbai, Nirlon Knowledge Park (BX) 9th & · posted 2026-12-03
@@ -33,7 +33,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Equity Research Analyst - Small-Cap, Mid-Cap & Pre-IPO](https://www.linkedin.com/jobs/view/equity-research-analyst-small-cap-mid-cap-pre-ipo-at-risk-inn-4498007242) · Risk Inn · Mumbai, Maharashtra, India · posted 2026-12-06
 2. [Institutional Equity Research Analyst- Defence](https://www.linkedin.com/jobs/view/institutional-equity-research-analyst-defence-at-moneylicious-investments-and-consulting-services-private-limited-4498172450) · MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED · Mumbai, Maharashtra, India · posted 2026-12-03
 
-**Investment (IB / PE) CV** (106 matching)
+**Investment (IB / PE) CV** (105 matching)
 
 1. [Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate](https://www.linkedin.com/jobs/view/assurance-financial-markets-valuation-private-equity-private-credit-associate-at-pwc-acceleration-center-india-4491920264) · PwC Acceleration Center India · Kolkata, West Bengal, India · posted 2026-11-20
 2. [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-sthapatya-evaluators-actuaries-4497725642) · Sthapatya Evaluators & Actuaries · Delhi, India · posted 2026-12-05
@@ -56,6 +56,10 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 ## Scan log (last 7 days)
 
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
+
+### Monday 7 December
+
+<sub>Nothing new at: 00:42</sub>
 
 ### Sunday 6 December
 
@@ -1661,8 +1665,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-11-30 | [Derrivates research analyst](https://www.linkedin.com/jobs/view/derrivates-research-analyst-at-72-street-4494508123) | 72 Street | Mumbai, Maharashtra, India |
 
 </details>
-
-<sub>Nothing new at: 00:42, 00:10</sub>
 
 ## All open roles by CV
 
