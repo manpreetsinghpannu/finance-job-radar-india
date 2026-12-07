@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 7 Dec, 23:35** (UK time) · **961 open roles** at 522 firms · the radar checks every board about once an hour.
+Updated **Mon 7 Dec, 23:56** (UK time) · **961 open roles** at 522 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 7 Dec, 23:25** · hourly scan · checked 100 boards · **0 new roles**
+**Mon 7 Dec, 23:46** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Mon 7 Dec, 22:43** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Monday 7 December
 
-<sub>Nothing new at: 23:25</sub>
+<sub>Nothing new at: 23:46</sub>
 
 <details>
 <summary><b>22:43</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2742,7 +2742,7 @@ Everything matched so far, newest first within each CV: [Finance (404)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Mon 7 Dec, 23:26 | Associate - Auto Treasury Finance | JPMorgan Chase |
+| Mon 7 Dec, 23:47 | Associate - Auto Treasury Finance | JPMorgan Chase |
 | Mon 7 Dec, 20:38 | Credit Risk Analyst | Amplio Invest |
 | Mon 7 Dec, 18:44 | Capital Markets Services Analyst | Accenture |
 | Mon 7 Dec, 17:46 | Wealth - Model Risk Management Intermediate Analyst | Citi |
