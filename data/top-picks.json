@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T02:50:35.095Z",
+ "generated_at": "2026-12-07T03:38:52.811Z",
  "order": [
   "finance",
   "credit",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 105,
+   "matching": 104,
    "picks": [
     {
      "title": "Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate",
@@ -414,11 +414,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/commercial-investment-bank-risk-associate-ghhn-at-jpmorganchase-4416681700": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/financial-controller-associate-at-jpmorganchase-4371418573": {
    "id": "finance",
@@ -4669,11 +4664,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/analyst-m-a-remote-at-joblet-ai-4496116333": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 18
   },
   "https://www.linkedin.com/jobs/view/fund-accountant-citco-institutional-services-at-the-citco-group-limited-4496100703": {
    "id": "fund",
