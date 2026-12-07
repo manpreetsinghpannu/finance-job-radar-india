@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T08:53:30.990Z",
+ "generated_at": "2026-12-07T09:16:53.015Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 329,
+   "matching": 330,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 103,
+   "matching": 104,
    "picks": [
     {
      "title": "Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate",
@@ -4904,6 +4904,16 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-u-s-operations-at-alviras-solutions-pvt-ltd-4498078940": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/investment-associate-analyst-at-satguru-builders-4496443391": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 12
   }
  }
 }

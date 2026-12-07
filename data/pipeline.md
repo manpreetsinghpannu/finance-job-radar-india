@@ -1486,5 +1486,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-INFOSPACE-IT-PARK-TOWER--4-JHARSA-Gurgaon/Specialist---F-A---FP-A-4B_JR10039628 | Genpact | Specialist - F&A - FP&A 4B | 1401-G-India: INFOSPACE IT PARK, TOWER -4, JHARSA, Gurgaon | posted: 2026-12-07
 - [ ] https://www.linkedin.com/jobs/view/quantitative-research-specialist-at-aaa-global-4499214888 | AAA Global | Quantitative Research Specialist | Gurugram, Haryana, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-u-s-operations-at-alviras-solutions-pvt-ltd-4498078940 | Alviras Solutions Pvt Ltd | Financial Analyst U.S Operations | Noida, Uttar Pradesh, India | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-analyst-at-satguru-builders-4496443391 | SATGURU BUILDERS | Investment Associate/Analyst | Bandra, Maharashtra, India | posted: 2026-12-07 | note: via LinkedIn
 
 ## Processed
