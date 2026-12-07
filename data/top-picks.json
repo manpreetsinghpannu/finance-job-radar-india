@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T20:41:51.975Z",
+ "generated_at": "2026-12-07T20:48:47.348Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 347,
+   "matching": 348,
    "picks": [
     {
      "title": "Financial Planning & Analysis (FP&A)",
@@ -5050,6 +5050,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Chennai-DLF-IT-Park/Analyst-Financial-Controller_JR-0000132699": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
   }
  }
 }

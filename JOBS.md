@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 7 Dec, 20:41** (UK time) · **960 open roles** at 521 firms · the radar checks every board about once an hour.
+Updated **Mon 7 Dec, 20:48** (UK time) · **961 open roles** at 521 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 7 Dec, 20:37** · hourly scan · checked 100 boards · **1 new role**
+**Mon 7 Dec, 20:48** · new firms added: roles already open at firms added this day (no alerts sent) · checked 100 boards · **1 new role**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-07 | [Treasury - Export Financing](https://www.linkedin.com/jobs/view/treasury-export-financing-at-huntingcube-4499249562) | HuntingCube | Bengaluru, Karnataka, India |
+| 2026-12-07 | [Analyst-Financial Controller](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Chennai-DLF-IT-Park/Analyst-Financial-Controller_JR-0000132699) | Barclays | Chennai, DLF IT Park |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (347 matching)
+**Finance (FP&A) CV** (348 matching)
 
 1. [Financial Planning & Analysis (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analysis-fp-a-at-finteger-global-4496464131) · Finteger Global · Bengaluru, Karnataka, India · posted 2026-12-07
 2. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
@@ -62,6 +62,19 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 7 December
+
+<details>
+<summary><b>20:48</b> · new firms added: roles already open at firms added this day (no alerts sent) · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-07 | [Analyst-Financial Controller](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Chennai-DLF-IT-Park/Analyst-Financial-Controller_JR-0000132699) | Barclays | Chennai, DLF IT Park |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
+
+</details>
 
 <details>
 <summary><b>20:37</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1710,22 +1723,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 22:41, 21:43</sub>
 
-<details>
-<summary><b>20:45</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-11-30 | [Analyst/Agent - Credit & Collections](https://www.linkedin.com/jobs/view/analyst-agent-credit-collections-at-othain-group-inc-4494556434) | Othain Group Inc. | Hyderabad, Telangana, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (403)](#finance-fpa-cv-403) · [Credit (224)](#credit-cv-224) · [Equity (69)](#equity-cv-69) · [Investment (115)](#investment-ib--pe-cv-115) · [Consulting (40)](#consulting-cv-40) · [Real Estate (21)](#real-estate-cv-21) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
+Everything matched so far, newest first within each CV: [Finance (404)](#finance-fpa-cv-404) · [Credit (224)](#credit-cv-224) · [Equity (69)](#equity-cv-69) · [Investment (115)](#investment-ib--pe-cv-115) · [Consulting (40)](#consulting-cv-40) · [Real Estate (21)](#real-estate-cv-21) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
 
-### Finance (FP&A) CV: 403
+### Finance (FP&A) CV: 404
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1746,6 +1748,7 @@ Everything matched so far, newest first within each CV: [Finance (403)](#finance
 | 2026-12-07 | [Treasury Liquidity Reporting Analyst](https://www.linkedin.com/jobs/view/treasury-liquidity-reporting-analyst-at-ubs-4499237944) | UBS | Pune Division, Maharashtra, India |
 | 2026-12-07 | [Financial Reporting Analyst](https://jobs.bt.com/job/Financial-Reporting-Analyst/64894-en_GB) | BT Group | Gurugram IQ, Gurugram, India, |
 | 2026-12-07 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-optimas-international-4491290466) | Optimas International | Pune City, Maharashtra, India |
+| 2026-12-07 | [Analyst-Financial Controller](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Chennai-DLF-IT-Park/Analyst-Financial-Controller_JR-0000132699) | Barclays | Chennai, DLF IT Park |
 | 2026-12-07 | [Asset and Wealth Management - Treasury Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210813991) | JPMorgan Chase | Mumbai, Maharashtra, India |
 | 2026-12-07 | [Asset and Wealth Management - Treasury Associate](https://www.linkedin.com/jobs/view/asset-and-wealth-management-treasury-associate-at-jpmorganchase-4499278786) | JPMorganChase | Mumbai, Maharashtra, India |
 | 2026-12-07 | [Treasury Research and Analytics-Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210799199) | JPMorgan Chase | Bengaluru, Karnataka, India |
@@ -2728,7 +2731,7 @@ Everything matched so far, newest first within each CV: [Finance (403)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>107 roles taken off the list because the firm closed the posting</summary>
+<summary>106 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2838,6 +2841,5 @@ Everything matched so far, newest first within each CV: [Finance (403)](#finance
 | Tue 1 Dec, 05:41 | Financial Controller | Safran |
 | Tue 1 Dec, 02:41 | Financial Accountant - IFRS 101/102 | CeeQ |
 | Tue 1 Dec, 00:44 | Analyst/Associate – Private Credit, Middle Office Operations | BlackRock |
-| Mon 30 Nov, 20:46 | Wholesale Credit Risk Analyst | JPMorgan Chase |
 
 </details>

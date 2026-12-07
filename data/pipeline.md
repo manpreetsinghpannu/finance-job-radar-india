@@ -1526,4 +1526,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-kbr-inc-4496497577 | KBR, Inc. | Accountant | Chennai, Tamil Nadu, India | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-export-financing-at-huntingcube-4499249562 | HuntingCube | Treasury - Export Financing | Bengaluru, Karnataka, India | posted: 2026-12-07 | note: via LinkedIn
 
+- [ ] https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Pune-Gera-Commerzone-SEZ/Analyst-Macro-Product-control_JR-0000139201 | Barclays | Analyst Macro Product control | 2 Locations | posted: 2026-12-07
+- [ ] https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Chennai-DLF-IT-Park/Analyst-Financial-Controller_JR-0000132699 | Barclays | Analyst-Financial Controller | Chennai, DLF IT Park | posted: 2026-12-07
+
 ## Processed
