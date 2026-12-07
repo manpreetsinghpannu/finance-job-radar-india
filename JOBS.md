@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 7 Dec, 18:49** (UK time) · **959 open roles** at 521 firms · the radar checks every board about once an hour.
+Updated **Mon 7 Dec, 19:54** (UK time) · **960 open roles** at 522 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 7 Dec, 18:41** · hourly scan · checked 100 boards · **1 new role**
+**Mon 7 Dec, 19:45** · hourly scan · checked 100 boards · **1 new role**
 
-### Credit CV: 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-07 | [Credit & Collections Analyst 1-Fin](https://www.linkedin.com/jobs/view/credit-collections-analyst-1-fin-at-oracle-4496805125) | Oracle | Bengaluru, Karnataka, India |
+| 2026-12-07 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-kbr-inc-4496497577) | KBR, Inc. | Chennai, Tamil Nadu, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (345 matching)
+**Finance (FP&A) CV** (346 matching)
 
 1. [Financial Planning & Analysis (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analysis-fp-a-at-finteger-global-4496464131) · Finteger Global · Bengaluru, Karnataka, India · posted 2026-12-07
 2. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
@@ -62,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 7 December
+
+<details>
+<summary><b>19:45</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-07 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-kbr-inc-4496497577) | KBR, Inc. | Chennai, Tamil Nadu, India |
+
+</details>
 
 <details>
 <summary><b>18:41</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -1721,13 +1732,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 19:42</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (401)](#finance-fpa-cv-401) · [Credit (225)](#credit-cv-225) · [Equity (69)](#equity-cv-69) · [Investment (115)](#investment-ib--pe-cv-115) · [Consulting (40)](#consulting-cv-40) · [Real Estate (21)](#real-estate-cv-21) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
+Everything matched so far, newest first within each CV: [Finance (402)](#finance-fpa-cv-402) · [Credit (225)](#credit-cv-225) · [Equity (69)](#equity-cv-69) · [Investment (115)](#investment-ib--pe-cv-115) · [Consulting (40)](#consulting-cv-40) · [Real Estate (21)](#real-estate-cv-21) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
 
-### Finance (FP&A) CV: 401
+### Finance (FP&A) CV: 402
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1755,6 +1764,7 @@ Everything matched so far, newest first within each CV: [Finance (401)](#finance
 | 2026-12-07 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-wealthy-4498067053) | Wealthy | Bangalore Urban, Karnataka, India |
 | 2026-12-07 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-INFOSPACE-IT-PARK-TOWER--4-JHARSA-Gurgaon/Specialist---F-A---FP-A-4B_JR10039628) | Genpact | 1401-G-India: INFOSPACE IT PARK, TOWER -4, JHARSA, |
 | 2026-12-07 | [Australian SMSF Accountant](https://www.linkedin.com/jobs/view/australian-smsf-accountant-at-workpaper-solutions-pty-ltd-4496446468) | Workpaper Solutions Pty Ltd | Ahmedabad, Gujarat, India |
+| 2026-12-07 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-kbr-inc-4496497577) | KBR, Inc. | Chennai, Tamil Nadu, India |
 | — | [Associate / Senior Associate, Treasury (Cash Management)](https://jobs.temasek.com.sg/job/Associate-Senior-Associate%2C-Treasury-%28Cash-Management%29-238891/1379443557/) | Temasek |  |
 | 2026-12-06 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-engie-india-4498968482) | ENGIE India | Pune City, Maharashtra, India |
 | 2026-12-06 | [Financial Reporting and Controllership Analyst](https://www.linkedin.com/jobs/view/financial-reporting-and-controllership-analyst-at-cyient-semiconductors-4496197950) | Cyient Semiconductors | Hyderabad, Telangana, India |
