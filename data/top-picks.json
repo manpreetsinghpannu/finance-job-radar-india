@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T17:53:18.125Z",
+ "generated_at": "2026-12-07T18:49:49.078Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 179,
+   "matching": 180,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -515,11 +515,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 24
-  },
-  "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01674087-1": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 8
   },
   "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Operations-Analyst_AIOC-S01674091-1": {
    "id": "investment",
@@ -5045,6 +5040,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/credit-collections-analyst-1-fin-at-oracle-4496805125": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
   }
  }
 }
