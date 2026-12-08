@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 8 Dec, 02:53** (UK time) · **959 open roles** at 521 firms · the radar checks every board about once an hour.
+Updated **Tue 8 Dec, 03:52** (UK time) · **960 open roles** at 522 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 8 Dec, 02:42** · hourly scan · checked 100 boards · **0 new roles**
+**Tue 8 Dec, 03:40** · hourly scan · checked 100 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Tue 8 Dec, 00:42** (2: Credit 1 · Investment 1); open it in the scan log below.
+### Equity CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-08 | [Fundamental Research Analyst](https://www.linkedin.com/jobs/view/fundamental-research-analyst-4496427380) | Lotus Wealth | Mumbai, Maharashtra, India |
 
 ## Top picks for each CV
 
@@ -28,7 +32,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Wholesale Credit Risk Analyst](https://www.linkedin.com/jobs/view/wholesale-credit-risk-analyst-at-jpmorganchase-4490184706) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-17
 2. [Counterparty Credit Risk (Analyst)](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Mumbai-Nirlon-Knowledge-Park-BX-9th--11-12-floor/Counterparty-Credit-Risk--Analyst-_JR-0000140471) · Barclays · Mumbai, Nirlon Knowledge Park (BX) 9th & · posted 2026-12-03
 
-**Equity CV** (71 matching)
+**Equity CV** (72 matching)
 
 1. [Equity Research Analyst - Small-Cap, Mid-Cap & Pre-IPO](https://www.linkedin.com/jobs/view/equity-research-analyst-small-cap-mid-cap-pre-ipo-at-risk-inn-4498007242) · Risk Inn · Mumbai, Maharashtra, India · posted 2026-12-06
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-darkhorsestocks-4496441081) · DARKHORSESTOCKS · India · posted 2026-12-07
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 8 December
+
+<details>
+<summary><b>03:40</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
+
+#### Equity CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-08 | [Fundamental Research Analyst](https://www.linkedin.com/jobs/view/fundamental-research-analyst-4496427380) | Lotus Wealth | Mumbai, Maharashtra, India |
+
+</details>
 
 <sub>Nothing new at: 02:42, 01:42</sub>
 
@@ -1721,11 +1736,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 03:45</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (402)](#finance-fpa-cv-402) · [Credit (224)](#credit-cv-224) · [Equity (69)](#equity-cv-69) · [Investment (115)](#investment-ib--pe-cv-115) · [Consulting (40)](#consulting-cv-40) · [Real Estate (21)](#real-estate-cv-21) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
+Everything matched so far, newest first within each CV: [Finance (402)](#finance-fpa-cv-402) · [Credit (224)](#credit-cv-224) · [Equity (70)](#equity-cv-70) · [Investment (115)](#investment-ib--pe-cv-115) · [Consulting (40)](#consulting-cv-40) · [Real Estate (21)](#real-estate-cv-21) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
 
 ### Finance (FP&A) CV: 402
 
@@ -2363,10 +2376,11 @@ Everything matched so far, newest first within each CV: [Finance (402)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 69
+### Equity CV: 70
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-08 | [Fundamental Research Analyst](https://www.linkedin.com/jobs/view/fundamental-research-analyst-4496427380) | Lotus Wealth | Mumbai, Maharashtra, India |
 | 2026-12-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-darkhorsestocks-4496441081) | DARKHORSESTOCKS | India |
 | 2026-12-07 | [Quantitative Research Analyst – Indian Equities (Remote) – StockFox](https://www.linkedin.com/jobs/view/quantitative-research-analyst-%E2%80%93-indian-equities-remote-%E2%80%93-stockfox-at-stockfox-4498468596) | StockFox | Pune District, Maharashtra, India |
 | 2026-12-07 | [Research Analyst (Stock Broking)](https://www.linkedin.com/jobs/view/research-analyst-stock-broking-at-gretex-share-broking-limited-4496430557) | Gretex Share Broking Limited | Mumbai, Maharashtra, India |

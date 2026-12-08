@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T02:53:38.719Z",
+ "generated_at": "2026-12-08T03:52:57.880Z",
  "order": [
   "finance",
   "credit",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 71,
+   "matching": 72,
    "picks": [
     {
      "title": "Equity Research Analyst - Small-Cap, Mid-Cap & Pre-IPO",
@@ -5044,6 +5044,11 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/fundamental-research-analyst-4496427380": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 19
   }
  }
 }
