@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 8 Dec, 09:16** (UK time) · **966 open roles** at 527 firms · the radar checks every board about once an hour.
+Updated **Tue 8 Dec, 09:52** (UK time) · **968 open roles** at 528 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 8 Dec, 09:03** · hourly scan · checked 100 boards · **1 new role**
+**Tue 8 Dec, 09:41** · hourly scan · checked 100 boards · **1 new role**
 
 ### Credit CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-08 | [Investment Analyst (Alternative Investments)](https://www.linkedin.com/jobs/view/investment-analyst-alternative-investments-at-eqclique-4497401463) | Eqclique | Mumbai, Maharashtra, India |
+| 2026-12-08 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-resolute-corp-4497408318) | Resolute Corp | Ahmedabad, Gujarat, India |
 
 ## Top picks for each CV
 
@@ -37,7 +37,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Equity Research Analyst - Small-Cap, Mid-Cap & Pre-IPO](https://www.linkedin.com/jobs/view/equity-research-analyst-small-cap-mid-cap-pre-ipo-at-risk-inn-4498007242) · Risk Inn · Mumbai, Maharashtra, India · posted 2026-12-06
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-darkhorsestocks-4496441081) · DARKHORSESTOCKS · India · posted 2026-12-07
 
-**Investment (IB / PE) CV** (106 matching)
+**Investment (IB / PE) CV** (105 matching)
 
 1. [EYP-M&A Deals-Advance Analyst](https://www.linkedin.com/jobs/view/eyp-m-a-deals-advance-analyst-at-ey-4498460887) · EY · Pune City, Maharashtra, India · posted 2026-12-07
 2. [Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate](https://www.linkedin.com/jobs/view/assurance-financial-markets-valuation-private-equity-private-credit-associate-at-pwc-acceleration-center-india-4491920264) · PwC Acceleration Center India · Kolkata, West Bengal, India · posted 2026-11-20
@@ -62,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 8 December
+
+<details>
+<summary><b>09:41</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-08 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-resolute-corp-4497408318) | Resolute Corp | Ahmedabad, Gujarat, India |
+
+</details>
 
 <details>
 <summary><b>09:03</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
@@ -1172,18 +1183,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>06:41</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-03 | [Investment Banking Expert (Remote)](https://www.linkedin.com/jobs/view/investment-banking-expert-remote-at-crewlia-4498112084) | Crewlia | India |
-
-<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
+<sub>Nothing new at: 06:41</sub>
 
 <details>
 <summary><b>05:43</b> · hourly scan · <b>5 new</b> → Finance 3 · Credit 2</summary>
@@ -1720,20 +1720,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>09:41</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-01 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-greystar-4496599671) | Greystar | Bengaluru, Karnataka, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (404)](#finance-fpa-cv-404) · [Credit (224)](#credit-cv-224) · [Equity (72)](#equity-cv-72) · [Investment (117)](#investment-ib--pe-cv-117) · [Consulting (40)](#consulting-cv-40) · [Real Estate (21)](#real-estate-cv-21) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
+Everything matched so far, newest first within each CV: [Finance (405)](#finance-fpa-cv-405) · [Credit (226)](#credit-cv-226) · [Equity (72)](#equity-cv-72) · [Investment (116)](#investment-ib--pe-cv-116) · [Consulting (40)](#consulting-cv-40) · [Real Estate (21)](#real-estate-cv-21) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
 
 ### Finance (FP&A) CV: 405
 
@@ -2145,12 +2134,12 @@ Everything matched so far, newest first within each CV: [Finance (404)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 225
+### Credit CV: 226
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| — | [Analyst, Portfolio Management - US Direct Lending](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Analyst--Portfolio-Management---US-Direct-Lending_R8811) | Ares Management | Mumbai, India |
 | 2026-12-08 | [Credit Monitoring Executive_Comm. Bank HO & Support-Credit Monitoring Group_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279174) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
+| 2026-12-08 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-resolute-corp-4497408318) | Resolute Corp | Ahmedabad, Gujarat, India |
 | — | [OPS-GMO / Structured - Credit](https://careers.nomura.com/Nomura/job/Mumbai-OPS-GMO-Structured-Credit/1456666600/) | Nomura | Mumbai |
 | 2026-12-07 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-juicyscore-4499228295) | JuicyScore | Maharashtra, India |
 | 2026-12-07 | [Ratings Analyst – Credit Risk Ratings Team](https://www.linkedin.com/jobs/view/ratings-analyst-%E2%80%93-credit-risk-ratings-team-at-hdfc-bank-4496460235) | HDFC Bank | Kolkata, West Bengal, India |
@@ -2371,6 +2360,7 @@ Everything matched so far, newest first within each CV: [Finance (404)](#finance
 | 2026-11-07 | [Specialist, Credit Services II](https://www.linkedin.com/jobs/view/specialist-credit-services-ii-at-bny-4462890565) | BNY | Pune/Pimpri-Chinchwad Area |
 | 2026-11-05 | [Analyst - Wholesale Credit Sanctioning - LevFin](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Mumbai-Nirlon-Knowledge-Park-BX-9th--11-12-floor/Analyst---Wholesale-Credit-Sanctioning---LevFin_JR-0000096239-1) | Barclays | Mumbai, Nirlon Knowledge Park (BX) 9th & 11-12 flo |
 | 2026-11-05 | [Credit Documentation Specialist - Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210799553) | JPMorgan Chase | Mumbai, Maharashtra, India |
+| — | [Analyst, Portfolio Management - US Direct Lending](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Analyst--Portfolio-Management---US-Direct-Lending_R8811) | Ares Management | Mumbai, India |
 | — | [SVP/MD, Head, Credit Risk Management](https://careers.gic.com.sg/job/Singapore-SVPMD%2C-Head%2C-Credit-Risk-Management/1357172566/) | GIC |  |
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
@@ -2452,7 +2442,7 @@ Everything matched so far, newest first within each CV: [Finance (404)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 117
+### Investment (IB / PE) CV: 116
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2473,7 +2463,6 @@ Everything matched so far, newest first within each CV: [Finance (404)](#finance
 | 2026-12-04 | [Private Equity Fund Accounting - Immediate Joiners](https://www.linkedin.com/jobs/view/private-equity-fund-accounting-immediate-joiners-at-ces-4497681117) | CES | Hyderabad, Telangana, India |
 | 2026-12-04 | [Corporate Finance Specialist](https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-beta-4497532262) | BETA | Tiruvallur, Tamil Nadu, India |
 | 2026-12-03 | [Associate - Financial Modelling & Valuation](https://www.linkedin.com/jobs/view/associate-financial-modelling-valuation-at-acuity-analytics-4495490402) | Acuity Analytics | Gurugram, Haryana, India |
-| 2026-12-03 | [Investment Banking Expert (Remote)](https://www.linkedin.com/jobs/view/investment-banking-expert-remote-at-crewlia-4498112084) | Crewlia | India |
 | 2026-12-03 | [Strategic Finance & Financial Advisory](https://www.linkedin.com/jobs/view/strategic-finance-financial-advisory-at-dna-growth-4497149718) | DNA Growth | Mohali district, India |
 | 2026-12-02 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-g-mohandas-and-associates-4497295770) | G Mohandas and Associates | Chennai, Tamil Nadu, India |
 | 2026-12-02 | [Risk Analytics Consultant - Product & Valuation Control Analyst](https://www.linkedin.com/jobs/view/risk-analytics-consultant-product-valuation-control-analyst-at-wells-fargo-4497629606) | Wells Fargo | Bengaluru, Karnataka, India |
@@ -2746,10 +2735,11 @@ Everything matched so far, newest first within each CV: [Finance (404)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>110 roles taken off the list because the firm closed the posting</summary>
+<summary>108 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 8 Dec, 09:42 | Investment Banking Expert (Remote) | Crewlia |
 | Tue 8 Dec, 07:43 | Counterparty Credit Risk (Analyst) | Barclays |
 | Tue 8 Dec, 05:45 | Investment Associate | Lumikai Fund |
 | Tue 8 Dec, 02:43 | Accountant (CA Inter or Final) | Navalt |
@@ -2857,8 +2847,5 @@ Everything matched so far, newest first within each CV: [Finance (404)](#finance
 | Tue 1 Dec, 13:47 | Financial Controller | Mahotsav Group |
 | Tue 1 Dec, 11:43 | Specialist - F&A - Treasury 4B | Genpact |
 | Tue 1 Dec, 11:43 | Specialist - F&A - Treasury 4A | Genpact |
-| Tue 1 Dec, 09:44 | Credit Analyst_SUPPORT SERVICES_0140_1314_1075469 | Kotak Mahindra Bank |
-| Tue 1 Dec, 09:44 | Credit Analyst_SUPPORT SERVICES_0211_3891_1045801 | Kotak Mahindra Bank |
-| Tue 1 Dec, 09:43 | Financial Planning and Analysis Specialist | RapidBrains |
 
 </details>

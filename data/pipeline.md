@@ -1546,5 +1546,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://spgi.wd5.myworkdayjobs.com/spgi_careers/job/Noida-Uttarpradesh/Fixed-Income-Pricing-Analyst_332599-1 | S&P Global | Fixed Income Pricing Analyst | Noida, Uttarpradesh | posted: 2026-12-08
 - [ ] https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Analyst--Portfolio-Management---US-Direct-Lending_R8811 | Ares Management | Analyst, Portfolio Management - US Direct Lending | Mumbai, India
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-resolute-corp-4497408318 | Resolute Corp | Risk Analyst | Ahmedabad, Gujarat, India | posted: 2026-12-08 | note: via LinkedIn
 
 ## Processed

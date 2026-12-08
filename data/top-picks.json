@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T09:16:37.710Z",
+ "generated_at": "2026-12-08T09:52:53.635Z",
  "order": [
   "finance",
   "credit",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 106,
+   "matching": 105,
    "picks": [
     {
      "title": "EYP-M&A Deals-Advance Analyst",
@@ -4335,11 +4335,6 @@
    "cv": "Credit CV",
    "score": 20
   },
-  "https://www.linkedin.com/jobs/view/investment-banking-expert-remote-at-crewlia-4498112084": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 6
-  },
   "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268608": {
    "id": "credit",
    "cv": "Credit CV",
@@ -5079,6 +5074,21 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 13
+  },
+  "https://spgi.wd5.myworkdayjobs.com/spgi_careers/job/Noida-Uttarpradesh/Fixed-Income-Pricing-Analyst_332599-1": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Analyst--Portfolio-Management---US-Direct-Lending_R8811": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/risk-analyst-at-resolute-corp-4497408318": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
   }
  }
 }
