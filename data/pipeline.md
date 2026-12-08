@@ -1588,5 +1588,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-electronic-arts-ea-4497455702 | Electronic Arts (EA) | Financial Analyst | Hyderabad, Telangana, India | posted: 2026-12-08 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-collections-analyst-2-fin-at-oracle-4497464561 | Oracle | Credit & Collections Analyst 2-Fin | Bengaluru, Karnataka, India | posted: 2026-12-08 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-quant-specialist-at-millennium-4491195885 | Millennium | Treasury Quant Specialist | Bengaluru, Karnataka, India | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/external-reporting-controllers-market-risk-associate-at-jpmorganchase-4490184702 | JPMorganChase | External Reporting Controllers - Market Risk Associate | Bengaluru, Karnataka, India | posted: 2026-12-08 | note: via LinkedIn
 
 ## Processed
