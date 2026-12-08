@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 8 Dec, 03:52** (UK time) · **960 open roles** at 522 firms · the radar checks every board about once an hour.
+Updated **Tue 8 Dec, 04:33** (UK time) · **960 open roles** at 522 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 8 Dec, 03:40** · hourly scan · checked 100 boards · **1 new role**
+**Tue 8 Dec, 04:23** · hourly scan · checked 100 boards · **0 new roles**
 
-### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-08 | [Fundamental Research Analyst](https://www.linkedin.com/jobs/view/fundamental-research-analyst-4496427380) | Lotus Wealth | Mumbai, Maharashtra, India |
+Nothing new this time. The last scan that found something was **Tue 8 Dec, 03:40** (1: Equity 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 8 December
+
+<sub>Nothing new at: 04:23</sub>
 
 <details>
 <summary><b>03:40</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
