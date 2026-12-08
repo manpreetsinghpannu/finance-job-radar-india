@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T05:56:11.091Z",
+ "generated_at": "2026-12-08T06:47:28.490Z",
  "order": [
   "finance",
   "credit",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 104,
+   "matching": 106,
    "picks": [
     {
      "title": "EYP-M&A Deals-Advance Analyst",
@@ -188,7 +188,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 51,
+   "matching": 53,
    "picks": [
     {
      "title": "Property Accountant, Commercial Real Estate",
@@ -5054,6 +5054,16 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/investment-and-valuation-associate-in-office-at-hiteshi-infotech-pvt-ltd-4496881245": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/valuation-analyst-at-wipfli-india-4496870633": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 18
   }
  }
 }

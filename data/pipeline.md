@@ -1536,5 +1536,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://careers.nomura.com/Nomura/job/Mumbai-OPS-GMO-Structured-Credit/1456666600/ | Nomura | OPS-GMO / Structured - Credit | Mumbai
 - [ ] https://www.linkedin.com/jobs/view/investment-associate-private-capital-at-ontario-teachers-%E2%80%8B-pension-plan-4499803755 | Ontario Teachers' Pension Plan | Investment Associate, Private Capital | Mumbai Metropolitan Region | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-and-valuation-associate-in-office-at-hiteshi-infotech-pvt-ltd-4496881245 | Hiteshi Infotech Pvt. Ltd. | Investment and Valuation Associate - In Office | Indore, Madhya Pradesh, India | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/valuation-analyst-at-wipfli-india-4496870633 | Wipfli India | Valuation Analyst | Greater Bengaluru Area | posted: 2026-12-08 | note: via LinkedIn
 
 ## Processed
