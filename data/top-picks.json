@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T12:52:13.056Z",
+ "generated_at": "2026-12-08T13:55:39.672Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 343,
+   "matching": 345,
    "picks": [
     {
      "title": "Financial Planning & Analysis (FP&A)",
@@ -95,19 +95,6 @@
    "matching": 76,
    "picks": [
     {
-     "title": "Equity Research Analyst - Small-Cap, Mid-Cap & Pre-IPO",
-     "company": "Risk Inn",
-     "location": "Mumbai, Maharashtra, India",
-     "posted": "2026-12-06",
-     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-small-cap-mid-cap-pre-ipo-at-risk-inn-4498007242",
-     "score": 29,
-     "why": [
-      "Equity Research",
-      "Research Analyst"
-     ],
-     "sponsor": null
-    },
-    {
      "title": "Equity Research Analyst",
      "company": "DARKHORSESTOCKS",
      "location": "India",
@@ -119,13 +106,26 @@
       "Research Analyst"
      ],
      "sponsor": null
+    },
+    {
+     "title": "Institutional Equity Research Analyst- Defence",
+     "company": "MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED",
+     "location": "Mumbai, Maharashtra, India",
+     "posted": "2026-12-03",
+     "url": "https://www.linkedin.com/jobs/view/institutional-equity-research-analyst-defence-at-moneylicious-investments-and-consulting-services-private-limited-4498172450",
+     "score": 27,
+     "why": [
+      "Equity Research",
+      "Research Analyst"
+     ],
+     "sponsor": null
     }
    ]
   },
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 107,
+   "matching": 109,
    "picks": [
     {
      "title": "EYP-M&A Deals-Advance Analyst",
@@ -189,7 +189,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 58,
+   "matching": 60,
    "picks": [
     {
      "title": "Property Accountant, Commercial Real Estate",
@@ -2395,11 +2395,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/financial-planning-and-analysis-specialist-at-matrimony-com-limited-4492881594": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/fp-a-associate-at-baker-tilly-us-4483430829": {
    "id": "finance",
@@ -4721,11 +4716,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/equity-research-analyst-small-cap-mid-cap-pre-ipo-at-risk-inn-4498007242": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 29
-  },
   "https://www.linkedin.com/jobs/view/finance-research-analyst-at-incline-rise-4498007325": {
    "id": "equity",
    "cv": "Equity CV",
@@ -5190,6 +5180,26 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 2
+  },
+  "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-The-Square-4th-Floor-Andheri-East-Mumbai/Specialist---F-A---FP-A-4B_JR10039933": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/advanced-specialist-controlling-finance-business-partner-at-harman-india-4497441037": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/chartered-accountant-equity-investments-valuation-financial-modelling-at-synapse-xtl-4497430917": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/articled-assistant-valuation-and-vcfo-at-kretha-sphere-advisors-llp-4497446175": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 19
   }
  }
 }

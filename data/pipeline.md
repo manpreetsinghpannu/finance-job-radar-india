@@ -1571,4 +1571,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-analysis-professional-at-umicore-4497421908 | Umicore | Financial Planning & Analysis Professional | Pune Division, Maharashtra, India | posted: 2026-12-08 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/liquidity-stress-modelling-specialist-in-group-treasury-at-ubs-4498679419 | UBS | Liquidity Stress Modelling Specialist in Group Treasury | Pune Division, Maharashtra, India | posted: 2026-12-08 | note: via LinkedIn
 
+- [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-The-Square-4th-Floor-Andheri-East-Mumbai/Specialist---F-A---FP-A-4B_JR10039933 | Genpact | Specialist - F&A - FP&A 4B | 1401-GIPL: The Square, 4th Floor, Andheri East, Mumbai | posted: 2026-12-08
+- [ ] https://www.linkedin.com/jobs/view/advanced-specialist-controlling-finance-business-partner-at-harman-india-4497441037 | HARMAN India | Advanced Specialist, Controlling (Finance Business Partner) | Bengaluru, Karnataka, India | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/chartered-accountant-equity-investments-valuation-financial-modelling-at-synapse-xtl-4497430917 | Synapse XTL | Chartered Accountant (Equity Investments, Valuation, Financial Modelling) | Indore, Madhya Pradesh, India | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/articled-assistant-valuation-and-vcfo-at-kretha-sphere-advisors-llp-4497446175 | Kretha Sphere Advisors LLP | Articled Assistant - Valuation and vCFO | Mumbai, Maharashtra, India | posted: 2026-12-08 | note: via LinkedIn
+
 ## Processed
