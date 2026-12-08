@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T08:52:14.254Z",
+ "generated_at": "2026-12-08T09:16:37.710Z",
  "order": [
   "finance",
   "credit",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 73,
+   "matching": 74,
    "picks": [
     {
      "title": "Equity Research Analyst - Small-Cap, Mid-Cap & Pre-IPO",
@@ -5075,15 +5075,10 @@
    "cv": "Equity CV",
    "score": 12
   },
-  "https://spgi.wd5.myworkdayjobs.com/spgi_careers/job/Noida-Uttarpradesh/Fixed-Income-Pricing-Analyst_332599-1": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
-  },
-  "https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Analyst--Portfolio-Management---US-Direct-Lending_R8811": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 15
+  "https://www.linkedin.com/jobs/view/investment-analyst-alternative-investments-at-eqclique-4497401463": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 13
   }
  }
 }
