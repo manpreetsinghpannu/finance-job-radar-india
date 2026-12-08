@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 8 Dec, 20:49** (UK time) · **993 open roles** at 533 firms · the radar checks every board about once an hour.
+Updated **Tue 8 Dec, 21:09** (UK time) · **994 open roles** at 533 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 8 Dec, 20:42** · hourly scan · checked 100 boards · **1 new role**
+**Tue 8 Dec, 20:59** · hourly scan · checked 100 boards · **2 new roles**
+
+### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-08 | [Treasury Deposits Application Analyst](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Pune-Gera-Commerzone-SEZ/Treasury-Deposits-Application-Analyst_JR-0000107837-1) | Barclays | Pune, Gera Commerzone SEZ |
 
 ### Credit CV: 1
 
@@ -64,7 +70,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Tuesday 8 December
 
 <details>
-<summary><b>20:42</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
+<summary><b>20:59</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-08 | [Treasury Deposits Application Analyst](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Pune-Gera-Commerzone-SEZ/Treasury-Deposits-Application-Analyst_JR-0000107837-1) | Barclays | Pune, Gera Commerzone SEZ |
 
 #### Credit CV: 1
 
@@ -1735,7 +1747,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (417)](#finance-fpa-cv-417) · [Credit (232)](#credit-cv-232) · [Equity (73)](#equity-cv-73) · [Investment (119)](#investment-ib--pe-cv-119) · [Consulting (40)](#consulting-cv-40) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (40)](#other-fits-no-cv-closely-may-still-be-worth-a-look-40)
+Everything matched so far, newest first within each CV: [Finance (418)](#finance-fpa-cv-418) · [Credit (232)](#credit-cv-232) · [Equity (73)](#equity-cv-73) · [Investment (119)](#investment-ib--pe-cv-119) · [Consulting (40)](#consulting-cv-40) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (40)](#other-fits-no-cv-closely-may-still-be-worth-a-look-40)
 
 ### Finance (FP&A) CV: 417
 
@@ -1753,6 +1765,7 @@ Everything matched so far, newest first within each CV: [Finance (417)](#finance
 | 2026-12-08 | [Financial Planning & Analysis Professional](https://www.linkedin.com/jobs/view/financial-planning-analysis-professional-at-umicore-4497421908) | Umicore | Pune Division, Maharashtra, India |
 | 2026-12-08 | [Fixed Income Pricing Analyst](https://spgi.wd5.myworkdayjobs.com/spgi_careers/job/Noida-Uttarpradesh/Fixed-Income-Pricing-Analyst_332599-1) | S&P Global | Noida, Uttarpradesh |
 | 2026-12-08 | [Financial Controller - Analyst](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Chennai-DLF-IT-Park/Financial-Controller---Analyst_JR-0000137921-1) | Barclays | Chennai, DLF IT Park |
+| 2026-12-08 | [Treasury Deposits Application Analyst](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Pune-Gera-Commerzone-SEZ/Treasury-Deposits-Application-Analyst_JR-0000107837-1) | Barclays | Pune, Gera Commerzone SEZ |
 | 2026-12-08 | [Associate Accountant](https://visa.wd5.myworkdayjobs.com/visa/job/IN---Bengaluru-India/Associate-Accountant_REF091460W) | Visa | IN - Bengaluru, India |
 | 2026-12-08 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-The-Square-4th-Floor-Andheri-East-Mumbai/Specialist---F-A---FP-A-4B_JR10039933) | Genpact | 1401-GIPL: The Square, 4th Floor, Andheri East, Mu |
 | 2026-12-08 | [Specialist - F&A - FP&A 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-INFOSPACE-IT-PARK-TOWER--4-JHARSA-Gurgaon/Specialist---F-A---FP-A-4A_JR10035071-4) | Genpact | 1401-G-India: INFOSPACE IT PARK, TOWER -4, JHARSA, |
@@ -2777,7 +2790,7 @@ Everything matched so far, newest first within each CV: [Finance (417)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Tue 8 Dec, 20:48 | Financial Analyst | Applylegal.com |
+| Tue 8 Dec, 21:08 | Financial Analyst | Applylegal.com |
 | Tue 8 Dec, 19:41 | Investment and Valuation Associate - In Office | Hiteshi Infotech Pvt. Ltd. |
 | Tue 8 Dec, 19:40 | Counterparty Risk Analyst - CRM | Barclays |
 | Tue 8 Dec, 18:44 | Credit Analyst | CareEdge Group |

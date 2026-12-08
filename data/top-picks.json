@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:49:48.162Z",
+ "generated_at": "2026-12-08T21:09:44.541Z",
  "order": [
   "finance",
   "credit",
@@ -5210,6 +5210,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 2
+  },
+  "https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Pune-Gera-Commerzone-SEZ/Treasury-Deposits-Application-Analyst_JR-0000107837-1": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
   },
   "https://www.linkedin.com/jobs/view/external-reporting-controllers-market-risk-associate-at-jpmorganchase-4490184702": {
    "id": "credit",

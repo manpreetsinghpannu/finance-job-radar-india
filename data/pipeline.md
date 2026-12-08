@@ -1590,4 +1590,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/treasury-quant-specialist-at-millennium-4491195885 | Millennium | Treasury Quant Specialist | Bengaluru, Karnataka, India | posted: 2026-12-08 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/external-reporting-controllers-market-risk-associate-at-jpmorganchase-4490184702 | JPMorganChase | External Reporting Controllers - Market Risk Associate | Bengaluru, Karnataka, India | posted: 2026-12-08 | note: via LinkedIn
 
+- [ ] https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Pune-Gera-Commerzone-SEZ/Treasury-Deposits-Application-Analyst_JR-0000107837-1 | Barclays | Treasury Deposits Application Analyst | Pune, Gera Commerzone SEZ | posted: 2026-12-08
+- [ ] https://www.linkedin.com/jobs/view/external-reporting-controllers-market-risk-associate-at-jpmorganchase-4490184702 | JPMorganChase | External Reporting Controllers - Market Risk Associate | Bengaluru, Karnataka, India | posted: 2026-12-08 | note: via LinkedIn
+
 ## Processed
