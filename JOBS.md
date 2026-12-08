@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 8 Dec, 00:53** (UK time) · **960 open roles** at 522 firms · the radar checks every board about once an hour.
+Updated **Tue 8 Dec, 01:52** (UK time) · **960 open roles** at 522 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 8 Dec, 00:42** · hourly scan · checked 100 boards · **2 new roles**
+**Tue 8 Dec, 01:42** · hourly scan · checked 100 boards · **0 new roles**
 
-### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-08 | [Credit Monitoring Executive_Comm. Bank HO & Support-Credit Monitoring Group_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279174) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
-
-### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-07 | [Investment Banking Analyst](https://www.linkedin.com/jobs/view/investment-banking-analyst-at-pune-angels-network-4496441663) | Pune Angels Network | Pune District, Maharashtra, India |
+Nothing new this time. The last scan that found something was **Tue 8 Dec, 00:42** (2: Credit 1 · Investment 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -68,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 8 December
+
+<sub>Nothing new at: 01:42</sub>
 
 <details>
 <summary><b>00:42</b> · hourly scan · <b>2 new</b> → Credit 1 · Investment 1</summary>
@@ -1730,17 +1722,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <sub>Nothing new at: 03:45, 02:40</sub>
-
-<details>
-<summary><b>01:40</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-01 | [Credit & Financial Analyst – CMA Data, Project Reports (DPR) & MSME Loans](https://www.linkedin.com/jobs/view/credit-financial-analyst-%E2%80%93-cma-data-project-reports-dpr-msme-loans-at-techdome-4496233917) | Techdome | Hyderabad, Telangana, India |
-
-</details>
 
 ## All open roles by CV
 
