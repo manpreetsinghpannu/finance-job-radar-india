@@ -1543,4 +1543,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.bt.com/job/P-I-Finance-Analyst/64412-en_GB | BT Group | P&I Finance Analyst | Gurugram IQ, Gurugram, India, | posted: 2026-12-08
 - [ ] https://www.linkedin.com/jobs/view/investment-analyst-at-holland-advisors-4499816586 | Holland Advisors | Investment Analyst | Delhi, India | posted: 2026-12-08 | note: via LinkedIn
 
+- [ ] https://spgi.wd5.myworkdayjobs.com/spgi_careers/job/Noida-Uttarpradesh/Fixed-Income-Pricing-Analyst_332599-1 | S&P Global | Fixed Income Pricing Analyst | Noida, Uttarpradesh | posted: 2026-12-08
+- [ ] https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Analyst--Portfolio-Management---US-Direct-Lending_R8811 | Ares Management | Analyst, Portfolio Management - US Direct Lending | Mumbai, India
+
 ## Processed

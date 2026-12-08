@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T07:56:32.254Z",
+ "generated_at": "2026-12-08T08:52:14.254Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 332,
+   "matching": 333,
    "picks": [
     {
      "title": "Financial Planning & Analysis (FP&A)",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 171,
+   "matching": 172,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -188,7 +188,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 54,
+   "matching": 55,
    "picks": [
     {
      "title": "Property Accountant, Commercial Real Estate",
@@ -5074,6 +5074,16 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 12
+  },
+  "https://spgi.wd5.myworkdayjobs.com/spgi_careers/job/Noida-Uttarpradesh/Fixed-Income-Pricing-Analyst_332599-1": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Analyst--Portfolio-Management---US-Direct-Lending_R8811": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 15
   }
  }
 }
