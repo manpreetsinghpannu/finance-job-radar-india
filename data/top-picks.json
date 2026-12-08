@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T21:51:16.463Z",
+ "generated_at": "2026-12-08T22:51:13.379Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 348,
+   "matching": 347,
    "picks": [
     {
      "title": "Financial Planning & Analysis (FP&A)",
@@ -3215,11 +3215,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-procurement-finance-at-corenza-4495251900": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/intermediate-smsf-accountant-%E2%80%93-pune-india-at-stake-4495268276": {
    "id": "finance",

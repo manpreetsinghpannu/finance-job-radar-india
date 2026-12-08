@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 8 Dec, 21:51** (UK time) · **994 open roles** at 533 firms · the radar checks every board about once an hour.
+Updated **Tue 8 Dec, 22:51** (UK time) · **993 open roles** at 532 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 8 Dec, 21:40** · hourly scan · checked 100 boards · **0 new roles**
+**Tue 8 Dec, 22:41** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Tue 8 Dec, 20:59** (2: Finance 1 · Credit 1); open it in the scan log below.
 
@@ -18,7 +18,7 @@ Nothing new this time. The last scan that found something was **Tue 8 Dec, 20:59
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (348 matching)
+**Finance (FP&A) CV** (347 matching)
 
 1. [Financial Planning & Analysis (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analysis-fp-a-at-finteger-global-4496464131) · Finteger Global · Bengaluru, Karnataka, India · posted 2026-12-07
 2. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Tuesday 8 December
 
-<sub>Nothing new at: 21:40</sub>
+<sub>Nothing new at: 22:41, 21:40</sub>
 
 <details>
 <summary><b>20:59</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
@@ -1735,13 +1735,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Tuesday 1 December
 
-<sub>Nothing new at: 23:41, 22:42</sub>
+<sub>Nothing new at: 23:41</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (418)](#finance-fpa-cv-418) · [Credit (232)](#credit-cv-232) · [Equity (73)](#equity-cv-73) · [Investment (119)](#investment-ib--pe-cv-119) · [Consulting (40)](#consulting-cv-40) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (40)](#other-fits-no-cv-closely-may-still-be-worth-a-look-40)
+Everything matched so far, newest first within each CV: [Finance (417)](#finance-fpa-cv-417) · [Credit (232)](#credit-cv-232) · [Equity (73)](#equity-cv-73) · [Investment (119)](#investment-ib--pe-cv-119) · [Consulting (40)](#consulting-cv-40) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (40)](#other-fits-no-cv-closely-may-still-be-worth-a-look-40)
 
-### Finance (FP&A) CV: 418
+### Finance (FP&A) CV: 417
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1899,7 +1899,6 @@ Everything matched so far, newest first within each CV: [Finance (418)](#finance
 | 2026-11-27 | [Assistant Officer, Specialist, Operations, Trns Svcs-Treasury/Cash Mgmt, Corporate Banking, Technology and Operations](https://www.linkedin.com/jobs/view/assistant-officer-specialist-operations-trns-svcs-treasury-cash-mgmt-corporate-banking-technology-and-operations-at-dbs-bank-4443358975) | DBS Bank | Chennai, Tamil Nadu, India |
 | 2026-11-27 | [Assurance – Risk Modelling Services - Treasury Consulting Specialist – Associate](https://www.linkedin.com/jobs/view/assurance-%E2%80%93-risk-modelling-services-treasury-consulting-specialist-%E2%80%93-associate-at-pwc-acceleration-center-india-4477069571) | PwC Acceleration Center India | Bengaluru East, Karnataka, India |
 | 2026-11-26 | [Junior Financial Analyst](https://www.linkedin.com/jobs/view/junior-financial-analyst-at-asia-pacific-inc-4493458973) | Asia Pacific Inc. | Hyderabad, Telangana, India |
-| 2026-11-26 | [Financial Analyst (Procurement Finance)](https://www.linkedin.com/jobs/view/financial-analyst-procurement-finance-at-corenza-4495251900) | Corenza | Bengaluru, Karnataka, India |
 | 2026-11-26 | [Structured Finance Analyst](https://www.linkedin.com/jobs/view/structured-finance-analyst-at-intain-4493812142) | Intain | Chennai, Tamil Nadu, India |
 | 2026-11-26 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-solenis-4493819036) | Solenis | Hyderabad, Telangana, India |
 | 2026-11-26 | [Analyst II FP&A](https://www.linkedin.com/jobs/view/analyst-ii-fp-a-at-revantage-a-blackstone-portfolio-company-4470931225) | Revantage, A Blackstone Portfolio Company | Bengaluru, Karnataka, India |
@@ -2782,6 +2781,7 @@ Everything matched so far, newest first within each CV: [Finance (418)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 8 Dec, 22:44 | Financial Analyst (Procurement Finance) | Corenza |
 | Tue 8 Dec, 21:08 | Financial Analyst | Applylegal.com |
 | Tue 8 Dec, 19:41 | Investment and Valuation Associate - In Office | Hiteshi Infotech Pvt. Ltd. |
 | Tue 8 Dec, 19:40 | Counterparty Risk Analyst - CRM | Barclays |
@@ -2895,6 +2895,5 @@ Everything matched so far, newest first within each CV: [Finance (418)](#finance
 | Wed 2 Dec, 00:41 | Financial Planning Analyst | NEXTHIRE |
 | Wed 2 Dec, 00:41 | Analyst - Liquidity Risk Reporting | Barclays |
 | Tue 1 Dec, 23:44 | Corporate Credit Analyst Trade Finance Underwriting BANK (THANE -Mumbai) | Manufacturing |
-| Tue 1 Dec, 22:46 | Associate, Reporting & Portfolio Analytics | KPG99 INC |
 
 </details>
