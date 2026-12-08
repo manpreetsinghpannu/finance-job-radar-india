@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T13:55:39.672Z",
+ "generated_at": "2026-12-08T14:43:23.601Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 345,
+   "matching": 347,
    "picks": [
     {
      "title": "Financial Planning & Analysis (FP&A)",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 178,
+   "matching": 179,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -125,7 +125,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 109,
+   "matching": 110,
    "picks": [
     {
      "title": "EYP-M&A Deals-Advance Analyst",
@@ -189,7 +189,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 60,
+   "matching": 61,
    "picks": [
     {
      "title": "Property Accountant, Commercial Real Estate",
@@ -5200,6 +5200,26 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/tm-credit-collect-t2-ii-at-american-express-4499810574": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/land-building-valuation-4496882522": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-indian-accounting-at-one-bcg-one-business-consulting-group-4498681444": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-qsf-administration-at-talenthunt-india-4497447028": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }

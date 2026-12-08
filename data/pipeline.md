@@ -1575,5 +1575,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/advanced-specialist-controlling-finance-business-partner-at-harman-india-4497441037 | HARMAN India | Advanced Specialist, Controlling (Finance Business Partner) | Bengaluru, Karnataka, India | posted: 2026-12-08 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/chartered-accountant-equity-investments-valuation-financial-modelling-at-synapse-xtl-4497430917 | Synapse XTL | Chartered Accountant (Equity Investments, Valuation, Financial Modelling) | Indore, Madhya Pradesh, India | posted: 2026-12-08 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/articled-assistant-valuation-and-vcfo-at-kretha-sphere-advisors-llp-4497446175 | Kretha Sphere Advisors LLP | Articled Assistant - Valuation and vCFO | Mumbai, Maharashtra, India | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/tm-credit-collect-t2-ii-at-american-express-4499810574 | American Express | TM Credit & Collect-T2-II | Gurugram, Haryana, India | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/land-building-valuation-4496882522 | SAPIENT SERVICES PRIVATE LIMITED | Land & Building Valuation | Delhi, India | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-indian-accounting-at-one-bcg-one-business-consulting-group-4498681444 | ONE BCG - ONE Business Consulting Group | Financial Analyst - Indian Accounting | Mohali district, India | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-qsf-administration-at-talenthunt-india-4497447028 | TalentHunt India | Financial Analyst – QSF Administration | Vadodara, Gujarat, India | posted: 2026-12-08 | note: via LinkedIn
 
 ## Processed
