@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 8 Dec, 17:50** (UK time) · **994 open roles** at 536 firms · the radar checks every board about once an hour.
+Updated **Tue 8 Dec, 18:47** (UK time) · **994 open roles** at 535 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 8 Dec, 17:41** · hourly scan · checked 100 boards · **2 new roles**
+**Tue 8 Dec, 18:39** · hourly scan · checked 100 boards · **1 new role**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-08 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-electronic-arts-ea-4497455702) | Electronic Arts | Hyderabad, Telangana, India |
-
-### Fund CV (written for India; tweak the header for UK roles): 1
+### Credit CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-08 | [Associate - Fund Accounting](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Bengaluru-India/Associate---Fund-Accounting_R267305) | BlackRock | Bengaluru, India |
+| 2026-12-08 | [Credit & Collections Analyst 2-Fin](https://www.linkedin.com/jobs/view/credit-collections-analyst-2-fin-at-oracle-4497464561) | Oracle | Bengaluru, Karnataka, India |
 
 ## Top picks for each CV
 
@@ -68,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 8 December
+
+<details>
+<summary><b>18:39</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-08 | [Credit & Collections Analyst 2-Fin](https://www.linkedin.com/jobs/view/credit-collections-analyst-2-fin-at-oracle-4497464561) | Oracle | Bengaluru, Karnataka, India |
+
+</details>
 
 <details>
 <summary><b>17:41</b> · hourly scan · <b>2 new</b> → Finance 1 · Fund 1</summary>
@@ -1216,19 +1221,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>13:41</b> · hourly scan · <b>2 new</b> → Credit 1 · Fund 1</summary>
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-03 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-careedge-group-4495478961) | CareEdge Group | Maharashtra, India |
+<summary><b>13:41</b> · hourly scan · <b>1 new</b> → Fund 1</summary>
 
 #### Fund CV (written for India; tweak the header for UK roles): 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-03 | [Subject Matter Expert - Fund Accounting](https://www.linkedin.com/jobs/view/subject-matter-expert-fund-accounting-at-hsbc-4498154619) | HSBC | Kolkata, West Bengal, India |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1731,17 +1732,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>18:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-01 | [Jr. Financial Analyst](https://www.linkedin.com/jobs/view/jr-financial-analyst-at-caclubindia-4497036927) | CAclubindia | Delhi, Delhi, India |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (417)](#finance-fpa-cv-417) · [Credit (232)](#credit-cv-232) · [Equity (73)](#equity-cv-73) · [Investment (120)](#investment-ib--pe-cv-120) · [Consulting (40)](#consulting-cv-40) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (40)](#other-fits-no-cv-closely-may-still-be-worth-a-look-40)
@@ -2177,6 +2167,7 @@ Everything matched so far, newest first within each CV: [Finance (417)](#finance
 | 2026-12-08 | [Credit Monitoring Executive_Comm. Bank HO & Support-Credit Monitoring Group_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279174) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | 2026-12-08 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-resolute-corp-4497408318) | Resolute Corp | Ahmedabad, Gujarat, India |
 | 2026-12-08 | [Debt Syndication Analyst](https://www.linkedin.com/jobs/view/debt-syndication-analyst-at-misha-capital-4498406494) | Misha Capital | Delhi, India |
+| 2026-12-08 | [Credit & Collections Analyst 2-Fin](https://www.linkedin.com/jobs/view/credit-collections-analyst-2-fin-at-oracle-4497464561) | Oracle | Bengaluru, Karnataka, India |
 | 2026-12-08 | [Associate - Credit underwriting](https://www.linkedin.com/jobs/view/associate-credit-underwriting-at-acuity-analytics-4500004172) | Acuity Analytics | Gurugram, Haryana, India |
 | 2026-12-08 | [Liquidity Risk Reporting - BA3](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Chennai-DLF-IT-Park/Liquidity-Risk-Reporting---BA3_JR-0000140376) | Barclays | Chennai, DLF IT Park |
 | 2026-12-08 | [Consultant Expert - Credit Risk Modelling Data](https://www.linkedin.com/jobs/view/consultant-expert-credit-risk-modelling-data-at-societe-generale-global-solution-centre-4497407941) | Societe Generale Global Solution Centre | Bangalore Urban, Karnataka, India |
@@ -2200,7 +2191,6 @@ Everything matched so far, newest first within each CV: [Finance (417)](#finance
 | 2026-12-03 | [Credit Analyst-MM_SUPPORT SERVICES_0140_2618_1066872](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268608) | Kotak Mahindra Bank | Ahmedabad, Gujarat, India |
 | 2026-12-03 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-pahal-financial-services-pvt-ltd-4495473000) | Pahal Financial Services Pvt. Ltd. | Ahmedabad, Gujarat, India |
 | 2026-12-03 | [Credit Analyst - SME ME](https://www.linkedin.com/jobs/view/credit-analyst-sme-me-at-standard-chartered-india-4497101974) | Standard Chartered India | Chennai, Tamil Nadu, India |
-| 2026-12-03 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-careedge-group-4495478961) | CareEdge Group | Maharashtra, India |
 | 2026-12-03 | [Risk Analyst, Stress Testing Portfolio Analytics](https://www.linkedin.com/jobs/view/risk-analyst-stress-testing-portfolio-analytics-at-ubs-4497144410) | UBS | Mumbai, Maharashtra, India |
 | 2026-12-03 | [Management Trainee-Credit Housing](https://www.linkedin.com/jobs/view/management-trainee-credit-housing-at-ujjivan-small-finance-bank-4497133228) | Ujjivan Small Finance Bank | Pune City, Maharashtra, India |
 | 2026-12-03 | [Management Trainee - Credit MSME Working Capital](https://www.linkedin.com/jobs/view/management-trainee-credit-msme-working-capital-at-ujjivan-small-finance-bank-4497127469) | Ujjivan Small Finance Bank | Bengaluru, Karnataka, India |
@@ -2783,10 +2773,11 @@ Everything matched so far, newest first within each CV: [Finance (417)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>114 roles taken off the list because the firm closed the posting</summary>
+<summary>113 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 8 Dec, 18:44 | Credit Analyst | CareEdge Group |
 | Tue 8 Dec, 17:50 | Quantitative Research Specialist | AAA Global |
 | Tue 8 Dec, 17:09 | Accountants Executive | Dawn & Dusk Advisors |
 | Tue 8 Dec, 17:09 | Chartered Accountant - Fresher for Valuation & vCFO | Kretha Sphere Advisors LLP |
@@ -2899,7 +2890,5 @@ Everything matched so far, newest first within each CV: [Finance (417)](#finance
 | Tue 1 Dec, 22:46 | Associate, Reporting & Portfolio Analytics | KPG99 INC |
 | Tue 1 Dec, 20:45 | FP&A analyst | LIMAGRAIN |
 | Tue 1 Dec, 19:49 | Offshore :: Associate, Reporting & Portfolio Analytics :: Hybrid in Hyderabad | KPG99 INC |
-| Tue 1 Dec, 18:44 | Investment Banking Analyst | Pipraiser |
-| Tue 1 Dec, 18:44 | Corporate Credit Analyst Trade Finance Underwriting (Mumbai) | Manufacturing |
 
 </details>

@@ -1586,5 +1586,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Bengaluru-India/Associate---Fund-Accounting_R267305 | BlackRock | Associate - Fund Accounting | Bengaluru, India | posted: 2026-12-08
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-electronic-arts-ea-4497455702 | Electronic Arts (EA) | Financial Analyst | Hyderabad, Telangana, India | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-collections-analyst-2-fin-at-oracle-4497464561 | Oracle | Credit & Collections Analyst 2-Fin | Bengaluru, Karnataka, India | posted: 2026-12-08 | note: via LinkedIn
 
 ## Processed

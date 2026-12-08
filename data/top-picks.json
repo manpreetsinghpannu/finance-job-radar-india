@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T17:50:33.160Z",
+ "generated_at": "2026-12-08T18:47:46.152Z",
  "order": [
   "finance",
   "credit",
@@ -4446,11 +4446,6 @@
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/credit-analyst-at-careedge-group-4495478961": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 16
-  },
   "https://www.linkedin.com/jobs/view/subject-matter-expert-fund-accounting-at-hsbc-4498154619": {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
@@ -5220,6 +5215,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/credit-collections-analyst-2-fin-at-oracle-4497464561": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
   }
  }
 }
