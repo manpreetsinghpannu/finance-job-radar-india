@@ -1566,4 +1566,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/accountant-%E2%80%93-real-estate-us-portfolio-at-suma-monde-kapital-partners-4496874733 | Suma Monde Kapital Partners | Accountant – Real Estate (US Portfolio) | Bengaluru, Karnataka, India | posted: 2026-12-08 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/operating-property-accountant-uk-at-revantage-a-blackstone-portfolio-company-4489754535 | Revantage, A Blackstone Portfolio Company | Operating Property Accountant, UK | Bengaluru, Karnataka, India | posted: 2026-12-08 | note: via LinkedIn
 
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Banking---Investment-Banking--Full-Time-Analyst--India---APAC--2027_261002962 | Citi | Banking - Investment Banking, Full Time Analyst, India - APAC, 2027 | Mumbai Maharashtra India | posted: 2026-12-08
+- [ ] https://www.linkedin.com/jobs/view/debt-syndication-analyst-at-misha-capital-4498406494 | Misha Capital | Debt Syndication Analyst | Delhi, India | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analysis-professional-at-umicore-4497421908 | Umicore | Financial Planning & Analysis Professional | Pune Division, Maharashtra, India | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/liquidity-stress-modelling-specialist-in-group-treasury-at-ubs-4498679419 | UBS | Liquidity Stress Modelling Specialist in Group Treasury | Pune Division, Maharashtra, India | posted: 2026-12-08 | note: via LinkedIn
+
 ## Processed
