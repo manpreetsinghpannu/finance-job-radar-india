@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 8 Dec, 09:52** (UK time) · **968 open roles** at 528 firms · the radar checks every board about once an hour.
+Updated **Tue 8 Dec, 10:55** (UK time) · **967 open roles** at 527 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,15 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 8 Dec, 09:41** · hourly scan · checked 100 boards · **1 new role**
+**Tue 8 Dec, 10:42** · hourly scan · checked 100 boards · **0 new roles**
 
-### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-08 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-resolute-corp-4497408318) | Resolute Corp | Ahmedabad, Gujarat, India |
+Nothing new this time. The last scan that found something was **Tue 8 Dec, 09:41** (1: Credit 1); open it in the scan log below.
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (333 matching)
+**Finance (FP&A) CV** (332 matching)
 
 1. [Financial Planning & Analysis (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analysis-fp-a-at-finteger-global-4496464131) · Finteger Global · Bengaluru, Karnataka, India · posted 2026-12-07
 2. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 8 December
+
+<sub>Nothing new at: 10:42</sub>
 
 <details>
 <summary><b>09:41</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -320,9 +318,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>12:43</b> · hourly scan · <b>8 new</b> → Finance 6 · Credit 1 · Equity 1</summary>
+<summary><b>12:43</b> · hourly scan · <b>7 new</b> → Finance 5 · Credit 1 · Equity 1</summary>
 
-#### Finance (FP&A) CV: 6
+#### Finance (FP&A) CV: 5
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -331,7 +329,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-07 | [Financial Reporting Analyst](https://jobs.bt.com/job/Financial-Reporting-Analyst/64894-en_GB) | BT Group | Gurugram IQ, Gurugram, India, |
 | 2026-12-07 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-optimas-international-4491290466) | Optimas International | Pune City, Maharashtra, India |
 | 2026-12-07 | [Treasury Research and Analytics-Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210799199) | JPMorgan Chase | Bengaluru, Karnataka, India |
-| 2026-12-07 | [Australian SMSF Accountant](https://www.linkedin.com/jobs/view/australian-smsf-accountant-at-workpaper-solutions-pty-ltd-4496446468) | Workpaper Solutions Pty Ltd | Ahmedabad, Gujarat, India |
 
 #### Credit CV: 1
 
@@ -344,6 +341,8 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-07 | [Research Associate](https://www.linkedin.com/jobs/view/research-associate-at-hsbc-4499262263) | HSBC | Mumbai, Maharashtra, India |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1722,9 +1721,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (405)](#finance-fpa-cv-405) · [Credit (226)](#credit-cv-226) · [Equity (72)](#equity-cv-72) · [Investment (116)](#investment-ib--pe-cv-116) · [Consulting (40)](#consulting-cv-40) · [Real Estate (21)](#real-estate-cv-21) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
+Everything matched so far, newest first within each CV: [Finance (404)](#finance-fpa-cv-404) · [Credit (226)](#credit-cv-226) · [Equity (72)](#equity-cv-72) · [Investment (116)](#investment-ib--pe-cv-116) · [Consulting (40)](#consulting-cv-40) · [Real Estate (21)](#real-estate-cv-21) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
 
-### Finance (FP&A) CV: 405
+### Finance (FP&A) CV: 404
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1756,7 +1755,6 @@ Everything matched so far, newest first within each CV: [Finance (405)](#finance
 | 2026-12-07 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-zoca-4498410170) | Zoca | Bengaluru, Karnataka, India |
 | 2026-12-07 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-wealthy-4498067053) | Wealthy | Bangalore Urban, Karnataka, India |
 | 2026-12-07 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-INFOSPACE-IT-PARK-TOWER--4-JHARSA-Gurgaon/Specialist---F-A---FP-A-4B_JR10039628) | Genpact | 1401-G-India: INFOSPACE IT PARK, TOWER -4, JHARSA, |
-| 2026-12-07 | [Australian SMSF Accountant](https://www.linkedin.com/jobs/view/australian-smsf-accountant-at-workpaper-solutions-pty-ltd-4496446468) | Workpaper Solutions Pty Ltd | Ahmedabad, Gujarat, India |
 | 2026-12-07 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-kbr-inc-4496497577) | KBR, Inc. | Chennai, Tamil Nadu, India |
 | 2026-12-07 | [Treasury - Export Financing](https://www.linkedin.com/jobs/view/treasury-export-financing-at-huntingcube-4499249562) | HuntingCube | Bengaluru, Karnataka, India |
 | — | [Associate / Senior Associate, Treasury (Cash Management)](https://jobs.temasek.com.sg/job/Associate-Senior-Associate%2C-Treasury-%28Cash-Management%29-238891/1379443557/) | Temasek |  |
@@ -2735,10 +2733,11 @@ Everything matched so far, newest first within each CV: [Finance (405)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>108 roles taken off the list because the firm closed the posting</summary>
+<summary>109 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 8 Dec, 10:46 | Australian SMSF Accountant | Workpaper Solutions Pty Ltd |
 | Tue 8 Dec, 09:42 | Investment Banking Expert (Remote) | Crewlia |
 | Tue 8 Dec, 07:43 | Counterparty Credit Risk (Analyst) | Barclays |
 | Tue 8 Dec, 05:45 | Investment Associate | Lumikai Fund |
