@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 8 Dec, 16:50** (UK time) · **993 open roles** at 536 firms · the radar checks every board about once an hour.
+Updated **Tue 8 Dec, 17:11** (UK time) · **993 open roles** at 536 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 8 Dec, 16:41** · hourly scan · checked 100 boards · **3 new roles**
+**Tue 8 Dec, 17:03** · hourly scan · checked 100 boards · **3 new roles**
 
 ### Finance (FP&A) CV: 1
 
@@ -76,7 +76,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Tuesday 8 December
 
 <details>
-<summary><b>16:41</b> · hourly scan · <b>3 new</b> → Finance 1 · Credit 1 · Equity 1</summary>
+<summary><b>17:03</b> · hourly scan · <b>3 new</b> → Finance 1 · Credit 1 · Equity 1</summary>
 
 #### Finance (FP&A) CV: 1
 
@@ -1737,18 +1737,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 17:42</sub>
 
-<details>
-<summary><b>17:08</b> · hourly scan · <b>2 new</b> → Credit 2</summary>
-
-#### Credit CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-01 | [Credit & Collections Analyst](https://www.linkedin.com/jobs/view/credit-collections-analyst-at-emagine-4496622761) | emagine | Bengaluru, Karnataka, India |
-| 2026-12-01 | [Credit Risk Specialist](https://www.linkedin.com/jobs/view/credit-risk-specialist-at-r-systems-4496647018) | R Systems | Bengaluru, Karnataka, India |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (416)](#finance-fpa-cv-416) · [Credit (232)](#credit-cv-232) · [Equity (73)](#equity-cv-73) · [Investment (120)](#investment-ib--pe-cv-120) · [Consulting (40)](#consulting-cv-40) · [Real Estate (23)](#real-estate-cv-23) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
@@ -2793,8 +2781,8 @@ Everything matched so far, newest first within each CV: [Finance (416)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Tue 8 Dec, 16:48 | Accountants Executive | Dawn & Dusk Advisors |
-| Tue 8 Dec, 16:48 | Chartered Accountant - Fresher for Valuation & vCFO | Kretha Sphere Advisors LLP |
+| Tue 8 Dec, 17:09 | Accountants Executive | Dawn & Dusk Advisors |
+| Tue 8 Dec, 17:09 | Chartered Accountant - Fresher for Valuation & vCFO | Kretha Sphere Advisors LLP |
 | Tue 8 Dec, 15:48 | Chartered Accountant | Wealthy |
 | Tue 8 Dec, 15:48 | Research Analyst (Stock Broking) | Gretex Share Broking Limited |
 | Tue 8 Dec, 15:48 | Credit Analyst | JuicyScore |
