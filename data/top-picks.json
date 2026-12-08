@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T04:33:07.271Z",
+ "generated_at": "2026-12-08T04:57:43.216Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 171,
+   "matching": 172,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -5049,6 +5049,11 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 19
+  },
+  "https://careers.nomura.com/Nomura/job/Mumbai-OPS-GMO-Structured-Credit/1456666600/": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 5
   }
  }
 }

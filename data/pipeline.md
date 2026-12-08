@@ -1534,4 +1534,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-at-pune-angels-network-4496441663 | Pune Angels Network | Investment Banking Analyst | Pune District, Maharashtra, India | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/fundamental-research-analyst-4496427380 | Lotus Wealth | Fundamental Research Analyst | Mumbai, Maharashtra, India | posted: 2026-12-08 | note: via LinkedIn
 
+- [ ] https://careers.nomura.com/Nomura/job/Mumbai-OPS-GMO-Structured-Credit/1456666600/ | Nomura | OPS-GMO / Structured - Credit | Mumbai
+
 ## Processed
