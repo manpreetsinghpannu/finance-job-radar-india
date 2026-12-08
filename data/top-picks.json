@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T15:50:25.795Z",
+ "generated_at": "2026-12-08T16:50:47.502Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 178,
+   "matching": 179,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -92,7 +92,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 76,
+   "matching": 77,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -125,7 +125,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 110,
+   "matching": 109,
    "picks": [
     {
      "title": "EYP-M&A Deals-Advance Analyst",
@@ -189,7 +189,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 61,
+   "matching": 60,
    "picks": [
     {
      "title": "Property Accountant, Commercial Real Estate",
@@ -4676,11 +4676,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/accountants-executive-at-dawn-dusk-advisors-4497723911": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.linkedin.com/jobs/view/financial-accountant-4498879523": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4785,11 +4780,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/chartered-accountant-fresher-for-valuation-vcfo-at-kretha-sphere-advisors-llp-4496422911": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 15
   },
   "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-INFOSPACE-IT-PARK-TOWER--4-JHARSA-Gurgaon/Specialist---F-A---FP-A-4B_JR10039628": {
    "id": "finance",
@@ -5210,6 +5200,21 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/financial-planning-and-analysis-specialist-vois-at-vois-4497466113": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/associate-credit-underwriting-at-acuity-analytics-4500004172": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/research-analyst-at-alliancebernstein-4499895988": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 18
   }
  }
 }
