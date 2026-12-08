@@ -1530,4 +1530,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Chennai-DLF-IT-Park/Analyst-Financial-Controller_JR-0000132699 | Barclays | Analyst-Financial Controller | Chennai, DLF IT Park | posted: 2026-12-07
 - [ ] https://www.linkedin.com/jobs/view/finance-associate-at-zoca-4498410170 | Zoca | Finance Associate | Bengaluru, Karnataka, India | posted: 2026-12-07 | note: via LinkedIn
 
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279174 | Kotak Mahindra Bank | Credit Monitoring Executive_Comm. Bank HO & Support-Credit Monitoring Group_Mumbai | Mumbai, Maharashtra, India | posted: 2026-12-08
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-at-pune-angels-network-4496441663 | Pune Angels Network | Investment Banking Analyst | Pune District, Maharashtra, India | posted: 2026-12-07 | note: via LinkedIn
+
 ## Processed

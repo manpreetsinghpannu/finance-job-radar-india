@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T23:56:30.694Z",
+ "generated_at": "2026-12-08T00:53:31.509Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 348,
+   "matching": 331,
    "picks": [
     {
      "title": "Financial Planning & Analysis (FP&A)",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 179,
+   "matching": 171,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 75,
+   "matching": 71,
    "picks": [
     {
      "title": "Equity Research Analyst - Small-Cap, Mid-Cap & Pre-IPO",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 109,
+   "matching": 104,
    "picks": [
     {
      "title": "EYP-M&A Deals-Advance Analyst",
@@ -157,7 +157,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 50,
+   "matching": 46,
    "picks": [
     {
      "title": "Strategy Analyst in Chennai, Delhi, Kolkata, Mumbai, Bangalore",
@@ -188,7 +188,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 52,
+   "matching": 51,
    "picks": [
     {
      "title": "Property Accountant, Commercial Real Estate",
@@ -220,21 +220,8 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 53,
+   "matching": 48,
    "picks": [
-    {
-     "title": "Fund Accounting or Reporting Analyst",
-     "company": "Deutsche Bank",
-     "location": "Jaipur, Rajasthan, India",
-     "posted": "2026-11-16",
-     "url": "https://www.linkedin.com/jobs/view/fund-accounting-or-reporting-analyst-at-deutsche-bank-4490124473",
-     "score": 18,
-     "why": [
-      "Fund Accounting",
-      "Reporting Analyst"
-     ],
-     "sponsor": null
-    },
     {
      "title": "Analyst – Fund Accounting",
      "company": "BNP Paribas",
@@ -244,6 +231,18 @@
      "score": 15,
      "why": [
       "Fund Accounting"
+     ],
+     "sponsor": null
+    },
+    {
+     "title": "Fund Accountant - Executive",
+     "company": "TMF Group",
+     "location": "Mumbai Metropolitan Region",
+     "posted": "2026-11-17",
+     "url": "https://www.linkedin.com/jobs/view/fund-accountant-executive-at-tmf-group-4490408755",
+     "score": 15,
+     "why": [
+      "Fund Accountant"
      ],
      "sponsor": null
     }
@@ -1740,11 +1739,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 26
-  },
-  "https://www.linkedin.com/jobs/view/ca-fresher-fp-a-at-meolaa-4491487911": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/credit-analyst-at-finayo-4491805403": {
    "id": "credit",
@@ -4376,16 +4370,6 @@
    "cv": "Credit CV",
    "score": 16
   },
-  "https://www.linkedin.com/jobs/view/domain-researcher-finance-m-a-remote-at-crewlia-4498128325": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/equity-credit-research-expert-remote-at-crewlia-4498129309": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 6
-  },
   "https://www.linkedin.com/jobs/view/management-trainee-credit-housing-at-ujjivan-small-finance-bank-4497133228": {
    "id": "credit",
    "cv": "Credit CV",
@@ -5055,6 +5039,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
+  },
+  "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279174": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-analyst-at-pune-angels-network-4496441663": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 18
   }
  }
 }
