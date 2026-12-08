@@ -1535,5 +1535,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/fundamental-research-analyst-4496427380 | Lotus Wealth | Fundamental Research Analyst | Mumbai, Maharashtra, India | posted: 2026-12-08 | note: via LinkedIn
 
 - [ ] https://careers.nomura.com/Nomura/job/Mumbai-OPS-GMO-Structured-Credit/1456666600/ | Nomura | OPS-GMO / Structured - Credit | Mumbai
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-private-capital-at-ontario-teachers-%E2%80%8B-pension-plan-4499803755 | Ontario Teachers' Pension Plan | Investment Associate, Private Capital | Mumbai Metropolitan Region | posted: 2026-12-08 | note: via LinkedIn
 
 ## Processed

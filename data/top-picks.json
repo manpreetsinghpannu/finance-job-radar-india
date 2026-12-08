@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T04:57:43.216Z",
+ "generated_at": "2026-12-08T05:56:11.091Z",
  "order": [
   "finance",
   "credit",
@@ -3035,11 +3035,6 @@
    "cv": "Equity CV",
    "score": 16
   },
-  "https://www.linkedin.com/jobs/view/investment-associate-at-lumikai-fund-4478409639": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 5
-  },
   "https://www.linkedin.com/jobs/view/equity-research-associate-chemical-sector-only-ca-freshers-at-asian-markets-securities-4493079905": {
    "id": "equity",
    "cv": "Equity CV",
@@ -5054,6 +5049,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 5
+  },
+  "https://www.linkedin.com/jobs/view/investment-associate-private-capital-at-ontario-teachers-%E2%80%8B-pension-plan-4499803755": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 10
   }
  }
 }
