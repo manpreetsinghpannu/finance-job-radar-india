@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 8 Dec, 01:52** (UK time) · **960 open roles** at 522 firms · the radar checks every board about once an hour.
+Updated **Tue 8 Dec, 02:53** (UK time) · **959 open roles** at 521 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 8 Dec, 01:42** · hourly scan · checked 100 boards · **0 new roles**
+**Tue 8 Dec, 02:42** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Tue 8 Dec, 00:42** (2: Credit 1 · Investment 1); open it in the scan log below.
 
@@ -18,7 +18,7 @@ Nothing new this time. The last scan that found something was **Tue 8 Dec, 00:42
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (331 matching)
+**Finance (FP&A) CV** (330 matching)
 
 1. [Financial Planning & Analysis (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analysis-fp-a-at-finteger-global-4496464131) · Finteger Global · Bengaluru, Karnataka, India · posted 2026-12-07
 2. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Tuesday 8 December
 
-<sub>Nothing new at: 01:42</sub>
+<sub>Nothing new at: 02:42, 01:42</sub>
 
 <details>
 <summary><b>00:42</b> · hourly scan · <b>2 new</b> → Credit 1 · Investment 1</summary>
@@ -1721,13 +1721,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 03:45, 02:40</sub>
+<sub>Nothing new at: 03:45</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (403)](#finance-fpa-cv-403) · [Credit (224)](#credit-cv-224) · [Equity (69)](#equity-cv-69) · [Investment (115)](#investment-ib--pe-cv-115) · [Consulting (40)](#consulting-cv-40) · [Real Estate (21)](#real-estate-cv-21) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
+Everything matched so far, newest first within each CV: [Finance (402)](#finance-fpa-cv-402) · [Credit (224)](#credit-cv-224) · [Equity (69)](#equity-cv-69) · [Investment (115)](#investment-ib--pe-cv-115) · [Consulting (40)](#consulting-cv-40) · [Real Estate (21)](#real-estate-cv-21) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
 
-### Finance (FP&A) CV: 403
+### Finance (FP&A) CV: 402
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1831,7 +1831,6 @@ Everything matched so far, newest first within each CV: [Finance (403)](#finance
 | 2026-11-30 | [Finance Executive - R2R & Treasury](https://www.linkedin.com/jobs/view/finance-executive-r2r-treasury-at-coats-4495913491) | Coats | Bengaluru, Karnataka, India |
 | 2026-11-30 | [Pricing Analyst-4](https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Pricing-Analyst-4_R0000481760-1) | Target India | Bangalore,India |
 | 2026-11-30 | [Financial Controller - Analyst](https://www.linkedin.com/jobs/view/financial-controller-analyst-at-jpmorganchase-4377562034) | JPMorganChase | Bengaluru, Karnataka, India |
-| 2026-11-30 | [Accountant (CA Inter or Final)](https://www.linkedin.com/jobs/view/accountant-ca-inter-or-final-at-navalt-4495693078) | Navalt | Kochi, Kerala, India |
 | 2026-11-30 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-duruper-4494226955) | Duruper | Bengaluru, Karnataka, India |
 | 2026-11-30 | [Plant Accountant](https://www.linkedin.com/jobs/view/plant-accountant-at-exide-industries-limited-4495906756) | Exide Industries Limited | Kolkata, West Bengal, India |
 | 2026-11-29 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-ecolibrium-4494291220) | Ecolibrium | Bangalore Urban, Karnataka, India |
@@ -2734,6 +2733,7 @@ Everything matched so far, newest first within each CV: [Finance (403)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 8 Dec, 02:43 | Accountant (CA Inter or Final) | Navalt |
 | Tue 8 Dec, 00:46 | CA Fresher (FP&A) | Meolaa |
 | Tue 8 Dec, 00:43 | Domain Researcher, Finance (M&A) (Remote) | Crewlia |
 | Tue 8 Dec, 00:43 | Equity & Credit Research Expert (Remote) | Crewlia |
@@ -2842,6 +2842,5 @@ Everything matched so far, newest first within each CV: [Finance (403)](#finance
 | Tue 1 Dec, 09:44 | Credit Analyst_SUPPORT SERVICES_0211_3891_1045801 | Kotak Mahindra Bank |
 | Tue 1 Dec, 09:43 | Financial Planning and Analysis Specialist | RapidBrains |
 | Tue 1 Dec, 05:41 | Financial Controller | Safran |
-| Tue 1 Dec, 02:41 | Financial Accountant - IFRS 101/102 | CeeQ |
 
 </details>
