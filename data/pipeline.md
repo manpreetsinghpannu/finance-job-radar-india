@@ -1539,4 +1539,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-and-valuation-associate-in-office-at-hiteshi-infotech-pvt-ltd-4496881245 | Hiteshi Infotech Pvt. Ltd. | Investment and Valuation Associate - In Office | Indore, Madhya Pradesh, India | posted: 2026-12-08 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/valuation-analyst-at-wipfli-india-4496870633 | Wipfli India | Valuation Analyst | Greater Bengaluru Area | posted: 2026-12-08 | note: via LinkedIn
 
+- [ ] https://visa.wd5.myworkdayjobs.com/visa/job/IN---Bengaluru-India/Financial-Analyst_REF090623W | Visa | Financial Analyst | IN - Bengaluru, India | posted: 2026-12-08
+- [ ] https://jobs.bt.com/job/P-I-Finance-Analyst/64412-en_GB | BT Group | P&I Finance Analyst | Gurugram IQ, Gurugram, India, | posted: 2026-12-08
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-at-holland-advisors-4499816586 | Holland Advisors | Investment Analyst | Delhi, India | posted: 2026-12-08 | note: via LinkedIn
+
 ## Processed

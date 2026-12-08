@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T06:47:28.490Z",
+ "generated_at": "2026-12-08T07:56:32.254Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 330,
+   "matching": 332,
    "picks": [
     {
      "title": "Financial Planning & Analysis (FP&A)",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 172,
+   "matching": 171,
    "picks": [
     {
      "title": "Wholesale Credit Risk Analyst",
@@ -74,12 +74,12 @@
      "sponsor": null
     },
     {
-     "title": "Counterparty Credit Risk (Analyst)",
-     "company": "Barclays",
-     "location": "Mumbai, Nirlon Knowledge Park (BX) 9th & 11-12 floor",
+     "title": "IB Counterparty Credit Risk Stress Testing Analyst",
+     "company": "UBS",
+     "location": "Pune Division, Maharashtra, India",
      "posted": "2026-12-03",
-     "url": "https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Mumbai-Nirlon-Knowledge-Park-BX-9th--11-12-floor/Counterparty-Credit-Risk--Analyst-_JR-0000140471",
-     "score": 21,
+     "url": "https://www.linkedin.com/jobs/view/ib-counterparty-credit-risk-stress-testing-analyst-at-ubs-4497101800",
+     "score": 20,
      "why": [
       "Credit Risk",
       "Counterparty"
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 72,
+   "matching": 73,
    "picks": [
     {
      "title": "Equity Research Analyst - Small-Cap, Mid-Cap & Pre-IPO",
@@ -188,7 +188,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 53,
+   "matching": 54,
    "picks": [
     {
      "title": "Property Accountant, Commercial Real Estate",
@@ -4475,11 +4475,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 16
   },
-  "https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Mumbai-Nirlon-Knowledge-Park-BX-9th--11-12-floor/Counterparty-Credit-Risk--Analyst-_JR-0000140471": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 21
-  },
   "https://www.linkedin.com/jobs/view/commercial-and-financial-planning-analysis-specialist-at-toll-group-4495706143": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5064,6 +5059,21 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 18
+  },
+  "https://visa.wd5.myworkdayjobs.com/visa/job/IN---Bengaluru-India/Financial-Analyst_REF090623W": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://jobs.bt.com/job/P-I-Finance-Analyst/64412-en_GB": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/investment-analyst-at-holland-advisors-4499816586": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 12
   }
  }
 }
