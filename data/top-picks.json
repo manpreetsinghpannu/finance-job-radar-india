@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T17:11:28.741Z",
+ "generated_at": "2026-12-08T17:50:33.160Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 346,
+   "matching": 347,
    "picks": [
     {
      "title": "Financial Planning & Analysis (FP&A)",
@@ -221,7 +221,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 49,
+   "matching": 50,
    "picks": [
     {
      "title": "Associate - FA - NAV Dublin-CHN",
@@ -236,14 +236,14 @@
      "sponsor": null
     },
     {
-     "title": "Fund Accountant - Executive",
-     "company": "TMF Group",
-     "location": "Mumbai Metropolitan Region",
-     "posted": "2026-11-17",
-     "url": "https://www.linkedin.com/jobs/view/fund-accountant-executive-at-tmf-group-4490408755",
+     "title": "Associate - Fund Accounting",
+     "company": "BlackRock",
+     "location": "Bengaluru, India",
+     "posted": "2026-12-08",
+     "url": "https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Bengaluru-India/Associate---Fund-Accounting_R267305",
      "score": 15,
      "why": [
-      "Fund Accountant"
+      "Fund Accounting"
      ],
      "sponsor": null
     }
@@ -4786,11 +4786,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/quantitative-research-specialist-at-aaa-global-4499214888": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.linkedin.com/jobs/view/financial-analyst-u-s-operations-at-alviras-solutions-pvt-ltd-4498078940": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5214,6 +5209,16 @@
   "https://www.linkedin.com/jobs/view/research-analyst-at-alliancebernstein-4499895988": {
    "id": "equity",
    "cv": "Equity CV",
+   "score": 18
+  },
+  "https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Bengaluru-India/Associate---Fund-Accounting_R267305": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-at-electronic-arts-ea-4497455702": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
    "score": 18
   }
  }

@@ -1584,4 +1584,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/associate-credit-underwriting-at-acuity-analytics-4500004172 | Acuity Analytics | Associate - Credit underwriting | Gurugram, Haryana, India | posted: 2026-12-08 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/research-analyst-at-alliancebernstein-4499895988 | AllianceBernstein | Research Analyst | Pune Division, Maharashtra, India | posted: 2026-12-08 | note: via LinkedIn
 
+- [ ] https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Bengaluru-India/Associate---Fund-Accounting_R267305 | BlackRock | Associate - Fund Accounting | Bengaluru, India | posted: 2026-12-08
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-electronic-arts-ea-4497455702 | Electronic Arts (EA) | Financial Analyst | Hyderabad, Telangana, India | posted: 2026-12-08 | note: via LinkedIn
+
 ## Processed
