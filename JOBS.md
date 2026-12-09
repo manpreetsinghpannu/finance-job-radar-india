@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 9 Dec, 07:49** (UK time) · **1001 open roles** at 538 firms · the radar checks every board about once an hour.
+Updated **Wed 9 Dec, 08:51** (UK time) · **1004 open roles** at 540 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,20 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 9 Dec, 07:41** · hourly scan · checked 100 boards · **2 new roles**
+**Wed 9 Dec, 08:43** · hourly scan · checked 100 boards · **3 new roles**
 
-### Finance (FP&A) CV: 2
+### Equity CV: 2
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-09 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-pickyourtrail-4499314608) | Pickyourtrail | Chennai, Tamil Nadu, India |
-| 2026-12-09 | [QUANTUM TREASURY TECHNO-FUNCTIONAL CONSULTANT](https://www.linkedin.com/jobs/view/quantum-treasury-techno-functional-consultant-at-jsm-consulting-inc-4500234436) | JSM Consulting Inc. | Hyderabad, Telangana, India |
+| 2026-12-09 | [Quant Research Analyst](https://www.linkedin.com/jobs/view/quant-research-analyst-at-neo-wealth-and-asset-management-4499312932) | Neo Wealth and Asset Management | Mumbai, Maharashtra, India |
+| 2026-12-09 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-zetheta-algorithms-private-limited-4499325452) | Zetheta Algorithms Private Limited | India |
+
+### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-09 | [Valuations / Pricing, Associate 2](https://www.linkedin.com/jobs/view/valuations-pricing-associate-2-at-state-street-4500236272) | State Street | Pune Division, Maharashtra, India |
 
 ## Top picks for each CV
 
@@ -33,7 +39,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Quant Model Risk Analyst/Associate - Counterparty Credit Risk](https://www.linkedin.com/jobs/view/quant-model-risk-analyst-associate-counterparty-credit-risk-at-jpmorganchase-4465924785) · JPMorganChase · Bengaluru, Karnataka, India · posted 2026-11-19
 2. [Counterparty Market Risk - Risk Analyst](https://www.linkedin.com/jobs/view/counterparty-market-risk-risk-analyst-at-ubs-4498669801) · UBS · Pune Division, Maharashtra, India · posted 2026-12-08
 
-**Equity CV** (77 matching)
+**Equity CV** (79 matching)
 
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-darkhorsestocks-4496441081) · DARKHORSESTOCKS · India · posted 2026-12-07
 2. [Institutional Equity Research Analyst- Defence](https://www.linkedin.com/jobs/view/institutional-equity-research-analyst-defence-at-moneylicious-investments-and-consulting-services-private-limited-4498172450) · MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED · Mumbai, Maharashtra, India · posted 2026-12-03
@@ -48,7 +54,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Strategy Analyst in Chennai, Delhi, Kolkata, Mumbai, Bangalore](https://www.linkedin.com/jobs/view/strategy-analyst-in-chennai-delhi-kolkata-mumbai-bangalore-at-honhr-4499216106) · HONHR · Greater Kolkata Area · posted 2026-12-07
 2. [Associate Strategy Analyst [T500-31313]](https://www.linkedin.com/jobs/view/associate-strategy-analyst-t500-31313-at-officeworks-gcc-india-4499259035) · Officeworks GCC India · Bengaluru, Karnataka, India · posted 2026-12-07
 
-**Real Estate CV** (58 matching)
+**Real Estate CV** (59 matching)
 
 1. [Property Accountant, Commercial Real Estate](https://www.linkedin.com/jobs/view/property-accountant-commercial-real-estate-at-versatile-club-employer-of-record-4493750532) · Versatile Club Employer of Record · India · posted 2026-11-23
 2. [Property Research Analyst](https://www.linkedin.com/jobs/view/property-research-analyst-at-practomind-4498913397) · PractoMind · Bhubaneswar, Odisha, India · posted 2026-12-05
@@ -63,6 +69,24 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 9 December
+
+<details>
+<summary><b>08:43</b> · hourly scan · <b>3 new</b> → Equity 2 · Other 1</summary>
+
+#### Equity CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-09 | [Quant Research Analyst](https://www.linkedin.com/jobs/view/quant-research-analyst-at-neo-wealth-and-asset-management-4499312932) | Neo Wealth and Asset Management | Mumbai, Maharashtra, India |
+| 2026-12-09 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-zetheta-algorithms-private-limited-4499325452) | Zetheta Algorithms Private Limited | India |
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-09 | [Valuations / Pricing, Associate 2](https://www.linkedin.com/jobs/view/valuations-pricing-associate-2-at-state-street-4500236272) | State Street | Pune Division, Maharashtra, India |
+
+</details>
 
 <details>
 <summary><b>07:41</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -1734,7 +1758,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (422)](#finance-fpa-cv-422) · [Credit (235)](#credit-cv-235) · [Equity (74)](#equity-cv-74) · [Investment (118)](#investment-ib--pe-cv-118) · [Consulting (40)](#consulting-cv-40) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (40)](#other-fits-no-cv-closely-may-still-be-worth-a-look-40)
+Everything matched so far, newest first within each CV: [Finance (422)](#finance-fpa-cv-422) · [Credit (235)](#credit-cv-235) · [Equity (76)](#equity-cv-76) · [Investment (118)](#investment-ib--pe-cv-118) · [Consulting (40)](#consulting-cv-40) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
 
 ### Finance (FP&A) CV: 422
 
@@ -2403,10 +2427,12 @@ Everything matched so far, newest first within each CV: [Finance (422)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 74
+### Equity CV: 76
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-09 | [Quant Research Analyst](https://www.linkedin.com/jobs/view/quant-research-analyst-at-neo-wealth-and-asset-management-4499312932) | Neo Wealth and Asset Management | Mumbai, Maharashtra, India |
+| 2026-12-09 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-zetheta-algorithms-private-limited-4499325452) | Zetheta Algorithms Private Limited | India |
 | — | [Associate / Senior Associate, Global Trading & Solutions (Equity Derivatives Trader)](https://jobs.temasek.com.sg/job/Associate-Senior-Associate%2C-Global-Trading-&-Solutions-%28Equity-Derivatives-Trader%29-238891/1379614457/) | Temasek |  |
 | 2026-12-08 | [Fundamental Research Analyst](https://www.linkedin.com/jobs/view/fundamental-research-analyst-4496427380) | Lotus Wealth | Mumbai, Maharashtra, India |
 | 2026-12-08 | [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-alliancebernstein-4499895988) | AllianceBernstein | Pune Division, Maharashtra, India |
@@ -2732,10 +2758,11 @@ Everything matched so far, newest first within each CV: [Finance (422)](#finance
 | — | [Associate, Fund Accounting ( Strategic Partnership)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Fund-Accounting---Strategic-Partnership-_R8560) | Ares Management | Mumbai, India |
 | 2026-11-05 | [Fund Accounting Analyst](https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Fund-Accounting-Analyst_261001424) | Citi | Pune Maharashtra India |
 
-### Other (fits no CV closely, may still be worth a look): 40
+### Other (fits no CV closely, may still be worth a look): 41
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-09 | [Valuations / Pricing, Associate 2](https://www.linkedin.com/jobs/view/valuations-pricing-associate-2-at-state-street-4500236272) | State Street | Pune Division, Maharashtra, India |
 | 2026-12-08 | [Associate - Product Controller, Investments](https://www.linkedin.com/jobs/view/associate-product-controller-investments-at-jpmorganchase-4490184677) | JPMorganChase | Mumbai, Maharashtra, India |
 | 2026-12-07 | [Analyst - Financial Research & Market Intelligence](https://www.linkedin.com/jobs/view/analyst-financial-research-market-intelligence-at-upl-4496459190) | UPL | Mumbai, Maharashtra, India |
 | 2026-12-06 | [Quantitative Analyst](https://www.linkedin.com/jobs/view/quantitative-analyst-at-godrej-asset-management-4496402728) | Godrej Asset Management | Mumbai, Maharashtra, India |

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T07:49:52.600Z",
+ "generated_at": "2026-12-09T08:51:54.061Z",
  "order": [
   "finance",
   "credit",
@@ -93,7 +93,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 77,
+   "matching": 79,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -190,7 +190,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 58,
+   "matching": 59,
    "picks": [
     {
      "title": "Property Accountant, Commercial Real Estate",
@@ -5256,6 +5256,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/quant-research-analyst-at-neo-wealth-and-asset-management-4499312932": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/valuations-pricing-associate-2-at-state-street-4500236272": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/investment-analyst-at-zetheta-algorithms-private-limited-4499325452": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 12
   }
  }
 }

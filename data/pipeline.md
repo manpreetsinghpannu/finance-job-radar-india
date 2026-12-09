@@ -1605,5 +1605,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-associate-homeloan-lap-7-lpa-4497923325 | Hirehelmet | Credit associate - Homeloan/LAP - 7 LPA | Mumbai, Maharashtra, India | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-pickyourtrail-4499314608 | Pickyourtrail | Financial Planning Analyst | Chennai, Tamil Nadu, India | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantum-treasury-techno-functional-consultant-at-jsm-consulting-inc-4500234436 | JSM Consulting Inc. | QUANTUM TREASURY TECHNO-FUNCTIONAL CONSULTANT | Hyderabad, Telangana, India | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quant-research-analyst-at-neo-wealth-and-asset-management-4499312932 | Neo Wealth and Asset Management | Quant Research Analyst | Mumbai, Maharashtra, India | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/valuations-pricing-associate-2-at-state-street-4500236272 | State Street | Valuations / Pricing, Associate 2 | Pune Division, Maharashtra, India | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-at-zetheta-algorithms-private-limited-4499325452 | Zetheta Algorithms Private Limited | Investment Analyst | India | posted: 2026-12-09 | note: via LinkedIn
 
 ## Processed
