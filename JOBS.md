@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 9 Dec, 17:03** (UK time) · **1021 open roles** at 545 firms · the radar checks every board about once an hour.
+Updated **Wed 9 Dec, 17:50** (UK time) · **1024 open roles** at 547 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,27 +10,21 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 9 Dec, 16:54** · hourly scan · checked 100 boards · **4 new roles**
+**Wed 9 Dec, 17:42** · hourly scan · checked 100 boards · **3 new roles**
 
 ### Finance (FP&A) CV: 3
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-09 | [Associate, Accountant](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/84688) | BNY | Pune, MH, India · Hybrid |
-| 2026-12-09 | [Accountant, Budgeting and Forecasting](https://www.linkedin.com/jobs/view/accountant-budgeting-and-forecasting-at-jobgether-4499070647) | Jobgether | India |
-| 2026-12-09 | [Specialist, Accountant Representative II](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/84692) | BNY | Pune, MH, India · Hybrid |
-
-### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-09 | [Associate - Valuation](https://www.linkedin.com/jobs/view/associate-valuation-at-bnp-paribas-4500423072) | BNP Paribas | Tamil Nadu, India |
+| 2026-12-09 | [Financial Analyst II](https://www.linkedin.com/jobs/view/financial-analyst-ii-at-saarthi-4500424590) | Saarthi | Chennai, Tamil Nadu, India |
+| 2026-12-09 | [Analyst - Treasury Governance and Control](https://www.linkedin.com/jobs/view/analyst-treasury-governance-and-control-at-barclays-4497988836) | Barclays | Chennai, Tamil Nadu, India |
+| 2026-12-09 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-rtx-4500439062) | RTX | Bengaluru, Karnataka, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (345 matching)
+**Finance (FP&A) CV** (348 matching)
 
 1. [Financial Planning & Analysis (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analysis-fp-a-at-finteger-global-4496464131) · Finteger Global · Bengaluru, Karnataka, India · posted 2026-12-07
 2. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
@@ -70,6 +64,19 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 9 December
+
+<details>
+<summary><b>17:42</b> · hourly scan · <b>3 new</b> → Finance 3</summary>
+
+#### Finance (FP&A) CV: 3
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-09 | [Financial Analyst II](https://www.linkedin.com/jobs/view/financial-analyst-ii-at-saarthi-4500424590) | Saarthi | Chennai, Tamil Nadu, India |
+| 2026-12-09 | [Analyst - Treasury Governance and Control](https://www.linkedin.com/jobs/view/analyst-treasury-governance-and-control-at-barclays-4497988836) | Barclays | Chennai, Tamil Nadu, India |
+| 2026-12-09 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-rtx-4500439062) | RTX | Bengaluru, Karnataka, India |
+
+</details>
 
 <details>
 <summary><b>16:54</b> · hourly scan · <b>4 new</b> → Finance 3 · Investment 1</summary>
@@ -1677,22 +1684,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>17:40</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-02 | [Analyst, Credit Analyst, Small Medium Enterprises](https://www.linkedin.com/jobs/view/analyst-credit-analyst-small-medium-enterprises-at-dbs-bank-4497800074) | DBS Bank | Mumbai, Maharashtra, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (431)](#finance-fpa-cv-431) · [Credit (237)](#credit-cv-237) · [Equity (76)](#equity-cv-76) · [Investment (119)](#investment-ib--pe-cv-119) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (434)](#finance-fpa-cv-434) · [Credit (237)](#credit-cv-237) · [Equity (76)](#equity-cv-76) · [Investment (119)](#investment-ib--pe-cv-119) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
-### Finance (FP&A) CV: 431
+### Finance (FP&A) CV: 434
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1706,7 +1702,10 @@ Everything matched so far, newest first within each CV: [Finance (431)](#finance
 | 2026-12-09 | [Financial Analyst II-Investments [T500-31414]](https://www.linkedin.com/jobs/view/financial-analyst-ii-investments-t500-31414-at-ansr-4500269707) | ANSR | Bengaluru, Karnataka, India |
 | 2026-12-09 | [Manufacturing Finance Analyst](https://www.linkedin.com/jobs/view/manufacturing-finance-analyst-at-ge-vernova-4499342524) | GE Vernova | Greater Vadodara Area |
 | 2026-12-09 | [Finance Analyst - Semi CA/CMA](https://www.linkedin.com/jobs/view/finance-analyst-semi-ca-cma-at-arthtattva-4497961671) | Arthtattva | Bengaluru, Karnataka, India |
+| 2026-12-09 | [Financial Analyst II](https://www.linkedin.com/jobs/view/financial-analyst-ii-at-saarthi-4500424590) | Saarthi | Chennai, Tamil Nadu, India |
 | 2026-12-09 | [Executive - Treasury](https://www.linkedin.com/jobs/view/executive-treasury-at-larsen-toubro-4500246796) | Larsen & Toubro | Chennai, Tamil Nadu, India |
+| 2026-12-09 | [Analyst - Treasury Governance and Control](https://www.linkedin.com/jobs/view/analyst-treasury-governance-and-control-at-barclays-4497988836) | Barclays | Chennai, Tamil Nadu, India |
+| 2026-12-09 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-rtx-4500439062) | RTX | Bengaluru, Karnataka, India |
 | 2026-12-09 | [Finance Accountant](https://www.linkedin.com/jobs/view/finance-accountant-at-atlantaa-limited-4497912754) | Atlantaa Limited | Mumbai Metropolitan Region |
 | 2026-12-09 | [Associate, Accountant](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/84688) | BNY | Pune, MH, India · Hybrid |
 | 2026-12-09 | [Specialist - F&A - FP&A 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-IndiaTower-ATRIL-Commercial-CenterSec-72-Gurugram/Specialist---F-A---FP-A-4A_JR10040027) | Genpact | 1401-G-India:Tower A,TRIL Commercial Center,Sec-72 |
@@ -2756,7 +2755,7 @@ Everything matched so far, newest first within each CV: [Finance (431)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>111 roles taken off the list because the firm closed the posting</summary>
+<summary>109 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2869,6 +2868,5 @@ Everything matched so far, newest first within each CV: [Finance (431)](#finance
 | Wed 2 Dec, 22:46 | SPE-Asset Mgmt Capital Markets | Cognizant |
 | Wed 2 Dec, 19:44 | Financial Analyst - Drop out CA | Arthtattva |
 | Wed 2 Dec, 18:43 | Junior Financial Analyst | Graystone Capital |
-| Wed 2 Dec, 17:44 | FP&A Specialist | Wipro |
 
 </details>

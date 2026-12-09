@@ -1635,5 +1635,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/84692 | BNY | Specialist, Accountant Representative II | Pune, MH, India · Hybrid | posted: 2026-12-09
 - [ ] https://www.linkedin.com/jobs/view/accountant-budgeting-and-forecasting-at-jobgether-4499070647 | Jobgether | Accountant, Budgeting and Forecasting | India | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/associate-valuation-at-bnp-paribas-4500423072 | BNP Paribas | Associate - Valuation | Tamil Nadu, India | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-ii-at-saarthi-4500424590 | Saarthi | Financial Analyst II | Chennai, Tamil Nadu, India | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/analyst-treasury-governance-and-control-at-barclays-4497988836 | Barclays | Analyst - Treasury Governance and Control | Chennai, Tamil Nadu, India | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-rtx-4500439062 | RTX | Treasury Analyst | Bengaluru, Karnataka, India | posted: 2026-12-09 | note: via LinkedIn
 
 ## Processed
