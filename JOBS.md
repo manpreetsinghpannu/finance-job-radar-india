@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 9 Dec, 17:50** (UK time) · **1024 open roles** at 547 firms · the radar checks every board about once an hour.
+Updated **Wed 9 Dec, 18:51** (UK time) · **1025 open roles** at 548 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,21 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 9 Dec, 17:42** · hourly scan · checked 100 boards · **3 new roles**
+**Wed 9 Dec, 18:43** · hourly scan · checked 100 boards · **1 new role**
 
-### Finance (FP&A) CV: 3
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-09 | [Financial Analyst II](https://www.linkedin.com/jobs/view/financial-analyst-ii-at-saarthi-4500424590) | Saarthi | Chennai, Tamil Nadu, India |
-| 2026-12-09 | [Analyst - Treasury Governance and Control](https://www.linkedin.com/jobs/view/analyst-treasury-governance-and-control-at-barclays-4497988836) | Barclays | Chennai, Tamil Nadu, India |
-| 2026-12-09 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-rtx-4500439062) | RTX | Bengaluru, Karnataka, India |
+| 2026-12-09 | [Project Financial Analyst 1](https://www.linkedin.com/jobs/view/project-financial-analyst-1-at-iqvia-4499380892) | IQVIA | Kochi, Kerala, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (348 matching)
+**Finance (FP&A) CV** (349 matching)
 
 1. [Financial Planning & Analysis (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analysis-fp-a-at-finteger-global-4496464131) · Finteger Global · Bengaluru, Karnataka, India · posted 2026-12-07
 2. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
@@ -64,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 9 December
+
+<details>
+<summary><b>18:43</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-09 | [Project Financial Analyst 1](https://www.linkedin.com/jobs/view/project-financial-analyst-1-at-iqvia-4499380892) | IQVIA | Kochi, Kerala, India |
+
+</details>
 
 <details>
 <summary><b>17:42</b> · hourly scan · <b>3 new</b> → Finance 3</summary>
@@ -1655,40 +1664,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>18:39</b> · hourly scan · <b>4 new</b> → Finance 1 · Equity 1 · Real Estate 1 · Other 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-02 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-cengage-4489008500) | Cengage | Noida, Uttar Pradesh, India |
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-02 | [Asset & Wealth Management- WIS Quantitative Equity Solutions Client Portfolio Management- Associate-Bengaluru](https://www.linkedin.com/jobs/view/asset-wealth-management-wis-quantitative-equity-solutions-client-portfolio-management-associate-bengaluru-at-goldman-sachs-4427495217) | Goldman Sachs | Bengaluru, Karnataka, India |
-
-#### Real Estate CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-02 | [Asset Management - Fund Controller - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210813163) | JPMorgan Chase | Bengaluru, Karnataka, India |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-02 | [Quantitative Researcher - Early Career (INDIA)](https://www.linkedin.com/jobs/view/quantitative-researcher-early-career-india-at-trexquant-investment-lp-4317149828) | Trexquant Investment LP | Gurugram, Haryana, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (434)](#finance-fpa-cv-434) · [Credit (237)](#credit-cv-237) · [Equity (76)](#equity-cv-76) · [Investment (119)](#investment-ib--pe-cv-119) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (435)](#finance-fpa-cv-435) · [Credit (237)](#credit-cv-237) · [Equity (76)](#equity-cv-76) · [Investment (119)](#investment-ib--pe-cv-119) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
-### Finance (FP&A) CV: 434
+### Finance (FP&A) CV: 435
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1703,6 +1683,7 @@ Everything matched so far, newest first within each CV: [Finance (434)](#finance
 | 2026-12-09 | [Manufacturing Finance Analyst](https://www.linkedin.com/jobs/view/manufacturing-finance-analyst-at-ge-vernova-4499342524) | GE Vernova | Greater Vadodara Area |
 | 2026-12-09 | [Finance Analyst - Semi CA/CMA](https://www.linkedin.com/jobs/view/finance-analyst-semi-ca-cma-at-arthtattva-4497961671) | Arthtattva | Bengaluru, Karnataka, India |
 | 2026-12-09 | [Financial Analyst II](https://www.linkedin.com/jobs/view/financial-analyst-ii-at-saarthi-4500424590) | Saarthi | Chennai, Tamil Nadu, India |
+| 2026-12-09 | [Project Financial Analyst 1](https://www.linkedin.com/jobs/view/project-financial-analyst-1-at-iqvia-4499380892) | IQVIA | Kochi, Kerala, India |
 | 2026-12-09 | [Executive - Treasury](https://www.linkedin.com/jobs/view/executive-treasury-at-larsen-toubro-4500246796) | Larsen & Toubro | Chennai, Tamil Nadu, India |
 | 2026-12-09 | [Analyst - Treasury Governance and Control](https://www.linkedin.com/jobs/view/analyst-treasury-governance-and-control-at-barclays-4497988836) | Barclays | Chennai, Tamil Nadu, India |
 | 2026-12-09 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-rtx-4500439062) | RTX | Bengaluru, Karnataka, India |
@@ -2755,7 +2736,7 @@ Everything matched so far, newest first within each CV: [Finance (434)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>109 roles taken off the list because the firm closed the posting</summary>
+<summary>108 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2867,6 +2848,5 @@ Everything matched so far, newest first within each CV: [Finance (434)](#finance
 | Thu 3 Dec, 00:41 | Associate Consultant- M&A | KPMG India |
 | Wed 2 Dec, 22:46 | SPE-Asset Mgmt Capital Markets | Cognizant |
 | Wed 2 Dec, 19:44 | Financial Analyst - Drop out CA | Arthtattva |
-| Wed 2 Dec, 18:43 | Junior Financial Analyst | Graystone Capital |
 
 </details>

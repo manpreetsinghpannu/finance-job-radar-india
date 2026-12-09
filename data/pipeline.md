@@ -1638,5 +1638,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-ii-at-saarthi-4500424590 | Saarthi | Financial Analyst II | Chennai, Tamil Nadu, India | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/analyst-treasury-governance-and-control-at-barclays-4497988836 | Barclays | Analyst - Treasury Governance and Control | Chennai, Tamil Nadu, India | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-rtx-4500439062 | RTX | Treasury Analyst | Bengaluru, Karnataka, India | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/project-financial-analyst-1-at-iqvia-4499380892 | IQVIA | Project Financial Analyst 1 | Kochi, Kerala, India | posted: 2026-12-09 | note: via LinkedIn
 
 ## Processed
