@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T06:28:03.163Z",
+ "generated_at": "2026-12-09T06:54:29.638Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 171,
+   "matching": 172,
    "picks": [
     {
      "title": "Quant Model Risk Analyst/Associate - Counterparty Credit Risk",
@@ -5246,6 +5246,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/credit-associate-homeloan-lap-7-lpa-4497923325": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 10
   }
  }
 }
