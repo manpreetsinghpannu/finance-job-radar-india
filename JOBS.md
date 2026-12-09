@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 9 Dec, 21:52** (UK time) · **1022 open roles** at 546 firms · the radar checks every board about once an hour.
+Updated **Wed 9 Dec, 22:15** (UK time) · **1023 open roles** at 547 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 9 Dec, 21:44** · hourly scan · checked 100 boards · **1 new role**
+**Wed 9 Dec, 22:07** · hourly scan · checked 100 boards · **1 new role**
 
 ### Finance (FP&A) CV: 1
 
@@ -64,7 +64,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Wednesday 9 December
 
 <details>
-<summary><b>21:44</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+<summary><b>22:07</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
 
 #### Finance (FP&A) CV: 1
 
@@ -764,20 +764,21 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>13:45</b> · hourly scan · <b>3 new</b> → Finance 2 · Investment 1</summary>
+<summary><b>13:45</b> · hourly scan · <b>2 new</b> → Finance 1 · Investment 1</summary>
 
-#### Finance (FP&A) CV: 2
+#### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-07 | [Associate Financial Analyst II](https://www.linkedin.com/jobs/view/associate-financial-analyst-ii-at-swiss-re-4498431255) | Swiss Re | Bengaluru, Karnataka, India |
-| 2026-12-07 | [Financial Analyst - Semi CA/CMA](https://www.linkedin.com/jobs/view/financial-analyst-semi-ca-cma-at-arthtattva-4496458735) | Arthtattva | Bengaluru, Karnataka, India |
 
 #### Investment (IB / PE) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-07 | [EYP-M&A Deals-Advance Analyst](https://www.linkedin.com/jobs/view/eyp-m-a-deals-advance-analyst-at-ey-4498460887) | EY | Pune City, Maharashtra, India |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1713,7 +1714,6 @@ Everything matched so far, newest first within each CV: [Finance (436)](#finance
 | 2026-12-07 | [Financial Analyst U.S Operations](https://www.linkedin.com/jobs/view/financial-analyst-u-s-operations-at-alviras-solutions-pvt-ltd-4498078940) | Alviras Solutions Pvt Ltd | Noida, Uttar Pradesh, India |
 | 2026-12-07 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-xpressbees-busybees-logistics-solutions-pvt-ltd-4499243210) | Xpressbees | Pune District, Maharashtra, India |
 | 2026-12-07 | [Associate Financial Analyst II](https://www.linkedin.com/jobs/view/associate-financial-analyst-ii-at-swiss-re-4498431255) | Swiss Re | Bengaluru, Karnataka, India |
-| 2026-12-07 | [Financial Analyst - Semi CA/CMA](https://www.linkedin.com/jobs/view/financial-analyst-semi-ca-cma-at-arthtattva-4496458735) | Arthtattva | Bengaluru, Karnataka, India |
 | 2026-12-07 | [Financial Planning & Investment Advisory](https://www.linkedin.com/jobs/view/financial-planning-investment-advisory-at-ithought-4498054931) | ithought | Chennai, Tamil Nadu, India |
 | 2026-12-07 | [Business Treasury Analyst](https://www.linkedin.com/jobs/view/business-treasury-analyst-at-nouryon-4499257168) | Nouryon | Navi Mumbai, Maharashtra, India |
 | 2026-12-07 | [Treasury_Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-mufg-4499285130) | MUFG | Mumbai Metropolitan Region |
@@ -2723,12 +2723,11 @@ Everything matched so far, newest first within each CV: [Finance (436)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>111 roles taken off the list because the firm closed the posting</summary>
+<summary>110 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Wed 9 Dec, 21:47 | Management Trainee - Credit MSME Working Capital | Ujjivan Small Finance Bank |
-| Wed 9 Dec, 21:45 | Property Accountant, Commercial Real Estate | Versatile Club Employer of Record |
+| Wed 9 Dec, 22:08 | Financial Analyst - Semi CA/CMA | Arthtattva |
 | Wed 9 Dec, 20:47 | Technical Analyst - Trader | SIHO Research |
 | Wed 9 Dec, 19:43 | Investment Analyst (Alternative Investments) | Eqclique |
 | Wed 9 Dec, 16:55 | Risk Analyst – Data Science & Analytics | Experian |
