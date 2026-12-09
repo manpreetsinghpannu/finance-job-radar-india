@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 9 Dec, 19:49** (UK time) · **1024 open roles** at 547 firms · the radar checks every board about once an hour.
+Updated **Wed 9 Dec, 20:49** (UK time) · **1023 open roles** at 546 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 9 Dec, 19:41** · hourly scan · checked 100 boards · **0 new roles**
+**Wed 9 Dec, 20:42** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Wed 9 Dec, 18:43** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Wednesday 9 December
 
-<sub>Nothing new at: 19:41</sub>
+<sub>Nothing new at: 20:42, 19:41</sub>
 
 <details>
 <summary><b>18:43</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1638,11 +1638,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Wednesday 2 December
 
-<sub>Nothing new at: 23:40, 22:38, 21:40, 20:42</sub>
+<sub>Nothing new at: 23:40, 22:38, 21:40</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (435)](#finance-fpa-cv-435) · [Credit (237)](#credit-cv-237) · [Equity (75)](#equity-cv-75) · [Investment (119)](#investment-ib--pe-cv-119) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (435)](#finance-fpa-cv-435) · [Credit (237)](#credit-cv-237) · [Equity (75)](#equity-cv-75) · [Investment (119)](#investment-ib--pe-cv-119) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (42)](#other-fits-no-cv-closely-may-still-be-worth-a-look-42)
 
 ### Finance (FP&A) CV: 435
 
@@ -2660,7 +2660,7 @@ Everything matched so far, newest first within each CV: [Finance (435)](#finance
 | — | [Associate, Fund Accounting ( Strategic Partnership)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Fund-Accounting---Strategic-Partnership-_R8560) | Ares Management | Mumbai, India |
 | 2026-11-05 | [Fund Accounting Analyst](https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Fund-Accounting-Analyst_261001424) | Citi | Pune Maharashtra India |
 
-### Other (fits no CV closely, may still be worth a look): 43
+### Other (fits no CV closely, may still be worth a look): 42
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2703,7 +2703,6 @@ Everything matched so far, newest first within each CV: [Finance (435)](#finance
 | 2026-11-12 | [Quantitative Analytics Specialist](https://www.linkedin.com/jobs/view/quantitative-analytics-specialist-at-wells-fargo-4490535478) | Wells Fargo | Bengaluru, Karnataka, India |
 | 2026-11-11 | [Market Data Vendor Onboarding Associate, Investment Management](https://morganstanley.eightfold.ai/careers?pid=549800787343&domain=morganstanley.com) | Morgan Stanley | Mumbai, Maharashtra, India |
 | — | [CareCredit - Practice Development Specialist](https://www.synchronycareers.com/en/job/orlando/carecredit-practice-development-specialist/49398/102921862096) | Synchrony |  |
-| 2026-11-09 | [Technical Analyst - Trader](https://www.linkedin.com/jobs/view/technical-analyst-trader-at-siho-research-4487683466) | SIHO Research | Noida, Uttar Pradesh, India |
 | 2026-11-08 | [Quantitative Researcher - Experienced Hires (India)](https://www.linkedin.com/jobs/view/quantitative-researcher-experienced-hires-india-at-trexquant-investment-lp-4444379680) | Trexquant Investment LP | Gurugram, Haryana, India |
 | — | [Quants](https://careers.nomura.com/Nomura/job/Mumbai-Quants-400076/1397978700/) | Nomura | Mumbai |
 | — | [Associate/Senior Associate (12 months contract), Operations (Trading Assistant)](https://jobs.temasek.com.sg/job/AssociateSenior-Associate-%2812-months-contract%29%2C-Operations-%28Trading-Assistant%29-238891/1374307957/) | Temasek |  |
@@ -2711,10 +2710,11 @@ Everything matched so far, newest first within each CV: [Finance (435)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>108 roles taken off the list because the firm closed the posting</summary>
+<summary>109 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 9 Dec, 20:47 | Technical Analyst - Trader | SIHO Research |
 | Wed 9 Dec, 19:43 | Investment Analyst (Alternative Investments) | Eqclique |
 | Wed 9 Dec, 16:55 | Risk Analyst – Data Science & Analytics | Experian |
 | Wed 9 Dec, 14:47 | Finance Business Partner | Career Crafterz |

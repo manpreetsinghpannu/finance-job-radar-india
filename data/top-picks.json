@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T19:49:18.356Z",
+ "generated_at": "2026-12-09T20:49:58.577Z",
  "order": [
   "finance",
   "credit",
@@ -471,11 +471,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/technical-analyst-trader-at-siho-research-4487683466": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/asset-management-analyst-at-gallagher-mohan-4488847073": {
    "id": "real_estate",
