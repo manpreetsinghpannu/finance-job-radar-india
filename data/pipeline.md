@@ -1608,5 +1608,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/quant-research-analyst-at-neo-wealth-and-asset-management-4499312932 | Neo Wealth and Asset Management | Quant Research Analyst | Mumbai, Maharashtra, India | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/valuations-pricing-associate-2-at-state-street-4500236272 | State Street | Valuations / Pricing, Associate 2 | Pune Division, Maharashtra, India | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-analyst-at-zetheta-algorithms-private-limited-4499325452 | Zetheta Algorithms Private Limited | Investment Analyst | India | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/real-estate-fund-accounting-reporting-at-deutsche-bank-4497937816 | Deutsche Bank | Real Estate Fund Accounting & Reporting | Bengaluru, Karnataka, India | posted: 2026-12-09 | note: via LinkedIn
 
 ## Processed

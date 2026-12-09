@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T08:51:54.061Z",
+ "generated_at": "2026-12-09T09:50:35.029Z",
  "order": [
   "finance",
   "credit",
@@ -190,7 +190,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 59,
+   "matching": 60,
    "picks": [
     {
      "title": "Property Accountant, Commercial Real Estate",
@@ -222,7 +222,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 47,
+   "matching": 48,
    "picks": [
     {
      "title": "Associate - FA - NAV Dublin-CHN",
@@ -486,11 +486,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/global-markets-ca-industrial-trainee-%E2%80%93-aej-securitized-products-private-credit-at-nomura-4488838510": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 13
   },
   "https://www.linkedin.com/jobs/view/treasury-specialist-at-swastik-finance-ltd-4487680471": {
    "id": "finance",
@@ -5271,6 +5266,11 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/real-estate-fund-accounting-reporting-at-deutsche-bank-4497937816": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 14
   }
  }
 }
