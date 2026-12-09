@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T20:49:58.577Z",
+ "generated_at": "2026-12-09T21:52:44.816Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 177,
+   "matching": 176,
    "picks": [
     {
      "title": "Quant Model Risk Analyst/Associate - Counterparty Credit Risk",
@@ -190,21 +190,8 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 60,
+   "matching": 59,
    "picks": [
-    {
-     "title": "Property Accountant, Commercial Real Estate",
-     "company": "Versatile Club Employer of Record",
-     "location": "India",
-     "posted": "2026-11-23",
-     "url": "https://www.linkedin.com/jobs/view/property-accountant-commercial-real-estate-at-versatile-club-employer-of-record-4493750532",
-     "score": 20,
-     "why": [
-      "Real Estate",
-      "Property"
-     ],
-     "sponsor": null
-    },
     {
      "title": "Property Research Analyst",
      "company": "PractoMind",
@@ -214,6 +201,18 @@
      "score": 16,
      "why": [
       "Property"
+     ],
+     "sponsor": null
+    },
+    {
+     "title": "Credit Analyst_CORPORATE REAL ESTATE (CRE)_0140_4598_1111414",
+     "company": "Kotak Mahindra Bank",
+     "location": "Delhi, India",
+     "posted": "2026-12-04",
+     "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278618",
+     "score": 16,
+     "why": [
+      "Real Estate"
      ],
      "sponsor": null
     }
@@ -2632,11 +2631,6 @@
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/property-accountant-commercial-real-estate-at-versatile-club-employer-of-record-4493750532": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 20
-  },
   "https://www.linkedin.com/jobs/view/credit-analyst-4492366996": {
    "id": "credit",
    "cv": "Credit CV",
@@ -4307,11 +4301,6 @@
    "cv": "Credit CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/management-trainee-credit-msme-working-capital-at-ujjivan-small-finance-bank-4497127469": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/fund-accounting-operations-at-greenland-investment-management-4498130280": {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
@@ -5363,6 +5352,11 @@
    "score": 12
   },
   "https://www.linkedin.com/jobs/view/project-financial-analyst-1-at-iqvia-4499380892": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-at-berean-global-finance-4498305976": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
