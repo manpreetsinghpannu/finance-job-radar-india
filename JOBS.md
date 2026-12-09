@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 9 Dec, 01:56** (UK time) · **991 open roles** at 531 firms · the radar checks every board about once an hour.
+Updated **Wed 9 Dec, 02:48** (UK time) · **991 open roles** at 531 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 9 Dec, 01:45** · hourly scan · checked 100 boards · **0 new roles**
+**Wed 9 Dec, 02:37** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Tue 8 Dec, 20:59** (2: Finance 1 · Credit 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Wednesday 9 December
 
-<sub>Nothing new at: 01:45, 00:40</sub>
+<sub>Nothing new at: 02:37, 01:45, 00:40</sub>
 
 ### Tuesday 8 December
 
@@ -1713,17 +1713,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <sub>Nothing new at: 03:41</sub>
-
-<details>
-<summary><b>02:39</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-02 | [branch credit officer](https://www.linkedin.com/jobs/view/branch-credit-officer-at-kotak-mahindra-bank-limited-home-finance-4494822432) | Kotak Mahindra Bank Limited. | Hyderabad, Telangana, India |
-
-</details>
 
 ## All open roles by CV
 
