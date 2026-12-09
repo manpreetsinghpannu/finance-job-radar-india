@@ -1620,5 +1620,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/private-debts-fund-accounting-reporting-at-deutsche-bank-4497949435 | Deutsche Bank | Private Debts Fund Accounting & Reporting | Bengaluru, Karnataka, India | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-%E2%80%93-project-amp-fund-accounting-at-etasha-society-4499338278 | ETASHA Society | Accountant – Project &amp; Fund Accounting | South East Delhi, Delhi, India | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-risk-modeler-at-tata-consultancy-services-4499332983 | Tata Consultancy Services | Credit Risk Modeler | Bengaluru, Karnataka, India | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/analyst-ii-fp-a-at-invesco-4500276184 | Invesco | Analyst II, FP&A | Hyderabad, Telangana, India | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-magma-consultancy-4497976132 | Magma Consultancy | Financial Planning Analyst | India | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-ii-investments-t500-31414-at-ansr-4500269707 | ANSR | Financial Analyst II-Investments [T500-31414] | Bengaluru, Karnataka, India | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/manufacturing-finance-analyst-at-ge-vernova-4499342524 | GE Vernova | Manufacturing Finance Analyst | Greater Vadodara Area | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-process-assistant-at-fastrupees-4497938855 | FastRupees | Credit Process Assistant | Ahmedabad, Gujarat, India | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-semi-ca-cma-at-arthtattva-4497961671 | Arthtattva | Finance Analyst - Semi CA/CMA | Bengaluru, Karnataka, India | posted: 2026-12-09 | note: via LinkedIn
 
 ## Processed
