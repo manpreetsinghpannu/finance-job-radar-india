@@ -1628,5 +1628,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-semi-ca-cma-at-arthtattva-4497961671 | Arthtattva | Finance Analyst - Semi CA/CMA | Bengaluru, Karnataka, India | posted: 2026-12-09 | note: via LinkedIn
 
 - [ ] https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Pune-DBIL/Associate--Specialist--Credit-Analyst--Institutional-Banking-Group_WD91603 | DBS Bank | Associate, Specialist, Credit Analyst, Institutional Banking Group | Pune-DBIL | posted: 2026-12-09
+- [ ] https://www.linkedin.com/jobs/view/research-associate-gess-global-capability-center-at-alvarez-marsal-4500274393 | Alvarez & Marsal | Research Associate, GESS - Global Capability Center | Gurugram, Haryana, India | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/chartered-accountant-at-best-nanotech-4499331047 | Best NanoTech | Chartered Accountant | India | posted: 2026-12-09 | note: via LinkedIn
 
 ## Processed

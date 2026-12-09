@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T13:54:57.041Z",
+ "generated_at": "2026-12-09T14:52:14.072Z",
  "order": [
   "finance",
   "credit",
@@ -126,7 +126,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 104,
+   "matching": 103,
    "picks": [
     {
      "title": "EYP-M&A Deals-Advance Analyst",
@@ -4472,11 +4472,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/private-equity-analyst-at-magma-consultancy-4495785503": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 16
-  },
   "https://careers.ey.com/ey/job/Kochi-Associate-Treasury-Support-KL-682313/1463308533/": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4726,11 +4721,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-at-career-crafterz-4499236213": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-INFOSPACE-IT-PARK-TOWER--4-JHARSA-Gurgaon/Specialist---F-A---FP-A-4B_JR10039628": {
    "id": "finance",
@@ -5341,6 +5331,16 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/research-associate-gess-global-capability-center-at-alvarez-marsal-4500274393": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/chartered-accountant-at-best-nanotech-4499331047": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
