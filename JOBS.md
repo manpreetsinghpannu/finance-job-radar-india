@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 9 Dec, 12:53** (UK time) · **1018 open roles** at 544 firms · the radar checks every board about once an hour.
+Updated **Wed 9 Dec, 13:54** (UK time) · **1018 open roles** at 543 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,23 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 9 Dec, 12:43** · hourly scan · checked 100 boards · **6 new roles**
-
-### Finance (FP&A) CV: 5
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-09 | [Analyst II, FP&A](https://www.linkedin.com/jobs/view/analyst-ii-fp-a-at-invesco-4500276184) | Invesco | Hyderabad, Telangana, India |
-| 2026-12-09 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-magma-consultancy-4497976132) | Magma Consultancy | India |
-| 2026-12-09 | [Financial Analyst II-Investments [T500-31414]](https://www.linkedin.com/jobs/view/financial-analyst-ii-investments-t500-31414-at-ansr-4500269707) | ANSR | Bengaluru, Karnataka, India |
-| 2026-12-09 | [Manufacturing Finance Analyst](https://www.linkedin.com/jobs/view/manufacturing-finance-analyst-at-ge-vernova-4499342524) | GE Vernova | Greater Vadodara Area |
-| 2026-12-09 | [Finance Analyst - Semi CA/CMA](https://www.linkedin.com/jobs/view/finance-analyst-semi-ca-cma-at-arthtattva-4497961671) | Arthtattva | Bengaluru, Karnataka, India |
+**Wed 9 Dec, 13:44** · hourly scan · checked 100 boards · **1 new role**
 
 ### Credit CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-09 | [Credit Process Assistant](https://www.linkedin.com/jobs/view/credit-process-assistant-at-fastrupees-4497938855) | FastRupees | Ahmedabad, Gujarat, India |
+| 2026-12-09 | [Associate, Specialist, Credit Analyst, Institutional Banking Group](https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Pune-DBIL/Associate--Specialist--Credit-Analyst--Institutional-Banking-Group_WD91603) | DBS Bank | Pune-DBIL |
 
 ## Top picks for each CV
 
@@ -37,7 +27,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Financial Planning & Analysis (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analysis-fp-a-at-finteger-global-4496464131) · Finteger Global · Bengaluru, Karnataka, India · posted 2026-12-07
 2. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 
-**Credit CV** (176 matching)
+**Credit CV** (177 matching)
 
 1. [Quant Model Risk Analyst/Associate - Counterparty Credit Risk](https://www.linkedin.com/jobs/view/quant-model-risk-analyst-associate-counterparty-credit-risk-at-jpmorganchase-4465924785) · JPMorganChase · Bengaluru, Karnataka, India · posted 2026-11-19
 2. [Counterparty Market Risk - Risk Analyst](https://www.linkedin.com/jobs/view/counterparty-market-risk-risk-analyst-at-ubs-4498669801) · UBS · Pune Division, Maharashtra, India · posted 2026-12-08
@@ -72,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 9 December
+
+<details>
+<summary><b>13:44</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-09 | [Associate, Specialist, Credit Analyst, Institutional Banking Group](https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Pune-DBIL/Associate--Specialist--Credit-Analyst--Institutional-Banking-Group_WD91603) | DBS Bank | Pune-DBIL |
+
+</details>
 
 <details>
 <summary><b>12:43</b> · hourly scan · <b>6 new</b> → Finance 5 · Credit 1</summary>
@@ -1731,8 +1732,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 13:39</sub>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (428)](#finance-fpa-cv-428) · [Credit (238)](#credit-cv-238) · [Equity (76)](#equity-cv-76) · [Investment (118)](#investment-ib--pe-cv-118) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
@@ -2180,6 +2179,7 @@ Everything matched so far, newest first within each CV: [Finance (428)](#finance
 | 2026-12-09 | [Fraud Risk Analyst](https://www.linkedin.com/jobs/view/fraud-risk-analyst-at-u-s-bank-4500264221) | U.S. Bank | Chennai, Tamil Nadu, India |
 | 2026-12-09 | [Investment Risk Analyst](https://www.linkedin.com/jobs/view/investment-risk-analyst-at-franklin-templeton-4500262155) | Franklin Templeton | Greater Hyderabad Area |
 | 2026-12-09 | [Credit Process Assistant](https://www.linkedin.com/jobs/view/credit-process-assistant-at-fastrupees-4497938855) | FastRupees | Ahmedabad, Gujarat, India |
+| 2026-12-09 | [Associate, Specialist, Credit Analyst, Institutional Banking Group](https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Pune-DBIL/Associate--Specialist--Credit-Analyst--Institutional-Banking-Group_WD91603) | DBS Bank | Pune-DBIL |
 | 2026-12-09 | [Credit associate - Homeloan/LAP - 7 LPA](https://www.linkedin.com/jobs/view/credit-associate-homeloan-lap-7-lpa-4497923325) | Hirehelmet | Mumbai, Maharashtra, India |
 | 2026-12-08 | [Counterparty Market Risk - Risk Analyst](https://www.linkedin.com/jobs/view/counterparty-market-risk-risk-analyst-at-ubs-4498669801) | UBS | Pune Division, Maharashtra, India |
 | 2026-12-08 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-a-r-a-j-associates-llp-4497414208) | A R A J & Associates LLP | Delhi, India |
@@ -2390,7 +2390,6 @@ Everything matched so far, newest first within each CV: [Finance (428)](#finance
 | 2026-11-10 | [Credit Management, Specialist](https://www.linkedin.com/jobs/view/credit-management-specialist-at-avient-corporation-4424899430) | Avient Corporation | Pune Division, Maharashtra, India |
 | 2026-11-09 | [Risk Management CA Industrial Trainee – Credit Risk](https://www.linkedin.com/jobs/view/risk-management-ca-industrial-trainee-%E2%80%93-credit-risk-at-nomura-4488827818) | Nomura | Mumbai, Maharashtra, India |
 | 2026-11-09 | [Credit Risk Data Unit, AS](https://www.linkedin.com/jobs/view/credit-risk-data-unit-as-at-deutsche-bank-4489112892) | Deutsche Bank | Pune Division, Maharashtra, India |
-| 2026-11-09 | [Credit Analysis](https://www.linkedin.com/jobs/view/credit-analysis-4487673866) | Rishi K Sharma & Associates | New Delhi, Delhi, India |
 | 2026-11-08 | [Executive-Credit to collection analyst-VOIS](https://www.linkedin.com/jobs/view/executive-credit-to-collection-analyst-vois-at-vodafone-4487105825) | Vodafone | Pune Division, Maharashtra, India |
 | — | [RSK-Credit Risk](https://careers.nomura.com/Nomura/job/Mumbai-RSK-Credit-Risk/1427853400/) | Nomura | Mumbai |
 | — | [Risk Analyst – Data Science & Analytics](https://jobs.smartrecruiters.com/experian/744000159050969-risk-analyst-data-science-analytics) | Experian | Mumbai, Maharashtra, India |
@@ -2798,10 +2797,11 @@ Everything matched so far, newest first within each CV: [Finance (428)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>111 roles taken off the list because the firm closed the posting</summary>
+<summary>109 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 9 Dec, 13:46 | Credit Analysis | Rishi K Sharma & Associates |
 | Wed 9 Dec, 11:45 | Treasury Specialist | SWASTIK FINANCE LTD |
 | Wed 9 Dec, 10:44 | Finance Business Partner | Flexing It® |
 | Wed 9 Dec, 09:50 | Global Markets CA Industrial Trainee – AeJ Securitized Products & Private Credit | Nomura |
@@ -2910,8 +2910,5 @@ Everything matched so far, newest first within each CV: [Finance (428)](#finance
 | Wed 2 Dec, 17:44 | FP&A Specialist | Wipro |
 | Wed 2 Dec, 16:44 | Institutional Equity Research | MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED |
 | Wed 2 Dec, 14:45 | Financial Analyst - Mohali | ONE BCG - ONE Business Consulting Group |
-| Wed 2 Dec, 13:44 | Investment Banking Associate | Client Associates |
-| Wed 2 Dec, 13:44 | Procure to Pay, Order To cash, and Financial planning and analysis- Analyst | Tata Consultancy Services |
-| Wed 2 Dec, 13:41 | Credit Analyst African Markets | Intellectual Capital HR Consulting Pvt. Ltd. |
 
 </details>

@@ -1627,4 +1627,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-process-assistant-at-fastrupees-4497938855 | FastRupees | Credit Process Assistant | Ahmedabad, Gujarat, India | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-semi-ca-cma-at-arthtattva-4497961671 | Arthtattva | Finance Analyst - Semi CA/CMA | Bengaluru, Karnataka, India | posted: 2026-12-09 | note: via LinkedIn
 
+- [ ] https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Pune-DBIL/Associate--Specialist--Credit-Analyst--Institutional-Banking-Group_WD91603 | DBS Bank | Associate, Specialist, Credit Analyst, Institutional Banking Group | Pune-DBIL | posted: 2026-12-09
+
 ## Processed

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T12:53:57.344Z",
+ "generated_at": "2026-12-09T13:54:57.041Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 176,
+   "matching": 177,
    "picks": [
     {
      "title": "Quant Model Risk Analyst/Associate - Counterparty Credit Risk",
@@ -451,11 +451,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/credit-analysis-4487673866": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/accountant-4487142018": {
    "id": "finance",
@@ -5341,6 +5336,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Pune-DBIL/Associate--Specialist--Credit-Analyst--Institutional-Banking-Group_WD91603": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
   }
  }
 }
