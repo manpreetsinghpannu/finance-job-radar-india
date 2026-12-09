@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 9 Dec, 14:52** (UK time) · **1018 open roles** at 544 firms · the radar checks every board about once an hour.
+Updated **Wed 9 Dec, 15:51** (UK time) · **1018 open roles** at 544 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 9 Dec, 14:43** · hourly scan · checked 100 boards · **2 new roles**
+**Wed 9 Dec, 15:43** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-09 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-best-nanotech-4499331047) | Best NanoTech | India |
-
-### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-09 | [Research Associate, GESS - Global Capability Center](https://www.linkedin.com/jobs/view/research-associate-gess-global-capability-center-at-alvarez-marsal-4500274393) | Alvarez & Marsal | Gurugram, Haryana, India |
+Nothing new this time. The last scan that found something was **Wed 9 Dec, 14:43** (2: Finance 1 · Equity 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -68,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 9 December
+
+<sub>Nothing new at: 15:43</sub>
 
 <details>
 <summary><b>14:43</b> · hourly scan · <b>2 new</b> → Finance 1 · Equity 1</summary>
@@ -1686,18 +1678,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-02 | [Quantitative Researcher](https://www.linkedin.com/jobs/view/quantitative-researcher-at-groww-4496913931) | Groww | Bengaluru, Karnataka, India |
-
-</details>
-
-<details>
-<summary><b>15:39</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-02 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-valethi-technologies-4496921401) | Valethi Technologies | Noida, Uttar Pradesh, India |
-| 2026-12-02 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-millennium-4488660500) | Millennium | Bengaluru, Karnataka, India |
 
 </details>
 
