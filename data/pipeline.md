@@ -1614,4 +1614,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/executive-treasury-at-larsen-toubro-4500246796 | Larsen & Toubro | Executive - Treasury | Chennai, Tamil Nadu, India | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-risk-analyst-at-franklin-templeton-4500262155 | Franklin Templeton | Investment Risk Analyst | Greater Hyderabad Area | posted: 2026-12-09 | note: via LinkedIn
 
+- [ ] https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/83948 | BNY | Specialist, OPS Data Management & Quantitative Analysis | Pune, MH, India | posted: 2026-12-09
+- [ ] https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/83951 | BNY | Specialist, OPS Data Management & Quantitative Analysis II | Pune, MH, India | posted: 2026-12-09
+- [ ] https://www.linkedin.com/jobs/view/analyst-ii-plant-finance-epdm-global-scf-fp-a-at-kraft-heinz-4499334810 | Kraft Heinz | Analyst II, Plant Finance, EPDM Global SCF FP&A | Bengaluru East, Karnataka, India | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/private-debts-fund-accounting-reporting-at-deutsche-bank-4497949435 | Deutsche Bank | Private Debts Fund Accounting & Reporting | Bengaluru, Karnataka, India | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-%E2%80%93-project-amp-fund-accounting-at-etasha-society-4499338278 | ETASHA Society | Accountant – Project &amp; Fund Accounting | South East Delhi, Delhi, India | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-risk-modeler-at-tata-consultancy-services-4499332983 | Tata Consultancy Services | Credit Risk Modeler | Bengaluru, Karnataka, India | posted: 2026-12-09 | note: via LinkedIn
+
 ## Processed
