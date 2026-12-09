@@ -1599,4 +1599,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/corporate-credit-analyst-at-capup-financial-services-private-limited-4435101111 | Capup Financial Services Private Limited | Corporate Credit Analyst | Bengaluru, Karnataka, India | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/fraud-risk-analyst-us-market-hours-at-vested-finance-4499089983 | Vested Finance | Fraud & Risk Analyst (US Market Hours) | Gandhinagar, Gujarat, India | posted: 2026-12-09 | note: via LinkedIn
 
+- [ ] https://jobs.temasek.com.sg/job/Associate-Senior-Associate%2C-Global-Trading-&-Solutions-%28Equity-Derivatives-Trader%29-238891/1379614457/ | Temasek | Associate / Senior Associate, Global Trading & Solutions (Equity Derivatives Trader)
+- [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-DLF-Commercial-Building-3-Phase-V-Gurugram/Specialist---Corporate-FP-A-4B_JR10040029 | Genpact | Specialist - Corporate FP&A 4B | 1401-G-India: DLF Commercial Building 3, Phase V, Gurugram | posted: 2026-12-09
+- [ ] https://www.linkedin.com/jobs/view/finance-accountant-at-atlantaa-limited-4497912754 | Atlantaa Limited | Finance Accountant | Mumbai Metropolitan Region | posted: 2026-12-09 | note: via LinkedIn
+
 ## Processed
