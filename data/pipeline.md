@@ -1631,4 +1631,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/research-associate-gess-global-capability-center-at-alvarez-marsal-4500274393 | Alvarez & Marsal | Research Associate, GESS - Global Capability Center | Gurugram, Haryana, India | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/chartered-accountant-at-best-nanotech-4499331047 | Best NanoTech | Chartered Accountant | India | posted: 2026-12-09 | note: via LinkedIn
 
+- [ ] https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/84688 | BNY | Associate, Accountant | Pune, MH, India · Hybrid | posted: 2026-12-09
+- [ ] https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/84692 | BNY | Specialist, Accountant Representative II | Pune, MH, India · Hybrid | posted: 2026-12-09
+
 ## Processed
