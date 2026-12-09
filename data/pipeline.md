@@ -1640,5 +1640,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-rtx-4500439062 | RTX | Treasury Analyst | Bengaluru, Karnataka, India | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/project-financial-analyst-1-at-iqvia-4499380892 | IQVIA | Project Financial Analyst 1 | Kochi, Kerala, India | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-berean-global-finance-4498305976 | BEREAN Global Finance | Finance Analyst | Chennai, Tamil Nadu, India | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-combined-freight-forwarders-4499625550 | Combined Freight Forwarders | Financial Analyst | Chennai, Tamil Nadu, India | posted: 2026-12-09 | note: via LinkedIn
 
 ## Processed
