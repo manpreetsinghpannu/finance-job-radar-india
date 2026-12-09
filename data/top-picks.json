@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T16:42:44.265Z",
+ "generated_at": "2026-12-09T17:03:53.265Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 344,
+   "matching": 345,
    "picks": [
     {
      "title": "Financial Planning & Analysis (FP&A)",
@@ -126,7 +126,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 103,
+   "matching": 104,
    "picks": [
     {
      "title": "EYP-M&A Deals-Advance Analyst",
@@ -190,7 +190,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 60,
+   "matching": 61,
    "picks": [
     {
      "title": "Property Accountant, Commercial Real Estate",
@@ -5346,6 +5346,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 2
+  },
+  "https://www.linkedin.com/jobs/view/accountant-budgeting-and-forecasting-at-jobgether-4499070647": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/associate-valuation-at-bnp-paribas-4500423072": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 15
   }
  }
 }
