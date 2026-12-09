@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 9 Dec, 04:51** (UK time) · **991 open roles** at 531 firms · the radar checks every board about once an hour.
+Updated **Wed 9 Dec, 05:50** (UK time) · **996 open roles** at 535 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,20 +10,33 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 9 Dec, 04:41** · hourly scan · checked 100 boards · **0 new roles**
+**Wed 9 Dec, 05:40** · hourly scan · checked 100 boards · **5 new roles**
 
-Nothing new this time. The last scan that found something was **Tue 8 Dec, 20:59** (2: Finance 1 · Credit 1); open it in the scan log below.
+### Finance (FP&A) CV: 3
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-09 | [BEO - Financial Analyst](https://www.linkedin.com/jobs/view/beo-financial-analyst-at-bechtel-corporation-4499092692) | Bechtel Corporation | Gurugram, Haryana, India |
+| 2026-12-09 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-careerxperts-consulting-4499309250) | CareerXperts Consulting | India |
+| 2026-12-09 | [Specialist - F&A - FP&A 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-IndiaTower-ATRIL-Commercial-CenterSec-72-Gurugram/Specialist---F-A---FP-A-4A_JR10040027) | Genpact | 1401-G-India:Tower A,TRIL Commercial Center,Sec-72 |
+
+### Credit CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-09 | [Corporate Credit Analyst](https://www.linkedin.com/jobs/view/corporate-credit-analyst-at-capup-financial-services-private-limited-4435101111) | Capup Financial Services Private Limited | Bengaluru, Karnataka, India |
+| 2026-12-09 | [Fraud & Risk Analyst (US Market Hours)](https://www.linkedin.com/jobs/view/fraud-risk-analyst-us-market-hours-at-vested-finance-4499089983) | Vested Finance | Gandhinagar, Gujarat, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (327 matching)
+**Finance (FP&A) CV** (330 matching)
 
 1. [Financial Planning & Analysis (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analysis-fp-a-at-finteger-global-4496464131) · Finteger Global · Bengaluru, Karnataka, India · posted 2026-12-07
 2. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 
-**Credit CV** (169 matching)
+**Credit CV** (171 matching)
 
 1. [Quant Model Risk Analyst/Associate - Counterparty Credit Risk](https://www.linkedin.com/jobs/view/quant-model-risk-analyst-associate-counterparty-credit-risk-at-jpmorganchase-4465924785) · JPMorganChase · Bengaluru, Karnataka, India · posted 2026-11-19
 2. [Counterparty Market Risk - Risk Analyst](https://www.linkedin.com/jobs/view/counterparty-market-risk-risk-analyst-at-ubs-4498669801) · UBS · Pune Division, Maharashtra, India · posted 2026-12-08
@@ -58,6 +71,26 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 9 December
+
+<details>
+<summary><b>05:40</b> · hourly scan · <b>5 new</b> → Finance 3 · Credit 2</summary>
+
+#### Finance (FP&A) CV: 3
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-09 | [BEO - Financial Analyst](https://www.linkedin.com/jobs/view/beo-financial-analyst-at-bechtel-corporation-4499092692) | Bechtel Corporation | Gurugram, Haryana, India |
+| 2026-12-09 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-careerxperts-consulting-4499309250) | CareerXperts Consulting | India |
+| 2026-12-09 | [Specialist - F&A - FP&A 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-IndiaTower-ATRIL-Commercial-CenterSec-72-Gurugram/Specialist---F-A---FP-A-4A_JR10040027) | Genpact | 1401-G-India:Tower A,TRIL Commercial Center,Sec-72 |
+
+#### Credit CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-09 | [Corporate Credit Analyst](https://www.linkedin.com/jobs/view/corporate-credit-analyst-at-capup-financial-services-private-limited-4435101111) | Capup Financial Services Private Limited | Bengaluru, Karnataka, India |
+| 2026-12-09 | [Fraud & Risk Analyst (US Market Hours)](https://www.linkedin.com/jobs/view/fraud-risk-analyst-us-market-hours-at-vested-finance-4499089983) | Vested Finance | Gandhinagar, Gujarat, India |
+
+</details>
 
 <sub>Nothing new at: 04:41, 03:42, 03:01, 01:45, 00:40</sub>
 
@@ -1699,16 +1732,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 05:42</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (415)](#finance-fpa-cv-415) · [Credit (232)](#credit-cv-232) · [Equity (73)](#equity-cv-73) · [Investment (119)](#investment-ib--pe-cv-119) · [Consulting (40)](#consulting-cv-40) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (40)](#other-fits-no-cv-closely-may-still-be-worth-a-look-40)
+Everything matched so far, newest first within each CV: [Finance (418)](#finance-fpa-cv-418) · [Credit (234)](#credit-cv-234) · [Equity (73)](#equity-cv-73) · [Investment (119)](#investment-ib--pe-cv-119) · [Consulting (40)](#consulting-cv-40) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (40)](#other-fits-no-cv-closely-may-still-be-worth-a-look-40)
 
-### Finance (FP&A) CV: 415
+### Finance (FP&A) CV: 418
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-09 | [BEO - Financial Analyst](https://www.linkedin.com/jobs/view/beo-financial-analyst-at-bechtel-corporation-4499092692) | Bechtel Corporation | Gurugram, Haryana, India |
+| 2026-12-09 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-careerxperts-consulting-4499309250) | CareerXperts Consulting | India |
+| 2026-12-09 | [Specialist - F&A - FP&A 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-IndiaTower-ATRIL-Commercial-CenterSec-72-Gurugram/Specialist---F-A---FP-A-4A_JR10040027) | Genpact | 1401-G-India:Tower A,TRIL Commercial Center,Sec-72 |
 | 2026-12-08 | [Assistant Finance Business Partner](https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-qs-quacquarelli-symonds-4497435016) | QS Quacquarelli Symonds | Mumbai, Maharashtra, India |
 | 2026-12-08 | [Financial Analyst](https://visa.wd5.myworkdayjobs.com/visa/job/IN---Bengaluru-India/Financial-Analyst_REF090623W) | Visa | IN - Bengaluru, India |
 | 2026-12-08 | [P&I Finance Analyst](https://jobs.bt.com/job/P-I-Finance-Analyst/64412-en_GB) | BT Group | Gurugram IQ, Gurugram, India, |
@@ -2125,10 +2159,12 @@ Everything matched so far, newest first within each CV: [Finance (415)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 232
+### Credit CV: 234
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-09 | [Corporate Credit Analyst](https://www.linkedin.com/jobs/view/corporate-credit-analyst-at-capup-financial-services-private-limited-4435101111) | Capup Financial Services Private Limited | Bengaluru, Karnataka, India |
+| 2026-12-09 | [Fraud & Risk Analyst (US Market Hours)](https://www.linkedin.com/jobs/view/fraud-risk-analyst-us-market-hours-at-vested-finance-4499089983) | Vested Finance | Gandhinagar, Gujarat, India |
 | 2026-12-08 | [Counterparty Market Risk - Risk Analyst](https://www.linkedin.com/jobs/view/counterparty-market-risk-risk-analyst-at-ubs-4498669801) | UBS | Pune Division, Maharashtra, India |
 | 2026-12-08 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-a-r-a-j-associates-llp-4497414208) | A R A J & Associates LLP | Delhi, India |
 | 2026-12-08 | [Credit Monitoring Executive_Comm. Bank HO & Support-Credit Monitoring Group_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279174) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |

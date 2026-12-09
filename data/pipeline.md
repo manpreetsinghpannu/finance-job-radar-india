@@ -1593,4 +1593,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Pune-Gera-Commerzone-SEZ/Treasury-Deposits-Application-Analyst_JR-0000107837-1 | Barclays | Treasury Deposits Application Analyst | Pune, Gera Commerzone SEZ | posted: 2026-12-08
 - [ ] https://www.linkedin.com/jobs/view/external-reporting-controllers-market-risk-associate-at-jpmorganchase-4490184702 | JPMorganChase | External Reporting Controllers - Market Risk Associate | Bengaluru, Karnataka, India | posted: 2026-12-08 | note: via LinkedIn
 
+- [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-IndiaTower-ATRIL-Commercial-CenterSec-72-Gurugram/Specialist---F-A---FP-A-4A_JR10040027 | Genpact | Specialist - F&A - FP&A 4A | 1401-G-India:Tower A,TRIL Commercial Center,Sec-72, Gurugram | posted: 2026-12-09
+- [ ] https://www.linkedin.com/jobs/view/beo-financial-analyst-at-bechtel-corporation-4499092692 | Bechtel Corporation | BEO - Financial Analyst | Gurugram, Haryana, India | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-careerxperts-consulting-4499309250 | CareerXperts Consulting | Financial Analyst | India | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/corporate-credit-analyst-at-capup-financial-services-private-limited-4435101111 | Capup Financial Services Private Limited | Corporate Credit Analyst | Bengaluru, Karnataka, India | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fraud-risk-analyst-us-market-hours-at-vested-finance-4499089983 | Vested Finance | Fraud & Risk Analyst (US Market Hours) | Gandhinagar, Gujarat, India | posted: 2026-12-09 | note: via LinkedIn
+
 ## Processed
