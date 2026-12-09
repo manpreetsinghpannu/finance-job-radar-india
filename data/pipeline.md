@@ -1609,5 +1609,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/valuations-pricing-associate-2-at-state-street-4500236272 | State Street | Valuations / Pricing, Associate 2 | Pune Division, Maharashtra, India | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-analyst-at-zetheta-algorithms-private-limited-4499325452 | Zetheta Algorithms Private Limited | Investment Analyst | India | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/real-estate-fund-accounting-reporting-at-deutsche-bank-4497937816 | Deutsche Bank | Real Estate Fund Accounting & Reporting | Bengaluru, Karnataka, India | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-ellipse-4497916628 | Ellipse | Finance Analyst | Mumbai, Maharashtra, India | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fraud-risk-analyst-at-u-s-bank-4500264221 | U.S. Bank | Fraud Risk Analyst | Chennai, Tamil Nadu, India | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/executive-treasury-at-larsen-toubro-4500246796 | Larsen & Toubro | Executive - Treasury | Chennai, Tamil Nadu, India | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-risk-analyst-at-franklin-templeton-4500262155 | Franklin Templeton | Investment Risk Analyst | Greater Hyderabad Area | posted: 2026-12-09 | note: via LinkedIn
 
 ## Processed

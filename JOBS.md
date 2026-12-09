@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 9 Dec, 09:50** (UK time) · **1004 open roles** at 540 firms · the radar checks every board about once an hour.
+Updated **Wed 9 Dec, 10:51** (UK time) · **1007 open roles** at 542 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,24 +10,32 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 9 Dec, 09:42** · hourly scan · checked 100 boards · **1 new role**
+**Wed 9 Dec, 10:43** · hourly scan · checked 100 boards · **4 new roles**
 
-### Real Estate CV: 1
+### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-09 | [Real Estate Fund Accounting & Reporting](https://www.linkedin.com/jobs/view/real-estate-fund-accounting-reporting-at-deutsche-bank-4497937816) | Deutsche Bank | Bengaluru, Karnataka, India |
+| 2026-12-09 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-ellipse-4497916628) | Ellipse | Mumbai, Maharashtra, India |
+| 2026-12-09 | [Executive - Treasury](https://www.linkedin.com/jobs/view/executive-treasury-at-larsen-toubro-4500246796) | Larsen & Toubro | Chennai, Tamil Nadu, India |
+
+### Credit CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-09 | [Fraud Risk Analyst](https://www.linkedin.com/jobs/view/fraud-risk-analyst-at-u-s-bank-4500264221) | U.S. Bank | Chennai, Tamil Nadu, India |
+| 2026-12-09 | [Investment Risk Analyst](https://www.linkedin.com/jobs/view/investment-risk-analyst-at-franklin-templeton-4500262155) | Franklin Templeton | Greater Hyderabad Area |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (334 matching)
+**Finance (FP&A) CV** (335 matching)
 
 1. [Financial Planning & Analysis (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analysis-fp-a-at-finteger-global-4496464131) · Finteger Global · Bengaluru, Karnataka, India · posted 2026-12-07
 2. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 
-**Credit CV** (172 matching)
+**Credit CV** (174 matching)
 
 1. [Quant Model Risk Analyst/Associate - Counterparty Credit Risk](https://www.linkedin.com/jobs/view/quant-model-risk-analyst-associate-counterparty-credit-risk-at-jpmorganchase-4465924785) · JPMorganChase · Bengaluru, Karnataka, India · posted 2026-11-19
 2. [Counterparty Market Risk - Risk Analyst](https://www.linkedin.com/jobs/view/counterparty-market-risk-risk-analyst-at-ubs-4498669801) · UBS · Pune Division, Maharashtra, India · posted 2026-12-08
@@ -62,6 +70,25 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 9 December
+
+<details>
+<summary><b>10:43</b> · hourly scan · <b>4 new</b> → Finance 2 · Credit 2</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-09 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-ellipse-4497916628) | Ellipse | Mumbai, Maharashtra, India |
+| 2026-12-09 | [Executive - Treasury](https://www.linkedin.com/jobs/view/executive-treasury-at-larsen-toubro-4500246796) | Larsen & Toubro | Chennai, Tamil Nadu, India |
+
+#### Credit CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-09 | [Fraud Risk Analyst](https://www.linkedin.com/jobs/view/fraud-risk-analyst-at-u-s-bank-4500264221) | U.S. Bank | Chennai, Tamil Nadu, India |
+| 2026-12-09 | [Investment Risk Analyst](https://www.linkedin.com/jobs/view/investment-risk-analyst-at-franklin-templeton-4500262155) | Franklin Templeton | Greater Hyderabad Area |
+
+</details>
 
 <details>
 <summary><b>09:42</b> · hourly scan · <b>1 new</b> → Real Estate 1</summary>
@@ -1706,40 +1733,19 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>10:40</b> · hourly scan · <b>3 new</b> → Finance 1 · Credit 1 · Other 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-02 | [R2R Finance Analyst](https://jobs.bt.com/job/R2R-Finance-Analyst/64414-en_GB) | BT Group | Gurugram IQ, Gurugram, India, |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-02 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-cnh-4497613694) | CNH | Gurgaon, Haryana, India |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-02 | [Risk & Quantitative Strats, Public Markets , Associate](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Mumbai-India/Risk---Quantitative-Strats--Public-Markets---Associate_R267275) | BlackRock | Mumbai, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (422)](#finance-fpa-cv-422) · [Credit (234)](#credit-cv-234) · [Equity (76)](#equity-cv-76) · [Investment (118)](#investment-ib--pe-cv-118) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
+Everything matched so far, newest first within each CV: [Finance (423)](#finance-fpa-cv-423) · [Credit (236)](#credit-cv-236) · [Equity (76)](#equity-cv-76) · [Investment (118)](#investment-ib--pe-cv-118) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
 
-### Finance (FP&A) CV: 422
+### Finance (FP&A) CV: 423
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-09 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-ellipse-4497916628) | Ellipse | Mumbai, Maharashtra, India |
 | 2026-12-09 | [BEO - Financial Analyst](https://www.linkedin.com/jobs/view/beo-financial-analyst-at-bechtel-corporation-4499092692) | Bechtel Corporation | Gurugram, Haryana, India |
 | 2026-12-09 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-careerxperts-consulting-4499309250) | CareerXperts Consulting | India |
 | 2026-12-09 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-pickyourtrail-4499314608) | Pickyourtrail | Chennai, Tamil Nadu, India |
+| 2026-12-09 | [Executive - Treasury](https://www.linkedin.com/jobs/view/executive-treasury-at-larsen-toubro-4500246796) | Larsen & Toubro | Chennai, Tamil Nadu, India |
 | 2026-12-09 | [Finance Accountant](https://www.linkedin.com/jobs/view/finance-accountant-at-atlantaa-limited-4497912754) | Atlantaa Limited | Mumbai Metropolitan Region |
 | 2026-12-09 | [Specialist - F&A - FP&A 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-IndiaTower-ATRIL-Commercial-CenterSec-72-Gurugram/Specialist---F-A---FP-A-4A_JR10040027) | Genpact | 1401-G-India:Tower A,TRIL Commercial Center,Sec-72 |
 | 2026-12-09 | [Specialist - Corporate FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-DLF-Commercial-Building-3-Phase-V-Gurugram/Specialist---Corporate-FP-A-4B_JR10040029) | Genpact | 1401-G-India: DLF Commercial Building 3, Phase V,  |
@@ -1865,7 +1871,6 @@ Everything matched so far, newest first within each CV: [Finance (422)](#finance
 | 2026-11-30 | [Plant Accountant](https://www.linkedin.com/jobs/view/plant-accountant-at-exide-industries-limited-4495906756) | Exide Industries Limited | Kolkata, West Bengal, India |
 | 2026-11-29 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-ecolibrium-4494291220) | Ecolibrium | Bangalore Urban, Karnataka, India |
 | 2026-11-29 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-plastic-bank-4494500294) | Plastic Bank | Greater Bengaluru Area |
-| 2026-11-29 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-flexing-it%C2%AE-4496096211) | Flexing It® | Mumbai, Maharashtra, India |
 | 2026-11-29 | [Financial Reporting Analyst](https://www.linkedin.com/jobs/view/financial-reporting-analyst-at-bisways-consulting-group-4495610763) | BISWAYS CONSULTING GROUP | Chennai, Tamil Nadu, India |
 | 2026-11-29 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-dashpute-and-associates-4494243867) | Dashpute and Associates | Pune Division, Maharashtra, India |
 | 2026-11-29 | [Cost Accountant, Vadodara, GUJ](https://www.linkedin.com/jobs/view/cost-accountant-vadodara-guj-at-trelleborg-sealing-solutions-4476283609) | Trelleborg Sealing Solutions | Vadodara, Gujarat, India |
@@ -2160,12 +2165,14 @@ Everything matched so far, newest first within each CV: [Finance (422)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 234
+### Credit CV: 236
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-09 | [Corporate Credit Analyst](https://www.linkedin.com/jobs/view/corporate-credit-analyst-at-capup-financial-services-private-limited-4435101111) | Capup Financial Services Private Limited | Bengaluru, Karnataka, India |
 | 2026-12-09 | [Fraud & Risk Analyst (US Market Hours)](https://www.linkedin.com/jobs/view/fraud-risk-analyst-us-market-hours-at-vested-finance-4499089983) | Vested Finance | Gandhinagar, Gujarat, India |
+| 2026-12-09 | [Fraud Risk Analyst](https://www.linkedin.com/jobs/view/fraud-risk-analyst-at-u-s-bank-4500264221) | U.S. Bank | Chennai, Tamil Nadu, India |
+| 2026-12-09 | [Investment Risk Analyst](https://www.linkedin.com/jobs/view/investment-risk-analyst-at-franklin-templeton-4500262155) | Franklin Templeton | Greater Hyderabad Area |
 | 2026-12-09 | [Credit associate - Homeloan/LAP - 7 LPA](https://www.linkedin.com/jobs/view/credit-associate-homeloan-lap-7-lpa-4497923325) | Hirehelmet | Mumbai, Maharashtra, India |
 | 2026-12-08 | [Counterparty Market Risk - Risk Analyst](https://www.linkedin.com/jobs/view/counterparty-market-risk-risk-analyst-at-ubs-4498669801) | UBS | Pune Division, Maharashtra, India |
 | 2026-12-08 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-a-r-a-j-associates-llp-4497414208) | A R A J & Associates LLP | Delhi, India |
@@ -2780,10 +2787,11 @@ Everything matched so far, newest first within each CV: [Finance (422)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>112 roles taken off the list because the firm closed the posting</summary>
+<summary>113 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 9 Dec, 10:44 | Finance Business Partner | Flexing It® |
 | Wed 9 Dec, 09:50 | Global Markets CA Industrial Trainee – AeJ Securitized Products & Private Credit | Nomura |
 | Wed 9 Dec, 07:45 | Corporate Finance Specialist | BETA |
 | Wed 9 Dec, 00:42 | Business Finance Analyst | Tempsens Instruments Pvt Ltd |
