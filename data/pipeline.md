@@ -1603,5 +1603,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-DLF-Commercial-Building-3-Phase-V-Gurugram/Specialist---Corporate-FP-A-4B_JR10040029 | Genpact | Specialist - Corporate FP&A 4B | 1401-G-India: DLF Commercial Building 3, Phase V, Gurugram | posted: 2026-12-09
 - [ ] https://www.linkedin.com/jobs/view/finance-accountant-at-atlantaa-limited-4497912754 | Atlantaa Limited | Finance Accountant | Mumbai Metropolitan Region | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-associate-homeloan-lap-7-lpa-4497923325 | Hirehelmet | Credit associate - Homeloan/LAP - 7 LPA | Mumbai, Maharashtra, India | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-pickyourtrail-4499314608 | Pickyourtrail | Financial Planning Analyst | Chennai, Tamil Nadu, India | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantum-treasury-techno-functional-consultant-at-jsm-consulting-inc-4500234436 | JSM Consulting Inc. | QUANTUM TREASURY TECHNO-FUNCTIONAL CONSULTANT | Hyderabad, Telangana, India | posted: 2026-12-09 | note: via LinkedIn
 
 ## Processed
