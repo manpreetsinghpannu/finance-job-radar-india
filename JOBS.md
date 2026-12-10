@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 10 Dec, 18:50** (UK time) · **1035 open roles** at 548 firms · the radar checks every board about once an hour.
+Updated **Thu 10 Dec, 19:50** (UK time) · **1035 open roles** at 548 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 10 Dec, 18:42** · hourly scan · checked 100 boards · **3 new roles**
+**Thu 10 Dec, 19:42** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 3
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-10 | [Financial Analyst II, Amazon Quick Commerce Operation finance](https://www.linkedin.com/jobs/view/financial-analyst-ii-amazon-quick-commerce-operation-finance-at-amazon-4500888574) | Amazon | Bengaluru, Karnataka, India |
-| 2026-12-10 | [Financial Analyst I](https://www.linkedin.com/jobs/view/financial-analyst-i-at-ecolab-4500882031) | Ecolab | Pune/Pimpri-Chinchwad Area |
-| 2026-12-10 | [Functional P&L Finance Business Partner - VOIS](https://www.linkedin.com/jobs/view/functional-p-l-finance-business-partner-vois-at-vois-4498757566) | VOIS | Pune Division, Maharashtra, India |
+Nothing new this time. The last scan that found something was **Thu 10 Dec, 18:42** (3: Finance 3); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -64,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 10 December
+
+<sub>Nothing new at: 19:42</sub>
 
 <details>
 <summary><b>18:42</b> · hourly scan · <b>3 new</b> → Finance 3</summary>
@@ -1632,7 +1628,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 21:40, 20:42, 19:41</sub>
+<sub>Nothing new at: 21:40, 20:42</sub>
 
 ## All open roles by CV
 
@@ -2716,7 +2712,7 @@ Everything matched so far, newest first within each CV: [Finance (439)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>121 roles taken off the list because the firm closed the posting</summary>
+<summary>120 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2840,6 +2836,5 @@ Everything matched so far, newest first within each CV: [Finance (439)](#finance
 | Fri 4 Dec, 02:41 | Stock Market Research Analyst | stockprompt.ai |
 | Fri 4 Dec, 01:43 | Associate, Fund Accounting (Alternative Credit) | Ares Management |
 | Thu 3 Dec, 23:45 | Research Analyst | Oakwiz Capital LLP |
-| Thu 3 Dec, 19:43 | Credit Analyst - Working Capital | ecH-aaR Manpower Solutions |
 
 </details>
