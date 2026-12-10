@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T07:52:37.085Z",
+ "generated_at": "2026-12-10T08:52:16.651Z",
  "order": [
   "finance",
   "credit",
@@ -93,7 +93,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 74,
+   "matching": 75,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -126,7 +126,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 90,
+   "matching": 91,
    "picks": [
     {
      "title": "EYP-M&A Deals-Advance Analyst",
@@ -190,7 +190,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 57,
+   "matching": 59,
    "picks": [
     {
      "title": "Property Accountant, Commercial Real Estate",
@@ -5361,6 +5361,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/investment-analyst-at-mycpe-one-4500674102": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/valuation-analyst-at-sigmavalue-4498395503": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 18
   }
  }
 }
