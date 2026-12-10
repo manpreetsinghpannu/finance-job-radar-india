@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 10 Dec, 00:54** (UK time) · **1021 open roles** at 547 firms · the radar checks every board about once an hour.
+Updated **Thu 10 Dec, 01:52** (UK time) · **1018 open roles** at 545 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 10 Dec, 00:43** · hourly scan · checked 100 boards · **0 new roles**
+**Thu 10 Dec, 01:42** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Wed 9 Dec, 23:41** (1: Finance 1); open it in the scan log below.
 
@@ -18,7 +18,7 @@ Nothing new this time. The last scan that found something was **Wed 9 Dec, 23:41
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (337 matching)
+**Finance (FP&A) CV** (335 matching)
 
 1. [Financial Planning & Analysis (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analysis-fp-a-at-finteger-global-4496464131) · Finteger Global · Bengaluru, Karnataka, India · posted 2026-12-07
 2. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Thursday 10 December
 
-<sub>Nothing new at: 00:43</sub>
+<sub>Nothing new at: 01:42, 00:43</sub>
 
 ### Wednesday 9 December
 
@@ -1625,31 +1625,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 04:42, 03:38, 02:39</sub>
 
-<details>
-<summary><b>01:38</b> · hourly scan · <b>3 new</b> → Finance 1 · Real Estate 2</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-02 | [Finance Business Partner – Global Functions (Technology & Central Functions)](https://www.linkedin.com/jobs/view/finance-business-partner-%E2%80%93-global-functions-technology-central-functions-at-castrol-4497623043) | Castrol | Mumbai, Maharashtra, India |
-
-#### Real Estate CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-03 | [Solar Asset Management Associate II (Portfolio Associate II)](https://www.linkedin.com/jobs/view/solar-asset-management-associate-ii-portfolio-associate-ii-at-radian-generation-4497864408) | Radian Generation | Chennai, Tamil Nadu, India |
-| 2026-12-03 | [Solar Asset Management Associate I (Portfolio Associate I)](https://www.linkedin.com/jobs/view/solar-asset-management-associate-i-portfolio-associate-i-at-radian-generation-4497862539) | Radian Generation | Chennai, Tamil Nadu, India |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (435)](#finance-fpa-cv-435) · [Credit (236)](#credit-cv-236) · [Equity (75)](#equity-cv-75) · [Investment (119)](#investment-ib--pe-cv-119) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
+Everything matched so far, newest first within each CV: [Finance (432)](#finance-fpa-cv-432) · [Credit (236)](#credit-cv-236) · [Equity (75)](#equity-cv-75) · [Investment (119)](#investment-ib--pe-cv-119) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
 
-### Finance (FP&A) CV: 435
+### Finance (FP&A) CV: 432
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1759,7 +1739,6 @@ Everything matched so far, newest first within each CV: [Finance (435)](#finance
 | 2026-12-02 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-syneos-health-4497251677) | Syneos Health | Gurgaon, Haryana, India |
 | 2026-12-02 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-lear-corporation-4497287422) | Lear Corporation | Pune/Pimpri-Chinchwad Area |
 | 2026-12-02 | [R2R Finance Analyst](https://jobs.bt.com/job/R2R-Finance-Analyst/64414-en_GB) | BT Group | Gurugram IQ, Gurugram, India, |
-| 2026-12-02 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-investmitra-4496916697) | InvestMitra | Ahmedabad, Gujarat, India |
 | 2026-12-02 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-cengage-4489008500) | Cengage | Noida, Uttar Pradesh, India |
 | 2026-12-02 | [FP&A & Financial Modelling Analyst – Group Finance](https://www.linkedin.com/jobs/view/fp-a-financial-modelling-analyst-%E2%80%93-group-finance-at-huntingcube-4497824064) | HuntingCube | Noida, Uttar Pradesh, India |
 | 2026-12-02 | [Finance Business Partner – Global Functions (Technology & Central Functions)](https://www.linkedin.com/jobs/view/finance-business-partner-%E2%80%93-global-functions-technology-central-functions-at-castrol-4497623043) | Castrol | Mumbai, Maharashtra, India |
@@ -1935,7 +1914,6 @@ Everything matched so far, newest first within each CV: [Finance (435)](#finance
 | 2026-11-20 | [Analyst-II, Procurement Finance FP&A](https://www.linkedin.com/jobs/view/analyst-ii-procurement-finance-fp-a-at-kraft-heinz-4484530829) | Kraft Heinz | Bengaluru East, Karnataka, India |
 | 2026-11-20 | [FP&A Analyst (Finance Business Partnering)](https://www.linkedin.com/jobs/view/fp-a-analyst-finance-business-partnering-at-wise-4492585076) | Wise | Hyderabad, Telangana, India |
 | 2026-11-20 | [Product Finance Analyst](https://www.linkedin.com/jobs/view/product-finance-analyst-at-glean-4492565696) | Glean | Bengaluru, Karnataka, India |
-| 2026-11-20 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-sage-shakti-business-management-solutions-4492591380) | Sage Shakti Business Management Solutions | Gurugram, Haryana, India |
 | 2026-11-20 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-cummins-india-4475774905) | Cummins India | Phaltan, Maharashtra, India |
 | 2026-11-20 | [Investigator Financial Analyst II](https://www.linkedin.com/jobs/view/investigator-financial-analyst-ii-at-parexel-4492820415) | Parexel | Hyderabad, Telangana, India |
 | 2026-11-20 | [Associate Financial Analyst](https://www.linkedin.com/jobs/view/associate-financial-analyst-at-a-p-moller-maersk-4492975122) | A.P. Moller - Maersk | Pune Division, Maharashtra, India |
@@ -2000,7 +1978,6 @@ Everything matched so far, newest first within each CV: [Finance (435)](#finance
 | 2026-11-16 | [Finance Analyst - IT](https://www.linkedin.com/jobs/view/finance-analyst-it-at-eurofins-4491280486) | Eurofins | Bengaluru, Karnataka, India |
 | 2026-11-16 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-4490272098) | Mahalakshmi Profiles Pvt. Ltd. | Patna, Bihar, India |
 | 2026-11-16 | [Finance Analyst II-6](https://www.linkedin.com/jobs/view/finance-analyst-ii-6-at-caterpillar-inc-4490299211) | Caterpillar Inc. | Bengaluru East, Karnataka, India |
-| 2026-11-16 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-signify-4490614096) | Signify | Pune Division, Maharashtra, India |
 | 2026-11-16 | [ISC PC FP&A Analyst](https://www.linkedin.com/jobs/view/isc-pc-fp-a-analyst-at-akzonobel-4489762391) | AkzoNobel | Pune Division, Maharashtra, India |
 | 2026-11-16 | [Financial Analyst-Business Finance](https://www.linkedin.com/jobs/view/financial-analyst-business-finance-at-hp-4490909175) | HP | Gurugram, Haryana, India |
 | 2026-11-16 | [Financial Analyst II](https://www.linkedin.com/jobs/view/financial-analyst-ii-at-icon-plc-4490117675) | ICON plc | Chennai, Tamil Nadu, India |
@@ -2713,10 +2690,13 @@ Everything matched so far, newest first within each CV: [Finance (435)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>111 roles taken off the list because the firm closed the posting</summary>
+<summary>114 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 10 Dec, 01:51 | Financial Analyst | Sage Shakti Business Management Solutions |
+| Thu 10 Dec, 01:45 | FP&A Analyst | Signify |
+| Thu 10 Dec, 01:43 | Financial Planning Analyst | InvestMitra |
 | Wed 9 Dec, 23:47 | Risk Management CA Industrial Trainee – Credit Risk | Nomura |
 | Wed 9 Dec, 23:43 | Finance Analyst (Finance Analyst Business Unit) | Caterpillar Inc. |
 | Wed 9 Dec, 22:46 | Trading Analyst | Data Eminence |
