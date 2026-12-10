@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 10 Dec, 22:53** (UK time) · **1028 open roles** at 544 firms · the radar checks every board about once an hour.
+Updated **Thu 10 Dec, 23:53** (UK time) · **1028 open roles** at 544 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 10 Dec, 22:44** · hourly scan · checked 100 boards · **0 new roles**
+**Thu 10 Dec, 23:44** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Thu 10 Dec, 18:42** (3: Finance 3); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Thursday 10 December
 
-<sub>Nothing new at: 22:44, 21:50, 20:43, 19:42</sub>
+<sub>Nothing new at: 23:44, 22:44, 21:50, 20:43, 19:42</sub>
 
 <details>
 <summary><b>18:42</b> · hourly scan · <b>3 new</b> → Finance 3</summary>
@@ -1605,19 +1605,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 03:40, 02:40, 01:40, 00:40</sub>
 
-### Thursday 3 December
-
-<details>
-<summary><b>23:41</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-03 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-chevron-4486232758) | Chevron | Bengaluru, Karnataka, India |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (437)](#finance-fpa-cv-437) · [Credit (239)](#credit-cv-239) · [Equity (73)](#equity-cv-73) · [Investment (123)](#investment-ib--pe-cv-123) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
@@ -2693,7 +2680,7 @@ Everything matched so far, newest first within each CV: [Finance (437)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>127 roles taken off the list because the firm closed the posting</summary>
+<summary>126 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2823,6 +2810,5 @@ Everything matched so far, newest first within each CV: [Finance (437)](#finance
 | Fri 4 Dec, 02:43 | Associate , Investment Operations Specialist, SMA (Separately Managed Accounts) Solutions | BlackRock |
 | Fri 4 Dec, 02:41 | Stock Market Research Analyst | stockprompt.ai |
 | Fri 4 Dec, 01:43 | Associate, Fund Accounting (Alternative Credit) | Ares Management |
-| Thu 3 Dec, 23:45 | Research Analyst | Oakwiz Capital LLP |
 
 </details>
