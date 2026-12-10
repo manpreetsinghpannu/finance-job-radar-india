@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 10 Dec, 21:59** (UK time) · **1030 open roles** at 545 firms · the radar checks every board about once an hour.
+Updated **Thu 10 Dec, 22:53** (UK time) · **1028 open roles** at 544 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 10 Dec, 21:50** · hourly scan · checked 100 boards · **0 new roles**
+**Thu 10 Dec, 22:44** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Thu 10 Dec, 18:42** (3: Finance 3); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Thursday 10 December
 
-<sub>Nothing new at: 21:50, 20:43, 19:42</sub>
+<sub>Nothing new at: 22:44, 21:50, 20:43, 19:42</sub>
 
 <details>
 <summary><b>18:42</b> · hourly scan · <b>3 new</b> → Finance 3</summary>
@@ -1618,20 +1618,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>22:41</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-03 | [Global Markets Services FP&A - Digital Transformation Analyst](https://www.linkedin.com/jobs/view/global-markets-services-fp-a-digital-transformation-analyst-at-ge-healthcare-4498241874) | GE HealthCare | Bengaluru, Karnataka, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (437)](#finance-fpa-cv-437) · [Credit (240)](#credit-cv-240) · [Equity (73)](#equity-cv-73) · [Investment (123)](#investment-ib--pe-cv-123) · [Consulting (41)](#consulting-cv-41) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
+Everything matched so far, newest first within each CV: [Finance (437)](#finance-fpa-cv-437) · [Credit (239)](#credit-cv-239) · [Equity (73)](#equity-cv-73) · [Investment (123)](#investment-ib--pe-cv-123) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
 
 ### Finance (FP&A) CV: 437
 
@@ -2075,7 +2064,7 @@ Everything matched so far, newest first within each CV: [Finance (437)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 240
+### Credit CV: 239
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2309,7 +2298,6 @@ Everything matched so far, newest first within each CV: [Finance (437)](#finance
 | — | [Credit Risk Specialist](https://careers.nomura.com/Nomura/job/Mumbai-Credit-Risk-Specialist/1435693200/) | Nomura | Mumbai |
 | 2026-11-07 | [Associate Market Risk](https://www.linkedin.com/jobs/view/associate-market-risk-at-coindcx-4452388343) | CoinDCX | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-at-abc-aditya-birla-housing-finance-limited-4463366436) | ABC - Aditya Birla Housing Finance Limited | Maharashtra, India |
-| 2026-11-07 | [Credit Officer-Housing](https://www.linkedin.com/jobs/view/credit-officer-housing-at-ujjivan-small-finance-bank-4488730802) | Ujjivan Small Finance Bank | Dhamnod, Madhya Pradesh, India |
 | 2026-11-07 | [Team Member- Debt Market Operations](https://www.linkedin.com/jobs/view/team-member-debt-market-operations-at-aditya-birla-capital-4463363463) | Aditya Birla Capital | Maharashtra, India |
 | 2026-11-07 | [Credit and Risk Officer](https://www.linkedin.com/jobs/view/credit-and-risk-officer-at-yes-bank-4435899891) | YES BANK | Gandhinagar, Gujarat, India |
 | 2026-11-07 | [Specialist, Credit Services II](https://www.linkedin.com/jobs/view/specialist-credit-services-ii-at-bny-4462890565) | BNY | Pune/Pimpri-Chinchwad Area |
@@ -2526,7 +2514,7 @@ Everything matched so far, newest first within each CV: [Finance (437)](#finance
 | 2026-11-07 | [Consultant, Valuation Services](https://www.linkedin.com/jobs/view/consultant-valuation-services-at-kroll-4469776072) | Kroll | Mumbai Metropolitan Region |
 | — | [Associate/Senior Associate, Private Equity Capital Solutions (Based in New York)](https://jobs.temasek.com.sg/job/New-York-AssociateSenior-Associate%2C-Private-Equity-Capital-Solutions-%28Based-in-New-York%29-NY-10152/1374510657/) | Temasek |  |
 
-### Consulting CV: 41
+### Consulting CV: 40
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2560,7 +2548,6 @@ Everything matched so far, newest first within each CV: [Finance (437)](#finance
 | — | [Consultant / Oracle - FCCS / Mumbai / Finance Transformation / Business Finance](https://southasiacareers.deloitte.com/job/Mumbai-Consultant-Oracle-FCCS-Mumbai-Finance-Transformation-Business-Finance/61502844/) | Deloitte India | Mumbai |
 | — | [Consultant / Onestream: All / Ahmedabad / Finance Transformation / Business Finance](https://southasiacareers.deloitte.com/job/Ahmedabad-Consultant-Onestream-All-Ahmedabad-Finance-Transformation-Business-Finance/61267244/) | Deloitte India | Ahmedabad |
 | — | [Consultant / APM: Scrum Master / Bengaluru / Finance Transformation / Finance Strategy](https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-APM-Scrum-Master-Bengaluru-Finance-Transformation-Finance-Strategy/61420644/) | Deloitte India | Bengaluru |
-| 2026-11-11 | [Strategy Consultant](https://www.linkedin.com/jobs/view/strategy-consultant-at-matchpoint-4488691592) | MatchPoint | India |
 | — | [Technology & Transformation / OIDS / Consultant / Strategy Consultant (Oil and Gas) / Delhi](https://southasiacareers.deloitte.com/job/Delhi-Technology-&-Transformation-OIDS-Consultant-Strategy-Consultant-%28Oil-and-Gas%29-Delhi/56303544/) | Deloitte India | Delhi |
 | — | [Consultant / FT: Strategy & Ops / Bengaluru / Finance Transformation / Finance Strategy](https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-FT-Strategy-&-Ops-Bengaluru-Finance-Transformation-Finance-Strategy/60510544/) | Deloitte India | Bengaluru |
 | — | [Consultant / APM: BFSI BA / Gurugram / Finance Transformation / Finance Strategy](https://southasiacareers.deloitte.com/job/Gurugram-Consultant-APM-BFSI-BA-Gurugram-Finance-Transformation-Finance-Strategy/61059644/) | Deloitte India | Gurugram |
@@ -2706,10 +2693,12 @@ Everything matched so far, newest first within each CV: [Finance (437)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>125 roles taken off the list because the firm closed the posting</summary>
+<summary>127 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 10 Dec, 22:48 | Strategy Consultant | MatchPoint |
+| Thu 10 Dec, 22:47 | Credit Officer-Housing | Ujjivan Small Finance Bank |
 | Thu 10 Dec, 21:56 | Property Accountant, Commercial Real Estate | Versatile Club Employer of Record |
 | Thu 10 Dec, 21:55 | Corporate Treasury Desk Strategist, Associate, Quantitative Strategists | Morgan Stanley |
 | Thu 10 Dec, 21:52 | Management Trainee - Credit MSME Working Capital | Ujjivan Small Finance Bank |

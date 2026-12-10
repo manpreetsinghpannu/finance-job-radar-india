@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T21:59:21.238Z",
+ "generated_at": "2026-12-10T22:53:27.714Z",
  "order": [
   "finance",
   "credit",
@@ -337,11 +337,6 @@
    "score": -5
   },
   "https://www.linkedin.com/jobs/view/credit-officer-at-abc-aditya-birla-housing-finance-limited-4463366436": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 1
-  },
-  "https://www.linkedin.com/jobs/view/credit-officer-housing-at-ujjivan-small-finance-bank-4488730802": {
    "id": "credit",
    "cv": "Credit CV",
    "score": 1
@@ -845,11 +840,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/strategy-consultant-at-matchpoint-4488691592": {
-   "id": "consulting",
-   "cv": "Consulting CV",
-   "score": 10
   },
   "https://careers.ey.com/ey/job/Mumbai-Associate-SaT-TMT-SaT-TCF-M&A-Advisory-Mumbai-MH-400028/1456692633/": {
    "id": "investment",
