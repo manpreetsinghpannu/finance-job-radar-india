@@ -1663,5 +1663,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30040699 | KPMG India | Swiss-FS Asset Management- Executive-GGN | Gurgaon, Haryana, India | posted: 2026-12-10
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-cost-accounting-at-hp-4500803481 | HP | Financial Analyst-Cost Accounting | Bengaluru, Karnataka, India | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-ujjivan-small-finance-bank-4500624565 | Ujjivan Small Finance Bank | Financial Analyst | Noida, Uttar Pradesh, India | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analysis-assistant-at-cotecna-4498740389 | Cotecna | Financial Planning & Analysis Assistant | Mumbai, Maharashtra, India | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/specialist-credit-vehicle-finance-at-ujjivan-small-finance-bank-4500634293 | Ujjivan Small Finance Bank | Specialist-Credit Vehicle Finance | Bengaluru, Karnataka, India | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/securitization-private-credit-modeler-remote-hybrid-bengaluru-at-uplers-4500800717 | Uplers | Securitization & Private Credit Modeler | Remote / Hybrid- Bengaluru | Bengaluru, Karnataka, India | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-%E2%80%93-treasury-at-time-hack-consulting-4500816189 | Time Hack Consulting | Finance Analyst – Treasury | Bengaluru, Karnataka, India | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/corporate-financial-analyst-at-ujjivan-small-finance-bank-4500639188 | Ujjivan Small Finance Bank | Corporate Financial Analyst | Bengaluru, Karnataka, India | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-fund-accounting-uk-shift-gurgaon-at-acuity-analytics-4498726903 | Acuity Analytics | Associate _Fund Accounting / UK Shift / Gurgaon | Gurugram, Haryana, India | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/private-equity-fund-accounting-associate-ii-at-fundtec-4498387879 | Fundtec | Private Equity Fund Accounting - Associate II | Greater Bengaluru Area | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/analyst-treasury-at-dentsu-4499652343 | dentsu | Analyst Treasury | Bengaluru, Karnataka, India | posted: 2026-12-10 | note: via LinkedIn
 
 ## Processed
