@@ -1671,5 +1671,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/associate-fund-accounting-uk-shift-gurgaon-at-acuity-analytics-4498726903 | Acuity Analytics | Associate _Fund Accounting / UK Shift / Gurgaon | Gurugram, Haryana, India | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/private-equity-fund-accounting-associate-ii-at-fundtec-4498387879 | Fundtec | Private Equity Fund Accounting - Associate II | Greater Bengaluru Area | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/analyst-treasury-at-dentsu-4499652343 | dentsu | Analyst Treasury | Bengaluru, Karnataka, India | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-asset-management-data-vendor-at-bnp-paribas-4498705879 | BNP Paribas | Associate - Asset Management Data Vendor | Mumbai, Maharashtra, India | posted: 2026-12-10 | note: via LinkedIn
 
 ## Processed
