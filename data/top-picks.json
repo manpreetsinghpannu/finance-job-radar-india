@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T10:53:02.111Z",
+ "generated_at": "2026-12-10T11:13:31.664Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 334,
+   "matching": 337,
    "picks": [
     {
      "title": "Financial Planning & Analysis (FP&A)",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 172,
+   "matching": 173,
    "picks": [
     {
      "title": "Quant Model Risk Analyst/Associate - Counterparty Credit Risk",
@@ -5361,6 +5361,26 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-gartner-4491446178": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/associate-service-finance-analyst-at-ge-healthcare-4498718258": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/financial-planning-analysis-specialist-at-abb-4500800072": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/counterparty-risk-officer-at-bnp-paribas-4500406867": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 8
   }
  }
 }
