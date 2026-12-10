@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T01:52:36.374Z",
+ "generated_at": "2026-12-10T02:53:31.379Z",
  "order": [
   "finance",
   "credit",
@@ -159,7 +159,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 43,
+   "matching": 44,
    "picks": [
     {
      "title": "Strategy Analyst in Chennai, Delhi, Kolkata, Mumbai, Bangalore",
@@ -5341,6 +5341,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://southasiacareers.deloitte.com/job/Mumbai-I-Think-Consultant-Strategy-Consultant-Mumbai-Operations%2C-Industry-&-Domain-Solutions/61181244/": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 11
   }
  }
 }

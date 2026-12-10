@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 10 Dec, 01:52** (UK time) · **1018 open roles** at 545 firms · the radar checks every board about once an hour.
+Updated **Thu 10 Dec, 02:53** (UK time) · **1019 open roles** at 545 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 10 Dec, 01:42** · hourly scan · checked 100 boards · **0 new roles**
+**Thu 10 Dec, 02:45** · hourly scan · checked 100 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Wed 9 Dec, 23:41** (1: Finance 1); open it in the scan log below.
+### Consulting CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| — | [Consultant / Strategy Consultant / Mumbai / Operations, Industry & Domain Solutions](https://southasiacareers.deloitte.com/job/Mumbai-I-Think-Consultant-Strategy-Consultant-Mumbai-Operations%2C-Industry-&-Domain-Solutions/61181244/) | Deloitte India | Mumbai I Think |
 
 ## Top picks for each CV
 
@@ -38,7 +42,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [EYP-M&A Deals-Advance Analyst](https://www.linkedin.com/jobs/view/eyp-m-a-deals-advance-analyst-at-ey-4498460887) · EY · Pune City, Maharashtra, India · posted 2026-12-07
 2. [Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate](https://www.linkedin.com/jobs/view/assurance-financial-markets-valuation-private-equity-private-credit-associate-at-pwc-acceleration-center-india-4491920264) · PwC Acceleration Center India · Kolkata, West Bengal, India · posted 2026-11-20
 
-**Consulting CV** (43 matching)
+**Consulting CV** (44 matching)
 
 1. [Strategy Analyst in Chennai, Delhi, Kolkata, Mumbai, Bangalore](https://www.linkedin.com/jobs/view/strategy-analyst-in-chennai-delhi-kolkata-mumbai-bangalore-at-honhr-4499216106) · HONHR · Greater Kolkata Area · posted 2026-12-07
 2. [Associate Strategy Analyst [T500-31313]](https://www.linkedin.com/jobs/view/associate-strategy-analyst-t500-31313-at-officeworks-gcc-india-4499259035) · Officeworks GCC India · Bengaluru, Karnataka, India · posted 2026-12-07
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 10 December
+
+<details>
+<summary><b>02:45</b> · hourly scan · <b>1 new</b> → Consulting 1</summary>
+
+#### Consulting CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| — | [Consultant / Strategy Consultant / Mumbai / Operations, Industry & Domain Solutions](https://southasiacareers.deloitte.com/job/Mumbai-I-Think-Consultant-Strategy-Consultant-Mumbai-Operations%2C-Industry-&-Domain-Solutions/61181244/) | Deloitte India | Mumbai I Think |
+
+</details>
 
 <sub>Nothing new at: 01:42, 00:43</sub>
 
@@ -1623,11 +1638,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 04:42, 03:38, 02:39</sub>
+<sub>Nothing new at: 04:42, 03:38</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (432)](#finance-fpa-cv-432) · [Credit (236)](#credit-cv-236) · [Equity (75)](#equity-cv-75) · [Investment (119)](#investment-ib--pe-cv-119) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
+Everything matched so far, newest first within each CV: [Finance (432)](#finance-fpa-cv-432) · [Credit (236)](#credit-cv-236) · [Equity (75)](#equity-cv-75) · [Investment (119)](#investment-ib--pe-cv-119) · [Consulting (41)](#consulting-cv-41) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
 
 ### Finance (FP&A) CV: 432
 
@@ -2511,10 +2526,11 @@ Everything matched so far, newest first within each CV: [Finance (432)](#finance
 | 2026-11-07 | [Consultant, Valuation Services](https://www.linkedin.com/jobs/view/consultant-valuation-services-at-kroll-4469776072) | Kroll | Mumbai Metropolitan Region |
 | — | [Associate/Senior Associate, Private Equity Capital Solutions (Based in New York)](https://jobs.temasek.com.sg/job/New-York-AssociateSenior-Associate%2C-Private-Equity-Capital-Solutions-%28Based-in-New-York%29-NY-10152/1374510657/) | Temasek |  |
 
-### Consulting CV: 40
+### Consulting CV: 41
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| — | [Consultant / Strategy Consultant / Mumbai / Operations, Industry & Domain Solutions](https://southasiacareers.deloitte.com/job/Mumbai-I-Think-Consultant-Strategy-Consultant-Mumbai-Operations%2C-Industry-&-Domain-Solutions/61181244/) | Deloitte India | Mumbai I Think |
 | 2026-12-07 | [Strategy Analyst in Chennai, Delhi, Kolkata, Mumbai, Bangalore](https://www.linkedin.com/jobs/view/strategy-analyst-in-chennai-delhi-kolkata-mumbai-bangalore-at-honhr-4499216106) | HONHR | Greater Kolkata Area |
 | 2026-12-07 | [Associate Strategy Analyst [T500-31313]](https://www.linkedin.com/jobs/view/associate-strategy-analyst-t500-31313-at-officeworks-gcc-india-4499259035) | Officeworks GCC India | Bengaluru, Karnataka, India |
 | 2026-12-07 | [Consultant -Finance Transformation Bangalore](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052655) | KPMG India | Bangalore, Karnataka, India |

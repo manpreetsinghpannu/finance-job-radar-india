@@ -1642,4 +1642,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-berean-global-finance-4498305976 | BEREAN Global Finance | Finance Analyst | Chennai, Tamil Nadu, India | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-combined-freight-forwarders-4499625550 | Combined Freight Forwarders | Financial Analyst | Chennai, Tamil Nadu, India | posted: 2026-12-09 | note: via LinkedIn
 
+- [ ] https://southasiacareers.deloitte.com/job/Mumbai-I-Think-Consultant-Strategy-Consultant-Mumbai-Operations%2C-Industry-&-Domain-Solutions/61181244/ | Deloitte India | Consultant / Strategy Consultant / Mumbai / Operations, Industry & Domain Solutions | Mumbai I Think
+
 ## Processed
