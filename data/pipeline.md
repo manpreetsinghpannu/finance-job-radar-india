@@ -1645,5 +1645,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://southasiacareers.deloitte.com/job/Mumbai-I-Think-Consultant-Strategy-Consultant-Mumbai-Operations%2C-Industry-&-Domain-Solutions/61181244/ | Deloitte India | Consultant / Strategy Consultant / Mumbai / Operations, Industry & Domain Solutions | Mumbai I Think
 - [ ] https://www.linkedin.com/jobs/view/trading-analyst-at-pipraiser-4498373136 | Pipraiser | Trading Analyst | India | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-collections-analyst-night-shift-at-oracle-4499362141 | Oracle | Credit & Collections Analyst_ Night Shift | Bengaluru, Karnataka, India | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4498376313 | Intellectual Capital HR Consulting Pvt. Ltd. | Investment Banking Analyst | Mumbai, Maharashtra, India | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-vignim-consulting-pvt-ltd-4498392068 | Vignim Consulting pvt ltd | Risk Analyst | Ahmedabad, Gujarat, India | posted: 2026-12-10 | note: via LinkedIn
 
 ## Processed

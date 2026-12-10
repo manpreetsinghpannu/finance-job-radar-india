@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T06:52:31.701Z",
+ "generated_at": "2026-12-10T07:18:25.837Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 169,
+   "matching": 170,
    "picks": [
     {
      "title": "Quant Model Risk Analyst/Associate - Counterparty Credit Risk",
@@ -126,7 +126,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 89,
+   "matching": 90,
    "picks": [
     {
      "title": "EYP-M&A Deals-Advance Analyst",
@@ -471,11 +471,6 @@
    "id": "real_estate",
    "cv": "Real Estate CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-4-at-hp-4488842916": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-4-corp-fp-a-at-oracle-4487140993": {
    "id": "finance",
@@ -5353,6 +5348,16 @@
    "score": 0
   },
   "https://www.linkedin.com/jobs/view/credit-collections-analyst-night-shift-at-oracle-4499362141": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4498376313": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/risk-analyst-at-vignim-consulting-pvt-ltd-4498392068": {
    "id": "credit",
    "cv": "Credit CV",
    "score": 12
