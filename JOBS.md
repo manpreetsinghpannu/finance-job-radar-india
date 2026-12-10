@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 10 Dec, 02:53** (UK time) · **1019 open roles** at 545 firms · the radar checks every board about once an hour.
+Updated **Thu 10 Dec, 03:54** (UK time) · **1019 open roles** at 545 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 10 Dec, 02:45** · hourly scan · checked 100 boards · **1 new role**
+**Thu 10 Dec, 03:41** · hourly scan · checked 100 boards · **0 new roles**
 
-### Consulting CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| — | [Consultant / Strategy Consultant / Mumbai / Operations, Industry & Domain Solutions](https://southasiacareers.deloitte.com/job/Mumbai-I-Think-Consultant-Strategy-Consultant-Mumbai-Operations%2C-Industry-&-Domain-Solutions/61181244/) | Deloitte India | Mumbai I Think |
+Nothing new this time. The last scan that found something was **Thu 10 Dec, 02:45** (1: Consulting 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 10 December
+
+<sub>Nothing new at: 03:41</sub>
 
 <details>
 <summary><b>02:45</b> · hourly scan · <b>1 new</b> → Consulting 1</summary>
@@ -1638,7 +1636,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 04:42, 03:38</sub>
+<sub>Nothing new at: 04:42</sub>
 
 ## All open roles by CV
 
