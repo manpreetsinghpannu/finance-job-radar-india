@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 10 Dec, 17:50** (UK time) · **1033 open roles** at 548 firms · the radar checks every board about once an hour.
+Updated **Thu 10 Dec, 18:50** (UK time) · **1035 open roles** at 548 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,25 +10,21 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 10 Dec, 17:41** · hourly scan · checked 100 boards · **2 new roles**
+**Thu 10 Dec, 18:42** · hourly scan · checked 100 boards · **3 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-10 | [FP&A Specialist](https://www.linkedin.com/jobs/view/fp-a-specialist-at-cbre-4500851595) | CBRE | Hyderabad, Telangana, India |
-
-### Investment (IB / PE) CV: 1
+### Finance (FP&A) CV: 3
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-10 | [Deals Advisory - Tangible Valuation - Associate](https://www.linkedin.com/jobs/view/deals-advisory-tangible-valuation-associate-at-pwc-acceleration-center-india-4498779035) | PwC Acceleration Center India | Kolkata, West Bengal, India |
+| 2026-12-10 | [Financial Analyst II, Amazon Quick Commerce Operation finance](https://www.linkedin.com/jobs/view/financial-analyst-ii-amazon-quick-commerce-operation-finance-at-amazon-4500888574) | Amazon | Bengaluru, Karnataka, India |
+| 2026-12-10 | [Financial Analyst I](https://www.linkedin.com/jobs/view/financial-analyst-i-at-ecolab-4500882031) | Ecolab | Pune/Pimpri-Chinchwad Area |
+| 2026-12-10 | [Functional P&L Finance Business Partner - VOIS](https://www.linkedin.com/jobs/view/functional-p-l-finance-business-partner-vois-at-vois-4498757566) | VOIS | Pune Division, Maharashtra, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (343 matching)
+**Finance (FP&A) CV** (346 matching)
 
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
@@ -68,6 +64,19 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 10 December
+
+<details>
+<summary><b>18:42</b> · hourly scan · <b>3 new</b> → Finance 3</summary>
+
+#### Finance (FP&A) CV: 3
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-10 | [Financial Analyst II, Amazon Quick Commerce Operation finance](https://www.linkedin.com/jobs/view/financial-analyst-ii-amazon-quick-commerce-operation-finance-at-amazon-4500888574) | Amazon | Bengaluru, Karnataka, India |
+| 2026-12-10 | [Financial Analyst I](https://www.linkedin.com/jobs/view/financial-analyst-i-at-ecolab-4500882031) | Ecolab | Pune/Pimpri-Chinchwad Area |
+| 2026-12-10 | [Functional P&L Finance Business Partner - VOIS](https://www.linkedin.com/jobs/view/functional-p-l-finance-business-partner-vois-at-vois-4498757566) | VOIS | Pune Division, Maharashtra, India |
+
+</details>
 
 <details>
 <summary><b>17:41</b> · hourly scan · <b>2 new</b> → Finance 1 · Investment 1</summary>
@@ -252,18 +261,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>05:43</b> · hourly scan · <b>1 new</b> → Other 1</summary>
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-10 | [Trading Analyst](https://www.linkedin.com/jobs/view/trading-analyst-at-pipraiser-4498373136) | Pipraiser | India |
-
-</details>
-
-<sub>Nothing new at: 04:41, 03:41</sub>
+<sub>Nothing new at: 05:43, 04:41, 03:41</sub>
 
 <details>
 <summary><b>02:45</b> · hourly scan · <b>1 new</b> → Consulting 1</summary>
@@ -1634,13 +1632,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 21:40, 20:42, 19:41, 18:41</sub>
+<sub>Nothing new at: 21:40, 20:42, 19:41</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (436)](#finance-fpa-cv-436) · [Credit (241)](#credit-cv-241) · [Equity (74)](#equity-cv-74) · [Investment (123)](#investment-ib--pe-cv-123) · [Consulting (41)](#consulting-cv-41) · [Real Estate (25)](#real-estate-cv-25) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (42)](#other-fits-no-cv-closely-may-still-be-worth-a-look-42)
+Everything matched so far, newest first within each CV: [Finance (439)](#finance-fpa-cv-439) · [Credit (241)](#credit-cv-241) · [Equity (74)](#equity-cv-74) · [Investment (123)](#investment-ib--pe-cv-123) · [Consulting (41)](#consulting-cv-41) · [Real Estate (25)](#real-estate-cv-25) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
 
-### Finance (FP&A) CV: 436
+### Finance (FP&A) CV: 439
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1652,6 +1650,9 @@ Everything matched so far, newest first within each CV: [Finance (436)](#finance
 | 2026-12-10 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-ujjivan-small-finance-bank-4500624565) | Ujjivan Small Finance Bank | Noida, Uttar Pradesh, India |
 | 2026-12-10 | [Corporate Financial Analyst](https://www.linkedin.com/jobs/view/corporate-financial-analyst-at-ujjivan-small-finance-bank-4500639188) | Ujjivan Small Finance Bank | Bengaluru, Karnataka, India |
 | 2026-12-10 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-amphenol-interconnect-india-pvt-ltd-4498749334) | Amphenol Interconnect India Pvt. Ltd. | Hyderabad, Telangana, India |
+| 2026-12-10 | [Financial Analyst II, Amazon Quick Commerce Operation finance](https://www.linkedin.com/jobs/view/financial-analyst-ii-amazon-quick-commerce-operation-finance-at-amazon-4500888574) | Amazon | Bengaluru, Karnataka, India |
+| 2026-12-10 | [Financial Analyst I](https://www.linkedin.com/jobs/view/financial-analyst-i-at-ecolab-4500882031) | Ecolab | Pune/Pimpri-Chinchwad Area |
+| 2026-12-10 | [Functional P&L Finance Business Partner - VOIS](https://www.linkedin.com/jobs/view/functional-p-l-finance-business-partner-vois-at-vois-4498757566) | VOIS | Pune Division, Maharashtra, India |
 | 2026-12-10 | [Analyst Treasury](https://www.linkedin.com/jobs/view/analyst-treasury-at-dentsu-4499652343) | dentsu | Bengaluru, Karnataka, India |
 | 2026-12-10 | [Financial Controller - PROD SUPPORT & LGR CONTROL -Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210775363) | JPMorgan Chase | Bengaluru, Karnataka, India |
 | 2026-12-10 | [Financial Planning & Analysis Specialist](https://www.linkedin.com/jobs/view/financial-planning-analysis-specialist-at-abb-4500800072) | ABB | Bengaluru East, Karnataka, India |
@@ -2666,11 +2667,10 @@ Everything matched so far, newest first within each CV: [Finance (436)](#finance
 | — | [Associate, Fund Accounting ( Strategic Partnership)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Fund-Accounting---Strategic-Partnership-_R8560) | Ares Management | Mumbai, India |
 | 2026-11-05 | [Fund Accounting Analyst](https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Fund-Accounting-Analyst_261001424) | Citi | Pune Maharashtra India |
 
-### Other (fits no CV closely, may still be worth a look): 42
+### Other (fits no CV closely, may still be worth a look): 41
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-10 | [Trading Analyst](https://www.linkedin.com/jobs/view/trading-analyst-at-pipraiser-4498373136) | Pipraiser | India |
 | 2026-12-09 | [Valuations / Pricing, Associate 2](https://www.linkedin.com/jobs/view/valuations-pricing-associate-2-at-state-street-4500236272) | State Street | Pune Division, Maharashtra, India |
 | 2026-12-09 | [Specialist, OPS Data Management & Quantitative Analysis](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/83948) | BNY | Pune, MH, India |
 | 2026-12-09 | [Specialist, OPS Data Management & Quantitative Analysis II](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/83951) | BNY | Pune, MH, India |
@@ -2720,6 +2720,7 @@ Everything matched so far, newest first within each CV: [Finance (436)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 10 Dec, 18:45 | Trading Analyst | Pipraiser |
 | Thu 10 Dec, 17:48 | Corporate Credit Analyst | Capup Financial Services Private Limited |
 | Thu 10 Dec, 16:47 | Accountant | NES Fircroft |
 | Thu 10 Dec, 16:42 | Institutional Equity Research Analyst- Defence | MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED |
@@ -2840,6 +2841,5 @@ Everything matched so far, newest first within each CV: [Finance (436)](#finance
 | Fri 4 Dec, 01:43 | Associate, Fund Accounting (Alternative Credit) | Ares Management |
 | Thu 3 Dec, 23:45 | Research Analyst | Oakwiz Capital LLP |
 | Thu 3 Dec, 19:43 | Credit Analyst - Working Capital | ecH-aaR Manpower Solutions |
-| Thu 3 Dec, 18:46 | Associate - Investment Banking | Emkay Global Financial Services Ltd |
 
 </details>

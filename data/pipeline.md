@@ -1679,5 +1679,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-execution-at-moneylicious-investments-and-consulting-services-private-limited-4500824523 | MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED | Investment Banking -Execution | Mumbai, Maharashtra, India | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/fp-a-specialist-at-cbre-4500851595 | CBRE | FP&A Specialist | Hyderabad, Telangana, India | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/deals-advisory-tangible-valuation-associate-at-pwc-acceleration-center-india-4498779035 | PwC Acceleration Center India | Deals Advisory - Tangible Valuation - Associate | Kolkata, West Bengal, India | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-ii-amazon-quick-commerce-operation-finance-at-amazon-4500888574 | Amazon | Financial Analyst II, Amazon Quick Commerce Operation finance | Bengaluru, Karnataka, India | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/functional-p-l-finance-business-partner-vois-at-vois-4498757566 | VOIS | Functional P&L Finance Business Partner - VOIS | Pune Division, Maharashtra, India | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-i-at-ecolab-4500882031 | Ecolab | Financial Analyst I | Pune/Pimpri-Chinchwad Area | posted: 2026-12-10 | note: via LinkedIn
 
 ## Processed
