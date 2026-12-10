@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T09:49:47.218Z",
+ "generated_at": "2026-12-10T10:53:02.111Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 336,
+   "matching": 334,
    "picks": [
     {
      "title": "Financial Planning & Analysis (FP&A)",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 171,
+   "matching": 172,
    "picks": [
     {
      "title": "Quant Model Risk Analyst/Associate - Counterparty Credit Risk",
@@ -661,11 +661,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/risk-reporting-analyst-%E2%80%93-alternative-investments-portfolio-analytics-excel-sql-at-synechron-4488314129": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/analyst-treasury-at-mckinsey-company-4463606112": {
    "id": "finance",
@@ -4942,11 +4937,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-qs-quacquarelli-symonds-4497435016": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 19
-  },
   "https://www.linkedin.com/jobs/view/credit-analyst-at-a-r-a-j-associates-llp-4497414208": {
    "id": "credit",
    "cv": "Credit CV",
@@ -5317,11 +5307,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/finance-analyst-at-berean-global-finance-4498305976": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-combined-freight-forwarders-4499625550": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5371,6 +5356,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 18
+  },
+  "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279825": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
   }
  }
 }

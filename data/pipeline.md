@@ -1654,4 +1654,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Chennai-DBIL/Associate--Credit-Portfolio-Management--Risk-Management-Group_WD90933 | DBS Bank | Analyst, Credit Portfolio Management, Risk Management Group | Chennai-DBIL | posted: 2026-12-10
 
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279825 | Kotak Mahindra Bank | Credit Monitoring Executive_Comm. Bank HO & Support_0163_1288_1044292 | Mumbai, Maharashtra, India | posted: 2026-12-10
+
 ## Processed
