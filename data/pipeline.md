@@ -1677,5 +1677,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-amphenol-interconnect-india-pvt-ltd-4498749334 | Amphenol Interconnect India Pvt. Ltd. | Financial Planning Analyst | Hyderabad, Telangana, India | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/head-corporate-finance-strategic-investments-at-mask-tv-4498399554 | Mask TV | Head - Corporate Finance & Strategic Investments | Mumbai, Maharashtra, India | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-execution-at-moneylicious-investments-and-consulting-services-private-limited-4500824523 | MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED | Investment Banking -Execution | Mumbai, Maharashtra, India | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-specialist-at-cbre-4500851595 | CBRE | FP&A Specialist | Hyderabad, Telangana, India | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/deals-advisory-tangible-valuation-associate-at-pwc-acceleration-center-india-4498779035 | PwC Acceleration Center India | Deals Advisory - Tangible Valuation - Associate | Kolkata, West Bengal, India | posted: 2026-12-10 | note: via LinkedIn
 
 ## Processed
