@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T05:55:02.882Z",
+ "generated_at": "2026-12-10T06:52:31.701Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 168,
+   "matching": 169,
    "picks": [
     {
      "title": "Quant Model Risk Analyst/Associate - Counterparty Credit Risk",
@@ -5351,6 +5351,11 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/credit-collections-analyst-night-shift-at-oracle-4499362141": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
   }
  }
 }

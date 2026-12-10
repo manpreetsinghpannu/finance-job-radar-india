@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 10 Dec, 05:55** (UK time) · **1020 open roles** at 546 firms · the radar checks every board about once an hour.
+Updated **Thu 10 Dec, 06:52** (UK time) · **1021 open roles** at 546 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 10 Dec, 05:43** · hourly scan · checked 100 boards · **1 new role**
+**Thu 10 Dec, 06:42** · hourly scan · checked 100 boards · **1 new role**
 
-### Other (fits no CV closely, may still be worth a look): 1
+### Credit CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-10 | [Trading Analyst](https://www.linkedin.com/jobs/view/trading-analyst-at-pipraiser-4498373136) | Pipraiser | India |
+| 2026-12-09 | [Credit & Collections Analyst_ Night Shift](https://www.linkedin.com/jobs/view/credit-collections-analyst-night-shift-at-oracle-4499362141) | Oracle | Bengaluru, Karnataka, India |
 
 ## Top picks for each CV
 
@@ -27,7 +27,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Financial Planning & Analysis (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analysis-fp-a-at-finteger-global-4496464131) · Finteger Global · Bengaluru, Karnataka, India · posted 2026-12-07
 2. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 
-**Credit CV** (168 matching)
+**Credit CV** (169 matching)
 
 1. [Quant Model Risk Analyst/Associate - Counterparty Credit Risk](https://www.linkedin.com/jobs/view/quant-model-risk-analyst-associate-counterparty-credit-risk-at-jpmorganchase-4465924785) · JPMorganChase · Bengaluru, Karnataka, India · posted 2026-11-19
 2. [Counterparty Market Risk - Risk Analyst](https://www.linkedin.com/jobs/view/counterparty-market-risk-risk-analyst-at-ubs-4498669801) · UBS · Pune Division, Maharashtra, India · posted 2026-12-08
@@ -62,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 10 December
+
+<details>
+<summary><b>06:42</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-09 | [Credit & Collections Analyst_ Night Shift](https://www.linkedin.com/jobs/view/credit-collections-analyst-night-shift-at-oracle-4499362141) | Oracle | Bengaluru, Karnataka, India |
+
+</details>
 
 <details>
 <summary><b>05:43</b> · hourly scan · <b>1 new</b> → Other 1</summary>
@@ -1627,11 +1638,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 06:41</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (432)](#finance-fpa-cv-432) · [Credit (236)](#credit-cv-236) · [Equity (75)](#equity-cv-75) · [Investment (119)](#investment-ib--pe-cv-119) · [Consulting (41)](#consulting-cv-41) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (42)](#other-fits-no-cv-closely-may-still-be-worth-a-look-42)
+Everything matched so far, newest first within each CV: [Finance (432)](#finance-fpa-cv-432) · [Credit (237)](#credit-cv-237) · [Equity (75)](#equity-cv-75) · [Investment (119)](#investment-ib--pe-cv-119) · [Consulting (41)](#consulting-cv-41) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (42)](#other-fits-no-cv-closely-may-still-be-worth-a-look-42)
 
 ### Finance (FP&A) CV: 432
 
@@ -2070,7 +2079,7 @@ Everything matched so far, newest first within each CV: [Finance (432)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 236
+### Credit CV: 237
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2081,6 +2090,7 @@ Everything matched so far, newest first within each CV: [Finance (432)](#finance
 | 2026-12-09 | [Investment Risk Analyst](https://www.linkedin.com/jobs/view/investment-risk-analyst-at-franklin-templeton-4500262155) | Franklin Templeton | Greater Hyderabad Area |
 | 2026-12-09 | [Credit Process Assistant](https://www.linkedin.com/jobs/view/credit-process-assistant-at-fastrupees-4497938855) | FastRupees | Ahmedabad, Gujarat, India |
 | 2026-12-09 | [Associate, Specialist, Credit Analyst, Institutional Banking Group](https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Pune-DBIL/Associate--Specialist--Credit-Analyst--Institutional-Banking-Group_WD91603) | DBS Bank | Pune-DBIL |
+| 2026-12-09 | [Credit & Collections Analyst_ Night Shift](https://www.linkedin.com/jobs/view/credit-collections-analyst-night-shift-at-oracle-4499362141) | Oracle | Bengaluru, Karnataka, India |
 | 2026-12-09 | [Credit associate - Homeloan/LAP - 7 LPA](https://www.linkedin.com/jobs/view/credit-associate-homeloan-lap-7-lpa-4497923325) | Hirehelmet | Mumbai, Maharashtra, India |
 | 2026-12-08 | [Counterparty Market Risk - Risk Analyst](https://www.linkedin.com/jobs/view/counterparty-market-risk-risk-analyst-at-ubs-4498669801) | UBS | Pune Division, Maharashtra, India |
 | 2026-12-08 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-a-r-a-j-associates-llp-4497414208) | A R A J & Associates LLP | Delhi, India |
