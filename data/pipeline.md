@@ -1673,4 +1673,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/analyst-treasury-at-dentsu-4499652343 | dentsu | Analyst Treasury | Bengaluru, Karnataka, India | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/associate-asset-management-data-vendor-at-bnp-paribas-4498705879 | BNP Paribas | Associate - Asset Management Data Vendor | Mumbai, Maharashtra, India | posted: 2026-12-10 | note: via LinkedIn
 
+- [ ] https://southasiacareers.deloitte.com/job/Mumbai-Consultant-GBS-Strategy-&-Ops-Mumbai-Finance-Transformation-Global-Business-Services/62274244/ | Deloitte India | Consultant / GBS Strategy & Ops / Mumbai / Finance Transformation / Global Business Services | Mumbai
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-amphenol-interconnect-india-pvt-ltd-4498749334 | Amphenol Interconnect India Pvt. Ltd. | Financial Planning Analyst | Hyderabad, Telangana, India | posted: 2026-12-10 | note: via LinkedIn
+
 ## Processed
