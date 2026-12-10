@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T08:52:16.651Z",
+ "generated_at": "2026-12-10T09:49:47.218Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 170,
+   "matching": 171,
    "picks": [
     {
      "title": "Quant Model Risk Analyst/Associate - Counterparty Credit Risk",
@@ -966,11 +966,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 6
-  },
-  "https://www.linkedin.com/jobs/view/analyst-controlling-finance-business-partner-at-harman-india-4488507879": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/credit-research-banking-analyst-at-acuity-analytics-4480033723": {
    "id": "credit",
@@ -5370,6 +5365,11 @@
   "https://www.linkedin.com/jobs/view/valuation-analyst-at-sigmavalue-4498395503": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
+   "score": 18
+  },
+  "https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Chennai-DBIL/Associate--Credit-Portfolio-Management--Risk-Management-Group_WD90933": {
+   "id": "credit",
+   "cv": "Credit CV",
    "score": 18
   }
  }

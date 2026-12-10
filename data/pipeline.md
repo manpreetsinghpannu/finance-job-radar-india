@@ -1652,4 +1652,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-analyst-at-mycpe-one-4500674102 | MYCPE ONE | Investment Analyst | Ahmedabad, Gujarat, India | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/valuation-analyst-at-sigmavalue-4498395503 | SigmaValue | Valuation Analyst | Pune/Pimpri-Chinchwad Area | posted: 2026-12-10 | note: via LinkedIn
 
+- [ ] https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Chennai-DBIL/Associate--Credit-Portfolio-Management--Risk-Management-Group_WD90933 | DBS Bank | Analyst, Credit Portfolio Management, Risk Management Group | Chennai-DBIL | posted: 2026-12-10
+
 ## Processed
