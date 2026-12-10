@@ -1648,4 +1648,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4498376313 | Intellectual Capital HR Consulting Pvt. Ltd. | Investment Banking Analyst | Mumbai, Maharashtra, India | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-vignim-consulting-pvt-ltd-4498392068 | Vignim Consulting pvt ltd | Risk Analyst | Ahmedabad, Gujarat, India | posted: 2026-12-10 | note: via LinkedIn
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210775363 | JPMorgan Chase | Financial Controller - PROD SUPPORT & LGR CONTROL -Associate | Bengaluru, Karnataka, India | posted: 2026-12-10
+
 ## Processed

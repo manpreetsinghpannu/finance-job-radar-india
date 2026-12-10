@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T07:18:25.837Z",
+ "generated_at": "2026-12-10T07:52:37.085Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 335,
+   "matching": 336,
    "picks": [
     {
      "title": "Financial Planning & Analysis (FP&A)",
@@ -341,11 +341,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": -5
-  },
-  "https://www.linkedin.com/jobs/view/credit-officer-housing-tamil-nadu-kerala-at-ujjivan-small-finance-bank-4488490001": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 1
   },
   "https://www.linkedin.com/jobs/view/credit-officer-at-abc-aditya-birla-housing-finance-limited-4463366436": {
    "id": "credit",
@@ -5361,6 +5356,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 12
+  },
+  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210775363": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
   }
  }
 }
