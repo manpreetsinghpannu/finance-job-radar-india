@@ -1660,4 +1660,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-analysis-specialist-at-abb-4500800072 | ABB | Financial Planning & Analysis Specialist | Bengaluru East, Karnataka, India | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/counterparty-risk-officer-at-bnp-paribas-4500406867 | BNP Paribas | Counterparty Risk Officer | Bengaluru, Karnataka, India | posted: 2026-12-09 | note: via LinkedIn
 
+- [ ] https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30040699 | KPMG India | Swiss-FS Asset Management- Executive-GGN | Gurgaon, Haryana, India | posted: 2026-12-10
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-cost-accounting-at-hp-4500803481 | HP | Financial Analyst-Cost Accounting | Bengaluru, Karnataka, India | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-ujjivan-small-finance-bank-4500624565 | Ujjivan Small Finance Bank | Financial Analyst | Noida, Uttar Pradesh, India | posted: 2026-12-10 | note: via LinkedIn
+
 ## Processed
