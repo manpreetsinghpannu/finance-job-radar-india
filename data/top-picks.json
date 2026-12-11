@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T23:53:52.368Z",
+ "generated_at": "2026-12-11T00:18:46.997Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 345,
+   "matching": 322,
    "picks": [
     {
      "title": "Financial Analyst - FP&A-US shift",
@@ -57,20 +57,18 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 173,
+   "matching": 160,
    "picks": [
     {
-     "title": "Quant Model Risk Analyst/Associate - Counterparty Credit Risk",
+     "title": "Wholesale Credit Risk EMEA Associate - Technology, Media & Telecoms",
      "company": "JPMorganChase",
-     "location": "Bengaluru, Karnataka, India",
-     "posted": "2026-11-19",
-     "url": "https://www.linkedin.com/jobs/view/quant-model-risk-analyst-associate-counterparty-credit-risk-at-jpmorganchase-4465924785",
-     "score": 26,
+     "location": "Mumbai, Maharashtra, India",
+     "posted": "2026-11-22",
+     "url": "https://www.linkedin.com/jobs/view/wholesale-credit-risk-emea-associate-technology-media-telecoms-at-jpmorganchase-4449914663",
+     "score": 22,
      "why": [
       "Credit Risk",
-      "Risk Analyst",
-      "Counterparty",
-      "Model Risk"
+      "Wholesale Credit"
      ],
      "sponsor": null
     },
@@ -93,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 72,
+   "matching": 71,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -126,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 94,
+   "matching": 88,
    "picks": [
     {
      "title": "Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate",
@@ -159,7 +157,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 46,
+   "matching": 43,
    "picks": [
     {
      "title": "Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739",
@@ -190,7 +188,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 57,
+   "matching": 55,
    "picks": [
     {
      "title": "Property Research Analyst",
@@ -221,7 +219,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 51,
+   "matching": 47,
    "picks": [
     {
      "title": "Associate _Fund Accounting / UK Shift / Gurgaon",
