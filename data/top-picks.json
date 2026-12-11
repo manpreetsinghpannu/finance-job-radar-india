@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T09:52:49.369Z",
+ "generated_at": "2026-12-11T10:52:06.195Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 324,
+   "matching": 325,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -5433,6 +5433,11 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 28
+  },
+  "https://www.linkedin.com/jobs/view/associate-treasury-analyst-at-mitel-4499153016": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
   }
  }
 }
