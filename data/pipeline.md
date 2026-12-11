@@ -1708,4 +1708,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-indian-accounting-mohali-at-one-bcg-one-business-consulting-group-4500140210 | ONE BCG - ONE Business Consulting Group | Financial Analyst - Indian Accounting - Mohali | Sahibzada Ajit Singh Nagar, Punjab, India | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/specialist-product-control-at-standard-chartered-india-4500143144 | Standard Chartered India | Specialist, Product Control | Bengaluru East, Karnataka, India | posted: 2026-12-11 | note: via LinkedIn
 
+- [ ] https://careers.ey.com/ey/job/Bengaluru-FS-RC-MS-EY-COMPLY-and-RVS-Private-Equity-Fund-Accounting-Senior_Bangalore-KA-560016/1465532533/ | EY | FS RC- MS EY COMPLY and RVS - Private Equity Fund Accounting- Senior_Bangalore | Bengaluru
+- [ ] https://careers.ey.com/ey/job/Bengaluru-FS-RC-MS-EY-COMPLY-and-RVS-Private-Equity-Fund-Accounting-Staff_Bangalore-KA-560016/1465533233/ | EY | FS RC-MS EY COMPLY and RVS - Private Equity Fund Accounting- Staff_Bangalore | Bengaluru
+- [ ] https://www.linkedin.com/jobs/view/market-risk-alm-jis159775-at-mm-management-consultant-4501324739 | MM Management Consultant | Market Risk & (ALM)-JIS159775 | Mumbai, Maharashtra, India | posted: 2026-12-11 | note: via LinkedIn
+
 ## Processed

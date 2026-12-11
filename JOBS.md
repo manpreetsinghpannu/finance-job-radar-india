@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 11 Dec, 13:52** (UK time) · **1036 open roles** at 554 firms · the radar checks every board about once an hour.
+Updated **Fri 11 Dec, 14:54** (UK time) · **1039 open roles** at 555 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,20 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 11 Dec, 13:42** · hourly scan · checked 100 boards · **2 new roles**
+**Fri 11 Dec, 14:43** · hourly scan · checked 100 boards · **3 new roles**
 
-### Finance (FP&A) CV: 2
+### Credit CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-11 | [Financial Analyst - Indian Accounting - Mohali](https://www.linkedin.com/jobs/view/financial-analyst-indian-accounting-mohali-at-one-bcg-one-business-consulting-group-4500140210) | ONE BCG - ONE Business Consulting Group | Sahibzada Ajit Singh Nagar, Punjab, India |
-| 2026-12-11 | [Specialist, Product Control](https://www.linkedin.com/jobs/view/specialist-product-control-at-standard-chartered-india-4500143144) | Standard Chartered India | Bengaluru East, Karnataka, India |
+| 2026-12-11 | [Market Risk & (ALM)-JIS159775](https://www.linkedin.com/jobs/view/market-risk-alm-jis159775-at-mm-management-consultant-4501324739) | MM Management Consultant | Mumbai, Maharashtra, India |
+
+### Investment (IB / PE) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| — | [FS RC- MS EY COMPLY and RVS - Private Equity Fund Accounting- Senior_Bangalore](https://careers.ey.com/ey/job/Bengaluru-FS-RC-MS-EY-COMPLY-and-RVS-Private-Equity-Fund-Accounting-Senior_Bangalore-KA-560016/1465532533/) | EY | Bengaluru |
+| — | [FS RC-MS EY COMPLY and RVS - Private Equity Fund Accounting- Staff_Bangalore](https://careers.ey.com/ey/job/Bengaluru-FS-RC-MS-EY-COMPLY-and-RVS-Private-Equity-Fund-Accounting-Staff_Bangalore-KA-560016/1465533233/) | EY | Bengaluru |
 
 ## Top picks for each CV
 
@@ -28,17 +34,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683) · dentsu · Bengaluru, Karnataka, India · posted 2026-12-11
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-weir-4499132794) · Weir · Bengaluru, Karnataka, India · posted 2026-12-11
 
-**Credit CV** (164 matching)
+**Credit CV** (165 matching)
 
 1. [Wholesale Credit Risk EMEA Associate - Technology, Media & Telecoms](https://www.linkedin.com/jobs/view/wholesale-credit-risk-emea-associate-technology-media-telecoms-at-jpmorganchase-4449914663) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-22
 2. [Credit Research Analyst](https://www.linkedin.com/jobs/view/credit-research-analyst-at-lkp-securities-limited-4499138179) · LKP Securities Limited · Mumbai, Maharashtra, India · posted 2026-12-11
 
-**Equity CV** (77 matching)
+**Equity CV** (79 matching)
 
 1. [Sector Analyst, India Equity Research [Industrials, Metals and Energy]](https://www.linkedin.com/jobs/view/sector-analyst-india-equity-research-industrials-metals-and-energy-at-third-bridge-group-4500130134) · Third Bridge Group · Mumbai, Maharashtra, India · posted 2026-12-11
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4499126895) · CA Firm in Kolkata · Kolkata metropolitan area, West Bengal,  · posted 2026-12-11
 
-**Investment (IB / PE) CV** (89 matching)
+**Investment (IB / PE) CV** (91 matching)
 
 1. [Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate](https://www.linkedin.com/jobs/view/assurance-financial-markets-valuation-private-equity-private-credit-associate-at-pwc-acceleration-center-india-4491920264) · PwC Acceleration Center India · Kolkata, West Bengal, India · posted 2026-11-20
 2. [EYP-M&A Deals-Advance Analyst](https://www.linkedin.com/jobs/view/eyp-m-a-deals-advance-analyst-at-ey-4498460887) · EY · Pune City, Maharashtra, India · posted 2026-12-07
@@ -53,7 +59,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Property Research Analyst](https://www.linkedin.com/jobs/view/property-research-analyst-at-practomind-4498913397) · PractoMind · Bhubaneswar, Odisha, India · posted 2026-12-05
 2. [Credit Analyst_CORPORATE REAL ESTATE (CRE)_0140_4598_1111414](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278618) · Kotak Mahindra Bank · Delhi, India · posted 2026-12-04
 
-**Fund CV (written for India; tweak the header for UK roles)** (47 matching)
+**Fund CV (written for India; tweak the header for UK roles)** (49 matching)
 
 1. [Associate _Fund Accounting / UK Shift / Gurgaon](https://www.linkedin.com/jobs/view/associate-fund-accounting-uk-shift-gurgaon-at-acuity-analytics-4498726903) · Acuity Analytics · Gurugram, Haryana, India · posted 2026-12-10
 2. [Private Equity Fund Accounting - Associate II](https://www.linkedin.com/jobs/view/private-equity-fund-accounting-associate-ii-at-fundtec-4498387879) · Fundtec · Greater Bengaluru Area · posted 2026-12-10
@@ -63,6 +69,24 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 11 December
+
+<details>
+<summary><b>14:43</b> · hourly scan · <b>3 new</b> → Credit 1 · Investment 2</summary>
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-11 | [Market Risk & (ALM)-JIS159775](https://www.linkedin.com/jobs/view/market-risk-alm-jis159775-at-mm-management-consultant-4501324739) | MM Management Consultant | Mumbai, Maharashtra, India |
+
+#### Investment (IB / PE) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| — | [FS RC- MS EY COMPLY and RVS - Private Equity Fund Accounting- Senior_Bangalore](https://careers.ey.com/ey/job/Bengaluru-FS-RC-MS-EY-COMPLY-and-RVS-Private-Equity-Fund-Accounting-Senior_Bangalore-KA-560016/1465532533/) | EY | Bengaluru |
+| — | [FS RC-MS EY COMPLY and RVS - Private Equity Fund Accounting- Staff_Bangalore](https://careers.ey.com/ey/job/Bengaluru-FS-RC-MS-EY-COMPLY-and-RVS-Private-Equity-Fund-Accounting-Staff_Bangalore-KA-560016/1465533233/) | EY | Bengaluru |
+
+</details>
 
 <details>
 <summary><b>13:42</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -1632,20 +1656,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>14:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-04 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-jsvp-and-co-chartered-accountants-4496107801) | JSVP AND CO CHARTERED ACCOUNTANTS | Faridabad, Haryana, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (442)](#finance-fpa-cv-442) · [Credit (238)](#credit-cv-238) · [Equity (78)](#equity-cv-78) · [Investment (123)](#investment-ib--pe-cv-123) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
+Everything matched so far, newest first within each CV: [Finance (442)](#finance-fpa-cv-442) · [Credit (239)](#credit-cv-239) · [Equity (78)](#equity-cv-78) · [Investment (125)](#investment-ib--pe-cv-125) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
 
 ### Finance (FP&A) CV: 442
 
@@ -2094,7 +2107,7 @@ Everything matched so far, newest first within each CV: [Finance (442)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 238
+### Credit CV: 239
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2102,6 +2115,7 @@ Everything matched so far, newest first within each CV: [Finance (442)](#finance
 | 2026-12-11 | [Credit Analyst_SUPPORT SERVICES_0140_1314_1062713](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280035) | Kotak Mahindra Bank | Maharashtra, India |
 | 2026-12-11 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-northern-arc-capital-4500119120) | Northern Arc Capital | Chennai, Tamil Nadu, India |
 | 2026-12-11 | [Credit Risk Modelling Specialist](https://www.linkedin.com/jobs/view/credit-risk-modelling-specialist-4499792842) | Client of Anthroplace | Mumbai, Maharashtra, India |
+| 2026-12-11 | [Market Risk & (ALM)-JIS159775](https://www.linkedin.com/jobs/view/market-risk-alm-jis159775-at-mm-management-consultant-4501324739) | MM Management Consultant | Mumbai, Maharashtra, India |
 | 2026-12-11 | [An'yst, Credit Initiation](https://www.linkedin.com/jobs/view/an-yst-credit-initiation-at-standard-chartered-india-4500114208) | Standard Chartered India | Hyderabad, Telangana, India |
 | 2026-12-11 | [Credit Specialist](https://www.linkedin.com/jobs/view/credit-specialist-at-signify-4501352324) | Signify | Gurgaon, Haryana, India |
 | 2026-12-10 | [Analyst, Credit Portfolio Management, Risk Management Group](https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Chennai-DBIL/Associate--Credit-Portfolio-Management--Risk-Management-Group_WD90933) | DBS Bank | Chennai-DBIL |
@@ -2420,12 +2434,14 @@ Everything matched so far, newest first within each CV: [Finance (442)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 123
+### Investment (IB / PE) CV: 125
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-11 | [Investment Banking Associate](https://www.linkedin.com/jobs/view/investment-banking-associate-at-intellectual-capital-hr-consulting-pvt-ltd-4499129154) | Intellectual Capital HR Consulting Pvt. Ltd. | New Delhi, Delhi, India |
 | 2026-12-11 | [Fixed Income Valuation](https://www.linkedin.com/jobs/view/fixed-income-valuation-at-rightmatch-hr-services-private-limited-4499136378) | RightMatch HR Services Private Limited | Mumbai, Maharashtra, India |
+| — | [FS RC- MS EY COMPLY and RVS - Private Equity Fund Accounting- Senior_Bangalore](https://careers.ey.com/ey/job/Bengaluru-FS-RC-MS-EY-COMPLY-and-RVS-Private-Equity-Fund-Accounting-Senior_Bangalore-KA-560016/1465532533/) | EY | Bengaluru |
+| — | [FS RC-MS EY COMPLY and RVS - Private Equity Fund Accounting- Staff_Bangalore](https://careers.ey.com/ey/job/Bengaluru-FS-RC-MS-EY-COMPLY-and-RVS-Private-Equity-Fund-Accounting-Staff_Bangalore-KA-560016/1465533233/) | EY | Bengaluru |
 | 2026-12-11 | [Investment Associate](https://www.linkedin.com/jobs/view/investment-associate-at-lister-ventures-pvt-ltd-4498389723) | Lister Ventures Pvt Ltd | Chennai, Tamil Nadu, India |
 | 2026-12-10 | [Investment Banking Analyst](https://www.linkedin.com/jobs/view/investment-banking-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4498376313) | Intellectual Capital HR Consulting Pvt. Ltd. | Mumbai, Maharashtra, India |
 | 2026-12-10 | [Deals Advisory - Tangible Valuation - Associate](https://www.linkedin.com/jobs/view/deals-advisory-tangible-valuation-associate-at-pwc-acceleration-center-india-4498779035) | PwC Acceleration Center India | Kolkata, West Bengal, India |
@@ -2726,7 +2742,7 @@ Everything matched so far, newest first within each CV: [Finance (442)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>132 roles taken off the list because the firm closed the posting</summary>
+<summary>131 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2861,6 +2877,5 @@ Everything matched so far, newest first within each CV: [Finance (442)](#finance
 | Fri 4 Dec, 22:43 | Financial Analyst | TalenTeam |
 | Fri 4 Dec, 21:44 | Credit Portfolio Risk | Saaki Argus and Averil Consulting |
 | Fri 4 Dec, 19:44 | Risk Analyst Structured Finance | JPMorganChase |
-| Fri 4 Dec, 14:43 | Hedge Fund Accountant | Apex Group Ltd |
 
 </details>
