@@ -1702,5 +1702,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-4499126895 | CA Firm in Kolkata | Equity Research Analyst | Kolkata metropolitan area, West Bengal, India | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/associate-treasury-analyst-at-mitel-4499153016 | Mitel | Associate Treasury Analyst | Bengaluru East, Karnataka, India | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-consultbae-4500132409 | ConsultBae | Financial Planning Analyst | Mumbai, Maharashtra, India | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-weir-4499132794 | Weir | Commercial Finance Analyst | Bengaluru, Karnataka, India | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-specialist-at-signify-4501352324 | Signify | Credit Specialist | Gurgaon, Haryana, India | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-4500126939 | Elbee Securities Pvt. Ltd. | Equity Research Analyst | Kolkata metropolitan area, West Bengal, India | posted: 2026-12-11 | note: via LinkedIn
 
 ## Processed
