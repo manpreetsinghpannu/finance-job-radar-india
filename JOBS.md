@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 11 Dec, 19:53** (UK time) · **1040 open roles** at 551 firms · the radar checks every board about once an hour.
+Updated **Fri 11 Dec, 20:53** (UK time) · **1038 open roles** at 551 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,26 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 11 Dec, 19:42** · hourly scan · checked 100 boards · **4 new roles**
+**Fri 11 Dec, 20:43** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-11 | [Accountant](https://visa.wd5.myworkdayjobs.com/visa/job/IN---Bengaluru-India/Accountant_REF088429W) | Visa | IN - Bengaluru, India |
-| 2026-12-11 | [S4HANA Treasury implementation](https://www.linkedin.com/jobs/view/s4hana-treasury-implementation-at-infinite-computer-solutions-4500102989) | Infinite Computer Solutions | Bengaluru, Karnataka, India |
-
-### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-11 | [Investment Professional, Credit](https://mlp.eightfold.ai/careers/job/755960293155) | Millennium |  |
-
-### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-11 | [Investment Professional, Quant (Systematic)](https://mlp.eightfold.ai/careers/job/755960293156) | Millennium |  |
+Nothing new this time. The last scan that found something was **Fri 11 Dec, 19:42** (4: Finance 2 · Credit 1 · Other 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -75,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 11 December
+
+<sub>Nothing new at: 20:43</sub>
 
 <details>
 <summary><b>19:42</b> · hourly scan · <b>4 new</b> → Finance 2 · Credit 1 · Other 1</summary>
@@ -1669,13 +1654,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 4 December
 
-<sub>Nothing new at: 23:59, 22:42, 21:40, 20:42</sub>
+<sub>Nothing new at: 23:59, 22:42, 21:40</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (444)](#finance-fpa-cv-444) · [Credit (236)](#credit-cv-236) · [Equity (78)](#equity-cv-78) · [Investment (125)](#investment-ib--pe-cv-125) · [Consulting (40)](#consulting-cv-40) · [Real Estate (25)](#real-estate-cv-25) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (42)](#other-fits-no-cv-closely-may-still-be-worth-a-look-42)
+Everything matched so far, newest first within each CV: [Finance (442)](#finance-fpa-cv-442) · [Credit (236)](#credit-cv-236) · [Equity (78)](#equity-cv-78) · [Investment (125)](#investment-ib--pe-cv-125) · [Consulting (40)](#consulting-cv-40) · [Real Estate (25)](#real-estate-cv-25) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (42)](#other-fits-no-cv-closely-may-still-be-worth-a-look-42)
 
-### Finance (FP&A) CV: 444
+### Finance (FP&A) CV: 442
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2002,7 +1987,6 @@ Everything matched so far, newest first within each CV: [Finance (444)](#finance
 | 2026-11-19 | [Finance Analyst, Associate](https://www.linkedin.com/jobs/view/finance-analyst-associate-at-qualcomm-4475447116) | Qualcomm | Bengaluru, Karnataka, India |
 | 2026-11-19 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-siemens-digital-industries-software-4456894817) | Siemens Digital Industries Software | Pune Division, Maharashtra, India |
 | 2026-11-19 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-momentive-software-4439434672) | Momentive Software | Pune Division, Maharashtra, India |
-| 2026-11-19 | [Strategic Finance Analyst](https://www.linkedin.com/jobs/view/strategic-finance-analyst-at-jenoptik-4491391880) | JENOPTIK | Bengaluru, Karnataka, India |
 | 2026-11-19 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-4491616877) | Bajaj Finserv gold loan | Cuttack, Odisha, India |
 | 2026-11-19 | [Financial Planning & Analysis_SUPPORT SERVICES_0607_1314_1061164](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/276053) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | 2026-11-19 | [Associate FP&A](https://www.linkedin.com/jobs/view/associate-fp-a-at-revantage-a-blackstone-portfolio-company-4468206252) | Revantage, A Blackstone Portfolio Company | Bengaluru, Karnataka, India |
@@ -2094,7 +2078,6 @@ Everything matched so far, newest first within each CV: [Finance (444)](#finance
 | 2026-11-11 | [Corp FP&A - Financial Analyst](https://www.linkedin.com/jobs/view/corp-fp-a-financial-analyst-at-bottomline-4473742637) | Bottomline | Bengaluru, Karnataka, India |
 | 2026-11-11 | [Analyst FP&A](https://www.linkedin.com/jobs/view/analyst-fp-a-at-tryst-iit-bombay-4488214440) | TRYST IIT Bombay | Mumbai Metropolitan Region |
 | 2026-11-11 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-gallagher-mohan-4482054940) | Gallagher & Mohan | Delhi, India |
-| 2026-11-11 | [FP&A Associate](https://www.linkedin.com/jobs/view/fp-a-associate-at-fnz-4488228200) | FNZ | Gurugram, Haryana, India |
 | 2026-11-11 | [Associate - Financial Planning and Analysis](https://www.linkedin.com/jobs/view/associate-financial-planning-and-analysis-at-jpmorganchase-4489986133) | JPMorganChase | Bengaluru, Karnataka, India |
 | 2026-11-11 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-puma-energy-4471399584) | Puma Energy | Mumbai Metropolitan Region |
 | 2026-11-11 | [Financial Reporting Analyst](https://www.linkedin.com/jobs/view/financial-reporting-analyst-at-ups-4248971796) | UPS | Chennai, Tamil Nadu, India |
@@ -2758,10 +2741,12 @@ Everything matched so far, newest first within each CV: [Finance (444)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>137 roles taken off the list because the firm closed the posting</summary>
+<summary>139 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 11 Dec, 20:48 | Strategic Finance Analyst | JENOPTIK |
+| Fri 11 Dec, 20:44 | FP&A Associate | FNZ |
 | Fri 11 Dec, 19:44 | Supply Chain Financial Analyst | Aristocrat |
 | Fri 11 Dec, 18:47 | Equity Research Analyst (Industrial Goods) | Aviva India |
 | Fri 11 Dec, 18:47 | Credit Analyst_CORPORATE REAL ESTATE (CRE)_0140_4598_1111414 | Kotak Mahindra Bank |

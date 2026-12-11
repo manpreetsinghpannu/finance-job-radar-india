@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T19:53:55.173Z",
+ "generated_at": "2026-12-11T20:53:35.099Z",
  "order": [
   "finance",
   "credit",
@@ -717,11 +717,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/fp-a-associate-at-fnz-4488228200": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/analyst-credit-analysis-at-first-citizens-india-4489949406": {
    "id": "credit",
@@ -1896,11 +1891,6 @@
   "https://www.linkedin.com/jobs/view/credit-analyst-credit-initiation-at-standard-chartered-india-4492520698": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/strategic-finance-analyst-at-jenoptik-4491391880": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
    "score": 14
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-4491616877": {
