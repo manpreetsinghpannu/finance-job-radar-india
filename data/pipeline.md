@@ -1705,5 +1705,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-weir-4499132794 | Weir | Commercial Finance Analyst | Bengaluru, Karnataka, India | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-specialist-at-signify-4501352324 | Signify | Credit Specialist | Gurgaon, Haryana, India | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-4500126939 | Elbee Securities Pvt. Ltd. | Equity Research Analyst | Kolkata metropolitan area, West Bengal, India | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-indian-accounting-mohali-at-one-bcg-one-business-consulting-group-4500140210 | ONE BCG - ONE Business Consulting Group | Financial Analyst - Indian Accounting - Mohali | Sahibzada Ajit Singh Nagar, Punjab, India | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/specialist-product-control-at-standard-chartered-india-4500143144 | Standard Chartered India | Specialist, Product Control | Bengaluru East, Karnataka, India | posted: 2026-12-11 | note: via LinkedIn
 
 ## Processed
