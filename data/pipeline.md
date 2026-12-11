@@ -1696,5 +1696,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/accountant-4500656302 | The shelters ngo | Accountant | Kharar, Punjab, India | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-t500-31477-at-costco-it-4501328419 | Costco IT | Finance Analyst [T500-31477] | Hyderabad, Telangana, India | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-exsquare-allianze-4498717944 | Exsquare Allianze | Financial Analyst | Nashik, Maharashtra, India | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-research-analyst-at-lkp-securities-limited-4499138179 | LKP Securities Limited | Credit Research Analyst | Mumbai, Maharashtra, India | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fixed-income-valuation-at-rightmatch-hr-services-private-limited-4499136378 | RightMatch HR Services Private Limited | Fixed Income Valuation | Mumbai, Maharashtra, India | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/sector-analyst-india-equity-research-industrials-metals-and-energy-at-third-bridge-group-4500130134 | Third Bridge Group | Sector Analyst, India Equity Research [Industrials, Metals and Energy] | Mumbai, Maharashtra, India | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-4499126895 | CA Firm in Kolkata | Equity Research Analyst | Kolkata metropolitan area, West Bengal, India | posted: 2026-12-11 | note: via LinkedIn
 
 ## Processed

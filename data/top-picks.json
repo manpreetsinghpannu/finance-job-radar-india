@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T08:52:51.205Z",
+ "generated_at": "2026-12-11T09:52:49.369Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 163,
+   "matching": 164,
    "picks": [
     {
      "title": "Wholesale Credit Risk EMEA Associate - Technology, Media & Telecoms",
@@ -91,28 +91,28 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 73,
+   "matching": 76,
    "picks": [
     {
-     "title": "Equity Research Analyst",
-     "company": "DARKHORSESTOCKS",
-     "location": "India",
-     "posted": "2026-12-07",
-     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-at-darkhorsestocks-4496441081",
-     "score": 26,
+     "title": "Sector Analyst, India Equity Research [Industrials, Metals and Energy]",
+     "company": "Third Bridge Group",
+     "location": "Mumbai, Maharashtra, India",
+     "posted": "2026-12-11",
+     "url": "https://www.linkedin.com/jobs/view/sector-analyst-india-equity-research-industrials-metals-and-energy-at-third-bridge-group-4500130134",
+     "score": 29,
      "why": [
       "Equity Research",
-      "Research Analyst"
+      "Sector Analyst"
      ],
      "sponsor": null
     },
     {
      "title": "Equity Research Analyst",
-     "company": "TeamLease Edtech",
-     "location": "Delhi, India",
-     "posted": "2026-12-03",
-     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-at-teamlease-edtech-4497123910",
-     "score": 26,
+     "company": "CA Firm in Kolkata",
+     "location": "Kolkata metropolitan area, West Bengal, India",
+     "posted": "2026-12-11",
+     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-4499126895",
+     "score": 28,
      "why": [
       "Equity Research",
       "Research Analyst"
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 90,
+   "matching": 91,
    "picks": [
     {
      "title": "Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate",
@@ -188,7 +188,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 55,
+   "matching": 56,
    "picks": [
     {
      "title": "Property Research Analyst",
@@ -5413,6 +5413,26 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/credit-research-analyst-at-lkp-securities-limited-4499138179": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/fixed-income-valuation-at-rightmatch-hr-services-private-limited-4499136378": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/sector-analyst-india-equity-research-industrials-metals-and-energy-at-third-bridge-group-4500130134": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 29
+  },
+  "https://www.linkedin.com/jobs/view/equity-research-analyst-4499126895": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 28
   }
  }
 }
