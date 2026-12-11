@@ -1716,4 +1716,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-at-truenova-investment-pvt-ltd-4499181747 | TRUENOVA INVESTMENT PVT LTD | Equity Research Analyst | Mumbai, Maharashtra, India | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-hh-global-4501514071 | HH Global | Treasury Analyst | Mumbai, Maharashtra, India | posted: 2026-12-11 | note: via LinkedIn
 
+- [ ] https://visa.wd5.myworkdayjobs.com/visa/job/IN---Bengaluru-India/Accountant_REF088429W | Visa | Accountant | IN - Bengaluru, India | posted: 2026-12-11
+- [ ] https://mlp.eightfold.ai/careers/job/755960293155 | Millennium | Investment Professional, Credit | posted: 2026-12-11
+- [ ] https://mlp.eightfold.ai/careers/job/755960293156 | Millennium | Investment Professional, Quant (Systematic) | posted: 2026-12-11
+- [ ] https://www.linkedin.com/jobs/view/s4hana-treasury-implementation-at-infinite-computer-solutions-4500102989 | Infinite Computer Solutions | S4HANA Treasury implementation | Bengaluru, Karnataka, India | posted: 2026-12-11 | note: via LinkedIn
+
 ## Processed
