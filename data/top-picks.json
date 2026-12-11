@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T14:54:07.615Z",
+ "generated_at": "2026-12-11T15:14:28.586Z",
  "order": [
   "finance",
   "credit",
@@ -186,8 +186,21 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 55,
+   "matching": 56,
    "picks": [
+    {
+     "title": "Financial Analyst - Real Estate (Asset Management)",
+     "company": "RHC India",
+     "location": "Ahmedabad, Gujarat, India",
+     "posted": "2026-12-11",
+     "url": "https://www.linkedin.com/jobs/view/financial-analyst-real-estate-asset-management-at-rhc-india-4501374435",
+     "score": 22,
+     "why": [
+      "Real Estate",
+      "Asset Management"
+     ],
+     "sponsor": null
+    },
     {
      "title": "Property Research Analyst",
      "company": "PractoMind",
@@ -197,18 +210,6 @@
      "score": 16,
      "why": [
       "Property"
-     ],
-     "sponsor": null
-    },
-    {
-     "title": "Credit Analyst_CORPORATE REAL ESTATE (CRE)_0140_4598_1111414",
-     "company": "Kotak Mahindra Bank",
-     "location": "Delhi, India",
-     "posted": "2026-12-04",
-     "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278618",
-     "score": 16,
-     "why": [
-      "Real Estate"
      ],
      "sponsor": null
     }
@@ -636,11 +637,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/credit-analyst-at-russell-investments-4478861109": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-real-estate-underwriter-at-rhc-india-4489468442": {
    "id": "finance",
@@ -5267,11 +5263,6 @@
    "cv": "Consulting CV",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-amphenol-interconnect-india-pvt-ltd-4498749334": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/head-corporate-finance-strategic-investments-at-mask-tv-4498399554": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -5437,10 +5428,10 @@
    "cv": "Investment (IB / PE) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/market-risk-alm-jis159775-at-mm-management-consultant-4501324739": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
+  "https://www.linkedin.com/jobs/view/financial-analyst-real-estate-asset-management-at-rhc-india-4501374435": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 22
   }
  }
 }
