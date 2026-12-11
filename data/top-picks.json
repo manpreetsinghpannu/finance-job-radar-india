@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T21:52:21.455Z",
+ "generated_at": "2026-12-11T22:41:24.381Z",
  "order": [
   "finance",
   "credit",
@@ -89,7 +89,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 78,
+   "matching": 77,
    "picks": [
     {
      "title": "Sector Analyst, India Equity Research [Industrials, Metals and Energy]",
@@ -4617,11 +4617,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/quantitative-research-analyst-%E2%80%93-indian-equities-remote-%E2%80%93-stockfox-at-stockfox-4498468596": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 20
   },
   "https://www.linkedin.com/jobs/view/general-ledger-accountant-%E2%80%93-india-and-emea-at-iss-stoxx-4446898880": {
    "id": "finance",
