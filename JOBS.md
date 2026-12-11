@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 11 Dec, 00:53** (UK time) · **1027 open roles** at 544 firms · the radar checks every board about once an hour.
+Updated **Fri 11 Dec, 01:53** (UK time) · **1026 open roles** at 544 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 11 Dec, 00:43** · hourly scan · checked 100 boards · **0 new roles**
+**Fri 11 Dec, 01:43** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Thu 10 Dec, 18:42** (3: Finance 3); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 11 December
 
-<sub>Nothing new at: 00:43, 00:09</sub>
+<sub>Nothing new at: 01:43, 00:43, 00:09</sub>
 
 ### Thursday 10 December
 
@@ -1607,13 +1607,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 03:40, 02:40, 01:40</sub>
+<sub>Nothing new at: 03:40, 02:40</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (437)](#finance-fpa-cv-437) · [Credit (238)](#credit-cv-238) · [Equity (73)](#equity-cv-73) · [Investment (123)](#investment-ib--pe-cv-123) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
+Everything matched so far, newest first within each CV: [Finance (436)](#finance-fpa-cv-436) · [Credit (238)](#credit-cv-238) · [Equity (73)](#equity-cv-73) · [Investment (123)](#investment-ib--pe-cv-123) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
 
-### Finance (FP&A) CV: 437
+### Finance (FP&A) CV: 436
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2037,7 +2037,6 @@ Everything matched so far, newest first within each CV: [Finance (437)](#finance
 | 2026-11-10 | [Analyst - Treasury](https://www.linkedin.com/jobs/view/analyst-treasury-at-mckinsey-company-4463606112) | McKinsey & Company | Gurugram, Haryana, India |
 | 2026-11-10 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-bottomline-4489411522) | Bottomline | Bengaluru, Karnataka, India |
 | 2026-11-10 | [Specialist - FP&A](https://www.linkedin.com/jobs/view/specialist-fp-a-at-lennox-4454880841) | Lennox | Chennai, Tamil Nadu, India |
-| 2026-11-10 | [Corporate Dealer - TAG - Treasury](https://www.linkedin.com/jobs/view/corporate-dealer-tag-treasury-at-hdfc-bank-4487812690) | HDFC Bank | Hyderabad, Telangana, India |
 | 2026-11-09 | [Financial Planning & Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-signode-4488822866) | Signode | Greater Hyderabad Area |
 | 2026-11-09 | [Financial Analyst 4 Corp FP&A](https://www.linkedin.com/jobs/view/financial-analyst-4-corp-fp-a-at-oracle-4487140993) | Oracle | Bengaluru, Karnataka, India |
 | 2026-11-09 | [Finance Analyst-Techno-Functional Financial Analyst – Finance, AI & Advanced Analytics - 6+yrs exp](https://www.linkedin.com/jobs/view/finance-analyst-techno-functional-financial-analyst-%E2%80%93-finance-ai-advanced-analytics-6%2Byrs-exp-at-cisco-4472712125) | Cisco | Bengaluru, Karnataka, India |
@@ -2687,6 +2686,7 @@ Everything matched so far, newest first within each CV: [Finance (437)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 11 Dec, 01:45 | Corporate Dealer - TAG - Treasury | HDFC Bank |
 | Fri 11 Dec, 00:48 | Financial Risk Analyst | Swiss Re |
 | Thu 10 Dec, 22:48 | Strategy Consultant | MatchPoint |
 | Thu 10 Dec, 22:47 | Credit Officer-Housing | Ujjivan Small Finance Bank |
@@ -2813,6 +2813,5 @@ Everything matched so far, newest first within each CV: [Finance (437)](#finance
 | Fri 4 Dec, 04:45 | Equity Research Analyst | Allvest |
 | Fri 4 Dec, 02:43 | Associate , Investment Operations Specialist, SMA (Separately Managed Accounts) Solutions | BlackRock |
 | Fri 4 Dec, 02:41 | Stock Market Research Analyst | stockprompt.ai |
-| Fri 4 Dec, 01:43 | Associate, Fund Accounting (Alternative Credit) | Ares Management |
 
 </details>

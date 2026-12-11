@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T00:53:32.237Z",
+ "generated_at": "2026-12-11T01:53:42.665Z",
  "order": [
   "finance",
   "credit",
@@ -708,11 +708,6 @@
    "id": "consulting",
    "cv": "Consulting CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/corporate-dealer-tag-treasury-at-hdfc-bank-4487812690": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://morganstanley.eightfold.ai/careers?pid=549800787343&domain=morganstanley.com": {
    "id": "other",
