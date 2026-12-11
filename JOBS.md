@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 11 Dec, 01:53** (UK time) · **1026 open roles** at 544 firms · the radar checks every board about once an hour.
+Updated **Fri 11 Dec, 02:53** (UK time) · **1027 open roles** at 545 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 11 Dec, 01:43** · hourly scan · checked 100 boards · **0 new roles**
+**Fri 11 Dec, 02:43** · hourly scan · checked 100 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Thu 10 Dec, 18:42** (3: Finance 3); open it in the scan log below.
+### Equity CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-11 | [Equity Research Associate](https://www.linkedin.com/jobs/view/equity-research-associate-4498791874) | F&O Expert | Thane, Maharashtra, India |
 
 ## Top picks for each CV
 
@@ -28,7 +32,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Wholesale Credit Risk EMEA Associate - Technology, Media & Telecoms](https://www.linkedin.com/jobs/view/wholesale-credit-risk-emea-associate-technology-media-telecoms-at-jpmorganchase-4449914663) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-22
 2. [Counterparty Market Risk - Risk Analyst](https://www.linkedin.com/jobs/view/counterparty-market-risk-risk-analyst-at-ubs-4498669801) · UBS · Pune Division, Maharashtra, India · posted 2026-12-08
 
-**Equity CV** (71 matching)
+**Equity CV** (72 matching)
 
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-darkhorsestocks-4496441081) · DARKHORSESTOCKS · India · posted 2026-12-07
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-teamlease-edtech-4497123910) · TeamLease Edtech · Delhi, India · posted 2026-12-03
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 11 December
+
+<details>
+<summary><b>02:43</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
+
+#### Equity CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-11 | [Equity Research Associate](https://www.linkedin.com/jobs/view/equity-research-associate-4498791874) | F&O Expert | Thane, Maharashtra, India |
+
+</details>
 
 <sub>Nothing new at: 01:43, 00:43, 00:09</sub>
 
@@ -1607,11 +1622,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 03:40, 02:40</sub>
+<sub>Nothing new at: 03:40</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (436)](#finance-fpa-cv-436) · [Credit (238)](#credit-cv-238) · [Equity (73)](#equity-cv-73) · [Investment (123)](#investment-ib--pe-cv-123) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
+Everything matched so far, newest first within each CV: [Finance (436)](#finance-fpa-cv-436) · [Credit (238)](#credit-cv-238) · [Equity (74)](#equity-cv-74) · [Investment (123)](#investment-ib--pe-cv-123) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
 
 ### Finance (FP&A) CV: 436
 
@@ -2297,10 +2312,11 @@ Everything matched so far, newest first within each CV: [Finance (436)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 73
+### Equity CV: 74
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-11 | [Equity Research Associate](https://www.linkedin.com/jobs/view/equity-research-associate-4498791874) | F&O Expert | Thane, Maharashtra, India |
 | 2026-12-10 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-mycpe-one-4500674102) | MYCPE ONE | Ahmedabad, Gujarat, India |
 | 2026-12-09 | [Quant Research Analyst](https://www.linkedin.com/jobs/view/quant-research-analyst-at-neo-wealth-and-asset-management-4499312932) | Neo Wealth and Asset Management | Mumbai, Maharashtra, India |
 | 2026-12-09 | [Research Associate, GESS - Global Capability Center](https://www.linkedin.com/jobs/view/research-associate-gess-global-capability-center-at-alvarez-marsal-4500274393) | Alvarez & Marsal | Gurugram, Haryana, India |
@@ -2682,7 +2698,7 @@ Everything matched so far, newest first within each CV: [Finance (436)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>127 roles taken off the list because the firm closed the posting</summary>
+<summary>125 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2811,7 +2827,5 @@ Everything matched so far, newest first within each CV: [Finance (436)](#finance
 | Fri 4 Dec, 05:45 | Research Analyst | Weekday |
 | Fri 4 Dec, 05:44 | Investment and Valuation Associate (Fresher) | Hiteshi Infotech Pvt. Ltd. |
 | Fri 4 Dec, 04:45 | Equity Research Analyst | Allvest |
-| Fri 4 Dec, 02:43 | Associate , Investment Operations Specialist, SMA (Separately Managed Accounts) Solutions | BlackRock |
-| Fri 4 Dec, 02:41 | Stock Market Research Analyst | stockprompt.ai |
 
 </details>

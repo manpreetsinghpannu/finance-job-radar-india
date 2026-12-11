@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T01:53:42.665Z",
+ "generated_at": "2026-12-11T02:53:01.345Z",
  "order": [
   "finance",
   "credit",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 71,
+   "matching": 72,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -5378,6 +5378,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/equity-research-associate-4498791874": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 19
   }
  }
 }
