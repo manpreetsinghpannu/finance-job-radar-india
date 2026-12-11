@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 11 Dec, 05:12** (UK time) · **1027 open roles** at 546 firms · the radar checks every board about once an hour.
+Updated **Fri 11 Dec, 05:53** (UK time) · **1026 open roles** at 546 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 11 Dec, 05:03** · hourly scan · checked 100 boards · **1 new role**
+**Fri 11 Dec, 05:43** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-11 | [Treasury Desk officer](https://www.linkedin.com/jobs/view/treasury-desk-officer-at-yosan%C3%A9y-4499794537) | Yosanéy | Chennai, Tamil Nadu, India |
+Nothing new this time. The last scan that found something was **Fri 11 Dec, 05:03** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -27,7 +23,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Financial Analyst - FP&A-US shift](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783) · Fictiv · Greater Bengaluru Area · posted 2026-11-25
 2. [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) · Amazon · Hyderabad, Telangana, India · posted 2026-11-24
 
-**Credit CV** (160 matching)
+**Credit CV** (159 matching)
 
 1. [Wholesale Credit Risk EMEA Associate - Technology, Media & Telecoms](https://www.linkedin.com/jobs/view/wholesale-credit-risk-emea-associate-technology-media-telecoms-at-jpmorganchase-4449914663) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-22
 2. [Counterparty Market Risk - Risk Analyst](https://www.linkedin.com/jobs/view/counterparty-market-risk-risk-analyst-at-ubs-4498669801) · UBS · Pune Division, Maharashtra, India · posted 2026-12-08
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 11 December
+
+<sub>Nothing new at: 05:43</sub>
 
 <details>
 <summary><b>05:03</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1607,27 +1605,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>05:41</b> · hourly scan · <b>3 new</b> → Finance 2 · Credit 1</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-04 | [Contra Financial Analyst EMEA (m/f)](https://www.linkedin.com/jobs/view/contra-financial-analyst-emea-m-f-at-hp-4498281830) | HP | Bengaluru, Karnataka, India |
-| 2026-12-04 | [Chartered Accountant -( Finance & accounts, and Credit & Risk Analysis)](https://www.linkedin.com/jobs/view/chartered-accountant-finance-accounts-and-credit-risk-analysis-at-sree-murali-mohana-boiled-raw-rice-mill-private-limited-4495776352) | Sree Murali Mohana Boiled & Raw Rice Mill Private Limited | Kakinada, Andhra Pradesh, India |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-04 | [Credit Analyst_CORPORATE REAL ESTATE (CRE)_0140_4598_1111414](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278618) | Kotak Mahindra Bank | Delhi, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (436)](#finance-fpa-cv-436) · [Credit (238)](#credit-cv-238) · [Equity (74)](#equity-cv-74) · [Investment (123)](#investment-ib--pe-cv-123) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
+Everything matched so far, newest first within each CV: [Finance (436)](#finance-fpa-cv-436) · [Credit (237)](#credit-cv-237) · [Equity (74)](#equity-cv-74) · [Investment (123)](#investment-ib--pe-cv-123) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
 
 ### Finance (FP&A) CV: 436
 
@@ -2070,7 +2050,7 @@ Everything matched so far, newest first within each CV: [Finance (436)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 238
+### Credit CV: 237
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2163,7 +2143,6 @@ Everything matched so far, newest first within each CV: [Finance (436)](#finance
 | 2026-11-27 | [Wealth - Model Risk Management Analyst II](https://citi.wd5.myworkdayjobs.com/2/job/Gurugram-Haryana-India/Wealth---Model-Risk-Management-Analyst-II_261013045) | Citi | Gurugram Haryana India |
 | 2026-11-27 | [Credit to Collections Analyst - VOIS](https://www.linkedin.com/jobs/view/credit-to-collections-analyst-vois-at-vois-4493895826) | VOIS | Pune Division, Maharashtra, India |
 | 2026-11-27 | [Credit Transaction Management (Credit Operations) - Associate](https://www.linkedin.com/jobs/view/credit-transaction-management-credit-operations-associate-at-bnp-paribas-4479838632) | BNP Paribas | Mumbai, Maharashtra, India |
-| 2026-11-27 | [Team Member - Credit Monitoring_SUPPORT SERVICES_0212_1288_1070410](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/277412) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | 2026-11-27 | [Corporate Credit Analysis - Greater China Coverage - Officer](https://www.linkedin.com/jobs/view/corporate-credit-analysis-greater-china-coverage-officer-at-citi-4486906771) | Citi | Mumbai, Maharashtra, India |
 | 2026-11-27 | [Area Credit Head](https://www.linkedin.com/jobs/view/area-credit-head-at-aditya-birla-capital-4463362426) | Aditya Birla Capital | Uttarakhand, India |
 | 2026-11-26 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-4493836289) | DBG ventures | Mumbai, Maharashtra, India |
@@ -2699,10 +2678,11 @@ Everything matched so far, newest first within each CV: [Finance (436)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>125 roles taken off the list because the firm closed the posting</summary>
+<summary>124 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 11 Dec, 05:45 | Team Member - Credit Monitoring_SUPPORT SERVICES_0212_1288_1070410 | Kotak Mahindra Bank |
 | Fri 11 Dec, 03:44 | Financial Analyst | Visa |
 | Fri 11 Dec, 01:45 | Corporate Dealer - TAG - Treasury | HDFC Bank |
 | Fri 11 Dec, 00:48 | Financial Risk Analyst | Swiss Re |
@@ -2826,7 +2806,5 @@ Everything matched so far, newest first within each CV: [Finance (436)](#finance
 | Fri 4 Dec, 13:44 | Financial Analyst | ANR Business Consulting |
 | Fri 4 Dec, 09:49 | Finance Associate | Scoutit |
 | Fri 4 Dec, 08:06 | Financial Planning and Analysis Specialist | Career Crafterz |
-| Fri 4 Dec, 05:45 | Research Analyst | Weekday |
-| Fri 4 Dec, 05:44 | Investment and Valuation Associate (Fresher) | Hiteshi Infotech Pvt. Ltd. |
 
 </details>
