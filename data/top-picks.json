@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T05:53:40.990Z",
+ "generated_at": "2026-12-11T06:52:58.053Z",
  "order": [
   "finance",
   "credit",
@@ -27,24 +27,24 @@
    "matching": 322,
    "picks": [
     {
+     "title": "Commercial Finance Analyst",
+     "company": "dentsu",
+     "location": "Bengaluru, Karnataka, India",
+     "posted": "2026-12-11",
+     "url": "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683",
+     "score": 28,
+     "why": [
+      "Finance Analyst",
+      "Commercial Finance"
+     ],
+     "sponsor": null
+    },
+    {
      "title": "Financial Analyst - FP&A-US shift",
      "company": "Fictiv",
      "location": "Greater Bengaluru Area",
      "posted": "2026-11-25",
      "url": "https://www.linkedin.com/jobs/view/financial-analyst-fp-a-us-shift-at-fictiv-4478789783",
-     "score": 24,
-     "why": [
-      "FP&A",
-      "Financial Analyst"
-     ],
-     "sponsor": null
-    },
-    {
-     "title": "Financial Analyst, GFS Services FP&A",
-     "company": "Amazon",
-     "location": "Hyderabad, Telangana, India",
-     "posted": "2026-11-24",
-     "url": "https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033",
      "score": 24,
      "why": [
       "FP&A",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 159,
+   "matching": 160,
    "picks": [
     {
      "title": "Wholesale Credit Risk EMEA Associate - Technology, Media & Telecoms",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 88,
+   "matching": 89,
    "picks": [
     {
      "title": "Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate",
@@ -798,11 +798,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/fund-accounting-private-equity-real-estate-at-mnc-4480850263": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/team-member-treasury-corporate-finance-at-adani-ports-and-sez-4464475303": {
    "id": "investment",
@@ -5224,11 +5219,6 @@
    "cv": "Credit CV",
    "score": 12
   },
-  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210775363": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/investment-analyst-at-mycpe-one-4500674102": {
    "id": "equity",
    "cv": "Equity CV",
@@ -5378,6 +5368,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 28
+  },
+  "https://www.linkedin.com/jobs/view/an-yst-credit-initiation-at-standard-chartered-india-4500114208": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-associate-at-intellectual-capital-hr-consulting-pvt-ltd-4499129154": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 15
   }
  }
 }

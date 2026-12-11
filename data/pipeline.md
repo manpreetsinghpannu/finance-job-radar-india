@@ -1684,5 +1684,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-i-at-ecolab-4500882031 | Ecolab | Financial Analyst I | Pune/Pimpri-Chinchwad Area | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/equity-research-associate-4498791874 | F&O Expert | Equity Research Associate | Thane, Maharashtra, India | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-desk-officer-at-yosan%C3%A9y-4499794537 | Yosanéy | Treasury Desk officer | Chennai, Tamil Nadu, India | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683 | dentsu | Commercial Finance Analyst | Bengaluru, Karnataka, India | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/an-yst-credit-initiation-at-standard-chartered-india-4500114208 | Standard Chartered India | An'yst, Credit Initiation | Hyderabad, Telangana, India | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-at-intellectual-capital-hr-consulting-pvt-ltd-4499129154 | Intellectual Capital HR Consulting Pvt. Ltd. | Investment Banking Associate | New Delhi, Delhi, India | posted: 2026-12-11 | note: via LinkedIn
 
 ## Processed
