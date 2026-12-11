@@ -1712,5 +1712,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://careers.ey.com/ey/job/Bengaluru-FS-RC-MS-EY-COMPLY-and-RVS-Private-Equity-Fund-Accounting-Staff_Bangalore-KA-560016/1465533233/ | EY | FS RC-MS EY COMPLY and RVS - Private Equity Fund Accounting- Staff_Bangalore | Bengaluru
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-real-estate-asset-management-at-rhc-india-4501374435 | RHC India | Financial Analyst - Real Estate (Asset Management) | Ahmedabad, Gujarat, India | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/specialist-product-control-gbs-at-standard-chartered-india-4500105583 | Standard Chartered India | Specialist, Product Control GBS | Bengaluru East, Karnataka, India | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/client-accountant-at-csc-4499186246 | CSC | Client Accountant | Chennai, Tamil Nadu, India | posted: 2026-12-11 | note: via LinkedIn
 
 ## Processed
