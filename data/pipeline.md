@@ -1683,5 +1683,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/functional-p-l-finance-business-partner-vois-at-vois-4498757566 | VOIS | Functional P&L Finance Business Partner - VOIS | Pune Division, Maharashtra, India | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-i-at-ecolab-4500882031 | Ecolab | Financial Analyst I | Pune/Pimpri-Chinchwad Area | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/equity-research-associate-4498791874 | F&O Expert | Equity Research Associate | Thane, Maharashtra, India | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-desk-officer-at-yosan%C3%A9y-4499794537 | Yosanéy | Treasury Desk officer | Chennai, Tamil Nadu, India | posted: 2026-12-11 | note: via LinkedIn
 
 ## Processed
