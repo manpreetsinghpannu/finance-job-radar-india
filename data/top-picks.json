@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T00:18:46.997Z",
+ "generated_at": "2026-12-11T00:53:32.237Z",
  "order": [
   "finance",
   "credit",
@@ -1423,11 +1423,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/financial-risk-analyst-at-swiss-re-4482959322": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
   },
   "https://www.synchronycareers.com/en/job/orlando/carecredit-practice-development-specialist/49398/102921862096": {
    "id": "other",
