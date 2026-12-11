@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 11 Dec, 15:14** (UK time) · **1037 open roles** at 552 firms · the radar checks every board about once an hour.
+Updated **Fri 11 Dec, 15:51** (UK time) · **1038 open roles** at 552 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,31 +10,24 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 11 Dec, 15:04** · hourly scan · checked 100 boards · **3 new roles**
+**Fri 11 Dec, 15:43** · hourly scan · checked 100 boards · **1 new role**
 
-### Investment (IB / PE) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| — | [FS RC- MS EY COMPLY and RVS - Private Equity Fund Accounting- Senior_Bangalore](https://careers.ey.com/ey/job/Bengaluru-FS-RC-MS-EY-COMPLY-and-RVS-Private-Equity-Fund-Accounting-Senior_Bangalore-KA-560016/1465532533/) | EY | Bengaluru |
-| — | [FS RC-MS EY COMPLY and RVS - Private Equity Fund Accounting- Staff_Bangalore](https://careers.ey.com/ey/job/Bengaluru-FS-RC-MS-EY-COMPLY-and-RVS-Private-Equity-Fund-Accounting-Staff_Bangalore-KA-560016/1465533233/) | EY | Bengaluru |
-
-### Real Estate CV: 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-11 | [Financial Analyst - Real Estate (Asset Management)](https://www.linkedin.com/jobs/view/financial-analyst-real-estate-asset-management-at-rhc-india-4501374435) | RHC India | Ahmedabad, Gujarat, India |
+| 2026-12-11 | [Specialist, Product Control GBS](https://www.linkedin.com/jobs/view/specialist-product-control-gbs-at-standard-chartered-india-4500105583) | Standard Chartered India | Bengaluru East, Karnataka, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (328 matching)
+**Finance (FP&A) CV** (329 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683) · dentsu · Bengaluru, Karnataka, India · posted 2026-12-11
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-weir-4499132794) · Weir · Bengaluru, Karnataka, India · posted 2026-12-11
 
-**Credit CV** (165 matching)
+**Credit CV** (164 matching)
 
 1. [Wholesale Credit Risk EMEA Associate - Technology, Media & Telecoms](https://www.linkedin.com/jobs/view/wholesale-credit-risk-emea-associate-technology-media-telecoms-at-jpmorganchase-4449914663) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-22
 2. [Credit Research Analyst](https://www.linkedin.com/jobs/view/credit-research-analyst-at-lkp-securities-limited-4499138179) · LKP Securities Limited · Mumbai, Maharashtra, India · posted 2026-12-11
@@ -69,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 11 December
+
+<details>
+<summary><b>15:43</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-11 | [Specialist, Product Control GBS](https://www.linkedin.com/jobs/view/specialist-product-control-gbs-at-standard-chartered-india-4500105583) | Standard Chartered India | Bengaluru East, Karnataka, India |
+
+</details>
 
 <details>
 <summary><b>15:04</b> · hourly scan · <b>3 new</b> → Investment 2 · Real Estate 1</summary>
@@ -1641,22 +1645,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>15:43</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-04 | [Credit Management](https://www.linkedin.com/jobs/view/credit-management-at-exl-4446577569) | EXL | Noida, Uttar Pradesh, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (441)](#finance-fpa-cv-441) · [Credit (237)](#credit-cv-237) · [Equity (78)](#equity-cv-78) · [Investment (125)](#investment-ib--pe-cv-125) · [Consulting (40)](#consulting-cv-40) · [Real Estate (25)](#real-estate-cv-25) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
+Everything matched so far, newest first within each CV: [Finance (442)](#finance-fpa-cv-442) · [Credit (237)](#credit-cv-237) · [Equity (78)](#equity-cv-78) · [Investment (125)](#investment-ib--pe-cv-125) · [Consulting (40)](#consulting-cv-40) · [Real Estate (25)](#real-estate-cv-25) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
 
-### Finance (FP&A) CV: 441
+### Finance (FP&A) CV: 442
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1670,6 +1663,7 @@ Everything matched so far, newest first within each CV: [Finance (441)](#finance
 | 2026-12-11 | [Treasury Desk officer](https://www.linkedin.com/jobs/view/treasury-desk-officer-at-yosan%C3%A9y-4499794537) | Yosanéy | Chennai, Tamil Nadu, India |
 | 2026-12-11 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4500656302) | The shelters ngo | Kharar, Punjab, India |
 | 2026-12-11 | [Specialist, Product Control](https://www.linkedin.com/jobs/view/specialist-product-control-at-standard-chartered-india-4500143144) | Standard Chartered India | Bengaluru East, Karnataka, India |
+| 2026-12-11 | [Specialist, Product Control GBS](https://www.linkedin.com/jobs/view/specialist-product-control-gbs-at-standard-chartered-india-4500105583) | Standard Chartered India | Bengaluru East, Karnataka, India |
 | 2026-12-10 | [Finance Analyst – Treasury](https://www.linkedin.com/jobs/view/finance-analyst-%E2%80%93-treasury-at-time-hack-consulting-4500816189) | Time Hack Consulting | Bengaluru, Karnataka, India |
 | 2026-12-10 | [Financial Planning & Analysis Assistant](https://www.linkedin.com/jobs/view/financial-planning-analysis-assistant-at-cotecna-4498740389) | Cotecna | Mumbai, Maharashtra, India |
 | 2026-12-10 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-gartner-4491446178) | Gartner | Gurgaon, Haryana, India |
@@ -2110,7 +2104,6 @@ Everything matched so far, newest first within each CV: [Finance (441)](#finance
 | 2026-12-11 | [Credit Analyst_SUPPORT SERVICES_0140_1314_1062713](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280035) | Kotak Mahindra Bank | Maharashtra, India |
 | 2026-12-11 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-northern-arc-capital-4500119120) | Northern Arc Capital | Chennai, Tamil Nadu, India |
 | 2026-12-11 | [Credit Risk Modelling Specialist](https://www.linkedin.com/jobs/view/credit-risk-modelling-specialist-4499792842) | Client of Anthroplace | Mumbai, Maharashtra, India |
-| 2026-12-11 | [Market Risk & (ALM)-JIS159775](https://www.linkedin.com/jobs/view/market-risk-alm-jis159775-at-mm-management-consultant-4501324739) | MM Management Consultant | Mumbai, Maharashtra, India |
 | 2026-12-11 | [An'yst, Credit Initiation](https://www.linkedin.com/jobs/view/an-yst-credit-initiation-at-standard-chartered-india-4500114208) | Standard Chartered India | Hyderabad, Telangana, India |
 | 2026-12-11 | [Credit Specialist](https://www.linkedin.com/jobs/view/credit-specialist-at-signify-4501352324) | Signify | Gurgaon, Haryana, India |
 | 2026-12-10 | [Analyst, Credit Portfolio Management, Risk Management Group](https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Chennai-DBIL/Associate--Credit-Portfolio-Management--Risk-Management-Group_WD90933) | DBS Bank | Chennai-DBIL |
