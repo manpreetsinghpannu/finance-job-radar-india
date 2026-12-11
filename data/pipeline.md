@@ -1688,4 +1688,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/an-yst-credit-initiation-at-standard-chartered-india-4500114208 | Standard Chartered India | An'yst, Credit Initiation | Hyderabad, Telangana, India | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-at-intellectual-capital-hr-consulting-pvt-ltd-4499129154 | Intellectual Capital HR Consulting Pvt. Ltd. | Investment Banking Associate | New Delhi, Delhi, India | posted: 2026-12-11 | note: via LinkedIn
 
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280035 | Kotak Mahindra Bank | Credit Analyst_SUPPORT SERVICES_0140_1314_1062713 | Maharashtra, India | posted: 2026-12-11
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-northern-arc-capital-4500119120 | Northern Arc Capital | Risk Analyst | Chennai, Tamil Nadu, India | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-risk-modelling-specialist-4499792842 | Client of Anthroplace | Credit Risk Modelling Specialist | Mumbai, Maharashtra, India | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-research-analyst-at-masotech-recruitment-rpo-4501324382 | MaSotech Recruitment (RPO) | Financial Research Analyst | Dehradun, Uttarakhand, India | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-at-lister-ventures-pvt-ltd-4498389723 | Lister Ventures Pvt Ltd | Investment Associate | Chennai, Tamil Nadu, India | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-4500656302 | The shelters ngo | Accountant | Kharar, Punjab, India | posted: 2026-12-11 | note: via LinkedIn
+
 ## Processed
