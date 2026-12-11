@@ -1701,5 +1701,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/sector-analyst-india-equity-research-industrials-metals-and-energy-at-third-bridge-group-4500130134 | Third Bridge Group | Sector Analyst, India Equity Research [Industrials, Metals and Energy] | Mumbai, Maharashtra, India | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-4499126895 | CA Firm in Kolkata | Equity Research Analyst | Kolkata metropolitan area, West Bengal, India | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/associate-treasury-analyst-at-mitel-4499153016 | Mitel | Associate Treasury Analyst | Bengaluru East, Karnataka, India | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-consultbae-4500132409 | ConsultBae | Financial Planning Analyst | Mumbai, Maharashtra, India | posted: 2026-12-11 | note: via LinkedIn
 
 ## Processed
