@@ -1713,5 +1713,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-real-estate-asset-management-at-rhc-india-4501374435 | RHC India | Financial Analyst - Real Estate (Asset Management) | Ahmedabad, Gujarat, India | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/specialist-product-control-gbs-at-standard-chartered-india-4500105583 | Standard Chartered India | Specialist, Product Control GBS | Bengaluru East, Karnataka, India | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/client-accountant-at-csc-4499186246 | CSC | Client Accountant | Chennai, Tamil Nadu, India | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-at-truenova-investment-pvt-ltd-4499181747 | TRUENOVA INVESTMENT PVT LTD | Equity Research Analyst | Mumbai, Maharashtra, India | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-hh-global-4501514071 | HH Global | Treasury Analyst | Mumbai, Maharashtra, India | posted: 2026-12-11 | note: via LinkedIn
 
 ## Processed

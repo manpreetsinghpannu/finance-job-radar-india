@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T17:52:18.940Z",
+ "generated_at": "2026-12-11T18:53:27.929Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 329,
+   "matching": 330,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 164,
+   "matching": 163,
    "picks": [
     {
      "title": "Wholesale Credit Risk EMEA Associate - Technology, Media & Telecoms",
@@ -106,11 +106,11 @@
     },
     {
      "title": "Equity Research Analyst",
-     "company": "CA Firm in Kolkata",
-     "location": "Kolkata metropolitan area, West Bengal, India",
+     "company": "TRUENOVA INVESTMENT PVT LTD",
+     "location": "Mumbai, Maharashtra, India",
      "posted": "2026-12-11",
-     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-4499126895",
-     "score": 28,
+     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-at-truenova-investment-pvt-ltd-4499181747",
+     "score": 29,
      "why": [
       "Equity Research",
       "Research Analyst"
@@ -186,7 +186,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 56,
+   "matching": 55,
    "picks": [
     {
      "title": "Financial Analyst - Real Estate (Asset Management)",
@@ -2873,11 +2873,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/equity-research-analyst-industrial-goods-at-aviva-india-4493400369": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 25
-  },
   "https://www.linkedin.com/jobs/view/associate-auto-treasury-finance-at-jpmorganchase-4476989056": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4258,11 +4253,6 @@
    "cv": "Credit CV",
    "score": 6
   },
-  "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278618": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 16
-  },
   "https://www.linkedin.com/jobs/view/chartered-accountant-finance-accounts-and-credit-risk-analysis-at-sree-murali-mohana-boiled-raw-rice-mill-private-limited-4495776352": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5432,6 +5422,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/equity-research-analyst-at-truenova-investment-pvt-ltd-4499181747": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 29
+  },
+  "https://www.linkedin.com/jobs/view/treasury-analyst-at-hh-global-4501514071": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 13
   }
  }
 }
