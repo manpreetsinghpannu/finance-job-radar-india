@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 11 Dec, 22:41** (UK time) · **1034 open roles** at 547 firms · the radar checks every board about once an hour.
+Updated **Fri 11 Dec, 23:04** (UK time) · **1035 open roles** at 548 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 11 Dec, 22:32** · hourly scan · checked 100 boards · **0 new roles**
+**Fri 11 Dec, 22:52** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 11 Dec, 19:42** (4: Finance 2 · Credit 1 · Other 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 11 December
 
-<sub>Nothing new at: 22:32, 21:41, 20:43</sub>
+<sub>Nothing new at: 22:52, 21:41, 20:43</sub>
 
 <details>
 <summary><b>19:42</b> · hourly scan · <b>4 new</b> → Finance 2 · Credit 1 · Other 1</summary>
@@ -1633,7 +1633,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 4 December
 
-<sub>Nothing new at: 23:59, 22:42</sub>
+<sub>Nothing new at: 23:59</sub>
 
 ## All open roles by CV
 
@@ -2716,7 +2716,7 @@ Everything matched so far, newest first within each CV: [Finance (441)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>142 roles taken off the list because the firm closed the posting</summary>
+<summary>140 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2861,6 +2861,5 @@ Everything matched so far, newest first within each CV: [Finance (441)](#finance
 | Sat 5 Dec, 01:53 | Investment Banking Analyst - CA, Debt Syndication, Private Equity | PRP Professional Edge Associates Pvt Ltd |
 | Sat 5 Dec, 00:01 | Client Consulting Analyst(Data Science exp in Portfolio Analytics mandate) | Visa |
 | Sat 5 Dec, 00:00 | Credit Executive | RDK Global Finance PVT. Limited |
-| Fri 4 Dec, 22:43 | Financial Analyst | TalenTeam |
 
 </details>
