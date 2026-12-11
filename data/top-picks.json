@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T07:52:10.193Z",
+ "generated_at": "2026-12-11T08:52:51.205Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 322,
+   "matching": 324,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -698,11 +698,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/associate-credit-analysis-%2B-hedge-funds-4489691679": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 6
   },
   "https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-APM-Scrum-Master-Bengaluru-Finance-Transformation-Finance-Strategy/61420644/": {
    "id": "consulting",
@@ -5408,6 +5403,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-t500-31477-at-costco-it-4501328419": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-at-exsquare-allianze-4498717944": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }

@@ -1694,5 +1694,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-research-analyst-at-masotech-recruitment-rpo-4501324382 | MaSotech Recruitment (RPO) | Financial Research Analyst | Dehradun, Uttarakhand, India | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-associate-at-lister-ventures-pvt-ltd-4498389723 | Lister Ventures Pvt Ltd | Investment Associate | Chennai, Tamil Nadu, India | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-4500656302 | The shelters ngo | Accountant | Kharar, Punjab, India | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-t500-31477-at-costco-it-4501328419 | Costco IT | Finance Analyst [T500-31477] | Hyderabad, Telangana, India | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-exsquare-allianze-4498717944 | Exsquare Allianze | Financial Analyst | Nashik, Maharashtra, India | posted: 2026-12-11 | note: via LinkedIn
 
 ## Processed
