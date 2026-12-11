@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T23:04:38.653Z",
+ "generated_at": "2026-12-11T23:52:25.640Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 332,
+   "matching": 331,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -89,7 +89,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 77,
+   "matching": 78,
    "picks": [
     {
      "title": "Sector Analyst, India Equity Research [Industrials, Metals and Energy]",
@@ -3823,11 +3823,6 @@
    "cv": "Credit CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/jr-financial-analyst-at-caclubindia-4497036927": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/central-securities-depository-risk-analyst-at-hsbc-4497049700": {
    "id": "credit",
    "cv": "Credit CV",
@@ -4618,6 +4613,11 @@
    "cv": "Credit CV",
    "score": 10
   },
+  "https://www.linkedin.com/jobs/view/quantitative-research-analyst-%E2%80%93-indian-equities-remote-%E2%80%93-stockfox-at-stockfox-4498468596": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 20
+  },
   "https://www.linkedin.com/jobs/view/general-ledger-accountant-%E2%80%93-india-and-emea-at-iss-stoxx-4446898880": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5153,11 +5153,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-ujjivan-small-finance-bank-4500624565": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/financial-planning-analysis-assistant-at-cotecna-4498740389": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5417,6 +5412,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-2-at-hp-4501550663": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }

@@ -1720,5 +1720,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://mlp.eightfold.ai/careers/job/755960293155 | Millennium | Investment Professional, Credit | posted: 2026-12-11
 - [ ] https://mlp.eightfold.ai/careers/job/755960293156 | Millennium | Investment Professional, Quant (Systematic) | posted: 2026-12-11
 - [ ] https://www.linkedin.com/jobs/view/s4hana-treasury-implementation-at-infinite-computer-solutions-4500102989 | Infinite Computer Solutions | S4HANA Treasury implementation | Bengaluru, Karnataka, India | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-2-at-hp-4501550663 | HP | Financial Analyst 2 | Bengaluru, Karnataka, India | posted: 2026-12-11 | note: via LinkedIn
 
 ## Processed
