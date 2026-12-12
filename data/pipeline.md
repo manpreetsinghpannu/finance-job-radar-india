@@ -1730,5 +1730,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-officer-at-pinterview-management-consultant-coaching-4499539307 | PInterview- Management Consultant Coaching | Credit Officer | Delhi, India | posted: 2026-12-12 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/modeling-valuations-analyst-at-genpact-4499544160 | Genpact | Modeling & Valuations Analyst | Gurugram, Haryana, India | posted: 2026-12-12 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/alsp-venture-partners-valuation-analyst-business-valuation-ca-fresher-at-alps-venture-partners-4462258860 | Alps Venture Partners | Alsp Venture Partners - Valuation Analyst (Business Valuation)- CA Fresher | Greater Delhi Area | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/valuation-reporting-at-the-hird-4499541199 | The HIRD | Valuation Reporting | Bengaluru, Karnataka, India | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-specialist-financial-analyst-at-msd-4501393431 | MSD | Associate Specialist, Financial Analyst | Hyderabad, Telangana, India | posted: 2026-12-11 | note: via LinkedIn
 
 ## Processed
