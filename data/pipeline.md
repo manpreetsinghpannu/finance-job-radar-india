@@ -1724,4 +1724,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-officer-at-iti-finance-limited-4501356274 | ITI Finance Limited | Credit Officer | Bengaluru, Karnataka, India | posted: 2026-12-12 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/executive-fp-a-at-macquarie-group-4499527664 | Macquarie Group | Executive - FP&A | Gurugram, Haryana, India | posted: 2026-12-12 | note: via LinkedIn
 
+- [ ] https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Chennai-DLF-IT-Park/Analyst---Treasury-PC_JR-0000137321 | Barclays | Analyst - Treasury PC | Chennai, DLF IT Park | posted: 2026-12-11
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-wecredit-4500562077 | WeCredit | Risk Analyst | New Delhi, Delhi, India | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantitative-researcher-at-ideation-street-capital-4500556443 | Ideation Street Capital | Quantitative Researcher | Jaipur, Rajasthan, India | posted: 2026-12-12 | note: via LinkedIn
+
 ## Processed

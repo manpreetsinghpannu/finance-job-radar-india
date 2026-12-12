@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 12 Dec, 05:49** (UK time) · **1024 open roles** at 543 firms · the radar checks every board about once an hour.
+Updated **Sat 12 Dec, 06:51** (UK time) · **1027 open roles** at 545 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,30 +10,36 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 12 Dec, 05:40** · hourly scan · checked 100 boards · **2 new roles**
+**Sat 12 Dec, 06:41** · hourly scan · checked 100 boards · **3 new roles**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-12 | [Executive - FP&A](https://www.linkedin.com/jobs/view/executive-fp-a-at-macquarie-group-4499527664) | Macquarie Group | Gurugram, Haryana, India |
+| 2026-12-11 | [Analyst - Treasury PC](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Chennai-DLF-IT-Park/Analyst---Treasury-PC_JR-0000137321) | Barclays | Chennai, DLF IT Park |
 
 ### Credit CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-12 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-at-iti-finance-limited-4501356274) | ITI Finance Limited | Bengaluru, Karnataka, India |
+| 2026-12-12 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-wecredit-4500562077) | WeCredit | New Delhi, Delhi, India |
+
+### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-12 | [Quantitative Researcher](https://www.linkedin.com/jobs/view/quantitative-researcher-at-ideation-street-capital-4500556443) | Ideation Street Capital | Jaipur, Rajasthan, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (313 matching)
+**Finance (FP&A) CV** (314 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683) · dentsu · Bengaluru, Karnataka, India · posted 2026-12-11
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-weir-4499132794) · Weir · Bengaluru, Karnataka, India · posted 2026-12-11
 
-**Credit CV** (150 matching)
+**Credit CV** (151 matching)
 
 1. [Wholesale Credit Risk EMEA Associate - Technology, Media & Telecoms](https://www.linkedin.com/jobs/view/wholesale-credit-risk-emea-associate-technology-media-telecoms-at-jpmorganchase-4449914663) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-22
 2. [Credit Research Analyst](https://www.linkedin.com/jobs/view/credit-research-analyst-at-lkp-securities-limited-4499138179) · LKP Securities Limited · Mumbai, Maharashtra, India · posted 2026-12-11
@@ -68,6 +74,29 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 12 December
+
+<details>
+<summary><b>06:41</b> · hourly scan · <b>3 new</b> → Finance 1 · Credit 1 · Other 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-11 | [Analyst - Treasury PC](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Chennai-DLF-IT-Park/Analyst---Treasury-PC_JR-0000137321) | Barclays | Chennai, DLF IT Park |
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-12 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-wecredit-4500562077) | WeCredit | New Delhi, Delhi, India |
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-12 | [Quantitative Researcher](https://www.linkedin.com/jobs/view/quantitative-researcher-at-ideation-street-capital-4500556443) | Ideation Street Capital | Jaipur, Rajasthan, India |
+
+</details>
 
 <details>
 <summary><b>05:40</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
@@ -1636,13 +1665,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 08:41, 07:50, 06:41</sub>
+<sub>Nothing new at: 08:41, 07:50</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (438)](#finance-fpa-cv-438) · [Credit (234)](#credit-cv-234) · [Equity (77)](#equity-cv-77) · [Investment (121)](#investment-ib--pe-cv-121) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
+Everything matched so far, newest first within each CV: [Finance (439)](#finance-fpa-cv-439) · [Credit (235)](#credit-cv-235) · [Equity (77)](#equity-cv-77) · [Investment (121)](#investment-ib--pe-cv-121) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (42)](#other-fits-no-cv-closely-may-still-be-worth-a-look-42)
 
-### Finance (FP&A) CV: 438
+### Finance (FP&A) CV: 439
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1656,6 +1685,7 @@ Everything matched so far, newest first within each CV: [Finance (438)](#finance
 | 2026-12-11 | [Financial Analyst 2](https://www.linkedin.com/jobs/view/financial-analyst-2-at-hp-4501550663) | HP | Bengaluru, Karnataka, India |
 | 2026-12-11 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-hh-global-4501514071) | HH Global | Mumbai, Maharashtra, India |
 | 2026-12-11 | [Associate Treasury Analyst](https://www.linkedin.com/jobs/view/associate-treasury-analyst-at-mitel-4499153016) | Mitel | Bengaluru East, Karnataka, India |
+| 2026-12-11 | [Analyst - Treasury PC](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Chennai-DLF-IT-Park/Analyst---Treasury-PC_JR-0000137321) | Barclays | Chennai, DLF IT Park |
 | 2026-12-11 | [Treasury Desk officer](https://www.linkedin.com/jobs/view/treasury-desk-officer-at-yosan%C3%A9y-4499794537) | Yosanéy | Chennai, Tamil Nadu, India |
 | 2026-12-11 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4500656302) | The shelters ngo | Kharar, Punjab, India |
 | 2026-12-11 | [Client Accountant](https://www.linkedin.com/jobs/view/client-accountant-at-csc-4499186246) | CSC | Chennai, Tamil Nadu, India |
@@ -2085,10 +2115,11 @@ Everything matched so far, newest first within each CV: [Finance (438)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 234
+### Credit CV: 235
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-12 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-wecredit-4500562077) | WeCredit | New Delhi, Delhi, India |
 | 2026-12-12 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-at-iti-finance-limited-4501356274) | ITI Finance Limited | Bengaluru, Karnataka, India |
 | 2026-12-11 | [Credit Research Analyst](https://www.linkedin.com/jobs/view/credit-research-analyst-at-lkp-securities-limited-4499138179) | LKP Securities Limited | Mumbai, Maharashtra, India |
 | 2026-12-11 | [Credit Analyst_SUPPORT SERVICES_0140_1314_1062713](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280035) | Kotak Mahindra Bank | Maharashtra, India |
@@ -2660,10 +2691,11 @@ Everything matched so far, newest first within each CV: [Finance (438)](#finance
 | — | [Associate, Fund Accounting (Public Credit)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Senior-Associate--Fund-Accounting--Public-Credit-_R8303) | Ares Management | Mumbai, India |
 | — | [Associate, Fund Accounting ( Strategic Partnership)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Fund-Accounting---Strategic-Partnership-_R8560) | Ares Management | Mumbai, India |
 
-### Other (fits no CV closely, may still be worth a look): 41
+### Other (fits no CV closely, may still be worth a look): 42
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-12 | [Quantitative Researcher](https://www.linkedin.com/jobs/view/quantitative-researcher-at-ideation-street-capital-4500556443) | Ideation Street Capital | Jaipur, Rajasthan, India |
 | 2026-12-11 | [Investment Professional, Quant (Systematic)](https://mlp.eightfold.ai/careers/job/755960293156) | Millennium |  |
 | 2026-12-09 | [Valuations / Pricing, Associate 2](https://www.linkedin.com/jobs/view/valuations-pricing-associate-2-at-state-street-4500236272) | State Street | Pune Division, Maharashtra, India |
 | 2026-12-09 | [Specialist, OPS Data Management & Quantitative Analysis](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/83948) | BNY | Pune, MH, India |
@@ -2709,7 +2741,7 @@ Everything matched so far, newest first within each CV: [Finance (438)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>151 roles taken off the list because the firm closed the posting</summary>
+<summary>150 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2863,6 +2895,5 @@ Everything matched so far, newest first within each CV: [Finance (438)](#finance
 | Sat 5 Dec, 10:41 | Asset Management - Client Services Platform Analytics | JPMorgan Chase |
 | Sat 5 Dec, 10:04 | FP&A Analyst | Accelon Consulting |
 | Sat 5 Dec, 10:03 | Coorperate Credit Analyst | Blueberry Infratech Pvt. Ltd. |
-| Sat 5 Dec, 06:43 | Specialist Financial Analyst | Oracle |
 
 </details>
