@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T01:52:06.622Z",
+ "generated_at": "2026-12-12T02:50:35.144Z",
  "order": [
   "finance",
   "credit",
@@ -311,11 +311,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 0
-  },
-  "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Fund-Accounting-Analyst_261001424": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/financial-planning-analysis-fp-a-at-isg-information-services-group-4488742063": {
    "id": "finance",
@@ -951,11 +946,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/quantitative-analytics-specialist-at-wells-fargo-4490535478": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://careers.ey.com/ey/job/Barcelona-Consultora-Asesoramiento-Financiero-Corporate-Treasury-08017/1382166733/": {
    "id": "finance",

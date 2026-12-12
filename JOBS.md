@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 12 Dec, 01:52** (UK time) · **1028 open roles** at 543 firms · the radar checks every board about once an hour.
+Updated **Sat 12 Dec, 02:50** (UK time) · **1026 open roles** at 543 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 12 Dec, 01:41** · hourly scan · checked 100 boards · **0 new roles**
+**Sat 12 Dec, 02:42** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 11 Dec, 23:42** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 12 December
 
-<sub>Nothing new at: 01:41, 00:42</sub>
+<sub>Nothing new at: 02:42, 01:41, 00:42</sub>
 
 ### Friday 11 December
 
@@ -1648,11 +1648,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 03:39, 02:42</sub>
+<sub>Nothing new at: 03:39</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (438)](#finance-fpa-cv-438) · [Credit (235)](#credit-cv-235) · [Equity (77)](#equity-cv-77) · [Investment (122)](#investment-ib--pe-cv-122) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (42)](#other-fits-no-cv-closely-may-still-be-worth-a-look-42)
+Everything matched so far, newest first within each CV: [Finance (438)](#finance-fpa-cv-438) · [Credit (235)](#credit-cv-235) · [Equity (77)](#equity-cv-77) · [Investment (122)](#investment-ib--pe-cv-122) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
 
 ### Finance (FP&A) CV: 438
 
@@ -2620,7 +2620,7 @@ Everything matched so far, newest first within each CV: [Finance (438)](#finance
 | — | [AM-Asset Management](https://careers.nomura.com/Nomura/job/Gurugram-AM-Asset-Management/1437613200/) | Nomura | Gurugram |
 | — | [Analyst/Associate, Real Estate Debt](https://careers.gic.com.sg/job/London-AnalystAssociate%2C-Real-Estate-Debt/1369516266/) | GIC |  |
 
-### Fund CV (written for India; tweak the header for UK roles): 50
+### Fund CV (written for India; tweak the header for UK roles): 49
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2673,9 +2673,8 @@ Everything matched so far, newest first within each CV: [Finance (438)](#finance
 | 2026-11-09 | [Operations Team Member_Capital Market Operation-Fund Accounting_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/274517) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | — | [Associate, Fund Accounting (Public Credit)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Senior-Associate--Fund-Accounting--Public-Credit-_R8303) | Ares Management | Mumbai, India |
 | — | [Associate, Fund Accounting ( Strategic Partnership)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Fund-Accounting---Strategic-Partnership-_R8560) | Ares Management | Mumbai, India |
-| 2026-11-05 | [Fund Accounting Analyst](https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Fund-Accounting-Analyst_261001424) | Citi | Pune Maharashtra India |
 
-### Other (fits no CV closely, may still be worth a look): 42
+### Other (fits no CV closely, may still be worth a look): 41
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2715,7 +2714,6 @@ Everything matched so far, newest first within each CV: [Finance (438)](#finance
 | 2026-11-16 | [Associate - Product Controller, Investments](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210808758) | JPMorgan Chase | Mumbai, Maharashtra, India |
 | 2026-11-14 | [Specialist, Data Management & Quantitative Analysis](https://www.linkedin.com/jobs/view/specialist-data-management-quantitative-analysis-at-bny-4483128577) | BNY | Pune/Pimpri-Chinchwad Area |
 | — | [OPS-GMO / FI Credits MO](https://careers.nomura.com/Nomura/job/Mumbai-OPS-GMO-FI-Credits-MO/1450074700/) | Nomura | Mumbai |
-| 2026-11-12 | [Quantitative Analytics Specialist](https://www.linkedin.com/jobs/view/quantitative-analytics-specialist-at-wells-fargo-4490535478) | Wells Fargo | Bengaluru, Karnataka, India |
 | 2026-11-11 | [Market Data Vendor Onboarding Associate, Investment Management](https://morganstanley.eightfold.ai/careers?pid=549800787343&domain=morganstanley.com) | Morgan Stanley | Mumbai, Maharashtra, India |
 | — | [CareCredit - Practice Development Specialist](https://www.synchronycareers.com/en/job/orlando/carecredit-practice-development-specialist/49398/102921862096) | Synchrony |  |
 | 2026-11-08 | [Quantitative Researcher - Experienced Hires (India)](https://www.linkedin.com/jobs/view/quantitative-researcher-experienced-hires-india-at-trexquant-investment-lp-4444379680) | Trexquant Investment LP | Gurugram, Haryana, India |
@@ -2725,10 +2723,12 @@ Everything matched so far, newest first within each CV: [Finance (438)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>146 roles taken off the list because the firm closed the posting</summary>
+<summary>147 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 12 Dec, 02:44 | Quantitative Analytics Specialist | Wells Fargo |
+| Sat 12 Dec, 02:42 | Fund Accounting Analyst | Citi |
 | Sat 12 Dec, 01:43 | Finance Analyst - Point of Care | Siemens Healthineers |
 | Sat 12 Dec, 01:42 | Analyst FP&A | TRYST IIT Bombay |
 | Sat 12 Dec, 00:45 | Strategic Finance & Financial Advisory | DNA Growth |
@@ -2874,6 +2874,5 @@ Everything matched so far, newest first within each CV: [Finance (438)](#finance
 | Sat 5 Dec, 10:04 | FP&A Analyst | Accelon Consulting |
 | Sat 5 Dec, 10:03 | Coorperate Credit Analyst | Blueberry Infratech Pvt. Ltd. |
 | Sat 5 Dec, 06:43 | Specialist Financial Analyst | Oracle |
-| Sat 5 Dec, 01:53 | Investment Banking Analyst - CA, Debt Syndication, Private Equity | PRP Professional Edge Associates Pvt Ltd |
 
 </details>
