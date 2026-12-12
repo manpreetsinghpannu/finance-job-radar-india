@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T06:51:50.083Z",
+ "generated_at": "2026-12-12T07:49:46.514Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 151,
+   "matching": 152,
    "picks": [
     {
      "title": "Wholesale Credit Risk EMEA Associate - Technology, Media & Telecoms",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 83,
+   "matching": 84,
    "picks": [
     {
      "title": "EYP-M&A Deals-Advance Analyst",
@@ -154,7 +154,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 39,
+   "matching": 40,
    "picks": [
     {
      "title": "Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739",
@@ -185,7 +185,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 47,
+   "matching": 48,
    "picks": [
     {
      "title": "Financial Analyst - Real Estate (Asset Management)",
@@ -1730,11 +1730,6 @@
   "https://www.linkedin.com/jobs/view/analyst-valuation-services-at-kroll-4491615160": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-jenoptik-4491603423": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
    "score": 14
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-qualcomm-4483895462": {
@@ -4677,11 +4672,6 @@
    "cv": "Credit CV",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/risk-analyst-at-resolute-corp-4497408318": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 10
-  },
   "https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Chennai-DLF-IT-Park/Financial-Controller---Analyst_JR-0000137921-1": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5381,6 +5371,26 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/credit-officer-at-pinterview-management-consultant-coaching-4499539307": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/murex-mlc-credit-risk-consultant-at-luxoft-india-4430946321": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/modeling-valuations-analyst-at-genpact-4499544160": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/alsp-venture-partners-valuation-analyst-business-valuation-ca-fresher-at-alps-venture-partners-4462258860": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 18
   }
  }
 }

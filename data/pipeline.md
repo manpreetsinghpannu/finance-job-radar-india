@@ -1727,5 +1727,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Chennai-DLF-IT-Park/Analyst---Treasury-PC_JR-0000137321 | Barclays | Analyst - Treasury PC | Chennai, DLF IT Park | posted: 2026-12-11
 - [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-wecredit-4500562077 | WeCredit | Risk Analyst | New Delhi, Delhi, India | posted: 2026-12-12 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantitative-researcher-at-ideation-street-capital-4500556443 | Ideation Street Capital | Quantitative Researcher | Jaipur, Rajasthan, India | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-officer-at-pinterview-management-consultant-coaching-4499539307 | PInterview- Management Consultant Coaching | Credit Officer | Delhi, India | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/murex-mlc-credit-risk-consultant-at-luxoft-india-4430946321 | Luxoft India | Murex MLC/Credit Risk Consultant | Bengaluru, Karnataka, India | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/modeling-valuations-analyst-at-genpact-4499544160 | Genpact | Modeling & Valuations Analyst | Gurugram, Haryana, India | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/alsp-venture-partners-valuation-analyst-business-valuation-ca-fresher-at-alps-venture-partners-4462258860 | Alps Venture Partners | Alsp Venture Partners - Valuation Analyst (Business Valuation)- CA Fresher | Greater Delhi Area | posted: 2026-12-12 | note: via LinkedIn
 
 ## Processed
