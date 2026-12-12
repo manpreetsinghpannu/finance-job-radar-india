@@ -1736,5 +1736,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/accountant-ii-at-russell-investments-4492569617 | Russell Investments | Accountant II | Mumbai Metropolitan Region | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/associate-portfolio-monitoring-private-equity-at-acuity-analytics-4494856578 | Acuity Analytics | Associate - Portfolio Monitoring (Private Equity) | Gurugram, Haryana, India | posted: 2026-12-12 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/fx-product-controller-at-ubs-4492584163 | UBS | FX Product Controller | Pune Division, Maharashtra, India | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/private-equity-analyst-financial-modelling-investment-analysis-at-magma-consultancy-4499569250 | Magma Consultancy | Private Equity Analyst | Financial Modelling & Investment Analysis | India | posted: 2026-12-12 | note: via LinkedIn
 
 ## Processed
