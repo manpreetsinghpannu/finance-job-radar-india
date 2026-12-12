@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T17:54:04.916Z",
+ "generated_at": "2026-12-12T18:52:03.816Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 149,
+   "matching": 150,
    "picks": [
     {
      "title": "Wholesale Credit Risk EMEA Associate - Technology, Media & Telecoms",
@@ -5366,6 +5366,11 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/credit-officer-at-ujjivan-small-finance-bank-4499560838": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 8
   }
  }
 }
