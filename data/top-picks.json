@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T07:49:46.514Z",
+ "generated_at": "2026-12-12T08:12:50.706Z",
  "order": [
   "finance",
   "credit",
@@ -5376,11 +5376,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/murex-mlc-credit-risk-consultant-at-luxoft-india-4430946321": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/modeling-valuations-analyst-at-genpact-4499544160": {
    "id": "other",

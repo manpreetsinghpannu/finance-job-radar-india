@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 12 Dec, 07:49** (UK time) · **1029 open roles** at 546 firms · the radar checks every board about once an hour.
+Updated **Sat 12 Dec, 08:12** (UK time) · **1028 open roles** at 545 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,12 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 12 Dec, 07:40** · hourly scan · checked 100 boards · **4 new roles**
+**Sat 12 Dec, 08:02** · hourly scan · checked 100 boards · **3 new roles**
 
-### Credit CV: 2
+### Investment (IB / PE) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-11 | [Murex MLC/Credit Risk Consultant](https://www.linkedin.com/jobs/view/murex-mlc-credit-risk-consultant-at-luxoft-india-4430946321) | Luxoft India | Bengaluru, Karnataka, India |
 | 2026-12-12 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-at-pinterview-management-consultant-coaching-4499539307) | PInterview- Management Consultant Coaching | Delhi, India |
 
 ### Investment (IB / PE) CV: 1
@@ -77,13 +76,12 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Saturday 12 December
 
 <details>
-<summary><b>07:40</b> · hourly scan · <b>4 new</b> → Credit 2 · Investment 1 · Other 1</summary>
+<summary><b>08:02</b> · hourly scan · <b>3 new</b> → Credit 1 · Investment 1 · Other 1</summary>
 
-#### Credit CV: 2
+#### Credit CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-11 | [Murex MLC/Credit Risk Consultant](https://www.linkedin.com/jobs/view/murex-mlc-credit-risk-consultant-at-luxoft-india-4430946321) | Luxoft India | Bengaluru, Karnataka, India |
 | 2026-12-12 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-at-pinterview-management-consultant-coaching-4499539307) | PInterview- Management Consultant Coaching | Delhi, India |
 
 #### Investment (IB / PE) CV: 1
@@ -1677,11 +1675,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 08:41, 07:50</sub>
+<sub>Nothing new at: 08:41</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (438)](#finance-fpa-cv-438) · [Credit (236)](#credit-cv-236) · [Equity (77)](#equity-cv-77) · [Investment (122)](#investment-ib--pe-cv-122) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (438)](#finance-fpa-cv-438) · [Credit (235)](#credit-cv-235) · [Equity (77)](#equity-cv-77) · [Investment (122)](#investment-ib--pe-cv-122) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
 ### Finance (FP&A) CV: 438
 
@@ -2759,8 +2757,8 @@ Everything matched so far, newest first within each CV: [Finance (438)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sat 12 Dec, 07:43 | Financial Analyst | JENOPTIK |
-| Sat 12 Dec, 07:41 | Risk Analyst | Resolute Corp |
+| Sat 12 Dec, 08:05 | Financial Analyst | JENOPTIK |
+| Sat 12 Dec, 08:03 | Risk Analyst | Resolute Corp |
 | Sat 12 Dec, 05:49 | Market Risk Associate - CIO | JPMorganChase |
 | Sat 12 Dec, 05:43 | Credit associate - Homeloan/LAP - 7 LPA | Hirehelmet |
 | Sat 12 Dec, 05:42 | Associate - Financial Planning and Analysis | JPMorganChase |
