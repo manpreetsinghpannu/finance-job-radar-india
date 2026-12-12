@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T23:52:25.640Z",
+ "generated_at": "2026-12-12T00:51:41.987Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 331,
+   "matching": 313,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 164,
+   "matching": 150,
    "picks": [
     {
      "title": "Wholesale Credit Risk EMEA Associate - Technology, Media & Telecoms",
@@ -89,7 +89,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 78,
+   "matching": 72,
    "picks": [
     {
      "title": "Sector Analyst, India Equity Research [Industrials, Metals and Energy]",
@@ -122,21 +122,8 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 90,
+   "matching": 83,
    "picks": [
-    {
-     "title": "Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate",
-     "company": "PwC Acceleration Center India",
-     "location": "Kolkata, West Bengal, India",
-     "posted": "2026-11-20",
-     "url": "https://www.linkedin.com/jobs/view/assurance-financial-markets-valuation-private-equity-private-credit-associate-at-pwc-acceleration-center-india-4491920264",
-     "score": 21,
-     "why": [
-      "Valuation",
-      "Private Equity"
-     ],
-     "sponsor": null
-    },
     {
      "title": "EYP-M&A Deals-Advance Analyst",
      "company": "EY",
@@ -149,13 +136,25 @@
       "Deals"
      ],
      "sponsor": null
+    },
+    {
+     "title": "Investment Banking Analyst",
+     "company": "Intellectual Capital HR Consulting Pvt. Ltd.",
+     "location": "Mumbai, Maharashtra, India",
+     "posted": "2026-12-10",
+     "url": "https://www.linkedin.com/jobs/view/investment-banking-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4498376313",
+     "score": 19,
+     "why": [
+      "Investment Banking"
+     ],
+     "sponsor": null
     }
    ]
   },
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 43,
+   "matching": 39,
    "picks": [
     {
      "title": "Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739",
@@ -186,7 +185,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 53,
+   "matching": 47,
    "picks": [
     {
      "title": "Financial Analyst - Real Estate (Asset Management)",
@@ -218,7 +217,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 49,
+   "matching": 45,
    "picks": [
     {
      "title": "Associate _Fund Accounting / UK Shift / Gurgaon",
@@ -1198,11 +1197,6 @@
    "cv": "Credit CV",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/associate-turnaround-restructuring-services-at-portage-point-partners-4419555871": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 5
-  },
   "https://www.linkedin.com/jobs/view/experienced-associate-treasury-management-system-implementation-finance-solutions-at-pwc-acceleration-center-india-4454142597": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -1327,11 +1321,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/in-associate-valuations-valuations-advisory-mumbai-at-pwc-india-4490654525": {
-   "id": "consulting",
-   "cv": "Consulting CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/third-party-risk-analyst-at-stripe-4467282037": {
    "id": "credit",
@@ -4173,11 +4162,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/strategic-finance-financial-advisory-at-dna-growth-4497149718": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 4
-  },
   "https://www.linkedin.com/jobs/view/associate-financial-modelling-valuation-at-acuity-analytics-4495490402": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -5157,11 +5141,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 19
-  },
-  "https://www.linkedin.com/jobs/view/specialist-credit-vehicle-finance-at-ujjivan-small-finance-bank-4500634293": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 2
   },
   "https://www.linkedin.com/jobs/view/securitization-private-credit-modeler-remote-hybrid-bengaluru-at-uplers-4500800717": {
    "id": "credit",
