@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T08:12:50.706Z",
+ "generated_at": "2026-12-12T08:52:15.568Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 152,
+   "matching": 150,
    "picks": [
     {
      "title": "Wholesale Credit Risk EMEA Associate - Technology, Media & Telecoms",
@@ -154,7 +154,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 40,
+   "matching": 39,
    "picks": [
     {
      "title": "Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739",
@@ -3666,11 +3666,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278076": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
   },
   "https://www.linkedin.com/jobs/view/associate-qual-quant-at-acuity-analytics-4496290305": {
    "id": "other",
