@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 12 Dec, 16:53** (UK time) · **1025 open roles** at 543 firms · the radar checks every board about once an hour.
+Updated **Sat 12 Dec, 17:54** (UK time) · **1024 open roles** at 542 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 12 Dec, 16:42** · hourly scan · checked 100 boards · **0 new roles**
+**Sat 12 Dec, 17:42** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 12 Dec, 14:40** (1: Other 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 12 December
 
-<sub>Nothing new at: 16:42, 15:41</sub>
+<sub>Nothing new at: 17:42, 16:42, 15:41</sub>
 
 <details>
 <summary><b>14:40</b> · hourly scan · <b>1 new</b> → Other 1</summary>
@@ -1643,22 +1643,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>17:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-05 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4495778557) | SHAH AND ASSOCIATES | Vadodara, Gujarat, India |
-
-</details>
-
-<sub>Nothing new at: 17:14</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (439)](#finance-fpa-cv-439) · [Credit (232)](#credit-cv-232) · [Equity (75)](#equity-cv-75) · [Investment (124)](#investment-ib--pe-cv-124) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (439)](#finance-fpa-cv-439) · [Credit (232)](#credit-cv-232) · [Equity (75)](#equity-cv-75) · [Investment (124)](#investment-ib--pe-cv-124) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
 ### Finance (FP&A) CV: 439
 
@@ -2624,7 +2611,7 @@ Everything matched so far, newest first within each CV: [Finance (439)](#finance
 | — | [AM-Asset Management](https://careers.nomura.com/Nomura/job/Gurugram-AM-Asset-Management/1437613200/) | Nomura | Gurugram |
 | — | [Analyst/Associate, Real Estate Debt](https://careers.gic.com.sg/job/London-AnalystAssociate%2C-Real-Estate-Debt/1369516266/) | GIC |  |
 
-### Fund CV (written for India; tweak the header for UK roles): 48
+### Fund CV (written for India; tweak the header for UK roles): 47
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2671,7 +2658,6 @@ Everything matched so far, newest first within each CV: [Finance (439)](#finance
 | 2026-11-16 | [BPO PE and Fund accounting Advisor](https://www.linkedin.com/jobs/view/bpo-pe-and-fund-accounting-advisor-at-ntt-data-north-america-4411625336) | NTT DATA North America | Gurgaon, Haryana, India |
 | 2026-11-13 | [BPO PE and Fund Accounting Analyst](https://www.linkedin.com/jobs/view/bpo-pe-and-fund-accounting-analyst-at-ntt-data-north-america-4465675648) | NTT DATA North America | Gurgaon, Haryana, India |
 | 2026-11-13 | [Fund Accounting_Director_Product Support & Services IM](https://morganstanley.eightfold.ai/careers?pid=549800817695&domain=morganstanley.com) | Morgan Stanley | Bengaluru, Karnataka, India |
-| 2026-11-12 | [Fund Accountant](https://www.linkedin.com/jobs/view/fund-accountant-at-sggg-fund-services-inc-4489095706) | SGGG Fund Services Inc. | Panchkula, Haryana, India |
 | 2026-11-09 | [Institutional Equity Division - Associate, Fund Accounting (Bangalore)](https://morganstanley.eightfold.ai/careers?pid=549800758950&domain=morganstanley.com) | Morgan Stanley | Bengaluru, Karnataka, India |
 | 2026-11-09 | [Operations Team Member_Capital Market Operation-Fund Accounting_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/274517) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | — | [Associate, Fund Accounting (Public Credit)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Senior-Associate--Fund-Accounting--Public-Credit-_R8303) | Ares Management | Mumbai, India |
@@ -2728,10 +2714,11 @@ Everything matched so far, newest first within each CV: [Finance (439)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>155 roles taken off the list because the firm closed the posting</summary>
+<summary>153 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 12 Dec, 17:46 | Fund Accountant | SGGG Fund Services Inc. |
 | Sat 12 Dec, 16:47 | Risk Analyst | Vignim Consulting pvt ltd |
 | Sat 12 Dec, 16:45 | Financial Analyst II | Saarthi |
 | Sat 12 Dec, 13:45 | Commercial and Investment Bank Credit Risk Control Management - Associate | JPMorganChase |
@@ -2884,8 +2871,5 @@ Everything matched so far, newest first within each CV: [Finance (439)](#finance
 | Sat 5 Dec, 23:17 | FP&A Analyst | Equiniti |
 | Sat 5 Dec, 19:42 | Investment Banking Professional (Remote) | Crewlia |
 | Sat 5 Dec, 18:46 | Technical Research Analyst (Forex/Comex) | TechTurtle Consultant |
-| Sat 5 Dec, 17:45 | Credit Analyst – Risk & Digital Lending | CarCred |
-| Sat 5 Dec, 17:43 | Finance Analyst-Contra Revenue | HP |
-| Sat 5 Dec, 17:43 | Management Trainee - Credit MSME Working Capital Project metadata | Ujjivan Small Finance Bank |
 
 </details>

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T16:53:37.953Z",
+ "generated_at": "2026-12-12T17:54:04.916Z",
  "order": [
   "finance",
   "credit",
@@ -806,11 +806,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/fund-accountant-at-sggg-fund-services-inc-4489095706": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/ao-analyst-treasury-at-alliancebernstein-4490321109": {
    "id": "finance",
