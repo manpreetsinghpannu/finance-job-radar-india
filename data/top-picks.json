@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T21:51:41.626Z",
+ "generated_at": "2026-12-12T22:51:37.635Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 315,
+   "matching": 314,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -896,11 +896,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 24
-  },
-  "https://www.linkedin.com/jobs/view/analyst-treasury-operations-at-ciena-4489261963": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://southasiacareers.deloitte.com/job/Mumbai-Consultant-Oracle-ARCS-Mumbai-Finance-Transformation-Business-Finance/61502144/": {
    "id": "consulting",
@@ -5046,11 +5041,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 22
-  },
-  "https://www.linkedin.com/jobs/view/corporate-financial-analyst-at-ujjivan-small-finance-bank-4500639188": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
   },
   "https://www.linkedin.com/jobs/view/associate-fund-accounting-uk-shift-gurgaon-at-acuity-analytics-4498726903": {
    "id": "fund",
