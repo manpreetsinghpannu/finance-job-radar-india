@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 12 Dec, 19:49** (UK time) · **1024 open roles** at 542 firms · the radar checks every board about once an hour.
+Updated **Sat 12 Dec, 20:51** (UK time) · **1024 open roles** at 542 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 12 Dec, 19:42** · hourly scan · checked 100 boards · **0 new roles**
+**Sat 12 Dec, 20:42** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 12 Dec, 18:42** (1: Credit 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 12 December
 
-<sub>Nothing new at: 19:42</sub>
+<sub>Nothing new at: 20:42, 19:42</sub>
 
 <details>
 <summary><b>18:42</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -1617,23 +1617,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Saturday 5 December
 
 <sub>Nothing new at: 23:43, 23:13, 22:42, 21:41</sub>
-
-<details>
-<summary><b>20:41</b> · hourly scan · <b>2 new</b> → Investment 1 · Consulting 1</summary>
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-05 | [Private Equity AI Research Contributor](https://www.linkedin.com/jobs/view/private-equity-ai-research-contributor-at-aptura-4472334578) | Aptura | India |
-
-#### Consulting CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-05 | [Financial Services Consulting Associate](https://www.linkedin.com/jobs/view/financial-services-consulting-associate-at-eide-bailly-4463907685) | Eide Bailly | Mumbai Metropolitan Region |
-
-</details>
 
 ## All open roles by CV
 
