@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 12 Dec, 02:50** (UK time) · **1026 open roles** at 543 firms · the radar checks every board about once an hour.
+Updated **Sat 12 Dec, 03:51** (UK time) · **1025 open roles** at 543 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 12 Dec, 02:42** · hourly scan · checked 100 boards · **0 new roles**
+**Sat 12 Dec, 03:42** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 11 Dec, 23:42** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 12 December
 
-<sub>Nothing new at: 02:42, 01:41, 00:42</sub>
+<sub>Nothing new at: 03:42, 02:42, 01:41, 00:42</sub>
 
 ### Friday 11 December
 
@@ -1648,11 +1648,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 03:39</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (438)](#finance-fpa-cv-438) · [Credit (235)](#credit-cv-235) · [Equity (77)](#equity-cv-77) · [Investment (122)](#investment-ib--pe-cv-122) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
+Everything matched so far, newest first within each CV: [Finance (438)](#finance-fpa-cv-438) · [Credit (235)](#credit-cv-235) · [Equity (77)](#equity-cv-77) · [Investment (121)](#investment-ib--pe-cv-121) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (41)](#other-fits-no-cv-closely-may-still-be-worth-a-look-41)
 
 ### Finance (FP&A) CV: 438
 
@@ -2419,7 +2417,7 @@ Everything matched so far, newest first within each CV: [Finance (438)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 122
+### Investment (IB / PE) CV: 121
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2528,7 +2526,6 @@ Everything matched so far, newest first within each CV: [Finance (438)](#finance
 | 2026-11-12 | [Capital Markets Operations Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Operations-Analyst_AIOC-S01674472-1) | Accenture | Bengaluru |
 | 2026-11-12 | [Capital Markets Operations Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Operations-Analyst_AIOC-S01674473-1) | Accenture | Bengaluru |
 | 2026-11-12 | [Capital Markets Operations Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Operations-Associate_AIOC-S01674582) | Accenture | Mumbai |
-| 2026-11-11 | [Wells Fargo Investment Banking Analyst (Securities Research Associate)](https://www.linkedin.com/jobs/view/wells-fargo-investment-banking-analyst-securities-research-associate-at-wells-fargo-4489993145) | Wells Fargo | Greater Hyderabad Area |
 | 2026-11-11 | [Hiring Private Equity Accounting Professionals!](https://www.linkedin.com/jobs/view/hiring-private-equity-accounting-professionals%21-at-ss-c-technologies-4219655014) | SS&C Technologies | Navi Mumbai, Maharashtra, India |
 | 2026-11-11 | [Consultant - Business Valuation](https://www.linkedin.com/jobs/view/consultant-business-valuation-at-kpmg-india-4462995406) | KPMG India | Gurgaon, Haryana, India |
 | 2026-11-11 | [Team Member - Treasury & Corporate Finance](https://www.linkedin.com/jobs/view/team-member-treasury-corporate-finance-at-adani-ports-and-sez-4464475303) | Adani Ports and SEZ | Ahmedabad, Gujarat, India |
@@ -2723,10 +2720,11 @@ Everything matched so far, newest first within each CV: [Finance (438)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>147 roles taken off the list because the firm closed the posting</summary>
+<summary>148 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 12 Dec, 03:43 | Wells Fargo Investment Banking Analyst (Securities Research Associate) | Wells Fargo |
 | Sat 12 Dec, 02:44 | Quantitative Analytics Specialist | Wells Fargo |
 | Sat 12 Dec, 02:42 | Fund Accounting Analyst | Citi |
 | Sat 12 Dec, 01:43 | Finance Analyst - Point of Care | Siemens Healthineers |

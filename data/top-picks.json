@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T02:50:35.144Z",
+ "generated_at": "2026-12-12T03:51:51.839Z",
  "order": [
   "finance",
   "credit",
@@ -736,11 +736,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/wells-fargo-investment-banking-analyst-securities-research-associate-at-wells-fargo-4489993145": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/corp-fp-a-financial-analyst-at-bottomline-4473742637": {
    "id": "finance",
