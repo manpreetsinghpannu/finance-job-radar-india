@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T10:50:06.938Z",
+ "generated_at": "2026-12-12T11:52:23.701Z",
  "order": [
   "finance",
   "credit",
@@ -836,11 +836,6 @@
    "id": "real_estate",
    "cv": "Real Estate CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/fund-accountant-at-csc-4488522065": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/investment-analyst-at-hos-bharat-services-private-limited-4488509960": {
    "id": "equity",
@@ -4266,11 +4261,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 16
-  },
-  "https://www.linkedin.com/jobs/view/article-trainee-valuations-at-asa-4498866469": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/research-analyst-at-fairminds-4497717392": {
    "id": "equity",
