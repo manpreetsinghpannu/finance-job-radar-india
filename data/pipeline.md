@@ -1732,5 +1732,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/alsp-venture-partners-valuation-analyst-business-valuation-ca-fresher-at-alps-venture-partners-4462258860 | Alps Venture Partners | Alsp Venture Partners - Valuation Analyst (Business Valuation)- CA Fresher | Greater Delhi Area | posted: 2026-12-12 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/valuation-reporting-at-the-hird-4499541199 | The HIRD | Valuation Reporting | Bengaluru, Karnataka, India | posted: 2026-12-12 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/associate-specialist-financial-analyst-at-msd-4501393431 | MSD | Associate Specialist, Financial Analyst | Hyderabad, Telangana, India | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-al-faya-capital-4501706164 | AL FAYA Capital | Financial Analyst | Bengaluru, Karnataka, India | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-ii-at-russell-investments-4492569617 | Russell Investments | Accountant II | Mumbai Metropolitan Region | posted: 2026-12-11 | note: via LinkedIn
 
 ## Processed
