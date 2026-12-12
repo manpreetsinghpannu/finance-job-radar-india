@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T12:49:29.833Z",
+ "generated_at": "2026-12-12T13:52:04.244Z",
  "order": [
   "finance",
   "credit",
@@ -1221,11 +1221,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/commercial-and-investment-bank-credit-risk-control-management-associate-at-jpmorganchase-4457512347": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 12
   },
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210808191": {
    "id": "credit",
