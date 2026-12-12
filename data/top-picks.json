@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T18:52:03.816Z",
+ "generated_at": "2026-12-12T19:49:51.907Z",
  "order": [
   "finance",
   "credit",
@@ -1776,11 +1776,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/investment-banking-analyst-at-wells-fargo-4492466628": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 14
   },
   "https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/MUFG-Global-Service-Private-Ltd---Mumbai-NKP/SA--Credit-Analyst--APAC-PF_10080519-WD-2": {
    "id": "credit",

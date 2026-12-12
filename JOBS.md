@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 12 Dec, 18:52** (UK time) · **1025 open roles** at 542 firms · the radar checks every board about once an hour.
+Updated **Sat 12 Dec, 19:49** (UK time) · **1024 open roles** at 542 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 12 Dec, 18:42** · hourly scan · checked 100 boards · **1 new role**
+**Sat 12 Dec, 19:42** · hourly scan · checked 100 boards · **0 new roles**
 
-### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-12 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-at-ujjivan-small-finance-bank-4499560838) | Ujjivan Small Finance Bank | Habra, West Bengal, India |
+Nothing new this time. The last scan that found something was **Sat 12 Dec, 18:42** (1: Credit 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 12 December
+
+<sub>Nothing new at: 19:42</sub>
 
 <details>
 <summary><b>18:42</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -1637,11 +1635,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 19:41, 19:07</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (439)](#finance-fpa-cv-439) · [Credit (233)](#credit-cv-233) · [Equity (75)](#equity-cv-75) · [Investment (124)](#investment-ib--pe-cv-124) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (439)](#finance-fpa-cv-439) · [Credit (233)](#credit-cv-233) · [Equity (75)](#equity-cv-75) · [Investment (123)](#investment-ib--pe-cv-123) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
 ### Finance (FP&A) CV: 439
 
@@ -2405,7 +2401,7 @@ Everything matched so far, newest first within each CV: [Finance (439)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 124
+### Investment (IB / PE) CV: 123
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2487,7 +2483,6 @@ Everything matched so far, newest first within each CV: [Finance (439)](#finance
 | 2026-11-20 | [Consultant, Fund Solutions -Restructuring India](https://www.linkedin.com/jobs/view/consultant-fund-solutions-restructuring-india-at-kroll-4474856494) | Kroll | New Delhi, Delhi, India |
 | 2026-11-19 | [Associate – Deal Advisory – Deals Tech & Data Solutions (DTDS)](https://www.linkedin.com/jobs/view/associate-%E2%80%93-deal-advisory-%E2%80%93-deals-tech-data-solutions-dtds-at-pwc-acceleration-center-india-4483044165) | PwC Acceleration Center India | Bengaluru East, Karnataka, India |
 | 2026-11-19 | [Analyst, Valuation Services](https://www.linkedin.com/jobs/view/analyst-valuation-services-at-kroll-4491615160) | Kroll | New Delhi, Delhi, India |
-| 2026-11-19 | [Investment Banking Analyst](https://www.linkedin.com/jobs/view/investment-banking-analyst-at-wells-fargo-4492466628) | Wells Fargo | Greater Hyderabad Area |
 | 2026-11-19 | [Investment Banking_ Rating Advisory, Gurgaon](https://www.linkedin.com/jobs/view/investment-banking-rating-advisory-gurgaon-at-acuity-analytics-4474080988) | Acuity Analytics | Gurugram, Haryana, India |
 | 2026-11-19 | [Private markets 11A](https://www.linkedin.com/jobs/view/private-markets-11a-at-crisil-4492404252) | Crisil | Bengaluru, Karnataka, India |
 | 2026-11-19 | [Capital Markets Services Specialist](https://www.linkedin.com/jobs/view/capital-markets-services-specialist-at-accenture-in-india-4492721967) | Accenture in India | Bengaluru, Karnataka, India |
@@ -2715,6 +2710,7 @@ Everything matched so far, newest first within each CV: [Finance (439)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 12 Dec, 19:44 | Investment Banking Analyst | Wells Fargo |
 | Sat 12 Dec, 17:46 | Fund Accountant | SGGG Fund Services Inc. |
 | Sat 12 Dec, 16:47 | Risk Analyst | Vignim Consulting pvt ltd |
 | Sat 12 Dec, 16:45 | Financial Analyst II | Saarthi |
@@ -2866,6 +2862,5 @@ Everything matched so far, newest first within each CV: [Finance (439)](#finance
 | Sat 5 Dec, 23:53 | Risk Analyst | Swiss Re |
 | Sat 5 Dec, 23:46 | Market Risk Officer | BNP Paribas |
 | Sat 5 Dec, 23:17 | FP&A Analyst | Equiniti |
-| Sat 5 Dec, 19:42 | Investment Banking Professional (Remote) | Crewlia |
 
 </details>
