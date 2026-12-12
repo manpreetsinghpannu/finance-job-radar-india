@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T12:17:59.501Z",
+ "generated_at": "2026-12-12T12:49:29.833Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 317,
+   "matching": 316,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -89,7 +89,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 70,
+   "matching": 71,
    "picks": [
     {
      "title": "Sector Analyst, India Equity Research [Industrials, Metals and Energy]",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 85,
+   "matching": 86,
    "picks": [
     {
      "title": "EYP-M&A Deals-Advance Analyst",
@@ -217,17 +217,17 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 45,
+   "matching": 46,
    "picks": [
     {
-     "title": "Associate _Fund Accounting / UK Shift / Gurgaon",
+     "title": "Associate - Portfolio Monitoring (Private Equity)",
      "company": "Acuity Analytics",
      "location": "Gurugram, Haryana, India",
-     "posted": "2026-12-10",
-     "url": "https://www.linkedin.com/jobs/view/associate-fund-accounting-uk-shift-gurgaon-at-acuity-analytics-4498726903",
+     "posted": "2026-12-12",
+     "url": "https://www.linkedin.com/jobs/view/associate-portfolio-monitoring-private-equity-at-acuity-analytics-4494856578",
      "score": 15,
      "why": [
-      "Fund Accounting"
+      "Portfolio Monitoring"
      ],
      "sponsor": null
     },
@@ -3702,11 +3702,6 @@
    "cv": "Credit CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/walkin-drive-wealth-accountant-acca-qualified-or-with-10-papers-completed-03-dec-26-at-eton-solutions-lp-4496297362": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://www.linkedin.com/jobs/view/accountant-at-franklin-templeton-4487218101": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5381,6 +5376,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/associate-portfolio-monitoring-private-equity-at-acuity-analytics-4494856578": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 15
   }
  }
 }

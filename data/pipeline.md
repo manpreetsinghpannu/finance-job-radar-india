@@ -1734,5 +1734,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/associate-specialist-financial-analyst-at-msd-4501393431 | MSD | Associate Specialist, Financial Analyst | Hyderabad, Telangana, India | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-al-faya-capital-4501706164 | AL FAYA Capital | Financial Analyst | Bengaluru, Karnataka, India | posted: 2026-12-12 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-ii-at-russell-investments-4492569617 | Russell Investments | Accountant II | Mumbai Metropolitan Region | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-portfolio-monitoring-private-equity-at-acuity-analytics-4494856578 | Acuity Analytics | Associate - Portfolio Monitoring (Private Equity) | Gurugram, Haryana, India | posted: 2026-12-12 | note: via LinkedIn
 
 ## Processed
