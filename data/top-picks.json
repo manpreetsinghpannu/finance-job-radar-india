@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T00:51:41.987Z",
+ "generated_at": "2026-12-12T01:52:06.622Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 313,
+   "matching": 312,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -705,11 +705,6 @@
   "https://careers.idfcfirst.bank.in/global/en/job/P-231313/Credit-Analyst-FIG": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/analyst-fp-a-at-tryst-iit-bombay-4488214440": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
    "score": 15
   },
   "https://www.linkedin.com/jobs/view/consultant-business-valuation-at-kpmg-india-4462995406": {
@@ -3618,11 +3613,6 @@
    "score": 0
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-cbre-4496331669": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/finance-analyst-point-of-care-at-siemens-healthineers-4484665444": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14

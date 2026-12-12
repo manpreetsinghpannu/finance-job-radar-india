@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 12 Dec, 00:51** (UK time) · **1030 open roles** at 545 firms · the radar checks every board about once an hour.
+Updated **Sat 12 Dec, 01:52** (UK time) · **1028 open roles** at 543 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 12 Dec, 00:42** · hourly scan · checked 100 boards · **0 new roles**
+**Sat 12 Dec, 01:41** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 11 Dec, 23:42** (1: Finance 1); open it in the scan log below.
 
@@ -18,7 +18,7 @@ Nothing new this time. The last scan that found something was **Fri 11 Dec, 23:4
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (313 matching)
+**Finance (FP&A) CV** (312 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683) · dentsu · Bengaluru, Karnataka, India · posted 2026-12-11
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-weir-4499132794) · Weir · Bengaluru, Karnataka, India · posted 2026-12-11
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 12 December
 
-<sub>Nothing new at: 00:42</sub>
+<sub>Nothing new at: 01:41, 00:42</sub>
 
 ### Friday 11 December
 
@@ -1648,13 +1648,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 03:39, 02:42, 01:50</sub>
+<sub>Nothing new at: 03:39, 02:42</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (440)](#finance-fpa-cv-440) · [Credit (235)](#credit-cv-235) · [Equity (77)](#equity-cv-77) · [Investment (122)](#investment-ib--pe-cv-122) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (42)](#other-fits-no-cv-closely-may-still-be-worth-a-look-42)
+Everything matched so far, newest first within each CV: [Finance (438)](#finance-fpa-cv-438) · [Credit (235)](#credit-cv-235) · [Equity (77)](#equity-cv-77) · [Investment (122)](#investment-ib--pe-cv-122) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (42)](#other-fits-no-cv-closely-may-still-be-worth-a-look-42)
 
-### Finance (FP&A) CV: 440
+### Finance (FP&A) CV: 438
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1810,7 +1810,6 @@ Everything matched so far, newest first within each CV: [Finance (440)](#finance
 | 2026-11-30 | [Finance Analyst - CRE](https://www.linkedin.com/jobs/view/finance-analyst-cre-at-clik-ai-4495913839) | Clik.ai | Gurugram, Haryana, India |
 | 2026-11-30 | [Financial Analyst, Fixed Assets](https://www.linkedin.com/jobs/view/financial-analyst-fixed-assets-at-ralph-lauren-4494513986) | Ralph Lauren | Bengaluru, Karnataka, India |
 | 2026-11-30 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-cbre-4496331669) | CBRE | Hyderabad, Telangana, India |
-| 2026-11-30 | [Finance Analyst - Point of Care](https://www.linkedin.com/jobs/view/finance-analyst-point-of-care-at-siemens-healthineers-4484665444) | Siemens Healthineers | Bengaluru, Karnataka, India |
 | 2026-11-30 | [Financial Analyst - Accounting](https://www.linkedin.com/jobs/view/financial-analyst-accounting-at-input-zero-technologies-4496372750) | Input Zero Technologies | Gurugram, Haryana, India |
 | 2026-11-30 | [Financial Analyst II, INOPs Finance](https://www.linkedin.com/jobs/view/financial-analyst-ii-inops-finance-at-amazon-4496507144) | Amazon | Bengaluru, Karnataka, India |
 | 2026-11-30 | [Associate - FP&A](https://www.linkedin.com/jobs/view/associate-fp-a-at-cognizant-4495939105) | Cognizant | Gurgaon, Haryana, India |
@@ -2069,7 +2068,6 @@ Everything matched so far, newest first within each CV: [Finance (440)](#finance
 | 2026-11-12 | [Specialist, Financial Planning and Analysis-Hyderabad](https://www.linkedin.com/jobs/view/specialist-financial-planning-and-analysis-hyderabad-at-deloitte-4452754536) | Deloitte | Hyderabad, Telangana, India |
 | 2026-11-12 | [Specialist - Treasury](https://www.linkedin.com/jobs/view/specialist-treasury-at-stonex-group-inc-4466913370) | StoneX Group Inc. | Bengaluru, Karnataka, India |
 | 2026-11-11 | [Corp FP&A - Financial Analyst](https://www.linkedin.com/jobs/view/corp-fp-a-financial-analyst-at-bottomline-4473742637) | Bottomline | Bengaluru, Karnataka, India |
-| 2026-11-11 | [Analyst FP&A](https://www.linkedin.com/jobs/view/analyst-fp-a-at-tryst-iit-bombay-4488214440) | TRYST IIT Bombay | Mumbai Metropolitan Region |
 | 2026-11-11 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-gallagher-mohan-4482054940) | Gallagher & Mohan | Delhi, India |
 | 2026-11-11 | [Associate - Financial Planning and Analysis](https://www.linkedin.com/jobs/view/associate-financial-planning-and-analysis-at-jpmorganchase-4489986133) | JPMorganChase | Bengaluru, Karnataka, India |
 | 2026-11-11 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-puma-energy-4471399584) | Puma Energy | Mumbai Metropolitan Region |
@@ -2727,10 +2725,12 @@ Everything matched so far, newest first within each CV: [Finance (440)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>144 roles taken off the list because the firm closed the posting</summary>
+<summary>146 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 12 Dec, 01:43 | Finance Analyst - Point of Care | Siemens Healthineers |
+| Sat 12 Dec, 01:42 | Analyst FP&A | TRYST IIT Bombay |
 | Sat 12 Dec, 00:45 | Strategic Finance & Financial Advisory | DNA Growth |
 | Sat 12 Dec, 00:45 | Associate, Turnaround & Restructuring Services | Portage Point Partners |
 | Sat 12 Dec, 00:44 | Specialist-Credit Vehicle Finance | Ujjivan Small Finance Bank |
