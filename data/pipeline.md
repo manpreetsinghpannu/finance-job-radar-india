@@ -1721,5 +1721,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://mlp.eightfold.ai/careers/job/755960293156 | Millennium | Investment Professional, Quant (Systematic) | posted: 2026-12-11
 - [ ] https://www.linkedin.com/jobs/view/s4hana-treasury-implementation-at-infinite-computer-solutions-4500102989 | Infinite Computer Solutions | S4HANA Treasury implementation | Bengaluru, Karnataka, India | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-2-at-hp-4501550663 | HP | Financial Analyst 2 | Bengaluru, Karnataka, India | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-officer-at-iti-finance-limited-4501356274 | ITI Finance Limited | Credit Officer | Bengaluru, Karnataka, India | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/executive-fp-a-at-macquarie-group-4499527664 | Macquarie Group | Executive - FP&A | Gurugram, Haryana, India | posted: 2026-12-12 | note: via LinkedIn
 
 ## Processed

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T04:51:16.620Z",
+ "generated_at": "2026-12-12T05:49:23.152Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 312,
+   "matching": 313,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -331,11 +331,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 1
-  },
-  "https://www.linkedin.com/jobs/view/market-risk-associate-cio-at-jpmorganchase-4480155028": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 7
   },
   "https://www.linkedin.com/jobs/view/associate-market-risk-at-coindcx-4452388343": {
    "id": "credit",
@@ -741,11 +736,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 24
-  },
-  "https://www.linkedin.com/jobs/view/associate-financial-planning-and-analysis-at-jpmorganchase-4489986133": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/team-member-treasury-corporate-finance-at-adani-ports-and-sez-4464475303": {
    "id": "investment",
@@ -4892,11 +4882,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 9
   },
-  "https://www.linkedin.com/jobs/view/credit-associate-homeloan-lap-7-lpa-4497923325": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-pickyourtrail-4499314608": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5368,6 +5353,16 @@
    "score": 8
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-2-at-hp-4501550663": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/credit-officer-at-iti-finance-limited-4501356274": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/executive-fp-a-at-macquarie-group-4499527664": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
