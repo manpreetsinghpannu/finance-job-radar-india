@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 12 Dec, 22:51** (UK time) · **1022 open roles** at 541 firms · the radar checks every board about once an hour.
+Updated **Sat 12 Dec, 23:50** (UK time) · **1021 open roles** at 540 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 12 Dec, 22:43** · hourly scan · checked 100 boards · **0 new roles**
+**Sat 12 Dec, 23:41** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 12 Dec, 18:42** (1: Credit 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 12 December
 
-<sub>Nothing new at: 22:43, 21:42, 20:42, 19:42</sub>
+<sub>Nothing new at: 23:41, 22:43, 21:42, 20:42, 19:42</sub>
 
 <details>
 <summary><b>18:42</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -1613,15 +1613,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 10:41, 10:00, 08:43, 07:42, 06:41, 05:40, 04:41, 04:01, 02:41, 01:43, 00:42</sub>
 
-### Saturday 5 December
-
-<sub>Nothing new at: 23:43, 23:13</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (437)](#finance-fpa-cv-437) · [Credit (233)](#credit-cv-233) · [Equity (75)](#equity-cv-75) · [Investment (123)](#investment-ib--pe-cv-123) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (436)](#finance-fpa-cv-436) · [Credit (233)](#credit-cv-233) · [Equity (75)](#equity-cv-75) · [Investment (123)](#investment-ib--pe-cv-123) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
-### Finance (FP&A) CV: 437
+### Finance (FP&A) CV: 436
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2015,7 +2011,6 @@ Everything matched so far, newest first within each CV: [Finance (437)](#finance
 | 2026-11-13 | [Financial Analyst - Financial Modelling & Project Financing of Utility Scale Solar Renewable Projects](https://www.linkedin.com/jobs/view/financial-analyst-financial-modelling-project-financing-of-utility-scale-solar-renewable-projects-at-engie-india-4488930649) | ENGIE India | Pune District, Maharashtra, India |
 | 2026-11-13 | [MSC Finance Analyst , CBI - APAC](https://www.linkedin.com/jobs/view/msc-finance-analyst-cbi-apac-at-cargill-4472990299) | Cargill | Bengaluru, Karnataka, India |
 | 2026-11-13 | [Operations Finance Analyst](https://www.linkedin.com/jobs/view/operations-finance-analyst-at-ingersoll-rand-4482442851) | Ingersoll Rand | Ahmedabad, Gujarat, India |
-| 2026-11-13 | [Operations Finance Analyst](https://www.linkedin.com/jobs/view/operations-finance-analyst-at-ingersoll-rand-compressor-systems-services-4489562782) | Ingersoll Rand Compressor Systems & Services | Ahmedabad, Gujarat, India |
 | 2026-11-13 | [Financial Planning & Analysis Representa](https://www.linkedin.com/jobs/view/financial-planning-analysis-representa-at-accenture-in-india-4490736944) | Accenture in India | Chennai, Tamil Nadu, India |
 | 2026-11-13 | [Analyst Macro Product Control](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Pune-Gera-Commerzone-SEZ/Analyst-Macro-Product-Control_JR-0000131221) | Barclays | Pune, Gera Commerzone SEZ · Chennai, DLF IT Park |
 | 2026-11-13 | [Associate - Treasury](https://www.linkedin.com/jobs/view/associate-treasury-at-tiaa-4472564544) | TIAA | Mumbai Metropolitan Region |
@@ -2686,10 +2681,11 @@ Everything matched so far, newest first within each CV: [Finance (437)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>154 roles taken off the list because the firm closed the posting</summary>
+<summary>153 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 12 Dec, 23:43 | Operations Finance Analyst | Ingersoll Rand Compressor Systems & Services |
 | Sat 12 Dec, 22:47 | Analyst, Treasury Operations | Ciena |
 | Sat 12 Dec, 22:46 | Corporate Financial Analyst | Ujjivan Small Finance Bank |
 | Sat 12 Dec, 19:44 | Investment Banking Analyst | Wells Fargo |
@@ -2842,7 +2838,5 @@ Everything matched so far, newest first within each CV: [Finance (437)](#finance
 | Sun 6 Dec, 04:43 | Chartered Accountant | Aritra Partners |
 | Sun 6 Dec, 04:09 | Credit Risk Modeler | Ford Motor Company |
 | Sat 5 Dec, 23:53 | Risk Analyst | Swiss Re |
-| Sat 5 Dec, 23:46 | Market Risk Officer | BNP Paribas |
-| Sat 5 Dec, 23:17 | FP&A Analyst | Equiniti |
 
 </details>
