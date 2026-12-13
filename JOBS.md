@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 13 Dec, 11:49** (UK time) · **1021 open roles** at 542 firms · the radar checks every board about once an hour.
+Updated **Sun 13 Dec, 12:53** (UK time) · **1022 open roles** at 543 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 13 Dec, 11:42** · hourly scan · checked 100 boards · **1 new role**
+**Sun 13 Dec, 12:43** · hourly scan · checked 100 boards · **1 new role**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4499583611) | Venkata Sai Tobaccco | Guntur West, Andhra Pradesh, India |
+| 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-snl-co-4499571404) | SNL & Co | Salem, Tamil Nadu, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (308 matching)
+**Finance (FP&A) CV** (309 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683) · dentsu · Bengaluru, Karnataka, India · posted 2026-12-11
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-weir-4499132794) · Weir · Bengaluru, Karnataka, India · posted 2026-12-11
@@ -40,7 +40,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 **Investment (IB / PE) CV** (84 matching)
 
 1. [EYP-M&A Deals-Advance Analyst](https://www.linkedin.com/jobs/view/eyp-m-a-deals-advance-analyst-at-ey-4498460887) · EY · Pune City, Maharashtra, India · posted 2026-12-07
-2. [Investment Banking Analyst](https://www.linkedin.com/jobs/view/investment-banking-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4498376313) · Intellectual Capital HR Consulting Pvt. Ltd. · Mumbai, Maharashtra, India · posted 2026-12-10
+2. [Alsp Venture Partners - Valuation Analyst (Business Valuation)- CA Fresher](https://www.linkedin.com/jobs/view/alsp-venture-partners-valuation-analyst-business-valuation-ca-fresher-at-alps-venture-partners-4462258860) · Alps Venture Partners · Greater Delhi Area · posted 2026-12-12
 
 **Consulting CV** (35 matching)
 
@@ -55,13 +55,24 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 **Fund CV (written for India; tweak the header for UK roles)** (45 matching)
 
 1. [Associate - Portfolio Monitoring (Private Equity)](https://www.linkedin.com/jobs/view/associate-portfolio-monitoring-private-equity-at-acuity-analytics-4494856578) · Acuity Analytics · Gurugram, Haryana, India · posted 2026-12-12
-2. [Private Equity Fund Accounting - Associate II](https://www.linkedin.com/jobs/view/private-equity-fund-accounting-associate-ii-at-fundtec-4498387879) · Fundtec · Greater Bengaluru Area · posted 2026-12-10
+2. [Analyst – Fund Accounting](https://www.linkedin.com/jobs/view/analyst-%E2%80%93-fund-accounting-at-bnp-paribas-4495290007) · BNP Paribas · Mumbai, Maharashtra, India · posted 2026-11-26
 
 ## Scan log (last 7 days)
 
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 13 December
+
+<details>
+<summary><b>12:43</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-snl-co-4499571404) | SNL & Co | Salem, Tamil Nadu, India |
+
+</details>
 
 <details>
 <summary><b>11:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1679,28 +1690,18 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>12:41</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-06 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-engie-india-4498968482) | ENGIE India | Pune City, Maharashtra, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (439)](#finance-fpa-cv-439) · [Credit (233)](#credit-cv-233) · [Equity (73)](#equity-cv-73) · [Investment (124)](#investment-ib--pe-cv-124) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (42)](#other-fits-no-cv-closely-may-still-be-worth-a-look-42)
+Everything matched so far, newest first within each CV: [Finance (440)](#finance-fpa-cv-440) · [Credit (233)](#credit-cv-233) · [Equity (73)](#equity-cv-73) · [Investment (124)](#investment-ib--pe-cv-124) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (42)](#other-fits-no-cv-closely-may-still-be-worth-a-look-42)
 
-### Finance (FP&A) CV: 439
+### Finance (FP&A) CV: 440
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-13 | [Treasury Systems Associate](https://www.linkedin.com/jobs/view/treasury-systems-associate-at-promaynov-advisory-services-pvt-ltd-4501746540) | Promaynov Advisory Services Pvt. Ltd | Mumbai Metropolitan Region |
 | 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4499582128) | PG ASSOCIATES | Surat, Gujarat, India |
 | 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4499583611) | Venkata Sai Tobaccco | Guntur West, Andhra Pradesh, India |
+| 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-snl-co-4499571404) | SNL & Co | Salem, Tamil Nadu, India |
 | 2026-12-13 | [Treasury Specialist](https://www.linkedin.com/jobs/view/treasury-specialist-at-trezvanta-technologies-4499904215) | Trezvanta Technologies | Bengaluru, Karnataka, India |
 | 2026-12-12 | [Finance Analyst, Analytics](https://www.linkedin.com/jobs/view/finance-analyst-analytics-at-mondel%C4%93z-international-4492954739) | Mondelēz International | Mumbai Metropolitan Region |
 | 2026-12-12 | [Executive - FP&A](https://www.linkedin.com/jobs/view/executive-fp-a-at-macquarie-group-4499527664) | Macquarie Group | Gurugram, Haryana, India |
@@ -2758,7 +2759,7 @@ Everything matched so far, newest first within each CV: [Finance (439)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>158 roles taken off the list because the firm closed the posting</summary>
+<summary>157 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2919,6 +2920,5 @@ Everything matched so far, newest first within each CV: [Finance (439)](#finance
 | Sun 6 Dec, 15:46 | Finance Associate | VK TANEJA & ASSOCIATES |
 | Sun 6 Dec, 13:45 | Commercial & FP&A Analyst | Cargo Players |
 | Sun 6 Dec, 13:44 | Valuation Controller - Anayst | JPMorganChase |
-| Sun 6 Dec, 11:54 | Analyst 2 - Financial Planning & Analysis | Newmark |
 
 </details>
