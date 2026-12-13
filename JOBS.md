@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 13 Dec, 13:28** (UK time) · **1022 open roles** at 543 firms · the radar checks every board about once an hour.
+Updated **Sun 13 Dec, 13:52** (UK time) · **1022 open roles** at 543 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 13 Dec, 13:19** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 13 Dec, 13:41** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sun 13 Dec, 12:43** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 13 December
 
-<sub>Nothing new at: 13:19</sub>
+<sub>Nothing new at: 13:41, 13:19</sub>
 
 <details>
 <summary><b>12:43</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1676,18 +1676,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 15:43, 14:41</sub>
 
-<details>
-<summary><b>13:42</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-06 | [Cost Accountant](https://www.linkedin.com/jobs/view/cost-accountant-at-buckman-4436828167) | Buckman | Chennai, Tamil Nadu, India |
-| 2026-12-06 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-clarivate-4469383596) | Clarivate | Noida, Uttar Pradesh, India |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (440)](#finance-fpa-cv-440) · [Credit (233)](#credit-cv-233) · [Equity (73)](#equity-cv-73) · [Investment (124)](#investment-ib--pe-cv-124) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (42)](#other-fits-no-cv-closely-may-still-be-worth-a-look-42)
@@ -2757,7 +2745,7 @@ Everything matched so far, newest first within each CV: [Finance (440)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>157 roles taken off the list because the firm closed the posting</summary>
+<summary>155 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2916,7 +2904,5 @@ Everything matched so far, newest first within each CV: [Finance (440)](#finance
 | Sun 6 Dec, 20:45 | Fund Accounting Analyst2 - C10 | Citi |
 | Sun 6 Dec, 18:56 | Fund Services.Fund Accountant | The Citco Group Limited |
 | Sun 6 Dec, 15:46 | Finance Associate | VK TANEJA & ASSOCIATES |
-| Sun 6 Dec, 13:45 | Commercial & FP&A Analyst | Cargo Players |
-| Sun 6 Dec, 13:44 | Valuation Controller - Anayst | JPMorganChase |
 
 </details>
