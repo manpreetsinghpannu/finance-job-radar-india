@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 13 Dec, 14:55** (UK time) · **1022 open roles** at 543 firms · the radar checks every board about once an hour.
+Updated **Sun 13 Dec, 15:54** (UK time) · **1022 open roles** at 544 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 13 Dec, 14:42** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 13 Dec, 15:43** · hourly scan · checked 100 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Sun 13 Dec, 12:43** (1: Finance 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-13 | [Finance Associate (UK/US Accounting)](https://www.linkedin.com/jobs/view/finance-associate-uk-us-accounting-at-intent-4499900565) | Intent | Indore, Madhya Pradesh, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (309 matching)
+**Finance (FP&A) CV** (310 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683) · dentsu · Bengaluru, Karnataka, India · posted 2026-12-11
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-weir-4499132794) · Weir · Bengaluru, Karnataka, India · posted 2026-12-11
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 13 December
+
+<details>
+<summary><b>15:43</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-13 | [Finance Associate (UK/US Accounting)](https://www.linkedin.com/jobs/view/finance-associate-uk-us-accounting-at-intent-4499900565) | Intent | Indore, Madhya Pradesh, India |
+
+</details>
 
 <sub>Nothing new at: 14:42, 13:41, 13:19</sub>
 
@@ -1674,8 +1689,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 15:43</sub>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (440)](#finance-fpa-cv-440) · [Credit (233)](#credit-cv-233) · [Equity (73)](#equity-cv-73) · [Investment (124)](#investment-ib--pe-cv-124) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (42)](#other-fits-no-cv-closely-may-still-be-worth-a-look-42)
@@ -1685,6 +1698,7 @@ Everything matched so far, newest first within each CV: [Finance (440)](#finance
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-13 | [Treasury Systems Associate](https://www.linkedin.com/jobs/view/treasury-systems-associate-at-promaynov-advisory-services-pvt-ltd-4501746540) | Promaynov Advisory Services Pvt. Ltd | Mumbai Metropolitan Region |
+| 2026-12-13 | [Finance Associate (UK/US Accounting)](https://www.linkedin.com/jobs/view/finance-associate-uk-us-accounting-at-intent-4499900565) | Intent | Indore, Madhya Pradesh, India |
 | 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4499582128) | PG ASSOCIATES | Surat, Gujarat, India |
 | 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4499583611) | Venkata Sai Tobaccco | Guntur West, Andhra Pradesh, India |
 | 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-snl-co-4499571404) | SNL & Co | Salem, Tamil Nadu, India |
@@ -2089,7 +2103,6 @@ Everything matched so far, newest first within each CV: [Finance (440)](#finance
 | 2026-11-12 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-4488505244) | Mythri Hospital | Hyderabad, Telangana, India |
 | 2026-11-12 | [Financial Planning & Analysis Analyst](https://jobs.bt.com/job/Financial-Planning-Analysis-Analyst/64569-en_GB) | BT Group | Gurugram IQ, Gurugram, India, |
 | 2026-11-12 | [Financial Planning and Analysis (FP&A) Specialist](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-fp-a-specialist-at-dassault-syst%C3%A8mes-4482471502) | Dassault Systèmes | Pune/Pimpri-Chinchwad Area |
-| 2026-11-12 | [Financial Analyst, AWS Finance](https://www.linkedin.com/jobs/view/financial-analyst-aws-finance-at-amazon-4472182312) | Amazon | Hyderabad, Telangana, India |
 | 2026-11-12 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-international-schools-partnership-limited-4489019507) | International Schools Partnership Limited | Bangalore Urban, Karnataka, India |
 | 2026-11-12 | [AO/ANALYST TREASURY](https://www.linkedin.com/jobs/view/ao-analyst-treasury-at-alliancebernstein-4490321109) | AllianceBernstein | Pune Division, Maharashtra, India |
 | 2026-11-12 | [Associate - Treasury](https://www.linkedin.com/jobs/view/associate-treasury-at-stonex-group-inc-4470144680) | StoneX Group Inc. | Bengaluru, Karnataka, India |
@@ -2749,6 +2762,7 @@ Everything matched so far, newest first within each CV: [Finance (440)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 13 Dec, 15:49 | Financial Analyst, AWS Finance | Amazon |
 | Sun 13 Dec, 10:42 | Analyst, Damages and Valuations | Secretariat |
 | Sun 13 Dec, 09:46 | Institutional Equity Research | Bajaj Broking |
 | Sun 13 Dec, 08:42 | Operations - Portfolio Monitoring Unit (Private Markets)- Analyst | KKR |
@@ -2903,6 +2917,5 @@ Everything matched so far, newest first within each CV: [Finance (440)](#finance
 | Sun 6 Dec, 20:46 | CRE Analyst – US Real Estate Investments & Asset Management | Magma Consultancy |
 | Sun 6 Dec, 20:45 | Fund Accounting Analyst2 - C10 | Citi |
 | Sun 6 Dec, 18:56 | Fund Services.Fund Accountant | The Citco Group Limited |
-| Sun 6 Dec, 15:46 | Finance Associate | VK TANEJA & ASSOCIATES |
 
 </details>
