@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T02:52:27.060Z",
+ "generated_at": "2026-12-13T03:50:02.160Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 146,
+   "matching": 147,
    "picks": [
     {
      "title": "Wholesale Credit Risk EMEA Associate - Technology, Media & Telecoms",
@@ -1616,11 +1616,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/corporate-banking-analyst-securities-research-associate-at-wells-fargo-4492071012": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/treasury-and-risk-analyst-at-accenture-in-india-4492056436": {
    "id": "finance",
@@ -5356,6 +5351,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/risk-analyst-at-whipl-4500584955": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
   }
  }
 }

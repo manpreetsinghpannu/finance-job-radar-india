@@ -1740,5 +1740,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-officer-at-ujjivan-small-finance-bank-4499560838 | Ujjivan Small Finance Bank | Credit Officer | Habra, West Bengal, India | posted: 2026-12-12 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-4500571546 | Nbrs mining department | Accountant | Tekkali, Andhra Pradesh, India | posted: 2026-12-12 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-systems-associate-at-promaynov-advisory-services-pvt-ltd-4501746540 | Promaynov Advisory Services Pvt. Ltd | Treasury Systems Associate | Mumbai Metropolitan Region | posted: 2026-12-13 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-whipl-4500584955 | Whipl | Risk Analyst | India | posted: 2026-12-13 | note: via LinkedIn
 
 ## Processed
