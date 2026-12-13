@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 13 Dec, 20:39** (UK time) · **1024 open roles** at 545 firms · the radar checks every board about once an hour.
+Updated **Sun 13 Dec, 21:01** (UK time) · **1024 open roles** at 545 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 13 Dec, 20:30** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 13 Dec, 20:51** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sun 13 Dec, 19:42** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 13 December
 
-<sub>Nothing new at: 20:30</sub>
+<sub>Nothing new at: 20:51</sub>
 
 <details>
 <summary><b>19:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1687,7 +1687,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 6 December
 
-<sub>Nothing new at: 23:43, 22:42, 22:03, 20:41</sub>
+<sub>Nothing new at: 23:43, 22:42, 22:03</sub>
 
 ## All open roles by CV
 
@@ -2760,7 +2760,7 @@ Everything matched so far, newest first within each CV: [Finance (440)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>156 roles taken off the list because the firm closed the posting</summary>
+<summary>154 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2918,7 +2918,5 @@ Everything matched so far, newest first within each CV: [Finance (440)](#finance
 | Mon 7 Dec, 03:52 | Commercial & Investment Bank Risk Associate - GHHN | JPMorganChase |
 | Sun 6 Dec, 22:43 | Investment Banking Associate (Remote) | Crewlia |
 | Sun 6 Dec, 22:43 | Investment Banking Associate (Remote) | Crewlia |
-| Sun 6 Dec, 20:46 | CRE Analyst – US Real Estate Investments & Asset Management | Magma Consultancy |
-| Sun 6 Dec, 20:45 | Fund Accounting Analyst2 - C10 | Citi |
 
 </details>
