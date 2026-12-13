@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 13 Dec, 06:52** (UK time) · **1023 open roles** at 542 firms · the radar checks every board about once an hour.
+Updated **Sun 13 Dec, 07:52** (UK time) · **1021 open roles** at 541 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 13 Dec, 06:42** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 13 Dec, 07:42** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sun 13 Dec, 05:04** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 13 December
 
-<sub>Nothing new at: 06:42, 05:42</sub>
+<sub>Nothing new at: 07:42, 06:42, 05:42</sub>
 
 <details>
 <summary><b>05:04</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1665,13 +1665,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 10:41, 10:00, 08:43, 07:42</sub>
+<sub>Nothing new at: 10:41, 10:00, 08:43</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (438)](#finance-fpa-cv-438) · [Credit (233)](#credit-cv-233) · [Equity (75)](#equity-cv-75) · [Investment (123)](#investment-ib--pe-cv-123) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (437)](#finance-fpa-cv-437) · [Credit (233)](#credit-cv-233) · [Equity (74)](#equity-cv-74) · [Investment (123)](#investment-ib--pe-cv-123) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
-### Finance (FP&A) CV: 438
+### Finance (FP&A) CV: 437
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2076,7 +2076,6 @@ Everything matched so far, newest first within each CV: [Finance (438)](#finance
 | 2026-11-12 | [Financial Planning and Analysis Analyst](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-analyst-at-imi-4473548161) | IMI | Bengaluru, Karnataka, India |
 | 2026-11-12 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-4488505244) | Mythri Hospital | Hyderabad, Telangana, India |
 | 2026-11-12 | [Financial Planning & Analysis Analyst](https://jobs.bt.com/job/Financial-Planning-Analysis-Analyst/64569-en_GB) | BT Group | Gurugram IQ, Gurugram, India, |
-| 2026-11-12 | [Financial Planning and Analysis Analyst](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-analyst-at-abb-4490365454) | ABB | Bengaluru East, Karnataka, India |
 | 2026-11-12 | [Financial Planning and Analysis (FP&A) Specialist](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-fp-a-specialist-at-dassault-syst%C3%A8mes-4482471502) | Dassault Systèmes | Pune/Pimpri-Chinchwad Area |
 | 2026-11-12 | [Financial Analyst, AWS Finance](https://www.linkedin.com/jobs/view/financial-analyst-aws-finance-at-amazon-4472182312) | Amazon | Hyderabad, Telangana, India |
 | 2026-11-12 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-international-schools-partnership-limited-4489019507) | International Schools Partnership Limited | Bangalore Urban, Karnataka, India |
@@ -2352,7 +2351,7 @@ Everything matched so far, newest first within each CV: [Finance (438)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 75
+### Equity CV: 74
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2423,7 +2422,6 @@ Everything matched so far, newest first within each CV: [Finance (438)](#finance
 | 2026-11-16 | [Research Associate - Chemicals](https://www.linkedin.com/jobs/view/research-associate-chemicals-at-emkay-global-financial-services-ltd-4478275207) | Emkay Global Financial Services Ltd | Mumbai Metropolitan Region |
 | 2026-11-13 | [head broking research analyst](https://www.linkedin.com/jobs/view/head-broking-research-analyst-at-aikyam-capital-private-limited-4488910583) | Aikyam Capital Private Limited | Mumbai, Maharashtra, India |
 | 2026-11-12 | [Institutional Equity Research](https://www.linkedin.com/jobs/view/institutional-equity-research-at-bajaj-broking-4488516657) | Bajaj Broking | Mumbai Metropolitan Region |
-| 2026-11-12 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-hos-bharat-services-private-limited-4488509960) | HOS Bharat Services Private Limited | Ahmedabad, Gujarat, India |
 | 2026-11-10 | [Junior Research Associate](https://www.linkedin.com/jobs/view/junior-research-associate-at-franklin-templeton-4489487943) | Franklin Templeton | Mumbai Metropolitan Region |
 | 2026-11-10 | [Research Associate (India)](https://www.linkedin.com/jobs/view/research-associate-india-at-alliancebernstein-4480258651) | AllianceBernstein | Mumbai Metropolitan Region |
 | 2026-11-09 | [HOLT Production & Model Research Analyst](https://www.linkedin.com/jobs/view/holt-production-model-research-analyst-at-ubs-4487947088) | UBS | Hyderabad, Telangana, India |
@@ -2737,10 +2735,12 @@ Everything matched so far, newest first within each CV: [Finance (438)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>152 roles taken off the list because the firm closed the posting</summary>
+<summary>154 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 13 Dec, 07:45 | Financial Planning and Analysis Analyst | ABB |
+| Sun 13 Dec, 07:44 | Investment Analyst | HOS Bharat Services Private Limited |
 | Sun 13 Dec, 03:44 | Corporate Banking Analyst (Securities Research Associate) | Wells Fargo |
 | Sun 13 Dec, 02:45 | Fixed Income Pricing Analyst | S&P Global |
 | Sat 12 Dec, 23:43 | Operations Finance Analyst | Ingersoll Rand Compressor Systems & Services |
