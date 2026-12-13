@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T08:51:04.468Z",
+ "generated_at": "2026-12-13T09:51:36.957Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 305,
+   "matching": 307,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 83,
+   "matching": 84,
    "picks": [
     {
      "title": "EYP-M&A Deals-Advance Analyst",
@@ -851,11 +851,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/institutional-equity-research-at-bajaj-broking-4488516657": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 11
   },
   "https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Chennai-DLF-IT-Park/Liquidity-Risk-Reporting---BA4_JR-0000137572": {
    "id": "credit",
@@ -5341,6 +5336,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-founders-office-at-planet-material-labs-4500902854": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/accountant-4499582128": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/treasury-specialist-at-trezvanta-technologies-4499904215": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 2
   }
  }
 }
