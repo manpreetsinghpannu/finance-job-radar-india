@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 13 Dec, 21:01** (UK time) · **1024 open roles** at 545 firms · the radar checks every board about once an hour.
+Updated **Sun 13 Dec, 21:48** (UK time) · **1023 open roles** at 545 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 13 Dec, 20:51** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 13 Dec, 21:41** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sun 13 Dec, 19:42** (1: Finance 1); open it in the scan log below.
 
@@ -23,7 +23,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683) · dentsu · Bengaluru, Karnataka, India · posted 2026-12-11
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-weir-4499132794) · Weir · Bengaluru, Karnataka, India · posted 2026-12-11
 
-**Credit CV** (149 matching)
+**Credit CV** (148 matching)
 
 1. [Wholesale Credit Risk EMEA Associate - Technology, Media & Telecoms](https://www.linkedin.com/jobs/view/wholesale-credit-risk-emea-associate-technology-media-telecoms-at-jpmorganchase-4449914663) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-22
 2. [Credit Research Analyst](https://www.linkedin.com/jobs/view/credit-research-analyst-at-lkp-securities-limited-4499138179) · LKP Securities Limited · Mumbai, Maharashtra, India · posted 2026-12-11
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 13 December
 
-<sub>Nothing new at: 20:51</sub>
+<sub>Nothing new at: 21:41, 20:51</sub>
 
 <details>
 <summary><b>19:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1691,7 +1691,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (440)](#finance-fpa-cv-440) · [Credit (235)](#credit-cv-235) · [Equity (73)](#equity-cv-73) · [Investment (124)](#investment-ib--pe-cv-124) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (42)](#other-fits-no-cv-closely-may-still-be-worth-a-look-42)
+Everything matched so far, newest first within each CV: [Finance (440)](#finance-fpa-cv-440) · [Credit (234)](#credit-cv-234) · [Equity (73)](#equity-cv-73) · [Investment (124)](#investment-ib--pe-cv-124) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (42)](#other-fits-no-cv-closely-may-still-be-worth-a-look-42)
 
 ### Finance (FP&A) CV: 440
 
@@ -2138,7 +2138,7 @@ Everything matched so far, newest first within each CV: [Finance (440)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 235
+### Credit CV: 234
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2212,7 +2212,6 @@ Everything matched so far, newest first within each CV: [Finance (440)](#finance
 | 2026-12-01 | [Credit Analyst 1 - C10](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Analyst-1---C10_261010638-1) | Citi | Mumbai Maharashtra India |
 | 2026-12-01 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-ashland-4496739084) | Ashland | Greater Hyderabad Area |
 | 2026-12-01 | [Asset & Wealth Management, Investment Grade Private Credit / Structured Corporate Credit – Analyst - Bengaluru](https://www.linkedin.com/jobs/view/asset-wealth-management-investment-grade-private-credit-structured-corporate-credit-%E2%80%93-analyst-bengaluru-at-goldman-sachs-4496609414) | Goldman Sachs | Bengaluru, Karnataka, India |
-| 2026-12-01 | [Executive Risk Analyst](https://www.linkedin.com/jobs/view/executive-risk-analyst-at-macquarie-group-4494848048) | Macquarie Group | Gurugram, Haryana, India |
 | 2026-12-01 | [AWM Private- Credit Asset Management Americas- Analyst- Bengaluru](https://www.linkedin.com/jobs/view/awm-private-credit-asset-management-americas-analyst-bengaluru-at-goldman-sachs-4496616219) | Goldman Sachs | Bengaluru, Karnataka, India |
 | 2026-12-01 | [Credit & Collections Analyst](https://www.linkedin.com/jobs/view/credit-collections-analyst-at-emagine-4496622761) | emagine | Bengaluru, Karnataka, India |
 | 2026-12-01 | [Central Securities Depository Risk Analyst](https://www.linkedin.com/jobs/view/central-securities-depository-risk-analyst-at-hsbc-4497049700) | HSBC | Bengaluru, Karnataka, India |
@@ -2760,10 +2759,11 @@ Everything matched so far, newest first within each CV: [Finance (440)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>154 roles taken off the list because the firm closed the posting</summary>
+<summary>155 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 13 Dec, 21:44 | Executive Risk Analyst | Macquarie Group |
 | Sun 13 Dec, 19:43 | Financial Planning Analyst | Magma Consultancy |
 | Sun 13 Dec, 18:44 | Financial Analyst | Mondelēz International |
 | Sun 13 Dec, 15:49 | Financial Analyst, AWS Finance | Amazon |

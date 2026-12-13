@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T21:01:14.395Z",
+ "generated_at": "2026-12-13T21:48:07.965Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 149,
+   "matching": 148,
    "picks": [
     {
      "title": "Wholesale Credit Risk EMEA Associate - Technology, Media & Telecoms",
@@ -3616,11 +3616,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/executive-risk-analyst-at-macquarie-group-4494848048": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/associate-%E2%80%93-corporate-finance-coe-at-bain-company-4488146568": {
    "id": "investment",
