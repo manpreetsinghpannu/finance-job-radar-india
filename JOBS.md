@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 13 Dec, 17:55** (UK time) · **1023 open roles** at 544 firms · the radar checks every board about once an hour.
+Updated **Sun 13 Dec, 18:53** (UK time) · **1024 open roles** at 545 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,24 +10,30 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 13 Dec, 17:43** · hourly scan · checked 100 boards · **1 new role**
+**Sun 13 Dec, 18:41** · hourly scan · checked 100 boards · **2 new roles**
+
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-13 | [Financial Analyst – Research & Reporting](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-research-reporting-at-bcforward-4501784542) | BCforward | Bengaluru, Karnataka, India |
 
 ### Credit CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-13 | [Credit Assessment Officer](https://www.linkedin.com/jobs/view/credit-assessment-officer-at-anz-4501785419) | ANZ | Bengaluru, Karnataka, India |
+| 2026-12-13 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-a-p-moller-maersk-4501781639) | A.P. Moller - Maersk | Pune Division, Maharashtra, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (310 matching)
+**Finance (FP&A) CV** (311 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683) · dentsu · Bengaluru, Karnataka, India · posted 2026-12-11
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-weir-4499132794) · Weir · Bengaluru, Karnataka, India · posted 2026-12-11
 
-**Credit CV** (148 matching)
+**Credit CV** (149 matching)
 
 1. [Wholesale Credit Risk EMEA Associate - Technology, Media & Telecoms](https://www.linkedin.com/jobs/view/wholesale-credit-risk-emea-associate-technology-media-telecoms-at-jpmorganchase-4449914663) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-11-22
 2. [Credit Research Analyst](https://www.linkedin.com/jobs/view/credit-research-analyst-at-lkp-securities-limited-4499138179) · LKP Securities Limited · Mumbai, Maharashtra, India · posted 2026-12-11
@@ -62,6 +68,23 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 13 December
+
+<details>
+<summary><b>18:41</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-13 | [Financial Analyst – Research & Reporting](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-research-reporting-at-bcforward-4501784542) | BCforward | Bengaluru, Karnataka, India |
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-13 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-a-p-moller-maersk-4501781639) | A.P. Moller - Maersk | Pune Division, Maharashtra, India |
+
+</details>
 
 <details>
 <summary><b>17:43</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -1664,39 +1687,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 23:43, 22:42, 22:03, 20:41, 19:42</sub>
 
-<details>
-<summary><b>18:47</b> · hourly scan · <b>3 new</b> → Finance 1 · Equity 1 · Consulting 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-06 | [Financial Reporting and Controllership Analyst](https://www.linkedin.com/jobs/view/financial-reporting-and-controllership-analyst-at-cyient-semiconductors-4496197950) | Cyient Semiconductors | Hyderabad, Telangana, India |
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-06 | [Finance research analyst](https://www.linkedin.com/jobs/view/finance-research-analyst-at-incline-rise-4498007325) | Incline Rise | Delhi, India |
-
-#### Consulting CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-06 | [Management Consulting Expert — AI Training & Evaluation](https://www.linkedin.com/jobs/view/management-consulting-expert-%E2%80%94-ai-training-evaluation-at-rise-data-labs-4496188927) | Rise Data Labs | India |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (440)](#finance-fpa-cv-440) · [Credit (234)](#credit-cv-234) · [Equity (73)](#equity-cv-73) · [Investment (124)](#investment-ib--pe-cv-124) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (42)](#other-fits-no-cv-closely-may-still-be-worth-a-look-42)
+Everything matched so far, newest first within each CV: [Finance (440)](#finance-fpa-cv-440) · [Credit (235)](#credit-cv-235) · [Equity (73)](#equity-cv-73) · [Investment (124)](#investment-ib--pe-cv-124) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (42)](#other-fits-no-cv-closely-may-still-be-worth-a-look-42)
 
 ### Finance (FP&A) CV: 440
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-13 | [Financial Analyst – Research & Reporting](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-research-reporting-at-bcforward-4501784542) | BCforward | Bengaluru, Karnataka, India |
 | 2026-12-13 | [Treasury Systems Associate](https://www.linkedin.com/jobs/view/treasury-systems-associate-at-promaynov-advisory-services-pvt-ltd-4501746540) | Promaynov Advisory Services Pvt. Ltd | Mumbai Metropolitan Region |
 | 2026-12-13 | [Finance Associate (UK/US Accounting)](https://www.linkedin.com/jobs/view/finance-associate-uk-us-accounting-at-intent-4499900565) | Intent | Indore, Madhya Pradesh, India |
 | 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4499582128) | PG ASSOCIATES | Surat, Gujarat, India |
@@ -2017,7 +2016,6 @@ Everything matched so far, newest first within each CV: [Finance (440)](#finance
 | 2026-11-19 | [FP&A COE Finance Analyst](https://www.linkedin.com/jobs/view/fp-a-coe-finance-analyst-at-ebay-4482523913) | eBay | Bengaluru, Karnataka, India |
 | 2026-11-19 | [Financial Analyst - FP&A](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-at-hitachi-energy-4492432172) | Hitachi Energy | Bengaluru, Karnataka, India |
 | 2026-11-19 | [Commercial Finance Analyst GTR Europe](https://www.linkedin.com/jobs/view/commercial-finance-analyst-gtr-europe-at-bacardi-4484939432) | Bacardi | Gurgaon, Haryana, India |
-| 2026-11-19 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-mondel%C4%93z-international-4468297775) | Mondelēz International | Mumbai, Maharashtra, India |
 | 2026-11-19 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-ncr-atleos-4483042151) | NCR Atleos | Mumbai Metropolitan Region |
 | 2026-11-19 | [Financial Analyst II](https://www.linkedin.com/jobs/view/financial-analyst-ii-at-hewlett-packard-enterprise-4492223682) | Hewlett Packard Enterprise | Bengaluru, Karnataka, India |
 | 2026-11-19 | [Financial Planning & Analysis Analyst](https://www.linkedin.com/jobs/view/financial-planning-analysis-analyst-at-ralph-lauren-4491358883) | Ralph Lauren | Bengaluru, Karnataka, India |
@@ -2138,10 +2136,11 @@ Everything matched so far, newest first within each CV: [Finance (440)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 234
+### Credit CV: 235
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-13 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-a-p-moller-maersk-4501781639) | A.P. Moller - Maersk | Pune Division, Maharashtra, India |
 | 2026-12-13 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-whipl-4500584955) | Whipl | India |
 | 2026-12-13 | [Credit Assessment Officer](https://www.linkedin.com/jobs/view/credit-assessment-officer-at-anz-4501785419) | ANZ | Bengaluru, Karnataka, India |
 | 2026-12-12 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-wecredit-4500562077) | WeCredit | New Delhi, Delhi, India |
@@ -2759,10 +2758,11 @@ Everything matched so far, newest first within each CV: [Finance (440)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>155 roles taken off the list because the firm closed the posting</summary>
+<summary>156 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 13 Dec, 18:44 | Financial Analyst | Mondelēz International |
 | Sun 13 Dec, 15:49 | Financial Analyst, AWS Finance | Amazon |
 | Sun 13 Dec, 10:42 | Analyst, Damages and Valuations | Secretariat |
 | Sun 13 Dec, 09:46 | Institutional Equity Research | Bajaj Broking |

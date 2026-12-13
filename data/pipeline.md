@@ -1749,5 +1749,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-snl-co-4499571404 | SNL & Co | Accountant | Salem, Tamil Nadu, India | posted: 2026-12-13 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-associate-uk-us-accounting-at-intent-4499900565 | Intent | Finance Associate (UK/US Accounting) | Indore, Madhya Pradesh, India | posted: 2026-12-13 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-assessment-officer-at-anz-4501785419 | ANZ | Credit Assessment Officer | Bengaluru, Karnataka, India | posted: 2026-12-13 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-a-p-moller-maersk-4501781639 | A.P. Moller - Maersk | Credit Analyst | Pune Division, Maharashtra, India | posted: 2026-12-13 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-research-reporting-at-bcforward-4501784542 | BCforward | Financial Analyst – Research & Reporting | Bengaluru, Karnataka, India | posted: 2026-12-13 | note: via LinkedIn
 
 ## Processed
