@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T16:51:38.828Z",
+ "generated_at": "2026-12-13T17:55:16.545Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 147,
+   "matching": 148,
    "picks": [
     {
      "title": "Wholesale Credit Risk EMEA Associate - Technology, Media & Telecoms",
@@ -5356,6 +5356,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/credit-assessment-officer-at-anz-4501785419": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 8
   }
  }
 }

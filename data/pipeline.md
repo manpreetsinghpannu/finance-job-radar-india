@@ -1748,5 +1748,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/accountant-4499583611 | Venkata Sai Tobaccco | Accountant | Guntur West, Andhra Pradesh, India | posted: 2026-12-13 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-snl-co-4499571404 | SNL & Co | Accountant | Salem, Tamil Nadu, India | posted: 2026-12-13 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-associate-uk-us-accounting-at-intent-4499900565 | Intent | Finance Associate (UK/US Accounting) | Indore, Madhya Pradesh, India | posted: 2026-12-13 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-assessment-officer-at-anz-4501785419 | ANZ | Credit Assessment Officer | Bengaluru, Karnataka, India | posted: 2026-12-13 | note: via LinkedIn
 
 ## Processed
