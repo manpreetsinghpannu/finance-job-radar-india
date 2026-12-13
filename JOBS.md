@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 13 Dec, 18:53** (UK time) · **1024 open roles** at 545 firms · the radar checks every board about once an hour.
+Updated **Sun 13 Dec, 19:51** (UK time) · **1024 open roles** at 545 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 13 Dec, 18:41** · hourly scan · checked 100 boards · **2 new roles**
+**Sun 13 Dec, 19:42** · hourly scan · checked 100 boards · **1 new role**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-13 | [Financial Analyst – Research & Reporting](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-research-reporting-at-bcforward-4501784542) | BCforward | Bengaluru, Karnataka, India |
-
-### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-13 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-a-p-moller-maersk-4501781639) | A.P. Moller - Maersk | Pune Division, Maharashtra, India |
+| 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4499917248) | Star Creations Event Management company | Kolkata metropolitan area, West Bengal, India |
 
 ## Top picks for each CV
 
@@ -68,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 13 December
+
+<details>
+<summary><b>19:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4499917248) | Star Creations Event Management company | Kolkata metropolitan area, West Bengal, India |
+
+</details>
 
 <details>
 <summary><b>18:41</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
@@ -894,14 +899,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>12:43</b> · hourly scan · <b>5 new</b> → Finance 4 · Credit 1</summary>
+<summary><b>12:43</b> · hourly scan · <b>4 new</b> → Finance 3 · Credit 1</summary>
 
-#### Finance (FP&A) CV: 4
+#### Finance (FP&A) CV: 3
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-09 | [Analyst II, FP&A](https://www.linkedin.com/jobs/view/analyst-ii-fp-a-at-invesco-4500276184) | Invesco | Hyderabad, Telangana, India |
-| 2026-12-09 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-magma-consultancy-4497976132) | Magma Consultancy | India |
 | 2026-12-09 | [Financial Analyst II-Investments [T500-31414]](https://www.linkedin.com/jobs/view/financial-analyst-ii-investments-t500-31414-at-ansr-4500269707) | ANSR | Bengaluru, Karnataka, India |
 | 2026-12-09 | [Manufacturing Finance Analyst](https://www.linkedin.com/jobs/view/manufacturing-finance-analyst-at-ge-vernova-4499342524) | GE Vernova | Greater Vadodara Area |
 
@@ -911,7 +915,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|
 | 2026-12-09 | [Credit Process Assistant](https://www.linkedin.com/jobs/view/credit-process-assistant-at-fastrupees-4497938855) | FastRupees | Ahmedabad, Gujarat, India |
 
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
+<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1685,7 +1689,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 6 December
 
-<sub>Nothing new at: 23:43, 22:42, 22:03, 20:41, 19:42</sub>
+<sub>Nothing new at: 23:43, 22:42, 22:03, 20:41</sub>
 
 ## All open roles by CV
 
@@ -1701,6 +1705,7 @@ Everything matched so far, newest first within each CV: [Finance (440)](#finance
 | 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4499582128) | PG ASSOCIATES | Surat, Gujarat, India |
 | 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4499583611) | Venkata Sai Tobaccco | Guntur West, Andhra Pradesh, India |
 | 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-snl-co-4499571404) | SNL & Co | Salem, Tamil Nadu, India |
+| 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4499917248) | Star Creations Event Management company | Kolkata metropolitan area, West Bengal, India |
 | 2026-12-13 | [Treasury Specialist](https://www.linkedin.com/jobs/view/treasury-specialist-at-trezvanta-technologies-4499904215) | Trezvanta Technologies | Bengaluru, Karnataka, India |
 | 2026-12-12 | [Finance Analyst, Analytics](https://www.linkedin.com/jobs/view/finance-analyst-analytics-at-mondel%C4%93z-international-4492954739) | Mondelēz International | Mumbai Metropolitan Region |
 | 2026-12-12 | [Executive - FP&A](https://www.linkedin.com/jobs/view/executive-fp-a-at-macquarie-group-4499527664) | Macquarie Group | Gurugram, Haryana, India |
@@ -1740,7 +1745,6 @@ Everything matched so far, newest first within each CV: [Finance (440)](#finance
 | 2026-12-09 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-pickyourtrail-4499314608) | Pickyourtrail | Chennai, Tamil Nadu, India |
 | 2026-12-09 | [Analyst II, Plant Finance, EPDM Global SCF FP&A](https://www.linkedin.com/jobs/view/analyst-ii-plant-finance-epdm-global-scf-fp-a-at-kraft-heinz-4499334810) | Kraft Heinz | Bengaluru East, Karnataka, India |
 | 2026-12-09 | [Analyst II, FP&A](https://www.linkedin.com/jobs/view/analyst-ii-fp-a-at-invesco-4500276184) | Invesco | Hyderabad, Telangana, India |
-| 2026-12-09 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-magma-consultancy-4497976132) | Magma Consultancy | India |
 | 2026-12-09 | [Financial Analyst II-Investments [T500-31414]](https://www.linkedin.com/jobs/view/financial-analyst-ii-investments-t500-31414-at-ansr-4500269707) | ANSR | Bengaluru, Karnataka, India |
 | 2026-12-09 | [Manufacturing Finance Analyst](https://www.linkedin.com/jobs/view/manufacturing-finance-analyst-at-ge-vernova-4499342524) | GE Vernova | Greater Vadodara Area |
 | 2026-12-09 | [Project Financial Analyst 1](https://www.linkedin.com/jobs/view/project-financial-analyst-1-at-iqvia-4499380892) | IQVIA | Kochi, Kerala, India |
@@ -2762,6 +2766,7 @@ Everything matched so far, newest first within each CV: [Finance (440)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 13 Dec, 19:43 | Financial Planning Analyst | Magma Consultancy |
 | Sun 13 Dec, 18:44 | Financial Analyst | Mondelēz International |
 | Sun 13 Dec, 15:49 | Financial Analyst, AWS Finance | Amazon |
 | Sun 13 Dec, 10:42 | Analyst, Damages and Valuations | Secretariat |
@@ -2917,6 +2922,5 @@ Everything matched so far, newest first within each CV: [Finance (440)](#finance
 | Sun 6 Dec, 22:43 | Investment Banking Associate (Remote) | Crewlia |
 | Sun 6 Dec, 20:46 | CRE Analyst – US Real Estate Investments & Asset Management | Magma Consultancy |
 | Sun 6 Dec, 20:45 | Fund Accounting Analyst2 - C10 | Citi |
-| Sun 6 Dec, 18:56 | Fund Services.Fund Accountant | The Citco Group Limited |
 
 </details>

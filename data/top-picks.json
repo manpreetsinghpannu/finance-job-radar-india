@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T18:53:10.029Z",
+ "generated_at": "2026-12-13T19:51:19.753Z",
  "order": [
   "finance",
   "credit",
@@ -4852,11 +4852,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 16
   },
-  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-magma-consultancy-4497976132": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 16
-  },
   "https://www.linkedin.com/jobs/view/financial-analyst-ii-investments-t500-31414-at-ansr-4500269707": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5366,6 +5361,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/accountant-4499917248": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
