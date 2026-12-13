@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 13 Dec, 03:50** (UK time) · **1022 open roles** at 542 firms · the radar checks every board about once an hour.
+Updated **Sun 13 Dec, 04:50** (UK time) · **1022 open roles** at 542 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 13 Dec, 03:43** · hourly scan · checked 100 boards · **1 new role**
+**Sun 13 Dec, 04:41** · hourly scan · checked 100 boards · **0 new roles**
 
-### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-13 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-whipl-4500584955) | Whipl | India |
+Nothing new this time. The last scan that found something was **Sun 13 Dec, 03:43** (1: Credit 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 13 December
+
+<sub>Nothing new at: 04:41</sub>
 
 <details>
 <summary><b>03:43</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -1654,7 +1652,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 10:41, 10:00, 08:43, 07:42, 06:41, 05:40, 04:41, 04:01</sub>
+<sub>Nothing new at: 10:41, 10:00, 08:43, 07:42, 06:41, 05:40</sub>
 
 ## All open roles by CV
 
@@ -2725,7 +2723,7 @@ Everything matched so far, newest first within each CV: [Finance (437)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>154 roles taken off the list because the firm closed the posting</summary>
+<summary>152 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2881,7 +2879,5 @@ Everything matched so far, newest first within each CV: [Finance (437)](#finance
 | Sun 6 Dec, 13:45 | Commercial & FP&A Analyst | Cargo Players |
 | Sun 6 Dec, 13:44 | Valuation Controller - Anayst | JPMorganChase |
 | Sun 6 Dec, 11:54 | Analyst 2 - Financial Planning & Analysis | Newmark |
-| Sun 6 Dec, 04:43 | Chartered Accountant | Aritra Partners |
-| Sun 6 Dec, 04:09 | Credit Risk Modeler | Ford Motor Company |
 
 </details>
