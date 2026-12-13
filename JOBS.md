@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 13 Dec, 09:51** (UK time) · **1021 open roles** at 542 firms · the radar checks every board about once an hour.
+Updated **Sun 13 Dec, 10:50** (UK time) · **1020 open roles** at 541 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,20 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 13 Dec, 09:42** · hourly scan · checked 100 boards · **3 new roles**
+**Sun 13 Dec, 10:41** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4499582128) | PG ASSOCIATES | Surat, Gujarat, India |
-| 2026-12-13 | [Treasury Specialist](https://www.linkedin.com/jobs/view/treasury-specialist-at-trezvanta-technologies-4499904215) | Trezvanta Technologies | Bengaluru, Karnataka, India |
-
-### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-13 | [Investment banking founders office](https://www.linkedin.com/jobs/view/investment-banking-founders-office-at-planet-material-labs-4500902854) | Planet Material Labs | Faridabad, Haryana, India |
+Nothing new this time. The last scan that found something was **Sun 13 Dec, 09:42** (3: Finance 2 · Investment 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -69,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 13 December
+
+<sub>Nothing new at: 10:41</sub>
 
 <details>
 <summary><b>09:42</b> · hourly scan · <b>3 new</b> → Finance 2 · Investment 1</summary>
@@ -1695,11 +1686,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 10:41, 10:00</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (438)](#finance-fpa-cv-438) · [Credit (233)](#credit-cv-233) · [Equity (73)](#equity-cv-73) · [Investment (124)](#investment-ib--pe-cv-124) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (438)](#finance-fpa-cv-438) · [Credit (233)](#credit-cv-233) · [Equity (73)](#equity-cv-73) · [Investment (124)](#investment-ib--pe-cv-124) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (42)](#other-fits-no-cv-closely-may-still-be-worth-a-look-42)
 
 ### Finance (FP&A) CV: 438
 
@@ -2714,7 +2703,7 @@ Everything matched so far, newest first within each CV: [Finance (438)](#finance
 | — | [Associate, Fund Accounting (Public Credit)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Senior-Associate--Fund-Accounting--Public-Credit-_R8303) | Ares Management | Mumbai, India |
 | — | [Associate, Fund Accounting ( Strategic Partnership)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Fund-Accounting---Strategic-Partnership-_R8560) | Ares Management | Mumbai, India |
 
-### Other (fits no CV closely, may still be worth a look): 43
+### Other (fits no CV closely, may still be worth a look): 42
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2750,7 +2739,6 @@ Everything matched so far, newest first within each CV: [Finance (438)](#finance
 | 2026-11-21 | [Stock Trader](https://www.linkedin.com/jobs/view/stock-trader-4492883742) | Sunny Kumar Trader | New Delhi, Delhi, India |
 | 2026-11-21 | [Analyst - Pricing Credits - 2271](https://www.linkedin.com/jobs/view/analyst-pricing-credits-2271-at-medline-4418728208) | Medline | Pune Division, Maharashtra, India |
 | 2026-11-20 | [GB/G Portfolio Management Analyst - Indirect Procurement](https://www.linkedin.com/jobs/view/gb-g-portfolio-management-analyst-indirect-procurement-at-basf-4491967270) | BASF | Hyderabad, Telangana, India |
-| 2026-11-19 | [Analyst, Damages and Valuations](https://www.linkedin.com/jobs/view/analyst-damages-and-valuations-at-secretariat-4492168606) | Secretariat | Mumbai, Maharashtra, India |
 | 2026-11-19 | [Energy Portfolio Management](https://www.linkedin.com/jobs/view/energy-portfolio-management-at-manikaran-power-limited-4492290066) | Manikaran Power Limited | Patna, Bihar, India |
 | 2026-11-17 | [Quant Analytics Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210787644) | JPMorgan Chase | Mumbai, Maharashtra, India |
 | 2026-11-16 | [Associate - Product Controller, Investments](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210808758) | JPMorgan Chase | Mumbai, Maharashtra, India |
@@ -2765,10 +2753,11 @@ Everything matched so far, newest first within each CV: [Finance (438)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>157 roles taken off the list because the firm closed the posting</summary>
+<summary>158 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 13 Dec, 10:42 | Analyst, Damages and Valuations | Secretariat |
 | Sun 13 Dec, 09:46 | Institutional Equity Research | Bajaj Broking |
 | Sun 13 Dec, 08:42 | Operations - Portfolio Monitoring Unit (Private Markets)- Analyst | KKR |
 | Sun 13 Dec, 08:41 | Financial Analyst | AL FAYA Capital |
