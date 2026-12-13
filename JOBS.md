@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 13 Dec, 00:18** (UK time) · **1021 open roles** at 540 firms · the radar checks every board about once an hour.
+Updated **Sun 13 Dec, 00:50** (UK time) · **1022 open roles** at 541 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 13 Dec, 00:11** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 13 Dec, 00:42** · hourly scan · checked 100 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Sat 12 Dec, 18:42** (1: Credit 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-12 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4500571546) | Nbrs mining department | Tekkali, Andhra Pradesh, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (304 matching)
+**Finance (FP&A) CV** (305 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683) · dentsu · Bengaluru, Karnataka, India · posted 2026-12-11
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-weir-4499132794) · Weir · Bengaluru, Karnataka, India · posted 2026-12-11
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 13 December
+
+<details>
+<summary><b>00:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-12 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4500571546) | Nbrs mining department | Tekkali, Andhra Pradesh, India |
+
+</details>
 
 <sub>Nothing new at: 00:11</sub>
 
@@ -1615,18 +1630,19 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 10:41, 10:00, 08:43, 07:42, 06:41, 05:40, 04:41, 04:01, 02:41, 01:43, 00:42</sub>
+<sub>Nothing new at: 10:41, 10:00, 08:43, 07:42, 06:41, 05:40, 04:41, 04:01, 02:41, 01:43</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (436)](#finance-fpa-cv-436) · [Credit (233)](#credit-cv-233) · [Equity (75)](#equity-cv-75) · [Investment (123)](#investment-ib--pe-cv-123) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (437)](#finance-fpa-cv-437) · [Credit (233)](#credit-cv-233) · [Equity (75)](#equity-cv-75) · [Investment (123)](#investment-ib--pe-cv-123) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
-### Finance (FP&A) CV: 436
+### Finance (FP&A) CV: 437
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-12 | [Executive - FP&A](https://www.linkedin.com/jobs/view/executive-fp-a-at-macquarie-group-4499527664) | Macquarie Group | Gurugram, Haryana, India |
 | 2026-12-12 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-al-faya-capital-4501706164) | AL FAYA Capital | Bengaluru, Karnataka, India |
+| 2026-12-12 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4500571546) | Nbrs mining department | Tekkali, Andhra Pradesh, India |
 | 2026-12-11 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683) | dentsu | Bengaluru, Karnataka, India |
 | 2026-12-11 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-weir-4499132794) | Weir | Bengaluru, Karnataka, India |
 | 2026-12-11 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-consultbae-4500132409) | ConsultBae | Mumbai, Maharashtra, India |

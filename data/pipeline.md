@@ -1738,5 +1738,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/fx-product-controller-at-ubs-4492584163 | UBS | FX Product Controller | Pune Division, Maharashtra, India | posted: 2026-12-12 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/private-equity-analyst-financial-modelling-investment-analysis-at-magma-consultancy-4499569250 | Magma Consultancy | Private Equity Analyst | Financial Modelling & Investment Analysis | India | posted: 2026-12-12 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-officer-at-ujjivan-small-finance-bank-4499560838 | Ujjivan Small Finance Bank | Credit Officer | Habra, West Bengal, India | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-4500571546 | Nbrs mining department | Accountant | Tekkali, Andhra Pradesh, India | posted: 2026-12-12 | note: via LinkedIn
 
 ## Processed
