@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 13 Dec, 07:52** (UK time) · **1021 open roles** at 541 firms · the radar checks every board about once an hour.
+Updated **Sun 13 Dec, 08:51** (UK time) · **1019 open roles** at 540 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 13 Dec, 07:42** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 13 Dec, 08:40** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sun 13 Dec, 05:04** (1: Finance 1); open it in the scan log below.
 
@@ -18,7 +18,7 @@ Nothing new this time. The last scan that found something was **Sun 13 Dec, 05:0
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (306 matching)
+**Finance (FP&A) CV** (305 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683) · dentsu · Bengaluru, Karnataka, India · posted 2026-12-11
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-weir-4499132794) · Weir · Bengaluru, Karnataka, India · posted 2026-12-11
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 13 December
 
-<sub>Nothing new at: 07:42, 06:42, 05:42</sub>
+<sub>Nothing new at: 08:40, 07:42, 06:42, 05:42</sub>
 
 <details>
 <summary><b>05:04</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -155,14 +155,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 <sub>Nothing new at: 12:08, 11:42</sub>
 
 <details>
-<summary><b>10:41</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+<summary><b>10:41</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
 
-#### Finance (FP&A) CV: 2
+#### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-12 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-al-faya-capital-4501706164) | AL FAYA Capital | Bengaluru, Karnataka, India |
 | 2026-12-11 | [Accountant II](https://www.linkedin.com/jobs/view/accountant-ii-at-russell-investments-4492569617) | Russell Investments | Mumbai Metropolitan Region |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1665,20 +1666,19 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 10:41, 10:00, 08:43</sub>
+<sub>Nothing new at: 10:41, 10:00</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (437)](#finance-fpa-cv-437) · [Credit (233)](#credit-cv-233) · [Equity (74)](#equity-cv-74) · [Investment (123)](#investment-ib--pe-cv-123) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (436)](#finance-fpa-cv-436) · [Credit (233)](#credit-cv-233) · [Equity (74)](#equity-cv-74) · [Investment (123)](#investment-ib--pe-cv-123) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
-### Finance (FP&A) CV: 437
+### Finance (FP&A) CV: 436
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-13 | [Treasury Systems Associate](https://www.linkedin.com/jobs/view/treasury-systems-associate-at-promaynov-advisory-services-pvt-ltd-4501746540) | Promaynov Advisory Services Pvt. Ltd | Mumbai Metropolitan Region |
 | 2026-12-12 | [Finance Analyst, Analytics](https://www.linkedin.com/jobs/view/finance-analyst-analytics-at-mondel%C4%93z-international-4492954739) | Mondelēz International | Mumbai Metropolitan Region |
 | 2026-12-12 | [Executive - FP&A](https://www.linkedin.com/jobs/view/executive-fp-a-at-macquarie-group-4499527664) | Macquarie Group | Gurugram, Haryana, India |
-| 2026-12-12 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-al-faya-capital-4501706164) | AL FAYA Capital | Bengaluru, Karnataka, India |
 | 2026-12-12 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4500571546) | Nbrs mining department | Tekkali, Andhra Pradesh, India |
 | 2026-12-11 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683) | dentsu | Bengaluru, Karnataka, India |
 | 2026-12-11 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-weir-4499132794) | Weir | Bengaluru, Karnataka, India |
@@ -2632,7 +2632,7 @@ Everything matched so far, newest first within each CV: [Finance (437)](#finance
 | — | [AM-Asset Management](https://careers.nomura.com/Nomura/job/Gurugram-AM-Asset-Management/1437613200/) | Nomura | Gurugram |
 | — | [Analyst/Associate, Real Estate Debt](https://careers.gic.com.sg/job/London-AnalystAssociate%2C-Real-Estate-Debt/1369516266/) | GIC |  |
 
-### Fund CV (written for India; tweak the header for UK roles): 47
+### Fund CV (written for India; tweak the header for UK roles): 46
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2674,7 +2674,6 @@ Everything matched so far, newest first within each CV: [Finance (437)](#finance
 | 2026-11-17 | [Operations Team Member_Capital Market Operation-Fund Accounting_Thane](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/275535) | Kotak Mahindra Bank | Thane, Maharashtra, India |
 | 2026-11-17 | [Fund Accounting](https://www.linkedin.com/jobs/view/fund-accounting-at-artech-4491174312) | Artech | Bangalore Urban, Karnataka, India |
 | 2026-11-16 | [Fund Accounting or Reporting Analyst](https://www.linkedin.com/jobs/view/fund-accounting-or-reporting-analyst-at-deutsche-bank-4490124473) | Deutsche Bank | Jaipur, Rajasthan, India |
-| 2026-11-16 | [Operations - Portfolio Monitoring Unit (Private Markets)- Analyst](https://www.linkedin.com/jobs/view/operations-portfolio-monitoring-unit-private-markets-analyst-at-kkr-4445537031) | KKR | Gurugram, Haryana, India |
 | 2026-11-16 | [Fund Accounting - India](https://www.linkedin.com/jobs/view/fund-accounting-india-at-guggenheim-investments-4489761515) | Guggenheim Investments | Mumbai Metropolitan Region |
 | 2026-11-16 | [BPO PE and Fund accounting Advisor](https://www.linkedin.com/jobs/view/bpo-pe-and-fund-accounting-advisor-at-ntt-data-north-america-4411625336) | NTT DATA North America | Gurgaon, Haryana, India |
 | 2026-11-13 | [BPO PE and Fund Accounting Analyst](https://www.linkedin.com/jobs/view/bpo-pe-and-fund-accounting-analyst-at-ntt-data-north-america-4465675648) | NTT DATA North America | Gurgaon, Haryana, India |
@@ -2735,10 +2734,12 @@ Everything matched so far, newest first within each CV: [Finance (437)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>154 roles taken off the list because the firm closed the posting</summary>
+<summary>156 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 13 Dec, 08:42 | Operations - Portfolio Monitoring Unit (Private Markets)- Analyst | KKR |
+| Sun 13 Dec, 08:41 | Financial Analyst | AL FAYA Capital |
 | Sun 13 Dec, 07:45 | Financial Planning and Analysis Analyst | ABB |
 | Sun 13 Dec, 07:44 | Investment Analyst | HOS Bharat Services Private Limited |
 | Sun 13 Dec, 03:44 | Corporate Banking Analyst (Securities Research Associate) | Wells Fargo |

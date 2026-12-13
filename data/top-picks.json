@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T07:52:23.321Z",
+ "generated_at": "2026-12-13T08:51:04.468Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 306,
+   "matching": 305,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -1250,11 +1250,6 @@
   "https://www.linkedin.com/jobs/view/isc-pc-fp-a-analyst-at-akzonobel-4489762391": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/operations-portfolio-monitoring-unit-private-markets-analyst-at-kkr-4445537031": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 14
   },
   "https://www.linkedin.com/jobs/view/third-party-risk-analyst-at-stripe-4467282037": {
@@ -5306,11 +5301,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-al-faya-capital-4501706164": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
   },
   "https://www.linkedin.com/jobs/view/accountant-ii-at-russell-investments-4492569617": {
    "id": "finance",
