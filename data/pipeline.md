@@ -1752,5 +1752,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-a-p-moller-maersk-4501781639 | A.P. Moller - Maersk | Credit Analyst | Pune Division, Maharashtra, India | posted: 2026-12-13 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-research-reporting-at-bcforward-4501784542 | BCforward | Financial Analyst – Research & Reporting | Bengaluru, Karnataka, India | posted: 2026-12-13 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-4499917248 | Star Creations Event Management company | Accountant | Kolkata metropolitan area, West Bengal, India | posted: 2026-12-13 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-4499926075 | One Drive Logistics Pvt. Ltd. | Accountant | Kolkata, West Bengal, India | posted: 2026-12-13 | note: via LinkedIn
 
 ## Processed

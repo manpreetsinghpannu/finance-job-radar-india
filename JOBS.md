@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 13 Dec, 22:53** (UK time) · **1023 open roles** at 545 firms · the radar checks every board about once an hour.
+Updated **Sun 13 Dec, 23:58** (UK time) · **1023 open roles** at 546 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 13 Dec, 22:43** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 13 Dec, 23:50** · hourly scan · checked 100 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Sun 13 Dec, 19:42** (1: Finance 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4499926075) | One Drive Logistics Pvt. Ltd. | Kolkata, West Bengal, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (311 matching)
+**Finance (FP&A) CV** (312 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683) · dentsu · Bengaluru, Karnataka, India · posted 2026-12-11
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-weir-4499132794) · Weir · Bengaluru, Karnataka, India · posted 2026-12-11
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 13 December
+
+<details>
+<summary><b>23:50</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4499926075) | One Drive Logistics Pvt. Ltd. | Kolkata, West Bengal, India |
+
+</details>
 
 <sub>Nothing new at: 22:43, 21:41, 20:51</sub>
 
@@ -1685,15 +1700,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-### Sunday 6 December
-
-<sub>Nothing new at: 23:43</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (440)](#finance-fpa-cv-440) · [Credit (234)](#credit-cv-234) · [Equity (73)](#equity-cv-73) · [Investment (124)](#investment-ib--pe-cv-124) · [Consulting (39)](#consulting-cv-39) · [Real Estate (25)](#real-estate-cv-25) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (42)](#other-fits-no-cv-closely-may-still-be-worth-a-look-42)
+Everything matched so far, newest first within each CV: [Finance (441)](#finance-fpa-cv-441) · [Credit (234)](#credit-cv-234) · [Equity (73)](#equity-cv-73) · [Investment (124)](#investment-ib--pe-cv-124) · [Consulting (39)](#consulting-cv-39) · [Real Estate (24)](#real-estate-cv-24) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (42)](#other-fits-no-cv-closely-may-still-be-worth-a-look-42)
 
-### Finance (FP&A) CV: 440
+### Finance (FP&A) CV: 441
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1704,6 +1715,7 @@ Everything matched so far, newest first within each CV: [Finance (440)](#finance
 | 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4499583611) | Venkata Sai Tobaccco | Guntur West, Andhra Pradesh, India |
 | 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-snl-co-4499571404) | SNL & Co | Salem, Tamil Nadu, India |
 | 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4499917248) | Star Creations Event Management company | Kolkata metropolitan area, West Bengal, India |
+| 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4499926075) | One Drive Logistics Pvt. Ltd. | Kolkata, West Bengal, India |
 | 2026-12-13 | [Treasury Specialist](https://www.linkedin.com/jobs/view/treasury-specialist-at-trezvanta-technologies-4499904215) | Trezvanta Technologies | Bengaluru, Karnataka, India |
 | 2026-12-12 | [Finance Analyst, Analytics](https://www.linkedin.com/jobs/view/finance-analyst-analytics-at-mondel%C4%93z-international-4492954739) | Mondelēz International | Mumbai Metropolitan Region |
 | 2026-12-12 | [Executive - FP&A](https://www.linkedin.com/jobs/view/executive-fp-a-at-macquarie-group-4499527664) | Macquarie Group | Gurugram, Haryana, India |
@@ -2628,7 +2640,7 @@ Everything matched so far, newest first within each CV: [Finance (440)](#finance
 | — | [Consultant / Anaplan / Kolkata / Finance Transformation / Business Finance](https://southasiacareers.deloitte.com/job/Kolkata-Consultant-Anaplan-Kolkata-Finance-Transformation-Business-Finance/61240244/) | Deloitte India | Kolkata |
 | — | [Consultant / Oracle - EPBCS / Pune / Finance Transformation / Business Finance](https://southasiacareers.deloitte.com/job/Pune-Consultant-Oracle-EPBCS-Pune-Finance-Transformation-Business-Finance/59463644/) | Deloitte India | Pune |
 
-### Real Estate CV: 25
+### Real Estate CV: 24
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2650,7 +2662,6 @@ Everything matched so far, newest first within each CV: [Finance (440)](#finance
 | — | [Associate, Real Estate Valuation, Other Assurance](https://careers.ey.com/ey/job/Associate%2C-Real-Estate-Valuation%2C-Other-Assurance-048583/1137543501/) | EY |  |
 | 2026-11-18 | [SME - Hardware Asset Management](https://careers.hcltech.com/job/SME-Hardware-Asset-Management/194690-en_US) | HCLTech |  |
 | 2026-11-13 | [Asset & Wealth Management (Private)– Real Estate Asset Management Analyst - Bengaluru](https://www.linkedin.com/jobs/view/asset-wealth-management-private-%E2%80%93-real-estate-asset-management-analyst-bengaluru-at-goldman-sachs-4463871045) | Goldman Sachs | Bengaluru, Karnataka, India |
-| 2026-11-13 | [Asset Management - Lux Product Administration - Alternative Funds Oversight](https://www.linkedin.com/jobs/view/asset-management-lux-product-administration-alternative-funds-oversight-at-jpmorganchase-4490757204) | JPMorganChase | Bengaluru, Karnataka, India |
 | 2026-11-12 | [Assurance - Financial Market – Real Estate Valuation – Associate](https://www.linkedin.com/jobs/view/assurance-financial-market-%E2%80%93-real-estate-valuation-%E2%80%93-associate-at-pwc-acceleration-center-india-4488501961) | PwC Acceleration Center India | Bengaluru East, Karnataka, India |
 | 2026-11-12 | [Associate, Asset Management, Homebuilder Solutions](https://www.linkedin.com/jobs/view/associate-asset-management-homebuilder-solutions-at-revantage-a-blackstone-portfolio-company-4482122992) | Revantage, A Blackstone Portfolio Company | Bengaluru, Karnataka, India |
 | 2026-11-09 | [Asset Management Analyst](https://www.linkedin.com/jobs/view/asset-management-analyst-at-gallagher-mohan-4488847073) | Gallagher & Mohan | Delhi, India |
@@ -2759,10 +2770,11 @@ Everything matched so far, newest first within each CV: [Finance (440)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>153 roles taken off the list because the firm closed the posting</summary>
+<summary>154 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 13 Dec, 23:55 | Asset Management - Lux Product Administration - Alternative Funds Oversight | JPMorganChase |
 | Sun 13 Dec, 21:44 | Executive Risk Analyst | Macquarie Group |
 | Sun 13 Dec, 19:43 | Financial Planning Analyst | Magma Consultancy |
 | Sun 13 Dec, 18:44 | Financial Analyst | Mondelēz International |
