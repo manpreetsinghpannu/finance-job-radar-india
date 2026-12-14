@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T21:52:49.417Z",
+ "generated_at": "2026-12-14T22:35:27.167Z",
  "order": [
   "finance",
   "credit",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 67,
+   "matching": 68,
    "picks": [
     {
      "title": "Sector Analyst, India Equity Research [Industrials, Metals and Energy]",
@@ -5504,6 +5504,11 @@
    "id": "consulting",
    "cv": "Consulting CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/equity-portfolio-analyst-equity-research-at-fidelity-investments-4502245318": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 22
   }
  }
 }
