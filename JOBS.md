@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 14 Dec, 14:54** (UK time) · **1050 open roles** at 567 firms · the radar checks every board about once an hour.
+Updated **Mon 14 Dec, 15:52** (UK time) · **1050 open roles** at 567 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,20 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 14 Dec, 14:43** · hourly scan · checked 100 boards · **3 new roles**
+**Mon 14 Dec, 15:43** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-14 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4B_JR10040849) | Genpact | 1401-G-India: Stellar, STPI, Noida |
-| 2026-12-14 | [Specialist - F&A - FP&A 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4A_JR10040845) | Genpact | 1401-G-India: Stellar, STPI, Noida |
-
-### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-14 | [Market Research Analyst](https://www.linkedin.com/jobs/view/market-research-analyst-at-mics-international-4501212788) | MICS International | India |
+Nothing new this time. The last scan that found something was **Mon 14 Dec, 14:43** (3: Finance 2 · Equity 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -69,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 14 December
+
+<sub>Nothing new at: 15:43</sub>
 
 <details>
 <summary><b>14:43</b> · hourly scan · <b>3 new</b> → Finance 2 · Equity 1</summary>
@@ -1707,19 +1698,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 15:42</sub>
-
-<details>
-<summary><b>15:11</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-07 | [General Ledger Accountant – India and EMEA](https://www.linkedin.com/jobs/view/general-ledger-accountant-%E2%80%93-india-and-emea-at-iss-stoxx-4446898880) | ISS STOXX | Mumbai Metropolitan Region |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (455)](#finance-fpa-cv-455) · [Credit (239)](#credit-cv-239) · [Equity (77)](#equity-cv-77) · [Investment (124)](#investment-ib--pe-cv-124) · [Consulting (39)](#consulting-cv-39) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
@@ -2817,7 +2795,7 @@ Everything matched so far, newest first within each CV: [Finance (455)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>157 roles taken off the list because the firm closed the posting</summary>
+<summary>156 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2977,6 +2955,5 @@ Everything matched so far, newest first within each CV: [Finance (455)](#finance
 | Mon 7 Dec, 18:44 | Capital Markets Services Analyst | Accenture |
 | Mon 7 Dec, 17:46 | Wealth - Model Risk Management Intermediate Analyst | Citi |
 | Mon 7 Dec, 17:44 | Yardi Accountant - Night Shift | RHC India |
-| Mon 7 Dec, 15:13 | Treasury Operations Analyst - Intercompany Funding & Settlements | American & Efird |
 
 </details>
