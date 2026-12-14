@@ -1754,5 +1754,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/accountant-4499917248 | Star Creations Event Management company | Accountant | Kolkata metropolitan area, West Bengal, India | posted: 2026-12-13 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-4499926075 | One Drive Logistics Pvt. Ltd. | Accountant | Kolkata, West Bengal, India | posted: 2026-12-13 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-whipl-4500942053 | Whipl | Financial Analyst | India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-bayer-4501791872 | Bayer | Finance Business Partner | Thane, Maharashtra, India | posted: 2026-12-13 | note: via LinkedIn
 
 ## Processed
