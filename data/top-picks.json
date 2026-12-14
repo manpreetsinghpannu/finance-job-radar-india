@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T22:56:39.687Z",
+ "generated_at": "2026-12-14T23:51:22.658Z",
  "order": [
   "finance",
   "credit",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 86,
+   "matching": 85,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -4854,11 +4854,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/investment-banking-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4498376313": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 17
   },
   "https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Chennai-DBIL/Associate--Credit-Portfolio-Management--Risk-Management-Group_WD90933": {
    "id": "credit",
