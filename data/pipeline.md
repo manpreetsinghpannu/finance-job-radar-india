@@ -1801,4 +1801,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-1-at-hp-4502200602 | HP | Financial Analyst 1 | Bengaluru, Karnataka, India | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411 | PwC Acceleration Center India | Deals Advisory - Valuation - Corporate Finance - Associate | Bengaluru East, Karnataka, India | posted: 2026-12-14 | note: via LinkedIn
 
+- [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-INFOSPACE-IT-PARK-TOWER--4-JHARSA-Gurgaon/Specialist---F-A---FP-A-4A_JR10040680 | Genpact | Specialist - F&A - FP&A 4A | 1401-G-India: INFOSPACE IT PARK, TOWER -4, JHARSA, Gurgaon | posted: 2026-12-14
+- [ ] https://www.linkedin.com/jobs/view/sfa-corporate-finance-at-expedia-group-4501254923 | Expedia Group | SFA, Corporate Finance | Bengaluru, Karnataka, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/supplier-risk-analyst-at-wtw-4502201370 | WTW | Supplier Risk Analyst | Thane, Maharashtra, India | posted: 2026-12-14 | note: via LinkedIn
+
 ## Processed

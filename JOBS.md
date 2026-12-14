@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 14 Dec, 17:53** (UK time) · **1052 open roles** at 566 firms · the radar checks every board about once an hour.
+Updated **Mon 14 Dec, 18:52** (UK time) · **1054 open roles** at 567 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,30 +10,36 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 14 Dec, 17:43** · hourly scan · checked 100 boards · **2 new roles**
+**Mon 14 Dec, 18:43** · hourly scan · checked 100 boards · **3 new roles**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-14 | [Financial Analyst 1](https://www.linkedin.com/jobs/view/financial-analyst-1-at-hp-4502200602) | HP | Bengaluru, Karnataka, India |
+| 2026-12-14 | [Specialist - F&A - FP&A 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-INFOSPACE-IT-PARK-TOWER--4-JHARSA-Gurgaon/Specialist---F-A---FP-A-4A_JR10040680) | Genpact | 1401-G-India: INFOSPACE IT PARK, TOWER -4, JHARSA, |
+
+### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-14 | [Supplier Risk Analyst](https://www.linkedin.com/jobs/view/supplier-risk-analyst-at-wtw-4502201370) | WTW | Thane, Maharashtra, India |
 
 ### Investment (IB / PE) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-14 | [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) | PwC Acceleration Center India | Bengaluru East, Karnataka, India |
+| 2026-12-14 | [SFA, Corporate Finance](https://www.linkedin.com/jobs/view/sfa-corporate-finance-at-expedia-group-4501254923) | Expedia Group | Bengaluru, Karnataka, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (318 matching)
+**Finance (FP&A) CV** (319 matching)
 
 1. [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) · S N & Co. · Mumbai, Maharashtra, India · posted 2026-12-14
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683) · dentsu · Bengaluru, Karnataka, India · posted 2026-12-11
 
-**Credit CV** (148 matching)
+**Credit CV** (149 matching)
 
 1. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-werize-4501216426) · WeRize · Bengaluru, Karnataka, India · posted 2026-12-14
 2. [Credit Analyst - Noida // GyanDhan](https://www.linkedin.com/jobs/view/credit-analyst-noida-gyandhan-at-gyandhan-4500989080) · GyanDhan · Noida, Uttar Pradesh, India · posted 2026-12-14
@@ -43,7 +49,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Sector Analyst, India Equity Research [Industrials, Metals and Energy]](https://www.linkedin.com/jobs/view/sector-analyst-india-equity-research-industrials-metals-and-energy-at-third-bridge-group-4500130134) · Third Bridge Group · Mumbai, Maharashtra, India · posted 2026-12-11
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-truenova-investment-pvt-ltd-4499181747) · TRUENOVA INVESTMENT PVT LTD · Mumbai, Maharashtra, India · posted 2026-12-11
 
-**Investment (IB / PE) CV** (86 matching)
+**Investment (IB / PE) CV** (87 matching)
 
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [EYP-M&A Deals-Advance Analyst](https://www.linkedin.com/jobs/view/eyp-m-a-deals-advance-analyst-at-ey-4498460887) · EY · Pune City, Maharashtra, India · posted 2026-12-07
@@ -68,6 +74,29 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 14 December
+
+<details>
+<summary><b>18:43</b> · hourly scan · <b>3 new</b> → Finance 1 · Credit 1 · Investment 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-14 | [Specialist - F&A - FP&A 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-INFOSPACE-IT-PARK-TOWER--4-JHARSA-Gurgaon/Specialist---F-A---FP-A-4A_JR10040680) | Genpact | 1401-G-India: INFOSPACE IT PARK, TOWER -4, JHARSA, |
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-14 | [Supplier Risk Analyst](https://www.linkedin.com/jobs/view/supplier-risk-analyst-at-wtw-4502201370) | WTW | Thane, Maharashtra, India |
+
+#### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-14 | [SFA, Corporate Finance](https://www.linkedin.com/jobs/view/sfa-corporate-finance-at-expedia-group-4501254923) | Expedia Group | Bengaluru, Karnataka, India |
+
+</details>
 
 <details>
 <summary><b>17:43</b> · hourly scan · <b>2 new</b> → Finance 1 · Investment 1</summary>
@@ -1675,22 +1704,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>18:41</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-07 | [Credit & Collections Analyst 1-Fin](https://www.linkedin.com/jobs/view/credit-collections-analyst-1-fin-at-oracle-4496805125) | Oracle | Bengaluru, Karnataka, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (455)](#finance-fpa-cv-455) · [Credit (240)](#credit-cv-240) · [Equity (77)](#equity-cv-77) · [Investment (125)](#investment-ib--pe-cv-125) · [Consulting (39)](#consulting-cv-39) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (456)](#finance-fpa-cv-456) · [Credit (240)](#credit-cv-240) · [Equity (77)](#equity-cv-77) · [Investment (126)](#investment-ib--pe-cv-126) · [Consulting (39)](#consulting-cv-39) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
-### Finance (FP&A) CV: 455
+### Finance (FP&A) CV: 456
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1715,6 +1733,7 @@ Everything matched so far, newest first within each CV: [Finance (455)](#finance
 | 2026-12-14 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-project-aamhi-4499969443) | Project Aamhi | Pune, Maharashtra, India |
 | 2026-12-14 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4B_JR10040849) | Genpact | 1401-G-India: Stellar, STPI, Noida |
 | 2026-12-14 | [Specialist - F&A - FP&A 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4A_JR10040845) | Genpact | 1401-G-India: Stellar, STPI, Noida |
+| 2026-12-14 | [Specialist - F&A - FP&A 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-INFOSPACE-IT-PARK-TOWER--4-JHARSA-Gurgaon/Specialist---F-A---FP-A-4A_JR10040680) | Genpact | 1401-G-India: INFOSPACE IT PARK, TOWER -4, JHARSA, |
 | 2026-12-13 | [Financial Analyst – Research & Reporting](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-research-reporting-at-bcforward-4501784542) | BCforward | Bengaluru, Karnataka, India |
 | 2026-12-13 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-bayer-4501791872) | Bayer | Thane, Maharashtra, India |
 | 2026-12-13 | [Treasury Systems Associate](https://www.linkedin.com/jobs/view/treasury-systems-associate-at-promaynov-advisory-services-pvt-ltd-4501746540) | Promaynov Advisory Services Pvt. Ltd | Mumbai Metropolitan Region |
@@ -2159,6 +2178,7 @@ Everything matched so far, newest first within each CV: [Finance (455)](#finance
 | 2026-12-14 | [Credit Rating Analyst](https://www.linkedin.com/jobs/view/credit-rating-analyst-at-acer-credit-rating-pvt-ltd-4500974498) | ACER Credit Rating Pvt. Ltd. | Mumbai, Maharashtra, India |
 | 2026-12-14 | [Supplier Risk Analyst - TPRM](https://www.linkedin.com/jobs/view/supplier-risk-analyst-tprm-at-mnc-4501935145) | MNC | Thane, Maharashtra, India |
 | 2026-12-14 | [IT Risk Analyst](https://www.linkedin.com/jobs/view/it-risk-analyst-at-bnp-paribas-4501985705) | BNP Paribas | Tamil Nadu, India |
+| 2026-12-14 | [Supplier Risk Analyst](https://www.linkedin.com/jobs/view/supplier-risk-analyst-at-wtw-4502201370) | WTW | Thane, Maharashtra, India |
 | 2026-12-14 | [Associate/Senior Associate-Credit Review](https://www.linkedin.com/jobs/view/associate-senior-associate-credit-review-at-acuity-analytics-4501216324) | Acuity Analytics | Gurugram, Haryana, India |
 | 2026-12-14 | [Credit Balance Review.](https://www.linkedin.com/jobs/view/credit-balance-review-at-harris-computer-4501968316) | Harris Computer | Greater Chennai Area |
 | 2026-12-13 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-a-p-moller-maersk-4501781639) | A.P. Moller - Maersk | Pune Division, Maharashtra, India |
@@ -2314,7 +2334,6 @@ Everything matched so far, newest first within each CV: [Finance (455)](#finance
 | 2026-11-19 | [SA- Credit Analyst- APAC PF](https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/MUFG-Global-Service-Private-Ltd---Mumbai-NKP/SA--Credit-Analyst--APAC-PF_10080519-WD-2) | MUFG | MUFG Global Service Private Ltd. - Mumbai (NKP) |
 | 2026-11-19 | [Model Risk Analyst](https://www.linkedin.com/jobs/view/model-risk-analyst-at-idfc-first-bank-4466894514) | IDFC FIRST Bank | Mumbai, Maharashtra, India |
 | 2026-11-19 | [Asset & Wealth Management, Private Credit, Asset Finance, Analyst, Bengaluru](https://www.linkedin.com/jobs/view/asset-wealth-management-private-credit-asset-finance-analyst-bengaluru-at-goldman-sachs-4492187646) | Goldman Sachs | Bengaluru, Karnataka, India |
-| 2026-11-19 | [Credit Risk - Professional I](https://www.linkedin.com/jobs/view/credit-risk-professional-i-at-fiserv-4492144485) | Fiserv | Thane, Maharashtra, India |
 | 2026-11-19 | [Risk Analyst (Equity Derivatives)](https://www.linkedin.com/jobs/view/risk-analyst-equity-derivatives-at-millennium-4492162086) | Millennium | Mumbai, Maharashtra, India |
 | — | [Executive / Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Executive-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/61681944/) | Deloitte India | Bengaluru |
 | 2026-11-19 | [Excutive- Credit Vetting Analyst](https://www.linkedin.com/jobs/view/excutive-credit-vetting-analyst-at-vois-4491619860) | VOIS | Ahmedabad, Gujarat, India |
@@ -2477,13 +2496,14 @@ Everything matched so far, newest first within each CV: [Finance (455)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 125
+### Investment (IB / PE) CV: 126
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-14 | [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) | PwC Acceleration Center India | Bengaluru East, Karnataka, India |
 | 2026-12-14 | [Mergers and Acquisitions Associate](https://www.linkedin.com/jobs/view/mergers-and-acquisitions-associate-at-elchemy-4499973211) | Elchemy | Mumbai, Maharashtra, India |
 | 2026-12-14 | [Consultant, M&A Value Creation](https://www.linkedin.com/jobs/view/consultant-m-a-value-creation-at-erm-4499977095) | ERM | New Delhi, Delhi, India |
+| 2026-12-14 | [SFA, Corporate Finance](https://www.linkedin.com/jobs/view/sfa-corporate-finance-at-expedia-group-4501254923) | Expedia Group | Bengaluru, Karnataka, India |
 | 2026-12-14 | [TM-Asset Mgmt Capital Markets](https://www.linkedin.com/jobs/view/tm-asset-mgmt-capital-markets-at-cognizant-4500970727) | Cognizant | Hyderabad, Telangana, India |
 | 2026-12-13 | [Investment banking founders office](https://www.linkedin.com/jobs/view/investment-banking-founders-office-at-planet-material-labs-4500902854) | Planet Material Labs | Faridabad, Haryana, India |
 | 2026-12-12 | [Associate - Portfolio Monitoring (Private Equity)](https://www.linkedin.com/jobs/view/associate-portfolio-monitoring-private-equity-at-acuity-analytics-4494856578) | Acuity Analytics | Gurugram, Haryana, India |
@@ -2789,6 +2809,7 @@ Everything matched so far, newest first within each CV: [Finance (455)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 14 Dec, 18:44 | Credit Risk - Professional I | Fiserv |
 | Mon 14 Dec, 17:47 | Financial Analyst | Viva Money |
 | Mon 14 Dec, 13:46 | Accountant – Real Estate (US Portfolio) | Suma Monde Kapital Partners |
 | Mon 14 Dec, 13:45 | Private equity accounting specialist | Asset Management Group |
@@ -2943,6 +2964,5 @@ Everything matched so far, newest first within each CV: [Finance (455)](#finance
 | Tue 8 Dec, 00:43 | Equity & Credit Research Expert (Remote) | Crewlia |
 | Mon 7 Dec, 23:47 | Associate - Auto Treasury Finance | JPMorgan Chase |
 | Mon 7 Dec, 20:38 | Credit Risk Analyst | Amplio Invest |
-| Mon 7 Dec, 18:44 | Capital Markets Services Analyst | Accenture |
 
 </details>

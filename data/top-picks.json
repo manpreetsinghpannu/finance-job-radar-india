@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T17:53:33.779Z",
+ "generated_at": "2026-12-14T18:52:34.134Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 318,
+   "matching": 319,
    "picks": [
     {
      "title": "Chartered Accountant – FP&A / Business Finance / Commercial Finance",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 148,
+   "matching": 149,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 86,
+   "matching": 87,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -1759,11 +1759,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/credit-risk-professional-i-at-fiserv-4492144485": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/credit-management-analyst-at-sbm-offshore-4479976307": {
    "id": "credit",
@@ -5509,6 +5504,21 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 29
+  },
+  "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-INFOSPACE-IT-PARK-TOWER--4-JHARSA-Gurgaon/Specialist---F-A---FP-A-4A_JR10040680": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/sfa-corporate-finance-at-expedia-group-4501254923": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/supplier-risk-analyst-at-wtw-4502201370": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
   }
  }
 }
