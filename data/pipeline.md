@@ -1781,5 +1781,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-gates-corporation-4499954951 | Gates Corporation | FP&A Analyst | Gurugram, Haryana, India | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/fund-accountant-at-gallagher-mohan-4501948179 | Gallagher & Mohan | Fund Accountant | Delhi, India | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-4500976276 | Bhagyam Exports | Accountant | Chennai, Tamil Nadu, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-cond%C3%A9-nast-india-4501953083 | Condé Nast India | Financial Analyst | Bengaluru, Karnataka, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/mergers-and-acquisitions-associate-at-elchemy-4499973211 | Elchemy | Mergers and Acquisitions Associate | Mumbai, Maharashtra, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/research-analyst-at-kernwerk-capital-4499970116 | KERNWERK CAPITAL | Research Analyst | Mumbai Metropolitan Region | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-project-aamhi-4499969443 | Project Aamhi | Accountant | Pune, Maharashtra, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/tm-asset-mgmt-capital-markets-at-cognizant-4500970727 | Cognizant | TM-Asset Mgmt Capital Markets | Hyderabad, Telangana, India | posted: 2026-12-14 | note: via LinkedIn
 
 ## Processed
