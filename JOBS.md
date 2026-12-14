@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 14 Dec, 05:08** (UK time) · **1024 open roles** at 545 firms · the radar checks every board about once an hour.
+Updated **Mon 14 Dec, 05:50** (UK time) · **1025 open roles** at 546 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,20 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 14 Dec, 05:02** · hourly scan · checked 100 boards · **2 new roles**
+**Mon 14 Dec, 05:42** · hourly scan · checked 100 boards · **1 new role**
 
-### Finance (FP&A) CV: 2
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-14 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-time-hack-consulting-4500953274) | Time Hack Consulting | Bengaluru, Karnataka, India |
-| 2026-12-14 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-dalnex-4499935513) | Dalnex | Pune Division, Maharashtra, India |
+| 2026-12-14 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-viva-money-4499935608) | Viva Money | Bengaluru South, Karnataka, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (300 matching)
+**Finance (FP&A) CV** (301 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683) · dentsu · Bengaluru, Karnataka, India · posted 2026-12-11
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-weir-4499132794) · Weir · Bengaluru, Karnataka, India · posted 2026-12-11
@@ -63,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 14 December
+
+<details>
+<summary><b>05:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-14 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-viva-money-4499935608) | Viva Money | Bengaluru South, Karnataka, India |
+
+</details>
 
 <details>
 <summary><b>05:02</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -1702,39 +1712,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 06:43</sub>
 
-<details>
-<summary><b>05:45</b> · hourly scan · <b>6 new</b> → Finance 5 · Equity 1</summary>
-
-#### Finance (FP&A) CV: 5
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-07 | [FP&A Systems Analyst](https://www.linkedin.com/jobs/view/fp-a-systems-analyst-at-rzr-4499225095) | RZR | Bengaluru, Karnataka, India |
-| 2026-12-07 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-medgenome-4498065680) | MEDGENOME | Bengaluru, Karnataka, India |
-| 2026-12-07 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-incred-financial-services-4498062723) | InCred Financial Services | Maharashtra, India |
-| 2026-12-07 | [Financial Planning & Investment Advisory](https://www.linkedin.com/jobs/view/financial-planning-investment-advisory-at-ithought-4498054931) | ithought | Chennai, Tamil Nadu, India |
-| 2026-12-07 | [Asset and Wealth Management - Treasury Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210813991) | JPMorgan Chase | Mumbai, Maharashtra, India |
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-darkhorsestocks-4496441081) | DARKHORSESTOCKS | India |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (442)](#finance-fpa-cv-442) · [Credit (234)](#credit-cv-234) · [Equity (73)](#equity-cv-73) · [Investment (124)](#investment-ib--pe-cv-124) · [Consulting (39)](#consulting-cv-39) · [Real Estate (24)](#real-estate-cv-24) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (42)](#other-fits-no-cv-closely-may-still-be-worth-a-look-42)
+Everything matched so far, newest first within each CV: [Finance (443)](#finance-fpa-cv-443) · [Credit (234)](#credit-cv-234) · [Equity (73)](#equity-cv-73) · [Investment (124)](#investment-ib--pe-cv-124) · [Consulting (39)](#consulting-cv-39) · [Real Estate (24)](#real-estate-cv-24) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (42)](#other-fits-no-cv-closely-may-still-be-worth-a-look-42)
 
-### Finance (FP&A) CV: 442
+### Finance (FP&A) CV: 443
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-14 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-whipl-4500942053) | Whipl | India |
 | 2026-12-14 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-time-hack-consulting-4500953274) | Time Hack Consulting | Bengaluru, Karnataka, India |
+| 2026-12-14 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-viva-money-4499935608) | Viva Money | Bengaluru South, Karnataka, India |
 | 2026-12-14 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-dalnex-4499935513) | Dalnex | Pune Division, Maharashtra, India |
 | 2026-12-13 | [Financial Analyst – Research & Reporting](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-research-reporting-at-bcforward-4501784542) | BCforward | Bengaluru, Karnataka, India |
 | 2026-12-13 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-bayer-4501791872) | Bayer | Thane, Maharashtra, India |
@@ -2796,7 +2784,7 @@ Everything matched so far, newest first within each CV: [Finance (442)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>153 roles taken off the list because the firm closed the posting</summary>
+<summary>152 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2952,6 +2940,5 @@ Everything matched so far, newest first within each CV: [Finance (442)](#finance
 | Mon 7 Dec, 08:43 | Corporate Finance Analyst (Remote) | Crewlia |
 | Mon 7 Dec, 07:43 | Chartered Accountant – Business & Financial Advisory | Prosperion Consulting |
 | Mon 7 Dec, 06:45 | Fund Services. FR Accountant | The Citco Group Limited |
-| Mon 7 Dec, 05:46 | Credit Analyst_SUPPORT SERVICES_0140_1504_1056616 | Kotak Mahindra Bank |
 
 </details>

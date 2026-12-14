@@ -1757,5 +1757,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-bayer-4501791872 | Bayer | Finance Business Partner | Thane, Maharashtra, India | posted: 2026-12-13 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-time-hack-consulting-4500953274 | Time Hack Consulting | Financial Analyst | Bengaluru, Karnataka, India | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-dalnex-4499935513 | Dalnex | Accountant | Pune Division, Maharashtra, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-viva-money-4499935608 | Viva Money | Financial Analyst | Bengaluru South, Karnataka, India | posted: 2026-12-14 | note: via LinkedIn
 
 ## Processed
