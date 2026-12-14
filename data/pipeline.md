@@ -1759,4 +1759,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-dalnex-4499935513 | Dalnex | Accountant | Pune Division, Maharashtra, India | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-viva-money-4499935608 | Viva Money | Financial Analyst | Bengaluru South, Karnataka, India | posted: 2026-12-14 | note: via LinkedIn
 
+- [ ] https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052819 | KPMG India | Vulnerability Management Consultant-Consultant-MFT-KGS CH | Bangalore, Karnataka, India | posted: 2026-12-14
+- [ ] https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398 | S N & Co. | Chartered Accountant – FP&A / Business Finance / Commercial Finance | Mumbai, Maharashtra, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-uk-us-ca-acca-preferred-at-ims-decimal-4500945773 | IMS Decimal | Management Accountant (UK/US) (CA/ACCA Preferred) | Ahmedabad, Gujarat, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/controls-data-risk-analysts-at-natobotics-4499948189 | Natobotics | Controls & Data Risk Analysts | Gurugram, Haryana, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-services-associate-fund-accountant-at-anderson-global-4500942930 | Anderson Global | Fund Services Associate & Fund Accountant | Ahmedabad, Gujarat, India | posted: 2026-12-14 | note: via LinkedIn
+
 ## Processed

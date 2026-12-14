@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T05:50:58.046Z",
+ "generated_at": "2026-12-14T06:51:12.141Z",
  "order": [
   "finance",
   "credit",
@@ -24,27 +24,28 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 301,
+   "matching": 304,
    "picks": [
+    {
+     "title": "Chartered Accountant – FP&A / Business Finance / Commercial Finance",
+     "company": "S N & Co.",
+     "location": "Mumbai, Maharashtra, India",
+     "posted": "2026-12-14",
+     "url": "https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398",
+     "score": 29,
+     "why": [
+      "FP&A",
+      "Commercial Finance",
+      "Accountant"
+     ],
+     "sponsor": null
+    },
     {
      "title": "Commercial Finance Analyst",
      "company": "dentsu",
      "location": "Bengaluru, Karnataka, India",
      "posted": "2026-12-11",
      "url": "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683",
-     "score": 28,
-     "why": [
-      "Finance Analyst",
-      "Commercial Finance"
-     ],
-     "sponsor": null
-    },
-    {
-     "title": "Commercial Finance Analyst",
-     "company": "Weir",
-     "location": "Bengaluru, Karnataka, India",
-     "posted": "2026-12-11",
-     "url": "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-weir-4499132794",
      "score": 28,
      "why": [
       "Finance Analyst",
@@ -153,7 +154,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 34,
+   "matching": 35,
    "picks": [
     {
      "title": "Strategy Analyst in Chennai, Delhi, Kolkata, Mumbai, Bangalore",
@@ -216,8 +217,20 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 42,
+   "matching": 43,
    "picks": [
+    {
+     "title": "Fund Services Associate & Fund Accountant",
+     "company": "Anderson Global",
+     "location": "Ahmedabad, Gujarat, India",
+     "posted": "2026-12-14",
+     "url": "https://www.linkedin.com/jobs/view/fund-services-associate-fund-accountant-at-anderson-global-4500942930",
+     "score": 15,
+     "why": [
+      "Fund Accountant"
+     ],
+     "sponsor": null
+    },
     {
      "title": "Associate - Portfolio Monitoring (Private Equity)",
      "company": "Acuity Analytics",
@@ -227,18 +240,6 @@
      "score": 15,
      "why": [
       "Portfolio Monitoring"
-     ],
-     "sponsor": null
-    },
-    {
-     "title": "Analyst – Fund Accounting",
-     "company": "BNP Paribas",
-     "location": "Mumbai, Maharashtra, India",
-     "posted": "2026-11-26",
-     "url": "https://www.linkedin.com/jobs/view/analyst-%E2%80%93-fund-accounting-at-bnp-paribas-4495290007",
-     "score": 15,
-     "why": [
-      "Fund Accounting"
      ],
      "sponsor": null
     }
@@ -5370,6 +5371,31 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052819": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 29
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-uk-us-ca-acca-preferred-at-ims-decimal-4500945773": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/controls-data-risk-analysts-at-natobotics-4499948189": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/fund-services-associate-fund-accountant-at-anderson-global-4500942930": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 15
   }
  }
 }
