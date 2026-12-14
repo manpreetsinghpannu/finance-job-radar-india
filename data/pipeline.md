@@ -1794,4 +1794,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/dm-fund-accounting-emea-shift-at-acuity-analytics-4499990052 | Acuity Analytics | DM_Fund Accounting / EMEA Shift | Bengaluru, Karnataka, India | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/controllers-bengaluru-associate-product-controllers-at-goldman-sachs-4500995025 | Goldman Sachs | Controllers-Bengaluru-Associate-Product Controllers | Bengaluru, Karnataka, India | posted: 2026-12-14 | note: via LinkedIn
 
+- [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4B_JR10040849 | Genpact | Specialist - F&A - FP&A 4B | 1401-G-India: Stellar, STPI, Noida | posted: 2026-12-14
+- [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4A_JR10040845 | Genpact | Specialist - F&A - FP&A 4A | 1401-G-India: Stellar, STPI, Noida | posted: 2026-12-14
+- [ ] https://www.linkedin.com/jobs/view/market-research-analyst-at-mics-international-4501212788 | MICS International | Market Research Analyst | India | posted: 2026-12-14 | note: via LinkedIn
+
 ## Processed

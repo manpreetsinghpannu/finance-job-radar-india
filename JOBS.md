@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 14 Dec, 13:53** (UK time) · **1047 open roles** at 566 firms · the radar checks every board about once an hour.
+Updated **Mon 14 Dec, 14:54** (UK time) · **1050 open roles** at 567 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,32 +10,26 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 14 Dec, 13:42** · hourly scan · checked 100 boards · **4 new roles**
+**Mon 14 Dec, 14:43** · hourly scan · checked 100 boards · **3 new roles**
 
-### Credit CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-14 | [Associate/Senior Associate-Credit Review](https://www.linkedin.com/jobs/view/associate-senior-associate-credit-review-at-acuity-analytics-4501216324) | Acuity Analytics | Gurugram, Haryana, India |
-| 2026-12-14 | [Credit Balance Review.](https://www.linkedin.com/jobs/view/credit-balance-review-at-harris-computer-4501968316) | Harris Computer | Greater Chennai Area |
-
-### Fund CV (written for India; tweak the header for UK roles): 1
+### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-14 | [DM_Fund Accounting / EMEA Shift](https://www.linkedin.com/jobs/view/dm-fund-accounting-emea-shift-at-acuity-analytics-4499990052) | Acuity Analytics | Bengaluru, Karnataka, India |
+| 2026-12-14 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4B_JR10040849) | Genpact | 1401-G-India: Stellar, STPI, Noida |
+| 2026-12-14 | [Specialist - F&A - FP&A 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4A_JR10040845) | Genpact | 1401-G-India: Stellar, STPI, Noida |
 
-### Other (fits no CV closely, may still be worth a look): 1
+### Equity CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-14 | [Controllers-Bengaluru-Associate-Product Controllers](https://www.linkedin.com/jobs/view/controllers-bengaluru-associate-product-controllers-at-goldman-sachs-4500995025) | Goldman Sachs | Bengaluru, Karnataka, India |
+| 2026-12-14 | [Market Research Analyst](https://www.linkedin.com/jobs/view/market-research-analyst-at-mics-international-4501212788) | MICS International | India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (316 matching)
+**Finance (FP&A) CV** (318 matching)
 
 1. [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) · S N & Co. · Mumbai, Maharashtra, India · posted 2026-12-14
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683) · dentsu · Bengaluru, Karnataka, India · posted 2026-12-11
@@ -45,7 +39,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-werize-4501216426) · WeRize · Bengaluru, Karnataka, India · posted 2026-12-14
 2. [Credit Analyst - Noida // GyanDhan](https://www.linkedin.com/jobs/view/credit-analyst-noida-gyandhan-at-gyandhan-4500989080) · GyanDhan · Noida, Uttar Pradesh, India · posted 2026-12-14
 
-**Equity CV** (66 matching)
+**Equity CV** (67 matching)
 
 1. [Sector Analyst, India Equity Research [Industrials, Metals and Energy]](https://www.linkedin.com/jobs/view/sector-analyst-india-equity-research-industrials-metals-and-energy-at-third-bridge-group-4500130134) · Third Bridge Group · Mumbai, Maharashtra, India · posted 2026-12-11
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-truenova-investment-pvt-ltd-4499181747) · TRUENOVA INVESTMENT PVT LTD · Mumbai, Maharashtra, India · posted 2026-12-11
@@ -75,6 +69,24 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 14 December
+
+<details>
+<summary><b>14:43</b> · hourly scan · <b>3 new</b> → Finance 2 · Equity 1</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-14 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4B_JR10040849) | Genpact | 1401-G-India: Stellar, STPI, Noida |
+| 2026-12-14 | [Specialist - F&A - FP&A 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4A_JR10040845) | Genpact | 1401-G-India: Stellar, STPI, Noida |
+
+#### Equity CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-14 | [Market Research Analyst](https://www.linkedin.com/jobs/view/market-research-analyst-at-mics-international-4501212788) | MICS International | India |
+
+</details>
 
 <details>
 <summary><b>13:42</b> · hourly scan · <b>4 new</b> → Credit 2 · Fund 1 · Other 1</summary>
@@ -1708,24 +1720,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>14:42</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-07 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-people-at-turno-4496476171) | People at Turno | Bengaluru, Karnataka, India |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (453)](#finance-fpa-cv-453) · [Credit (239)](#credit-cv-239) · [Equity (76)](#equity-cv-76) · [Investment (124)](#investment-ib--pe-cv-124) · [Consulting (39)](#consulting-cv-39) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (455)](#finance-fpa-cv-455) · [Credit (239)](#credit-cv-239) · [Equity (77)](#equity-cv-77) · [Investment (124)](#investment-ib--pe-cv-124) · [Consulting (39)](#consulting-cv-39) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
-### Finance (FP&A) CV: 453
+### Finance (FP&A) CV: 455
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1748,6 +1747,8 @@ Everything matched so far, newest first within each CV: [Finance (453)](#finance
 | 2026-12-14 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-suviron-equipment-private-limited-4499929865) | Suviron Equipment Private Limited | Ahmadnagar, Maharashtra, India |
 | 2026-12-14 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4500976276) | Bhagyam Exports | Chennai, Tamil Nadu, India |
 | 2026-12-14 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-project-aamhi-4499969443) | Project Aamhi | Pune, Maharashtra, India |
+| 2026-12-14 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4B_JR10040849) | Genpact | 1401-G-India: Stellar, STPI, Noida |
+| 2026-12-14 | [Specialist - F&A - FP&A 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4A_JR10040845) | Genpact | 1401-G-India: Stellar, STPI, Noida |
 | 2026-12-13 | [Financial Analyst – Research & Reporting](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-research-reporting-at-bcforward-4501784542) | BCforward | Bengaluru, Karnataka, India |
 | 2026-12-13 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-bayer-4501791872) | Bayer | Thane, Maharashtra, India |
 | 2026-12-13 | [Treasury Systems Associate](https://www.linkedin.com/jobs/view/treasury-systems-associate-at-promaynov-advisory-services-pvt-ltd-4501746540) | Promaynov Advisory Services Pvt. Ltd | Mumbai Metropolitan Region |
@@ -2427,11 +2428,12 @@ Everything matched so far, newest first within each CV: [Finance (453)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 76
+### Equity CV: 77
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-14 | [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-kernwerk-capital-4499970116) | KERNWERK CAPITAL | Mumbai Metropolitan Region |
+| 2026-12-14 | [Market Research Analyst](https://www.linkedin.com/jobs/view/market-research-analyst-at-mics-international-4501212788) | MICS International | India |
 | 2026-12-14 | [Investment Analyst – Venture Capital](https://www.linkedin.com/jobs/view/investment-analyst-%E2%80%93-venture-capital-at-alphatron-capital-4500979153) | Alphatron Capital | Bengaluru, Karnataka, India |
 | 2026-12-14 | [Equity Trader](https://www.linkedin.com/jobs/view/equity-trader-at-finesse-stock-broking-services-private-limited-4493092562) | Finesse Stock Broking Services Private Limited | Jaipur, Rajasthan, India |
 | 2026-12-11 | [Sector Analyst, India Equity Research [Industrials, Metals and Energy]](https://www.linkedin.com/jobs/view/sector-analyst-india-equity-research-industrials-metals-and-energy-at-third-bridge-group-4500130134) | Third Bridge Group | Mumbai, Maharashtra, India |

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T13:53:12.463Z",
+ "generated_at": "2026-12-14T14:54:44.221Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 316,
+   "matching": 318,
    "picks": [
     {
      "title": "Chartered Accountant – FP&A / Business Finance / Commercial Finance",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 66,
+   "matching": 67,
    "picks": [
     {
      "title": "Sector Analyst, India Equity Research [Industrials, Metals and Energy]",
@@ -5482,6 +5482,21 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4B_JR10040849": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4A_JR10040845": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/market-research-analyst-at-mics-international-4501212788": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 18
   }
  }
 }
