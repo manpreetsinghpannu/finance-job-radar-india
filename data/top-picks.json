@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T23:58:33.070Z",
+ "generated_at": "2026-12-14T00:53:10.753Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 312,
+   "matching": 298,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -57,21 +57,8 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 148,
+   "matching": 143,
    "picks": [
-    {
-     "title": "Wholesale Credit Risk EMEA Associate - Technology, Media & Telecoms",
-     "company": "JPMorganChase",
-     "location": "Mumbai, Maharashtra, India",
-     "posted": "2026-11-22",
-     "url": "https://www.linkedin.com/jobs/view/wholesale-credit-risk-emea-associate-technology-media-telecoms-at-jpmorganchase-4449914663",
-     "score": 22,
-     "why": [
-      "Credit Risk",
-      "Wholesale Credit"
-     ],
-     "sponsor": null
-    },
     {
      "title": "Credit Research Analyst",
      "company": "LKP Securities Limited",
@@ -83,13 +70,25 @@
       "Credit Research"
      ],
      "sponsor": null
+    },
+    {
+     "title": "Credit Analyst",
+     "company": "A.P. Moller - Maersk",
+     "location": "Pune Division, Maharashtra, India",
+     "posted": "2026-12-13",
+     "url": "https://www.linkedin.com/jobs/view/credit-analyst-at-a-p-moller-maersk-4501781639",
+     "score": 18,
+     "why": [
+      "Credit Analyst"
+     ],
+     "sponsor": null
     }
    ]
   },
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 67,
+   "matching": 64,
    "picks": [
     {
      "title": "Sector Analyst, India Equity Research [Industrials, Metals and Energy]",
@@ -154,7 +153,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 35,
+   "matching": 34,
    "picks": [
     {
      "title": "Strategy Analyst in Chennai, Delhi, Kolkata, Mumbai, Bangalore",
@@ -217,7 +216,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 45,
+   "matching": 42,
    "picks": [
     {
      "title": "Associate - Portfolio Monitoring (Private Equity)",
@@ -951,11 +950,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 25
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-renewable-energy-at-enfinity-global-4489544791": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/trainee-%E2%80%93-credit-portfolio-management-societe-generale-india-mumbai-at-societe-generale-4474339377": {
    "id": "credit",
