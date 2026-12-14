@@ -1804,5 +1804,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-INFOSPACE-IT-PARK-TOWER--4-JHARSA-Gurgaon/Specialist---F-A---FP-A-4A_JR10040680 | Genpact | Specialist - F&A - FP&A 4A | 1401-G-India: INFOSPACE IT PARK, TOWER -4, JHARSA, Gurgaon | posted: 2026-12-14
 - [ ] https://www.linkedin.com/jobs/view/sfa-corporate-finance-at-expedia-group-4501254923 | Expedia Group | SFA, Corporate Finance | Bengaluru, Karnataka, India | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/supplier-risk-analyst-at-wtw-4502201370 | WTW | Supplier Risk Analyst | Thane, Maharashtra, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/global-finance-partner-functional-fp-a-at-bekaert-4500324397 | Bekaert | Global Finance Partner - Functional FP&A | Pune Division, Maharashtra, India | posted: 2026-12-14 | note: via LinkedIn
 
 ## Processed

@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 14 Dec, 18:52** (UK time) · **1054 open roles** at 567 firms · the radar checks every board about once an hour.
+Updated **Mon 14 Dec, 19:50** (UK time) · **1054 open roles** at 567 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,31 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 14 Dec, 18:43** · hourly scan · checked 100 boards · **3 new roles**
+**Mon 14 Dec, 19:42** · hourly scan · checked 100 boards · **1 new role**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-14 | [Specialist - F&A - FP&A 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-INFOSPACE-IT-PARK-TOWER--4-JHARSA-Gurgaon/Specialist---F-A---FP-A-4A_JR10040680) | Genpact | 1401-G-India: INFOSPACE IT PARK, TOWER -4, JHARSA, |
-
-### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-14 | [Supplier Risk Analyst](https://www.linkedin.com/jobs/view/supplier-risk-analyst-at-wtw-4502201370) | WTW | Thane, Maharashtra, India |
-
-### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-14 | [SFA, Corporate Finance](https://www.linkedin.com/jobs/view/sfa-corporate-finance-at-expedia-group-4501254923) | Expedia Group | Bengaluru, Karnataka, India |
+| 2026-12-14 | [Global Finance Partner - Functional FP&A](https://www.linkedin.com/jobs/view/global-finance-partner-functional-fp-a-at-bekaert-4500324397) | Bekaert | Pune Division, Maharashtra, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (319 matching)
+**Finance (FP&A) CV** (320 matching)
 
 1. [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) · S N & Co. · Mumbai, Maharashtra, India · posted 2026-12-14
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683) · dentsu · Bengaluru, Karnataka, India · posted 2026-12-11
@@ -74,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 14 December
+
+<details>
+<summary><b>19:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-14 | [Global Finance Partner - Functional FP&A](https://www.linkedin.com/jobs/view/global-finance-partner-functional-fp-a-at-bekaert-4500324397) | Bekaert | Pune Division, Maharashtra, India |
+
+</details>
 
 <details>
 <summary><b>18:43</b> · hourly scan · <b>3 new</b> → Finance 1 · Credit 1 · Investment 1</summary>
@@ -302,7 +301,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>06:42</b> · hourly scan · <b>5 new</b> → Finance 2 · Consulting 1 · Fund 1 · Other 1</summary>
+<summary><b>06:42</b> · hourly scan · <b>4 new</b> → Finance 2 · Consulting 1 · Fund 1</summary>
 
 #### Finance (FP&A) CV: 2
 
@@ -323,11 +322,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|
 | 2026-12-14 | [Fund Services Associate & Fund Accountant](https://www.linkedin.com/jobs/view/fund-services-associate-fund-accountant-at-anderson-global-4500942930) | Anderson Global | Ahmedabad, Gujarat, India |
 
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-14 | [Controls & Data Risk Analysts](https://www.linkedin.com/jobs/view/controls-data-risk-analysts-at-natobotics-4499948189) | Natobotics | Gurugram, Haryana, India |
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1693,22 +1688,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>19:45</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-07 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-kbr-inc-4496497577) | KBR, Inc. | Chennai, Tamil Nadu, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (456)](#finance-fpa-cv-456) · [Credit (240)](#credit-cv-240) · [Equity (77)](#equity-cv-77) · [Investment (126)](#investment-ib--pe-cv-126) · [Consulting (39)](#consulting-cv-39) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (457)](#finance-fpa-cv-457) · [Credit (240)](#credit-cv-240) · [Equity (77)](#equity-cv-77) · [Investment (126)](#investment-ib--pe-cv-126) · [Consulting (39)](#consulting-cv-39) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
-### Finance (FP&A) CV: 456
+### Finance (FP&A) CV: 457
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1724,6 +1708,7 @@ Everything matched so far, newest first within each CV: [Finance (456)](#finance
 | 2026-12-14 | [Financial Analyst 1](https://www.linkedin.com/jobs/view/financial-analyst-1-at-hp-4502200602) | HP | Bengaluru, Karnataka, India |
 | 2026-12-14 | [Associate, Financial Planning & Analysis](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/84700) | BNY | Pune, MH, India · Hybrid |
 | 2026-12-14 | [Management Accountant (UK/US) (CA/ACCA Preferred)](https://www.linkedin.com/jobs/view/management-accountant-uk-us-ca-acca-preferred-at-ims-decimal-4500945773) | IMS Decimal | Ahmedabad, Gujarat, India |
+| 2026-12-14 | [Global Finance Partner - Functional FP&A](https://www.linkedin.com/jobs/view/global-finance-partner-functional-fp-a-at-bekaert-4500324397) | Bekaert | Pune Division, Maharashtra, India |
 | 2026-12-14 | [Financial Reporting Analyst](https://www.linkedin.com/jobs/view/financial-reporting-analyst-at-corenza-4501947810) | Corenza | Mumbai, Maharashtra, India |
 | 2026-12-14 | [Assistant Accountant-Australian Accounting-Surat](https://www.linkedin.com/jobs/view/assistant-accountant-australian-accounting-surat-at-auzin-advisory-private-limited-4500967465) | Auzin Advisory Private Limited | Surat, Gujarat, India |
 | 2026-12-14 | [D2C Finance Associate (CA/CMA)](https://www.linkedin.com/jobs/view/d2c-finance-associate-ca-cma-at-globelance-4500976175) | GLOBELANCE | Bangalore Rural, Karnataka, India |
@@ -2753,11 +2738,10 @@ Everything matched so far, newest first within each CV: [Finance (456)](#finance
 | — | [Associate, Fund Accounting (Public Credit)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Senior-Associate--Fund-Accounting--Public-Credit-_R8303) | Ares Management | Mumbai, India |
 | — | [Associate, Fund Accounting ( Strategic Partnership)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Fund-Accounting---Strategic-Partnership-_R8560) | Ares Management | Mumbai, India |
 
-### Other (fits no CV closely, may still be worth a look): 44
+### Other (fits no CV closely, may still be worth a look): 43
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-14 | [Controls & Data Risk Analysts](https://www.linkedin.com/jobs/view/controls-data-risk-analysts-at-natobotics-4499948189) | Natobotics | Gurugram, Haryana, India |
 | 2026-12-14 | [Controllers-Bengaluru-Associate-Product Controllers](https://www.linkedin.com/jobs/view/controllers-bengaluru-associate-product-controllers-at-goldman-sachs-4500995025) | Goldman Sachs | Bengaluru, Karnataka, India |
 | 2026-12-12 | [Quantitative Researcher](https://www.linkedin.com/jobs/view/quantitative-researcher-at-ideation-street-capital-4500556443) | Ideation Street Capital | Jaipur, Rajasthan, India |
 | 2026-12-12 | [Modeling & Valuations Analyst](https://www.linkedin.com/jobs/view/modeling-valuations-analyst-at-genpact-4499544160) | Genpact | Gurugram, Haryana, India |
@@ -2805,10 +2789,11 @@ Everything matched so far, newest first within each CV: [Finance (456)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>155 roles taken off the list because the firm closed the posting</summary>
+<summary>156 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 14 Dec, 19:47 | Controls & Data Risk Analysts | Natobotics |
 | Mon 14 Dec, 18:44 | Credit Risk - Professional I | Fiserv |
 | Mon 14 Dec, 17:47 | Financial Analyst | Viva Money |
 | Mon 14 Dec, 13:46 | Accountant – Real Estate (US Portfolio) | Suma Monde Kapital Partners |
