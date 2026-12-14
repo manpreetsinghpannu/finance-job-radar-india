@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T00:53:10.753Z",
+ "generated_at": "2026-12-14T01:54:28.256Z",
  "order": [
   "finance",
   "credit",
@@ -5216,11 +5216,6 @@
    "cv": "Credit CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/executive-fp-a-at-macquarie-group-4499527664": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
-  },
   "https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Chennai-DLF-IT-Park/Analyst---Treasury-PC_JR-0000137321": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5355,6 +5350,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-at-whipl-4500942053": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }
