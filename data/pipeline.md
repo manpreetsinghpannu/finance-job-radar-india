@@ -1775,5 +1775,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-suviron-equipment-private-limited-4499929865 | Suviron Equipment Private Limited | Accountant | Ahmadnagar, Maharashtra, India | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/equity-trader-at-finesse-stock-broking-services-private-limited-4493092562 | Finesse Stock Broking Services Private Limited | Equity Trader | Jaipur, Rajasthan, India | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-accountant-australian-accounting-surat-at-auzin-advisory-private-limited-4500967465 | Auzin Advisory Private Limited | Assistant Accountant-Australian Accounting-Surat | Surat, Gujarat, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-rating-analyst-at-acer-credit-rating-pvt-ltd-4500974498 | ACER Credit Rating Pvt. Ltd. | Credit Rating Analyst | Mumbai, Maharashtra, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-%E2%80%93-venture-capital-at-alphatron-capital-4500979153 | Alphatron Capital | Investment Analyst – Venture Capital | Bengaluru, Karnataka, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/consultant-m-a-value-creation-at-erm-4499977095 | ERM | Consultant, M&A Value Creation | New Delhi, Delhi, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-gates-corporation-4499954951 | Gates Corporation | FP&A Analyst | Gurugram, Haryana, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accountant-at-gallagher-mohan-4501948179 | Gallagher & Mohan | Fund Accountant | Delhi, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-4500976276 | Bhagyam Exports | Accountant | Chennai, Tamil Nadu, India | posted: 2026-12-14 | note: via LinkedIn
 
 ## Processed
