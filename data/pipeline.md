@@ -1765,4 +1765,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/controls-data-risk-analysts-at-natobotics-4499948189 | Natobotics | Controls & Data Risk Analysts | Gurugram, Haryana, India | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/fund-services-associate-fund-accountant-at-anderson-global-4500942930 | Anderson Global | Fund Services Associate & Fund Accountant | Ahmedabad, Gujarat, India | posted: 2026-12-14 | note: via LinkedIn
 
+- [ ] https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/84700 | BNY | Associate, Financial Planning & Analysis | Pune, MH, India · Hybrid | posted: 2026-12-14
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-nielseniq-4500965278 | NielsenIQ | FP&A Analyst | Pune/Pimpri-Chinchwad Area | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/supplier-risk-analyst-tprm-at-mnc-4501935145 | MNC | Supplier Risk Analyst - TPRM | Thane, Maharashtra, India | posted: 2026-12-14 | note: via LinkedIn
+
 ## Processed
