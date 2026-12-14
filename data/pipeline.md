@@ -1806,4 +1806,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/supplier-risk-analyst-at-wtw-4502201370 | WTW | Supplier Risk Analyst | Thane, Maharashtra, India | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/global-finance-partner-functional-fp-a-at-bekaert-4500324397 | Bekaert | Global Finance Partner - Functional FP&A | Pune Division, Maharashtra, India | posted: 2026-12-14 | note: via LinkedIn
 
+- [ ] https://southasiacareers.deloitte.com/job/Ahmedabad-Consultant-Oracle-EPM-All-Across-Locations-Finance-Transformation-Business-Finance/62342744/ | Deloitte India | Consultant / Oracle EPM: All / Across Locations / Finance Transformation / Business Finance | Ahmedabad
+
 ## Processed
