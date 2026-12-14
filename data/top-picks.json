@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T12:50:05.146Z",
+ "generated_at": "2026-12-14T13:53:12.463Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 317,
+   "matching": 316,
    "picks": [
     {
      "title": "Chartered Accountant – FP&A / Business Finance / Commercial Finance",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 146,
+   "matching": 147,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 67,
+   "matching": 66,
    "picks": [
     {
      "title": "Sector Analyst, India Equity Research [Industrials, Metals and Energy]",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 87,
+   "matching": 85,
    "picks": [
     {
      "title": "EYP-M&A Deals-Advance Analyst",
@@ -139,14 +139,14 @@
      "sponsor": null
     },
     {
-     "title": "Alsp Venture Partners - Valuation Analyst (Business Valuation)- CA Fresher",
-     "company": "Alps Venture Partners",
-     "location": "Greater Delhi Area",
-     "posted": "2026-12-12",
-     "url": "https://www.linkedin.com/jobs/view/alsp-venture-partners-valuation-analyst-business-valuation-ca-fresher-at-alps-venture-partners-4462258860",
-     "score": 18,
+     "title": "Investment Banking Analyst",
+     "company": "Intellectual Capital HR Consulting Pvt. Ltd.",
+     "location": "Mumbai, Maharashtra, India",
+     "posted": "2026-12-10",
+     "url": "https://www.linkedin.com/jobs/view/investment-banking-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4498376313",
+     "score": 17,
      "why": [
-      "Valuation"
+      "Investment Banking"
      ],
      "sponsor": null
     }
@@ -186,7 +186,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 47,
+   "matching": 45,
    "picks": [
     {
      "title": "Financial Analyst - Real Estate (Asset Management)",
@@ -218,7 +218,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 45,
+   "matching": 46,
    "picks": [
     {
      "title": "Fund Services Associate & Fund Accountant",
@@ -562,11 +562,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 7
-  },
-  "https://www.linkedin.com/jobs/view/finance-analyst-bank-reconciliations-at-millennium-4480260146": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/investment-associate-at-partnerone-4489137574": {
    "id": "investment",
@@ -968,11 +963,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-financial-modelling-project-financing-of-utility-scale-solar-renewable-projects-at-engie-india-4488930649": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-JLN-Marg-STPI-Jaipur/Specialist---F-A---FP-A-4B_JR10034191": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -1016,11 +1006,6 @@
   "https://eofh.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/57019": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/treasury-hedge-accounting-analyst-at-barclays-4488589717": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
    "score": 8
   },
   "https://eofh.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/57242": {
@@ -4593,20 +4578,10 @@
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/private-equity-accounting-specialist-at-asset-management-group-4499847732": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 7
-  },
   "https://www.linkedin.com/jobs/view/associate-product-controller-investments-at-jpmorganchase-4490184677": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/accountant-%E2%80%93-real-estate-us-portfolio-at-suma-monde-kapital-partners-4496874733": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/operating-property-accountant-uk-at-revantage-a-blackstone-portfolio-company-4489754535": {
    "id": "real_estate",
@@ -5208,20 +5183,10 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/credit-officer-at-pinterview-management-consultant-coaching-4499539307": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/modeling-valuations-analyst-at-genpact-4499544160": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/alsp-venture-partners-valuation-analyst-business-valuation-ca-fresher-at-alps-venture-partners-4462258860": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 18
   },
   "https://www.linkedin.com/jobs/view/valuation-reporting-at-the-hird-4499541199": {
    "id": "investment",
@@ -5497,6 +5462,26 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/associate-senior-associate-credit-review-at-acuity-analytics-4501216324": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/credit-balance-review-at-harris-computer-4501968316": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/dm-fund-accounting-emea-shift-at-acuity-analytics-4499990052": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/controllers-bengaluru-associate-product-controllers-at-goldman-sachs-4500995025": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

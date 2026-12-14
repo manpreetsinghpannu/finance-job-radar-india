@@ -1789,5 +1789,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-analyst-noida-gyandhan-at-gyandhan-4500989080 | GyanDhan | Credit Analyst - Noida || GyanDhan | Noida, Uttar Pradesh, India | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-reporting-analyst-at-corenza-4501947810 | Corenza | Financial Reporting Analyst | Mumbai, Maharashtra, India | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-risk-analyst-at-werize-4501216426 | WeRize | Credit Risk Analyst | Bengaluru, Karnataka, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-senior-associate-credit-review-at-acuity-analytics-4501216324 | Acuity Analytics | Associate/Senior Associate-Credit Review | Gurugram, Haryana, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-balance-review-at-harris-computer-4501968316 | Harris Computer | Credit Balance Review. | Greater Chennai Area | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/dm-fund-accounting-emea-shift-at-acuity-analytics-4499990052 | Acuity Analytics | DM_Fund Accounting / EMEA Shift | Bengaluru, Karnataka, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/controllers-bengaluru-associate-product-controllers-at-goldman-sachs-4500995025 | Goldman Sachs | Controllers-Bengaluru-Associate-Product Controllers | Bengaluru, Karnataka, India | posted: 2026-12-14 | note: via LinkedIn
 
 ## Processed
