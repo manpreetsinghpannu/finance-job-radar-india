@@ -1786,5 +1786,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/research-analyst-at-kernwerk-capital-4499970116 | KERNWERK CAPITAL | Research Analyst | Mumbai Metropolitan Region | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-project-aamhi-4499969443 | Project Aamhi | Accountant | Pune, Maharashtra, India | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/tm-asset-mgmt-capital-markets-at-cognizant-4500970727 | Cognizant | TM-Asset Mgmt Capital Markets | Hyderabad, Telangana, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-noida-gyandhan-at-gyandhan-4500989080 | GyanDhan | Credit Analyst - Noida || GyanDhan | Noida, Uttar Pradesh, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-reporting-analyst-at-corenza-4501947810 | Corenza | Financial Reporting Analyst | Mumbai, Maharashtra, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-risk-analyst-at-werize-4501216426 | WeRize | Credit Risk Analyst | Bengaluru, Karnataka, India | posted: 2026-12-14 | note: via LinkedIn
 
 ## Processed
