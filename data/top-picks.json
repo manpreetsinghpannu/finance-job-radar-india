@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T16:52:16.684Z",
+ "generated_at": "2026-12-14T17:53:33.779Z",
  "order": [
   "finance",
   "credit",
@@ -123,8 +123,22 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 85,
+   "matching": 86,
    "picks": [
+    {
+     "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
+     "company": "PwC Acceleration Center India",
+     "location": "Bengaluru East, Karnataka, India",
+     "posted": "2026-12-14",
+     "url": "https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411",
+     "score": 29,
+     "why": [
+      "Corporate Finance",
+      "Valuation",
+      "Deals"
+     ],
+     "sponsor": null
+    },
     {
      "title": "EYP-M&A Deals-Advance Analyst",
      "company": "EY",
@@ -137,25 +151,13 @@
       "Deals"
      ],
      "sponsor": null
-    },
-    {
-     "title": "Investment Banking Analyst",
-     "company": "Intellectual Capital HR Consulting Pvt. Ltd.",
-     "location": "Mumbai, Maharashtra, India",
-     "posted": "2026-12-10",
-     "url": "https://www.linkedin.com/jobs/view/investment-banking-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4498376313",
-     "score": 17,
-     "why": [
-      "Investment Banking"
-     ],
-     "sponsor": null
     }
    ]
   },
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 35,
+   "matching": 36,
    "picks": [
     {
      "title": "Strategy Analyst in Chennai, Delhi, Kolkata, Mumbai, Bangalore",
@@ -186,7 +188,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 45,
+   "matching": 46,
    "picks": [
     {
      "title": "Financial Analyst - Real Estate (Asset Management)",
@@ -5313,11 +5315,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-viva-money-4499935608": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
-  },
   "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052819": {
    "id": "consulting",
    "cv": "Consulting CV",
@@ -5502,6 +5499,16 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-1-at-hp-4502200602": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 29
   }
  }
 }

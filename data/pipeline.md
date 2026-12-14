@@ -1798,5 +1798,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4A_JR10040845 | Genpact | Specialist - F&A - FP&A 4A | 1401-G-India: Stellar, STPI, Noida | posted: 2026-12-14
 - [ ] https://www.linkedin.com/jobs/view/market-research-analyst-at-mics-international-4501212788 | MICS International | Market Research Analyst | India | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/it-risk-analyst-at-bnp-paribas-4501985705 | BNP Paribas | IT Risk Analyst | Tamil Nadu, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-1-at-hp-4502200602 | HP | Financial Analyst 1 | Bengaluru, Karnataka, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411 | PwC Acceleration Center India | Deals Advisory - Valuation - Corporate Finance - Associate | Bengaluru East, Karnataka, India | posted: 2026-12-14 | note: via LinkedIn
 
 ## Processed
