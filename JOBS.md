@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 14 Dec, 15:52** (UK time) · **1050 open roles** at 567 firms · the radar checks every board about once an hour.
+Updated **Mon 14 Dec, 16:52** (UK time) · **1051 open roles** at 567 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 14 Dec, 15:43** · hourly scan · checked 100 boards · **0 new roles**
+**Mon 14 Dec, 16:42** · hourly scan · checked 100 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Mon 14 Dec, 14:43** (3: Finance 2 · Equity 1); open it in the scan log below.
+### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-14 | [IT Risk Analyst](https://www.linkedin.com/jobs/view/it-risk-analyst-at-bnp-paribas-4501985705) | BNP Paribas | Tamil Nadu, India |
 
 ## Top picks for each CV
 
@@ -23,7 +27,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) · S N & Co. · Mumbai, Maharashtra, India · posted 2026-12-14
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683) · dentsu · Bengaluru, Karnataka, India · posted 2026-12-11
 
-**Credit CV** (147 matching)
+**Credit CV** (148 matching)
 
 1. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-werize-4501216426) · WeRize · Bengaluru, Karnataka, India · posted 2026-12-14
 2. [Credit Analyst - Noida // GyanDhan](https://www.linkedin.com/jobs/view/credit-analyst-noida-gyandhan-at-gyandhan-4500989080) · GyanDhan · Noida, Uttar Pradesh, India · posted 2026-12-14
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 14 December
+
+<details>
+<summary><b>16:42</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-14 | [IT Risk Analyst](https://www.linkedin.com/jobs/view/it-risk-analyst-at-bnp-paribas-4501985705) | BNP Paribas | Tamil Nadu, India |
+
+</details>
 
 <sub>Nothing new at: 15:43</sub>
 
@@ -1681,26 +1696,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>16:42</b> · hourly scan · <b>2 new</b> → Finance 1 · Investment 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| — | [Associate / Senior Associate, Treasury (Cash Management)](https://jobs.temasek.com.sg/job/Associate-Senior-Associate%2C-Treasury-%28Cash-Management%29-238891/1379443557/) | Temasek |  |
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-07 | [Analyst Financial Advisory Support](https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/11073-Ameriprise-India---Noida---Embassy-Oxygen-Business-Park/Analyst-Financial-Advisory-Support_R26_3404) | Ameriprise Financial | 11073 Ameriprise India - Noida - Embassy Oxygen Bu |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (455)](#finance-fpa-cv-455) · [Credit (239)](#credit-cv-239) · [Equity (77)](#equity-cv-77) · [Investment (124)](#investment-ib--pe-cv-124) · [Consulting (39)](#consulting-cv-39) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (455)](#finance-fpa-cv-455) · [Credit (240)](#credit-cv-240) · [Equity (77)](#equity-cv-77) · [Investment (124)](#investment-ib--pe-cv-124) · [Consulting (39)](#consulting-cv-39) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
 ### Finance (FP&A) CV: 455
 
@@ -2162,7 +2160,7 @@ Everything matched so far, newest first within each CV: [Finance (455)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 239
+### Credit CV: 240
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2170,6 +2168,7 @@ Everything matched so far, newest first within each CV: [Finance (455)](#finance
 | 2026-12-14 | [Credit Analyst - Noida // GyanDhan](https://www.linkedin.com/jobs/view/credit-analyst-noida-gyandhan-at-gyandhan-4500989080) | GyanDhan | Noida, Uttar Pradesh, India |
 | 2026-12-14 | [Credit Rating Analyst](https://www.linkedin.com/jobs/view/credit-rating-analyst-at-acer-credit-rating-pvt-ltd-4500974498) | ACER Credit Rating Pvt. Ltd. | Mumbai, Maharashtra, India |
 | 2026-12-14 | [Supplier Risk Analyst - TPRM](https://www.linkedin.com/jobs/view/supplier-risk-analyst-tprm-at-mnc-4501935145) | MNC | Thane, Maharashtra, India |
+| 2026-12-14 | [IT Risk Analyst](https://www.linkedin.com/jobs/view/it-risk-analyst-at-bnp-paribas-4501985705) | BNP Paribas | Tamil Nadu, India |
 | 2026-12-14 | [Associate/Senior Associate-Credit Review](https://www.linkedin.com/jobs/view/associate-senior-associate-credit-review-at-acuity-analytics-4501216324) | Acuity Analytics | Gurugram, Haryana, India |
 | 2026-12-14 | [Credit Balance Review.](https://www.linkedin.com/jobs/view/credit-balance-review-at-harris-computer-4501968316) | Harris Computer | Greater Chennai Area |
 | 2026-12-13 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-a-p-moller-maersk-4501781639) | A.P. Moller - Maersk | Pune Division, Maharashtra, India |

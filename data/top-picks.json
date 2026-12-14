@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T15:52:34.335Z",
+ "generated_at": "2026-12-14T16:52:16.684Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 147,
+   "matching": 148,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -5497,6 +5497,11 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/it-risk-analyst-at-bnp-paribas-4501985705": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
   }
  }
 }
