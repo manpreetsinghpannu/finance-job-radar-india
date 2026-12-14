@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 14 Dec, 22:35** (UK time) · **1052 open roles** at 566 firms · the radar checks every board about once an hour.
+Updated **Mon 14 Dec, 22:56** (UK time) · **1052 open roles** at 566 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 14 Dec, 22:26** · hourly scan · checked 100 boards · **1 new role**
+**Mon 14 Dec, 22:47** · hourly scan · checked 100 boards · **1 new role**
 
 ### Equity CV: 1
 
@@ -64,7 +64,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Monday 14 December
 
 <details>
-<summary><b>22:26</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
+<summary><b>22:47</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
 
 #### Equity CV: 1
 
@@ -1676,17 +1676,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Monday 7 December
 
 <sub>Nothing new at: 23:46</sub>
-
-<details>
-<summary><b>22:43</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-07 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-zoca-4498410170) | Zoca | Bengaluru, Karnataka, India |
-
-</details>
 
 ## All open roles by CV
 
