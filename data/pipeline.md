@@ -1768,5 +1768,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/84700 | BNY | Associate, Financial Planning & Analysis | Pune, MH, India · Hybrid | posted: 2026-12-14
 - [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-nielseniq-4500965278 | NielsenIQ | FP&A Analyst | Pune/Pimpri-Chinchwad Area | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/supplier-risk-analyst-tprm-at-mnc-4501935145 | MNC | Supplier Risk Analyst - TPRM | Thane, Maharashtra, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-and-analysis-analyst-at-fincor-4500976031 | Fincor | Financial Planning and Analysis Analyst | Chandigarh, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-enago-4499940882 | Enago | Financial Analyst | Mumbai, Maharashtra, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-associate-ca-inter-cfa-jasola-delhi-4500968173 | Inversion Advisory Services Private Limited | Financial Analyst /Associate (CA Inter/CFA)-Jasola, Delhi | Delhi, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/d2c-finance-associate-ca-cma-at-globelance-4500976175 | GLOBELANCE | D2C Finance Associate (CA/CMA) | Bangalore Rural, Karnataka, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-suviron-equipment-private-limited-4499929865 | Suviron Equipment Private Limited | Accountant | Ahmadnagar, Maharashtra, India | posted: 2026-12-14 | note: via LinkedIn
 
 ## Processed

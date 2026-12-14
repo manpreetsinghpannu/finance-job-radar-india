@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 14 Dec, 07:51** (UK time) · **1033 open roles** at 552 firms · the radar checks every board about once an hour.
+Updated **Mon 14 Dec, 08:51** (UK time) · **1038 open roles** at 557 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,26 +10,23 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 14 Dec, 07:41** · hourly scan · checked 100 boards · **3 new roles**
+**Mon 14 Dec, 08:43** · hourly scan · checked 100 boards · **5 new roles**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-14 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-nielseniq-4500965278) | NielsenIQ | Pune/Pimpri-Chinchwad Area |
-| 2026-12-14 | [Associate, Financial Planning & Analysis](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/84700) | BNY | Pune, MH, India · Hybrid |
-
-### Credit CV: 1
+### Finance (FP&A) CV: 5
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-14 | [Supplier Risk Analyst - TPRM](https://www.linkedin.com/jobs/view/supplier-risk-analyst-tprm-at-mnc-4501935145) | MNC | Thane, Maharashtra, India |
+| 2026-12-14 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-enago-4499940882) | Enago | Mumbai, Maharashtra, India |
+| 2026-12-14 | [Financial Planning and Analysis Analyst](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-analyst-at-fincor-4500976031) | Fincor | Chandigarh, India |
+| 2026-12-14 | [Financial Analyst /Associate (CA Inter/CFA)-Jasola, Delhi](https://www.linkedin.com/jobs/view/financial-analyst-associate-ca-inter-cfa-jasola-delhi-4500968173) | Inversion Advisory Services Private Limited | Delhi, India |
+| 2026-12-14 | [D2C Finance Associate (CA/CMA)](https://www.linkedin.com/jobs/view/d2c-finance-associate-ca-cma-at-globelance-4500976175) | GLOBELANCE | Bangalore Rural, Karnataka, India |
+| 2026-12-14 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-suviron-equipment-private-limited-4499929865) | Suviron Equipment Private Limited | Ahmadnagar, Maharashtra, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (306 matching)
+**Finance (FP&A) CV** (311 matching)
 
 1. [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) · S N & Co. · Mumbai, Maharashtra, India · posted 2026-12-14
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683) · dentsu · Bengaluru, Karnataka, India · posted 2026-12-11
@@ -69,6 +66,21 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 14 December
+
+<details>
+<summary><b>08:43</b> · hourly scan · <b>5 new</b> → Finance 5</summary>
+
+#### Finance (FP&A) CV: 5
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-14 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-enago-4499940882) | Enago | Mumbai, Maharashtra, India |
+| 2026-12-14 | [Financial Planning and Analysis Analyst](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-analyst-at-fincor-4500976031) | Fincor | Chandigarh, India |
+| 2026-12-14 | [Financial Analyst /Associate (CA Inter/CFA)-Jasola, Delhi](https://www.linkedin.com/jobs/view/financial-analyst-associate-ca-inter-cfa-jasola-delhi-4500968173) | Inversion Advisory Services Private Limited | Delhi, India |
+| 2026-12-14 | [D2C Finance Associate (CA/CMA)](https://www.linkedin.com/jobs/view/d2c-finance-associate-ca-cma-at-globelance-4500976175) | GLOBELANCE | Bangalore Rural, Karnataka, India |
+| 2026-12-14 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-suviron-equipment-private-limited-4499929865) | Suviron Equipment Private Limited | Ahmadnagar, Maharashtra, India |
+
+</details>
 
 <details>
 <summary><b>07:41</b> · hourly scan · <b>3 new</b> → Finance 2 · Credit 1</summary>
@@ -1733,35 +1745,27 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>08:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-07 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-INFOSPACE-IT-PARK-TOWER--4-JHARSA-Gurgaon/Specialist---F-A---FP-A-4B_JR10039628) | Genpact | 1401-G-India: INFOSPACE IT PARK, TOWER -4, JHARSA, |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (447)](#finance-fpa-cv-447) · [Credit (235)](#credit-cv-235) · [Equity (73)](#equity-cv-73) · [Investment (124)](#investment-ib--pe-cv-124) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (452)](#finance-fpa-cv-452) · [Credit (235)](#credit-cv-235) · [Equity (73)](#equity-cv-73) · [Investment (124)](#investment-ib--pe-cv-124) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
-### Finance (FP&A) CV: 447
+### Finance (FP&A) CV: 452
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-14 | [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) | S N & Co. | Mumbai, Maharashtra, India |
+| 2026-12-14 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-enago-4499940882) | Enago | Mumbai, Maharashtra, India |
 | 2026-12-14 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-whipl-4500942053) | Whipl | India |
 | 2026-12-14 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-time-hack-consulting-4500953274) | Time Hack Consulting | Bengaluru, Karnataka, India |
 | 2026-12-14 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-viva-money-4499935608) | Viva Money | Bengaluru South, Karnataka, India |
 | 2026-12-14 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-nielseniq-4500965278) | NielsenIQ | Pune/Pimpri-Chinchwad Area |
+| 2026-12-14 | [Financial Planning and Analysis Analyst](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-analyst-at-fincor-4500976031) | Fincor | Chandigarh, India |
+| 2026-12-14 | [Financial Analyst /Associate (CA Inter/CFA)-Jasola, Delhi](https://www.linkedin.com/jobs/view/financial-analyst-associate-ca-inter-cfa-jasola-delhi-4500968173) | Inversion Advisory Services Private Limited | Delhi, India |
 | 2026-12-14 | [Associate, Financial Planning & Analysis](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/84700) | BNY | Pune, MH, India · Hybrid |
 | 2026-12-14 | [Management Accountant (UK/US) (CA/ACCA Preferred)](https://www.linkedin.com/jobs/view/management-accountant-uk-us-ca-acca-preferred-at-ims-decimal-4500945773) | IMS Decimal | Ahmedabad, Gujarat, India |
+| 2026-12-14 | [D2C Finance Associate (CA/CMA)](https://www.linkedin.com/jobs/view/d2c-finance-associate-ca-cma-at-globelance-4500976175) | GLOBELANCE | Bangalore Rural, Karnataka, India |
 | 2026-12-14 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-dalnex-4499935513) | Dalnex | Pune Division, Maharashtra, India |
+| 2026-12-14 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-suviron-equipment-private-limited-4499929865) | Suviron Equipment Private Limited | Ahmadnagar, Maharashtra, India |
 | 2026-12-13 | [Financial Analyst – Research & Reporting](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-research-reporting-at-bcforward-4501784542) | BCforward | Bengaluru, Karnataka, India |
 | 2026-12-13 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-bayer-4501791872) | Bayer | Thane, Maharashtra, India |
 | 2026-12-13 | [Treasury Systems Associate](https://www.linkedin.com/jobs/view/treasury-systems-associate-at-promaynov-advisory-services-pvt-ltd-4501746540) | Promaynov Advisory Services Pvt. Ltd | Mumbai Metropolitan Region |
@@ -2826,7 +2830,7 @@ Everything matched so far, newest first within each CV: [Finance (447)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>150 roles taken off the list because the firm closed the posting</summary>
+<summary>149 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2979,6 +2983,5 @@ Everything matched so far, newest first within each CV: [Finance (447)](#finance
 | Mon 7 Dec, 13:47 | Deals - Deal Valuation - Specialist - CS - G | PwC India |
 | Mon 7 Dec, 13:46 | Cryptocurrency Trader | Pipraiser |
 | Mon 7 Dec, 11:45 | Financial Analyst | Asian Hires |
-| Mon 7 Dec, 08:43 | Corporate Finance Analyst (Remote) | Crewlia |
 
 </details>
