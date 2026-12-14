@@ -1773,5 +1773,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-associate-ca-inter-cfa-jasola-delhi-4500968173 | Inversion Advisory Services Private Limited | Financial Analyst /Associate (CA Inter/CFA)-Jasola, Delhi | Delhi, India | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/d2c-finance-associate-ca-cma-at-globelance-4500976175 | GLOBELANCE | D2C Finance Associate (CA/CMA) | Bangalore Rural, Karnataka, India | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-suviron-equipment-private-limited-4499929865 | Suviron Equipment Private Limited | Accountant | Ahmadnagar, Maharashtra, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-trader-at-finesse-stock-broking-services-private-limited-4493092562 | Finesse Stock Broking Services Private Limited | Equity Trader | Jaipur, Rajasthan, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-australian-accounting-surat-at-auzin-advisory-private-limited-4500967465 | Auzin Advisory Private Limited | Assistant Accountant-Australian Accounting-Surat | Surat, Gujarat, India | posted: 2026-12-14 | note: via LinkedIn
 
 ## Processed
