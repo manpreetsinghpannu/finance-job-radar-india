@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 15 Dec, 09:53** (UK time) · **1065 open roles** at 574 firms · the radar checks every board about once an hour.
+Updated **Tue 15 Dec, 10:54** (UK time) · **1065 open roles** at 574 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,20 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 15 Dec, 09:42** · hourly scan · checked 100 boards · **3 new roles**
+**Tue 15 Dec, 10:42** · hourly scan · checked 100 boards · **0 new roles**
 
-### Credit CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-15 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-india-shelter-finance-corporation-ltd-4501446876) | India Shelter Finance Corporation Ltd | Gurugram, Haryana, India |
-| 2026-12-15 | [Liquidity Risk](https://www.linkedin.com/jobs/view/liquidity-risk-at-unity-small-finance-bank-4500701192) | Unity Small Finance Bank | Mumbai, Maharashtra, India |
-
-### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-15 | [AI Research Analyst](https://careers.hcltech.com/job/AI-Research-Analyst/205436-en_US) | HCLTech |  |
+Nothing new this time. The last scan that found something was **Tue 15 Dec, 09:42** (3: Credit 2 · Equity 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -69,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 15 December
+
+<sub>Nothing new at: 10:42</sub>
 
 <details>
 <summary><b>09:42</b> · hourly scan · <b>3 new</b> → Credit 2 · Equity 1</summary>
@@ -1699,8 +1690,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 10:42</sub>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (459)](#finance-fpa-cv-459) · [Credit (243)](#credit-cv-243) · [Equity (80)](#equity-cv-80) · [Investment (125)](#investment-ib--pe-cv-125) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
@@ -2813,7 +2802,7 @@ Everything matched so far, newest first within each CV: [Finance (459)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>159 roles taken off the list because the firm closed the posting</summary>
+<summary>158 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2975,6 +2964,5 @@ Everything matched so far, newest first within each CV: [Finance (459)](#finance
 | Tue 8 Dec, 15:48 | Credit Analyst | JuicyScore |
 | Tue 8 Dec, 13:48 | Financial Planning and Analysis Specialist | Matrimony.com Limited |
 | Tue 8 Dec, 13:46 | Equity Research Analyst - Small-Cap, Mid-Cap & Pre-IPO | Risk Inn |
-| Tue 8 Dec, 10:46 | Australian SMSF Accountant | Workpaper Solutions Pty Ltd |
 
 </details>
