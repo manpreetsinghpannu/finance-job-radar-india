@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 15 Dec, 01:51** (UK time) · **1051 open roles** at 567 firms · the radar checks every board about once an hour.
+Updated **Tue 15 Dec, 02:53** (UK time) · **1050 open roles** at 566 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,25 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 15 Dec, 01:41** · hourly scan · checked 100 boards · **2 new roles**
+**Tue 15 Dec, 02:42** · hourly scan · checked 100 boards · **1 new role**
 
-### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-15 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-workafy-4501297937) | Workafy | India |
-
-### Fund CV (written for India; tweak the header for UK roles): 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-14 | [Investment Operations & Research Associate (Trainee)](https://www.linkedin.com/jobs/view/investment-operations-research-associate-trainee-at-money-mystic-4501267468) | Money Mystic | Varanasi, Uttar Pradesh, India |
+| 2026-12-15 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-the-global-institute-for-health-and-human-rights-4502600150) | The Global Institute for Health and Human Rights | Yachuli, Arunachal Pradesh, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (305 matching)
+**Finance (FP&A) CV** (304 matching)
 
 1. [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) · S N & Co. · Mumbai, Maharashtra, India · posted 2026-12-14
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683) · dentsu · Bengaluru, Karnataka, India · posted 2026-12-11
@@ -68,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 15 December
+
+<details>
+<summary><b>02:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-15 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-the-global-institute-for-health-and-human-rights-4502600150) | The Global Institute for Health and Human Rights | Yachuli, Arunachal Pradesh, India |
+
+</details>
 
 <details>
 <summary><b>01:41</b> · hourly scan · <b>2 new</b> → Credit 1 · Fund 1</summary>
@@ -476,20 +481,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 16:42</sub>
-
-<details>
-<summary><b>15:43</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-13 | [Finance Associate (UK/US Accounting)](https://www.linkedin.com/jobs/view/finance-associate-uk-us-accounting-at-intent-4499900565) | Intent | Indore, Madhya Pradesh, India |
-
-</details>
-
-<sub>Nothing new at: 14:42, 13:41, 13:19</sub>
+<sub>Nothing new at: 16:42, 15:43, 14:42, 13:41, 13:19</sub>
 
 <details>
 <summary><b>12:43</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1660,16 +1652,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 02:42</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (455)](#finance-fpa-cv-455) · [Credit (238)](#credit-cv-238) · [Equity (78)](#equity-cv-78) · [Investment (124)](#investment-ib--pe-cv-124) · [Consulting (40)](#consulting-cv-40) · [Real Estate (23)](#real-estate-cv-23) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (454)](#finance-fpa-cv-454) · [Credit (238)](#credit-cv-238) · [Equity (78)](#equity-cv-78) · [Investment (124)](#investment-ib--pe-cv-124) · [Consulting (40)](#consulting-cv-40) · [Real Estate (23)](#real-estate-cv-23) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
-### Finance (FP&A) CV: 455
+### Finance (FP&A) CV: 454
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-15 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-the-global-institute-for-health-and-human-rights-4502600150) | The Global Institute for Health and Human Rights | Yachuli, Arunachal Pradesh, India |
 | 2026-12-14 | [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) | S N & Co. | Mumbai, Maharashtra, India |
 | 2026-12-14 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-enago-4499940882) | Enago | Mumbai, Maharashtra, India |
 | 2026-12-14 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-whipl-4500942053) | Whipl | India |
@@ -1695,7 +1686,6 @@ Everything matched so far, newest first within each CV: [Finance (455)](#finance
 | 2026-12-13 | [Financial Analyst – Research & Reporting](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-research-reporting-at-bcforward-4501784542) | BCforward | Bengaluru, Karnataka, India |
 | 2026-12-13 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-bayer-4501791872) | Bayer | Thane, Maharashtra, India |
 | 2026-12-13 | [Treasury Systems Associate](https://www.linkedin.com/jobs/view/treasury-systems-associate-at-promaynov-advisory-services-pvt-ltd-4501746540) | Promaynov Advisory Services Pvt. Ltd | Mumbai Metropolitan Region |
-| 2026-12-13 | [Finance Associate (UK/US Accounting)](https://www.linkedin.com/jobs/view/finance-associate-uk-us-accounting-at-intent-4499900565) | Intent | Indore, Madhya Pradesh, India |
 | 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4499582128) | PG ASSOCIATES | Surat, Gujarat, India |
 | 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4499583611) | Venkata Sai Tobaccco | Guntur West, Andhra Pradesh, India |
 | 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-snl-co-4499571404) | SNL & Co | Salem, Tamil Nadu, India |
@@ -1857,7 +1847,6 @@ Everything matched so far, newest first within each CV: [Finance (455)](#finance
 | 2026-11-30 | [Associate - FP&A](https://www.linkedin.com/jobs/view/associate-fp-a-at-cognizant-4495939105) | Cognizant | Gurgaon, Haryana, India |
 | 2026-11-30 | [Finance Business Partner for Global Functions](https://www.linkedin.com/jobs/view/finance-business-partner-for-global-functions-at-elsevier-4495699386) | Elsevier | Chennai, Tamil Nadu, India |
 | 2026-11-30 | [Finance Executive - R2R & Treasury](https://www.linkedin.com/jobs/view/finance-executive-r2r-treasury-at-coats-4495913491) | Coats | Bengaluru, Karnataka, India |
-| 2026-11-30 | [Pricing Analyst-4](https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Pricing-Analyst-4_R0000481760-1) | Target India | Bangalore,India |
 | 2026-11-30 | [Financial Controller - Analyst](https://www.linkedin.com/jobs/view/financial-controller-analyst-at-jpmorganchase-4377562034) | JPMorganChase | Bengaluru, Karnataka, India |
 | 2026-11-30 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-duruper-4494226955) | Duruper | Bengaluru, Karnataka, India |
 | 2026-11-30 | [Plant Accountant](https://www.linkedin.com/jobs/view/plant-accountant-at-exide-industries-limited-4495906756) | Exide Industries Limited | Kolkata, West Bengal, India |
@@ -2760,10 +2749,12 @@ Everything matched so far, newest first within each CV: [Finance (455)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>158 roles taken off the list because the firm closed the posting</summary>
+<summary>159 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 15 Dec, 02:44 | Finance Associate (UK/US Accounting) | Intent |
+| Tue 15 Dec, 02:43 | Pricing Analyst-4 | Target India |
 | Tue 15 Dec, 01:45 | Risk Analyst | Whipl |
 | Tue 15 Dec, 01:42 | Risk Analyst | WeCredit |
 | Mon 14 Dec, 23:44 | Investment Banking Analyst | Intellectual Capital HR Consulting Pvt. Ltd. |
@@ -2921,6 +2912,5 @@ Everything matched so far, newest first within each CV: [Finance (455)](#finance
 | Tue 8 Dec, 09:42 | Investment Banking Expert (Remote) | Crewlia |
 | Tue 8 Dec, 07:43 | Counterparty Credit Risk (Analyst) | Barclays |
 | Tue 8 Dec, 05:45 | Investment Associate | Lumikai Fund |
-| Tue 8 Dec, 02:43 | Accountant (CA Inter or Final) | Navalt |
 
 </details>

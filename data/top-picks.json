@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T01:51:25.982Z",
+ "generated_at": "2026-12-15T02:53:55.951Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 305,
+   "matching": 304,
    "picks": [
     {
      "title": "Chartered Accountant – FP&A / Business Finance / Commercial Finance",
@@ -3410,11 +3410,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Pricing-Analyst-4_R0000481760-1": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-jivo-wellness-4495921533": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5230,11 +5225,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/finance-associate-uk-us-accounting-at-intent-4499900565": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/credit-assessment-officer-at-anz-4501785419": {
    "id": "credit",
    "cv": "Credit CV",
@@ -5504,6 +5494,11 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-the-global-institute-for-health-and-human-rights-4502600150": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 2
   }
  }
 }

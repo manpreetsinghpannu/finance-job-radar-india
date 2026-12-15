@@ -1811,5 +1811,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-remote-at-niva-health-4502255240 | NIVA Health | Financial Analyst | Remote | India | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-workafy-4501297937 | Workafy | Credit Analyst | India | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-operations-research-associate-trainee-at-money-mystic-4501267468 | Money Mystic | Investment Operations & Research Associate (Trainee) | Varanasi, Uttar Pradesh, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-the-global-institute-for-health-and-human-rights-4502600150 | The Global Institute for Health and Human Rights | Treasury Operations Specialist | Yachuli, Arunachal Pradesh, India | posted: 2026-12-15 | note: via LinkedIn
 
 ## Processed
