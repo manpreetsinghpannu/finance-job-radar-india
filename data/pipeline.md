@@ -1865,5 +1865,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Analyst--Fund-Accounting_R8846 | Ares Management | Associate/ Analyst, Fund Accounting | Mumbai, India
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-weatherford-4502682148 | Weatherford | Financial Analyst | Mumbai, Maharashtra, India | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-business-controlling-budgeting-financial-planning-at-proteam-solutions-private-limited-4501450191 | ProTEAM Solutions Private Limited | Finance Business Partner - Business Controlling, Budgeting, Financial Planning | Chennai, Tamil Nadu, India | posted: 2026-12-15 | note: via LinkedIn
 
 ## Processed
