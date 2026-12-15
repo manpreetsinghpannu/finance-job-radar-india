@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 15 Dec, 16:54** (UK time) · **1081 open roles** at 577 firms · the radar checks every board about once an hour.
+Updated **Tue 15 Dec, 17:15** (UK time) · **1080 open roles** at 578 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 15 Dec, 16:42** · hourly scan · checked 100 boards · **5 new roles**
+**Tue 15 Dec, 17:06** · hourly scan · checked 100 boards · **4 new roles**
 
 ### Equity CV: 1
 
@@ -24,18 +24,12 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 |---|---|---|---|
 | 2026-12-15 | [Investment Associate](https://www.linkedin.com/jobs/view/investment-associate-at-confidentiel-4501807184) | Confidentiel | Delhi, India |
 
-### Fund CV (written for India; tweak the header for UK roles): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| — | [Associate/ Analyst, Fund Accounting](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Analyst--Fund-Accounting_R8846) | Ares Management | Mumbai, India |
-
 ### Other (fits no CV closely, may still be worth a look): 2
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | — | [Associate/Senior Associate, ESG Investment Management](https://jobs.temasek.com.sg/job/AssociateSenior-Associate%2C-ESG-Investment-Management-238891/1379834257/) | Temasek |  |
-| 2026-12-15 | [Associate, Valuations](https://www.linkedin.com/jobs/view/associate-valuations-at-portage-point-partners-4501497583) | Portage Point Partners | Gurugram, Haryana, India |
+| 2026-12-15 | [Associate, Valuations](https://www.linkedin.com/jobs/view/associate-valuations-at-portage-point-partners-4501808134) | Portage Point Partners | Mumbai, Maharashtra, India |
 
 ## Top picks for each CV
 
@@ -51,12 +45,12 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950) · SMBC Group · Mumbai, Maharashtra, India · posted 2026-12-15
 2. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-werize-4501216426) · WeRize · Bengaluru, Karnataka, India · posted 2026-12-14
 
-**Equity CV** (73 matching)
+**Equity CV** (74 matching)
 
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4500722406) · Intellectual Capital HR Consulting Pvt. Ltd. · Mumbai, Maharashtra, India · posted 2026-12-15
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-goodluck-capital-4499935767) · Goodluck Capital · West Bengal, India · posted 2026-12-15
 
-**Investment (IB / PE) CV** (80 matching)
+**Investment (IB / PE) CV** (81 matching)
 
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-vinz-civilz-4501427845) · VINZ CIVILZ · Coimbatore, Tamil Nadu, India · posted 2026-12-15
@@ -83,7 +77,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Tuesday 15 December
 
 <details>
-<summary><b>16:42</b> · hourly scan · <b>5 new</b> → Equity 1 · Investment 1 · Fund 1 · Other 2</summary>
+<summary><b>17:06</b> · hourly scan · <b>4 new</b> → Equity 1 · Investment 1 · Other 2</summary>
 
 #### Equity CV: 1
 
@@ -97,18 +91,12 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|
 | 2026-12-15 | [Investment Associate](https://www.linkedin.com/jobs/view/investment-associate-at-confidentiel-4501807184) | Confidentiel | Delhi, India |
 
-#### Fund CV (written for India; tweak the header for UK roles): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| — | [Associate/ Analyst, Fund Accounting](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Analyst--Fund-Accounting_R8846) | Ares Management | Mumbai, India |
-
 #### Other (fits no CV closely, may still be worth a look): 2
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | — | [Associate/Senior Associate, ESG Investment Management](https://jobs.temasek.com.sg/job/AssociateSenior-Associate%2C-ESG-Investment-Management-238891/1379834257/) | Temasek |  |
-| 2026-12-15 | [Associate, Valuations](https://www.linkedin.com/jobs/view/associate-valuations-at-portage-point-partners-4501497583) | Portage Point Partners | Gurugram, Haryana, India |
+| 2026-12-15 | [Associate, Valuations](https://www.linkedin.com/jobs/view/associate-valuations-at-portage-point-partners-4501808134) | Portage Point Partners | Mumbai, Maharashtra, India |
 
 </details>
 
@@ -1689,32 +1677,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>17:03</b> · hourly scan · <b>3 new</b> → Finance 1 · Credit 1 · Equity 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-08 | [Financial Planning and Analysis Specialist - VOIS](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-specialist-vois-at-vois-4497466113) | VOIS | Pune Division, Maharashtra, India |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-08 | [Associate - Credit underwriting](https://www.linkedin.com/jobs/view/associate-credit-underwriting-at-acuity-analytics-4500004172) | Acuity Analytics | Gurugram, Haryana, India |
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-08 | [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-alliancebernstein-4499895988) | AllianceBernstein | Pune Division, Maharashtra, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (466)](#finance-fpa-cv-466) · [Credit (244)](#credit-cv-244) · [Equity (83)](#equity-cv-83) · [Investment (125)](#investment-ib--pe-cv-125) · [Consulting (41)](#consulting-cv-41) · [Real Estate (25)](#real-estate-cv-25) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (466)](#finance-fpa-cv-466) · [Credit (243)](#credit-cv-243) · [Equity (83)](#equity-cv-83) · [Investment (126)](#investment-ib--pe-cv-126) · [Consulting (41)](#consulting-cv-41) · [Real Estate (25)](#real-estate-cv-25) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
 ### Finance (FP&A) CV: 466
 
@@ -2187,7 +2152,7 @@ Everything matched so far, newest first within each CV: [Finance (466)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 244
+### Credit CV: 243
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2429,7 +2394,6 @@ Everything matched so far, newest first within each CV: [Finance (466)](#finance
 | 2026-11-07 | [Team Member- Debt Market Operations](https://www.linkedin.com/jobs/view/team-member-debt-market-operations-at-aditya-birla-capital-4463363463) | Aditya Birla Capital | Maharashtra, India |
 | 2026-11-07 | [Credit and Risk Officer](https://www.linkedin.com/jobs/view/credit-and-risk-officer-at-yes-bank-4435899891) | YES BANK | Gandhinagar, Gujarat, India |
 | 2026-11-07 | [Specialist, Credit Services II](https://www.linkedin.com/jobs/view/specialist-credit-services-ii-at-bny-4462890565) | BNY | Pune/Pimpri-Chinchwad Area |
-| 2026-11-05 | [Analyst - Wholesale Credit Sanctioning - LevFin](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Mumbai-Nirlon-Knowledge-Park-BX-9th--11-12-floor/Analyst---Wholesale-Credit-Sanctioning---LevFin_JR-0000096239-1) | Barclays | Mumbai, Nirlon Knowledge Park (BX) 9th & 11-12 flo |
 | 2026-11-05 | [Credit Documentation Specialist - Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210799553) | JPMorgan Chase | Mumbai, Maharashtra, India |
 | — | [Analyst, Portfolio Management - US Direct Lending](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Analyst--Portfolio-Management---US-Direct-Lending_R8811) | Ares Management | Mumbai, India |
 | — | [SVP/MD, Head, Credit Risk Management](https://careers.gic.com.sg/job/Singapore-SVPMD%2C-Head%2C-Credit-Risk-Management/1357172566/) | GIC |  |
@@ -2524,7 +2488,7 @@ Everything matched so far, newest first within each CV: [Finance (466)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 125
+### Investment (IB / PE) CV: 126
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2792,7 +2756,7 @@ Everything matched so far, newest first within each CV: [Finance (466)](#finance
 |---|---|---|---|
 | 2026-12-15 | [Portfolio Management Analyst](https://www.linkedin.com/jobs/view/portfolio-management-analyst-at-pipraiser-4500370995) | Pipraiser | India |
 | — | [Associate/Senior Associate, ESG Investment Management](https://jobs.temasek.com.sg/job/AssociateSenior-Associate%2C-ESG-Investment-Management-238891/1379834257/) | Temasek |  |
-| 2026-12-15 | [Associate, Valuations](https://www.linkedin.com/jobs/view/associate-valuations-at-portage-point-partners-4501497583) | Portage Point Partners | Gurugram, Haryana, India |
+| 2026-12-15 | [Associate, Valuations](https://www.linkedin.com/jobs/view/associate-valuations-at-portage-point-partners-4501808134) | Portage Point Partners | Mumbai, Maharashtra, India |
 | 2026-12-14 | [Controllers-Bengaluru-Associate-Product Controllers](https://www.linkedin.com/jobs/view/controllers-bengaluru-associate-product-controllers-at-goldman-sachs-4500995025) | Goldman Sachs | Bengaluru, Karnataka, India |
 | 2026-12-12 | [Quantitative Researcher](https://www.linkedin.com/jobs/view/quantitative-researcher-at-ideation-street-capital-4500556443) | Ideation Street Capital | Jaipur, Rajasthan, India |
 | 2026-12-12 | [Modeling & Valuations Analyst](https://www.linkedin.com/jobs/view/modeling-valuations-analyst-at-genpact-4499544160) | Genpact | Gurugram, Haryana, India |
@@ -2840,11 +2804,11 @@ Everything matched so far, newest first within each CV: [Finance (466)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>161 roles taken off the list because the firm closed the posting</summary>
+<summary>159 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Tue 15 Dec, 16:45 | Private Equity Fund Accounting - Associate II | Fundtec |
+| Tue 15 Dec, 17:08 | Analyst - Wholesale Credit Sanctioning - LevFin | Barclays |
 | Tue 15 Dec, 15:49 | Equity Research Analyst | DARKHORSESTOCKS |
 | Tue 15 Dec, 14:47 | FP&A Analyst | Alstom |
 | Tue 15 Dec, 13:51 | Investment Banking Analyst | Pune Angels Network |
@@ -3003,7 +2967,5 @@ Everything matched so far, newest first within each CV: [Finance (466)](#finance
 | Tue 8 Dec, 19:40 | Counterparty Risk Analyst - CRM | Barclays |
 | Tue 8 Dec, 18:44 | Credit Analyst | CareEdge Group |
 | Tue 8 Dec, 17:50 | Quantitative Research Specialist | AAA Global |
-| Tue 8 Dec, 17:09 | Accountants Executive | Dawn & Dusk Advisors |
-| Tue 8 Dec, 17:09 | Chartered Accountant - Fresher for Valuation & vCFO | Kretha Sphere Advisors LLP |
 
 </details>
