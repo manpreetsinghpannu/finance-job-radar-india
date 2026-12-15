@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T17:15:47.742Z",
+ "generated_at": "2026-12-15T17:53:03.299Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 318,
+   "matching": 319,
    "picks": [
     {
      "title": "Chartered Accountant – FP&A / Business Finance / Commercial Finance",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 147,
+   "matching": 148,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 74,
+   "matching": 73,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 81,
+   "matching": 80,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -157,7 +157,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 37,
+   "matching": 36,
    "picks": [
     {
      "title": "Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739",
@@ -188,7 +188,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 46,
+   "matching": 45,
    "picks": [
     {
      "title": "Financial Analyst - Real Estate (Asset Management)",
@@ -3625,11 +3625,6 @@
    "cv": "Credit CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/us-valuation-reporting-advisory-at-4at-consulting-4494888484": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-syneos-health-4497251677": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4870,6 +4865,11 @@
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 13
   },
+  "https://www.linkedin.com/jobs/view/private-equity-fund-accounting-associate-ii-at-fundtec-4498387879": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 13
+  },
   "https://www.linkedin.com/jobs/view/analyst-treasury-at-dentsu-4499652343": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4985,11 +4985,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/sector-analyst-india-equity-research-industrials-metals-and-energy-at-third-bridge-group-4500130134": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 27
-  },
   "https://www.linkedin.com/jobs/view/equity-research-analyst-4499126895": {
    "id": "equity",
    "cv": "Equity CV",
@@ -4999,11 +4994,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-consultbae-4500132409": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   },
   "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-weir-4499132794": {
    "id": "finance",
@@ -5644,6 +5634,21 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/financial-planning-and-analysis-specialist-at-adp-4501809216": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/ctc-risk-associate-at-jpmorganchase-4502714188": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/treasury-services-end-to-end-implementation-analyst-at-jpmorganchase-4502709544": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
   }
  }
 }

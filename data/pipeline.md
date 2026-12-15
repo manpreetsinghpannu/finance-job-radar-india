@@ -1859,5 +1859,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-associate-at-confidentiel-4501807184 | Confidentiel | Investment Associate | Delhi, India | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/ao-municipal-research-analyst-at-alliancebernstein-4502707372 | AllianceBernstein | AO/Municipal Research Analyst | Pune Division, Maharashtra, India | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/associate-valuations-at-portage-point-partners-4501808134 | Portage Point Partners | Associate, Valuations | Mumbai, Maharashtra, India | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-and-analysis-specialist-at-adp-4501809216 | ADP | Financial Planning and Analysis Specialist | Pune District, Maharashtra, India | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/ctc-risk-associate-at-jpmorganchase-4502714188 | JPMorganChase | CTC Risk Associate | Mumbai, Maharashtra, India | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-services-end-to-end-implementation-analyst-at-jpmorganchase-4502709544 | JPMorganChase | Treasury Services End-to-End Implementation Analyst | Bengaluru, Karnataka, India | posted: 2026-12-15 | note: via LinkedIn
 
 ## Processed
