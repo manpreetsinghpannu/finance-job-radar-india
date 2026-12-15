@@ -1853,5 +1853,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-analysis-executive-fp-a-at-hireflexperts-4502670343 | HireFlexperts | Financial Planning & Analysis Executive (FP&A) | Pune/Pimpri-Chinchwad Area | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4500722406 | Intellectual Capital HR Consulting Pvt. Ltd. | Equity Research Analyst | Mumbai, Maharashtra, India | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/equity-research-associate-institutional-at-hdfc-securities-4500728338 | HDFC securities | Equity Research Associate(Institutional) | Mumbai, Maharashtra, India | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950 | SMBC Group | Credit Risk Analyst | Mumbai, Maharashtra, India | posted: 2026-12-15 | note: via LinkedIn
 
 ## Processed

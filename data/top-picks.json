@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T13:56:35.789Z",
+ "generated_at": "2026-12-15T14:55:10.515Z",
  "order": [
   "finance",
   "credit",
@@ -58,8 +58,21 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 146,
+   "matching": 147,
    "picks": [
+    {
+     "title": "Credit Risk Analyst",
+     "company": "SMBC Group",
+     "location": "Mumbai, Maharashtra, India",
+     "posted": "2026-12-15",
+     "url": "https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950",
+     "score": 23,
+     "why": [
+      "Credit Risk",
+      "Risk Analyst"
+     ],
+     "sponsor": null
+    },
     {
      "title": "Credit Risk Analyst",
      "company": "WeRize",
@@ -70,18 +83,6 @@
      "why": [
       "Credit Risk",
       "Risk Analyst"
-     ],
-     "sponsor": null
-    },
-    {
-     "title": "Credit Analyst",
-     "company": "Workafy",
-     "location": "India",
-     "posted": "2026-12-15",
-     "url": "https://www.linkedin.com/jobs/view/credit-analyst-at-workafy-4501297937",
-     "score": 18,
-     "why": [
-      "Credit Analyst"
      ],
      "sponsor": null
     }
@@ -628,11 +629,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 2
-  },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-alstom-4477092964": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/research-associate-india-at-alliancebernstein-4480258651": {
    "id": "equity",
@@ -5638,6 +5634,11 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 20
+  },
+  "https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 23
   }
  }
 }
