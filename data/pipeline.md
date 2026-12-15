@@ -1814,4 +1814,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-the-global-institute-for-health-and-human-rights-4502600150 | The Global Institute for Health and Human Rights | Treasury Operations Specialist | Yachuli, Arunachal Pradesh, India | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/research-associate-nism-fresher-at-rmoney-4501422626 | RMoney | Research Associate- NISM Fresher | Agra, Uttar Pradesh, India | posted: 2026-12-15 | note: via LinkedIn
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210816622 | JPMorgan Chase | Treasury Services End-to-End Implementation Specialist | Bengaluru, Karnataka, India | posted: 2026-12-15
+- [ ] https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-altkred-4500361919 | AltKred | Corporate Finance Specialist | Kolkata, West Bengal, India | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-4-at-oracle-4500379327 | Oracle | Financial Analyst 4 | Bengaluru, Karnataka, India | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/indore-investment-and-valuation-assosiate-at-hiteshi-infotech-pvt-ltd-4500380374 | Hiteshi Infotech Pvt. Ltd. | (Indore) Investment And Valuation Assosiate | Indore, Madhya Pradesh, India | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/private-credit-fund-services-at-macquarie-group-4500377382 | Macquarie Group | Private Credit Fund Services | Gurugram, Haryana, India | posted: 2026-12-15 | note: via LinkedIn
+
 ## Processed
