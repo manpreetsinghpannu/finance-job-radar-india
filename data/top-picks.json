@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T18:52:21.994Z",
+ "generated_at": "2026-12-15T19:49:27.453Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 318,
+   "matching": 317,
    "picks": [
     {
      "title": "Chartered Accountant – FP&A / Business Finance / Commercial Finance",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 148,
+   "matching": 147,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -220,7 +220,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 48,
+   "matching": 47,
    "picks": [
     {
      "title": "Fund Analyst",
@@ -3385,11 +3385,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/fund-accounting-associate-at-opeff-technologies-4495906654": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/finance-executive-r2r-treasury-at-coats-4495913491": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3701,11 +3696,6 @@
    "score": 14
   },
   "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278260": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 14
-  },
-  "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278262": {
    "id": "credit",
    "cv": "Credit CV",
    "score": 14
@@ -5009,11 +4999,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 26
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-indian-accounting-mohali-at-one-bcg-one-business-consulting-group-4500140210": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 16
   },
   "https://www.linkedin.com/jobs/view/specialist-product-control-at-standard-chartered-india-4500143144": {
    "id": "finance",
