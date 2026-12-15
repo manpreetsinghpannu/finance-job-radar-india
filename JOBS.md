@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 15 Dec, 17:53** (UK time) · **1080 open roles** at 576 firms · the radar checks every board about once an hour.
+Updated **Tue 15 Dec, 18:52** (UK time) · **1080 open roles** at 576 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,26 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 15 Dec, 17:41** · hourly scan · checked 100 boards · **3 new roles**
+**Tue 15 Dec, 18:41** · hourly scan · checked 100 boards · **1 new role**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-15 | [Treasury Services End-to-End Implementation Analyst](https://www.linkedin.com/jobs/view/treasury-services-end-to-end-implementation-analyst-at-jpmorganchase-4502709544) | JPMorganChase | Bengaluru, Karnataka, India |
-| 2026-12-15 | [Financial Planning and Analysis Specialist](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-specialist-at-adp-4501809216) | ADP | Pune District, Maharashtra, India |
-
-### Credit CV: 1
+### Fund CV (written for India; tweak the header for UK roles): 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-15 | [CTC Risk Associate](https://www.linkedin.com/jobs/view/ctc-risk-associate-at-jpmorganchase-4502714188) | JPMorganChase | Mumbai, Maharashtra, India |
+| — | [Associate/ Analyst, Fund Accounting](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Analyst--Fund-Accounting_R8846) | Ares Management | Mumbai, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (319 matching)
+**Finance (FP&A) CV** (318 matching)
 
 1. [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) · S N & Co. · Mumbai, Maharashtra, India · posted 2026-12-14
 2. [Financial Planning & Analysis Executive (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analysis-executive-fp-a-at-hireflexperts-4502670343) · HireFlexperts · Pune/Pimpri-Chinchwad Area · posted 2026-12-15
@@ -59,7 +52,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Financial Analyst - Real Estate (Asset Management)](https://www.linkedin.com/jobs/view/financial-analyst-real-estate-asset-management-at-rhc-india-4501374435) · RHC India · Ahmedabad, Gujarat, India · posted 2026-12-11
 2. [Real Estate Portfolio Analyst](https://www.linkedin.com/jobs/view/real-estate-portfolio-analyst-at-medline-4500392840) · Medline · Pune Division, Maharashtra, India · posted 2026-12-15
 
-**Fund CV (written for India; tweak the header for UK roles)** (47 matching)
+**Fund CV (written for India; tweak the header for UK roles)** (48 matching)
 
 1. [Fund Analyst](https://www.linkedin.com/jobs/view/fund-analyst-at-planify-capital-limited-4501466698) · Planify Capital Limited · Gurugram, Haryana, India · posted 2026-12-15
 2. [Investment Operations & Research Associate (Trainee)](https://www.linkedin.com/jobs/view/investment-operations-research-associate-trainee-at-money-mystic-4501267468) · Money Mystic · Varanasi, Uttar Pradesh, India · posted 2026-12-14
@@ -69,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 15 December
+
+<details>
+<summary><b>18:41</b> · hourly scan · <b>1 new</b> → Fund 1</summary>
+
+#### Fund CV (written for India; tweak the header for UK roles): 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| — | [Associate/ Analyst, Fund Accounting](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Analyst--Fund-Accounting_R8846) | Ares Management | Mumbai, India |
+
+</details>
 
 <details>
 <summary><b>17:41</b> · hourly scan · <b>3 new</b> → Finance 2 · Credit 1</summary>
@@ -414,19 +418,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>17:43</b> · hourly scan · <b>2 new</b> → Finance 1 · Investment 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-14 | [Financial Analyst 1](https://www.linkedin.com/jobs/view/financial-analyst-1-at-hp-4502200602) | HP | Bengaluru, Karnataka, India |
+<summary><b>17:43</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
 
 #### Investment (IB / PE) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-14 | [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) | PwC Acceleration Center India | Bengaluru East, Karnataka, India |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1659,22 +1659,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>18:39</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-08 | [Credit & Collections Analyst 2-Fin](https://www.linkedin.com/jobs/view/credit-collections-analyst-2-fin-at-oracle-4497464561) | Oracle | Bengaluru, Karnataka, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (467)](#finance-fpa-cv-467) · [Credit (244)](#credit-cv-244) · [Equity (82)](#equity-cv-82) · [Investment (125)](#investment-ib--pe-cv-125) · [Consulting (41)](#consulting-cv-41) · [Real Estate (25)](#real-estate-cv-25) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (466)](#finance-fpa-cv-466) · [Credit (244)](#credit-cv-244) · [Equity (82)](#equity-cv-82) · [Investment (125)](#investment-ib--pe-cv-125) · [Consulting (41)](#consulting-cv-41) · [Real Estate (25)](#real-estate-cv-25) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 467
+### Finance (FP&A) CV: 466
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1704,7 +1693,6 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 | 2026-12-14 | [Financial Planning and Analysis Analyst](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-analyst-at-fincor-4500976031) | Fincor | Chandigarh, India |
 | 2026-12-14 | [Financial Analyst /Associate (CA Inter/CFA)-Jasola, Delhi](https://www.linkedin.com/jobs/view/financial-analyst-associate-ca-inter-cfa-jasola-delhi-4500968173) | Inversion Advisory Services Private Limited | Delhi, India |
 | 2026-12-14 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-gates-corporation-4499954951) | Gates Corporation | Gurugram, Haryana, India |
-| 2026-12-14 | [Financial Analyst 1](https://www.linkedin.com/jobs/view/financial-analyst-1-at-hp-4502200602) | HP | Bengaluru, Karnataka, India |
 | 2026-12-14 | [Finance Analyst-R2R](https://www.linkedin.com/jobs/view/finance-analyst-r2r-at-cond%C3%A9-nast-india-4501953083) | Condé Nast India | Bengaluru, Karnataka, India |
 | 2026-12-14 | [Associate, Financial Planning & Analysis](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/84700) | BNY | Pune, MH, India · Hybrid |
 | 2026-12-14 | [Management Accountant (UK/US) (CA/ACCA Preferred)](https://www.linkedin.com/jobs/view/management-accountant-uk-us-ca-acca-preferred-at-ims-decimal-4500945773) | IMS Decimal | Ahmedabad, Gujarat, India |
@@ -2688,11 +2676,12 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 | — | [AM-Asset Management](https://careers.nomura.com/Nomura/job/Gurugram-AM-Asset-Management/1437613200/) | Nomura | Gurugram |
 | — | [Analyst/Associate, Real Estate Debt](https://careers.gic.com.sg/job/London-AnalystAssociate%2C-Real-Estate-Debt/1369516266/) | GIC |  |
 
-### Fund CV (written for India; tweak the header for UK roles): 50
+### Fund CV (written for India; tweak the header for UK roles): 51
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-15 | [Fund Analyst](https://www.linkedin.com/jobs/view/fund-analyst-at-planify-capital-limited-4501466698) | Planify Capital Limited | Gurugram, Haryana, India |
+| — | [Associate/ Analyst, Fund Accounting](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Analyst--Fund-Accounting_R8846) | Ares Management | Mumbai, India |
 | 2026-12-14 | [Investment Operations & Research Associate (Trainee)](https://www.linkedin.com/jobs/view/investment-operations-research-associate-trainee-at-money-mystic-4501267468) | Money Mystic | Varanasi, Uttar Pradesh, India |
 | 2026-12-14 | [Fund Services Associate & Fund Accountant](https://www.linkedin.com/jobs/view/fund-services-associate-fund-accountant-at-anderson-global-4500942930) | Anderson Global | Ahmedabad, Gujarat, India |
 | 2026-12-14 | [Fund Accountant](https://www.linkedin.com/jobs/view/fund-accountant-at-gallagher-mohan-4501948179) | Gallagher & Mohan | Delhi, India |
@@ -2801,6 +2790,7 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 15 Dec, 18:42 | Financial Analyst 1 | HP |
 | Tue 15 Dec, 17:51 | US Valuation Reporting (Advisory) | 4AT CONSULTING |
 | Tue 15 Dec, 17:49 | Financial Planning Analyst | ConsultBae |
 | Tue 15 Dec, 17:43 | Sector Analyst, India Equity Research [Industrials, Metals and Energy] | Third Bridge Group |
@@ -2961,6 +2951,5 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 | Tue 8 Dec, 21:08 | Financial Analyst | Applylegal.com |
 | Tue 8 Dec, 19:41 | Investment and Valuation Associate - In Office | Hiteshi Infotech Pvt. Ltd. |
 | Tue 8 Dec, 19:40 | Counterparty Risk Analyst - CRM | Barclays |
-| Tue 8 Dec, 18:44 | Credit Analyst | CareEdge Group |
 
 </details>

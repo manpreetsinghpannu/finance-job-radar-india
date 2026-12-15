@@ -1863,4 +1863,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/ctc-risk-associate-at-jpmorganchase-4502714188 | JPMorganChase | CTC Risk Associate | Mumbai, Maharashtra, India | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-services-end-to-end-implementation-analyst-at-jpmorganchase-4502709544 | JPMorganChase | Treasury Services End-to-End Implementation Analyst | Bengaluru, Karnataka, India | posted: 2026-12-15 | note: via LinkedIn
 
+- [ ] https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Analyst--Fund-Accounting_R8846 | Ares Management | Associate/ Analyst, Fund Accounting | Mumbai, India
+
 ## Processed
