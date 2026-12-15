@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T10:54:07.088Z",
+ "generated_at": "2026-12-15T11:51:07.542Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 309,
+   "matching": 311,
    "picks": [
     {
      "title": "Chartered Accountant – FP&A / Business Finance / Commercial Finance",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 146,
+   "matching": 147,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -90,8 +90,21 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 69,
+   "matching": 71,
    "picks": [
+    {
+     "title": "Equity Research Analyst",
+     "company": "Goodluck Capital",
+     "location": "West Bengal, India",
+     "posted": "2026-12-15",
+     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-at-goodluck-capital-4499935767",
+     "score": 28,
+     "why": [
+      "Equity Research",
+      "Research Analyst"
+     ],
+     "sponsor": null
+    },
     {
      "title": "Sector Analyst, India Equity Research [Industrials, Metals and Energy]",
      "company": "Third Bridge Group",
@@ -104,26 +117,13 @@
       "Sector Analyst"
      ],
      "sponsor": null
-    },
-    {
-     "title": "Equity Research Analyst",
-     "company": "TRUENOVA INVESTMENT PVT LTD",
-     "location": "Mumbai, Maharashtra, India",
-     "posted": "2026-12-11",
-     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-at-truenova-investment-pvt-ltd-4499181747",
-     "score": 27,
-     "why": [
-      "Equity Research",
-      "Research Analyst"
-     ],
-     "sponsor": null
     }
    ]
   },
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 80,
+   "matching": 81,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -188,7 +188,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 44,
+   "matching": 45,
    "picks": [
     {
      "title": "Financial Analyst - Real Estate (Asset Management)",
@@ -220,8 +220,20 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 46,
+   "matching": 47,
    "picks": [
+    {
+     "title": "Fund Analyst",
+     "company": "Planify Capital Limited",
+     "location": "Gurugram, Haryana, India",
+     "posted": "2026-12-15",
+     "url": "https://www.linkedin.com/jobs/view/fund-analyst-at-planify-capital-limited-4501466698",
+     "score": 18,
+     "why": [
+      "Fund Analyst"
+     ],
+     "sponsor": null
+    },
     {
      "title": "Investment Operations & Research Associate (Trainee)",
      "company": "Money Mystic",
@@ -231,18 +243,6 @@
      "score": 18,
      "why": [
       "Investment Operations"
-     ],
-     "sponsor": null
-    },
-    {
-     "title": "Fund Services Associate & Fund Accountant",
-     "company": "Anderson Global",
-     "location": "Ahmedabad, Gujarat, India",
-     "posted": "2026-12-14",
-     "url": "https://www.linkedin.com/jobs/view/fund-services-associate-fund-accountant-at-anderson-global-4500942930",
-     "score": 15,
-     "why": [
-      "Fund Accountant"
      ],
      "sponsor": null
     }
@@ -4975,11 +4975,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 13
   },
-  "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280035": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 16
-  },
   "https://www.linkedin.com/jobs/view/risk-analyst-at-northern-arc-capital-4500119120": {
    "id": "credit",
    "cv": "Credit CV",
@@ -5574,6 +5569,41 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 9
+  },
+  "https://careers.hcltech.com/job/Associate-MISFP-A/191646-en_US": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210816606": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 10
+  },
+  "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280595": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/analyst-ii-fp-a-at-novo-nordisk-4500705331": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/fund-analyst-at-planify-capital-limited-4501466698": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/equity-research-analyst-at-goodluck-capital-4499935767": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 28
+  },
+  "https://www.linkedin.com/jobs/view/valuation-analyst-at-vinz-civilz-4501427845": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 18
   }
  }
 }

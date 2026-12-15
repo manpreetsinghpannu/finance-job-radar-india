@@ -1834,4 +1834,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-india-shelter-finance-corporation-ltd-4501446876 | India Shelter Finance Corporation Ltd | Credit Analyst | Gurugram, Haryana, India | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/liquidity-risk-at-unity-small-finance-bank-4500701192 | Unity Small Finance Bank | Liquidity Risk | Mumbai, Maharashtra, India | posted: 2026-12-15 | note: via LinkedIn
 
+- [ ] https://careers.hcltech.com/job/Associate-MISFP-A/191646-en_US | HCLTech | Associate MIS/FP&A | posted: 2026-12-15
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210816606 | JPMorgan Chase | CTC Risk Associate | Mumbai, Maharashtra, India | posted: 2026-12-15
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280595 | Kotak Mahindra Bank | Risk Analyst_SUPPORT SERVICES_0755_1288_1096053 | Maharashtra, India | posted: 2026-12-15
+- [ ] https://www.linkedin.com/jobs/view/analyst-ii-fp-a-at-novo-nordisk-4500705331 | Novo Nordisk | Analyst II - FP&A | Bengaluru East, Karnataka, India | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-analyst-at-planify-capital-limited-4501466698 | Planify Capital Limited | Fund Analyst | Gurugram, Haryana, India | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-at-goodluck-capital-4499935767 | Goodluck Capital | Equity Research Analyst | West Bengal, India | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/valuation-analyst-at-vinz-civilz-4501427845 | VINZ CIVILZ | Valuation Analyst | Coimbatore, Tamil Nadu, India | posted: 2026-12-15 | note: via LinkedIn
+
 ## Processed
