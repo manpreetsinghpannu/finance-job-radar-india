@@ -1809,5 +1809,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://southasiacareers.deloitte.com/job/Ahmedabad-Consultant-Oracle-EPM-All-Across-Locations-Finance-Transformation-Business-Finance/62342744/ | Deloitte India | Consultant / Oracle EPM: All / Across Locations / Finance Transformation / Business Finance | Ahmedabad
 - [ ] https://www.linkedin.com/jobs/view/equity-portfolio-analyst-equity-research-at-fidelity-investments-4502245318 | Fidelity Investments | Equity Portfolio Analyst - Equity Research | Bengaluru East, Karnataka, India | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-remote-at-niva-health-4502255240 | NIVA Health | Financial Analyst | Remote | India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-workafy-4501297937 | Workafy | Credit Analyst | India | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-operations-research-associate-trainee-at-money-mystic-4501267468 | Money Mystic | Investment Operations & Research Associate (Trainee) | Varanasi, Uttar Pradesh, India | posted: 2026-12-14 | note: via LinkedIn
 
 ## Processed

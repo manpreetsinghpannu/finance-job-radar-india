@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T00:52:37.015Z",
+ "generated_at": "2026-12-15T01:51:25.982Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 142,
+   "matching": 141,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -74,11 +74,11 @@
      "sponsor": null
     },
     {
-     "title": "Credit Analyst - Noida || GyanDhan",
-     "company": "GyanDhan",
-     "location": "Noida, Uttar Pradesh, India",
-     "posted": "2026-12-14",
-     "url": "https://www.linkedin.com/jobs/view/credit-analyst-noida-gyandhan-at-gyandhan-4500989080",
+     "title": "Credit Analyst",
+     "company": "Workafy",
+     "location": "India",
+     "posted": "2026-12-15",
+     "url": "https://www.linkedin.com/jobs/view/credit-analyst-at-workafy-4501297937",
      "score": 18,
      "why": [
       "Credit Analyst"
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 66,
+   "matching": 67,
    "picks": [
     {
      "title": "Sector Analyst, India Equity Research [Industrials, Metals and Energy]",
@@ -220,8 +220,20 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 44,
+   "matching": 45,
    "picks": [
+    {
+     "title": "Investment Operations & Research Associate (Trainee)",
+     "company": "Money Mystic",
+     "location": "Varanasi, Uttar Pradesh, India",
+     "posted": "2026-12-14",
+     "url": "https://www.linkedin.com/jobs/view/investment-operations-research-associate-trainee-at-money-mystic-4501267468",
+     "score": 18,
+     "why": [
+      "Investment Operations"
+     ],
+     "sponsor": null
+    },
     {
      "title": "Fund Services Associate & Fund Accountant",
      "company": "Anderson Global",
@@ -231,18 +243,6 @@
      "score": 15,
      "why": [
       "Fund Accountant"
-     ],
-     "sponsor": null
-    },
-    {
-     "title": "Associate - Portfolio Monitoring (Private Equity)",
-     "company": "Acuity Analytics",
-     "location": "Gurugram, Haryana, India",
-     "posted": "2026-12-12",
-     "url": "https://www.linkedin.com/jobs/view/associate-portfolio-monitoring-private-equity-at-acuity-analytics-4494856578",
-     "score": 15,
-     "why": [
-      "Portfolio Monitoring"
      ],
      "sponsor": null
     }
@@ -5150,11 +5150,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/risk-analyst-at-wecredit-4500562077": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 12
-  },
   "https://www.linkedin.com/jobs/view/quantitative-researcher-at-ideation-street-capital-4500556443": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -5204,11 +5199,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/risk-analyst-at-whipl-4500584955": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-analytics-at-mondel%C4%93z-international-4492954739": {
    "id": "finance",
@@ -5504,6 +5494,16 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/credit-analyst-at-workafy-4501297937": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/investment-operations-research-associate-trainee-at-money-mystic-4501267468": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 18
   }
  }
 }
