@@ -1841,5 +1841,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/fund-analyst-at-planify-capital-limited-4501466698 | Planify Capital Limited | Fund Analyst | Gurugram, Haryana, India | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-at-goodluck-capital-4499935767 | Goodluck Capital | Equity Research Analyst | West Bengal, India | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/valuation-analyst-at-vinz-civilz-4501427845 | VINZ CIVILZ | Valuation Analyst | Coimbatore, Tamil Nadu, India | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-achchhe-padosi-good-neighbors-bharat-4501424433 | Achchhe Padosi(Good Neighbors Bharat) | Accountant | South Delhi, Delhi, India | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-assistant-at-mafatlal-industries-limited-4500718633 | Mafatlal Industries Limited | Treasury Assistant | Mumbai, Maharashtra, India | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/real-estate-portfolio-analyst-at-medline-4500392840 | Medline | Real Estate Portfolio Analyst | Pune Division, Maharashtra, India | posted: 2026-12-15 | note: via LinkedIn
 
 ## Processed
