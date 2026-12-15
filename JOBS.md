@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 15 Dec, 02:53** (UK time) · **1050 open roles** at 566 firms · the radar checks every board about once an hour.
+Updated **Tue 15 Dec, 03:55** (UK time) · **1050 open roles** at 566 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 15 Dec, 02:42** · hourly scan · checked 100 boards · **1 new role**
+**Tue 15 Dec, 03:42** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-15 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-the-global-institute-for-health-and-human-rights-4502600150) | The Global Institute for Health and Human Rights | Yachuli, Arunachal Pradesh, India |
+Nothing new this time. The last scan that found something was **Tue 15 Dec, 02:42** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 15 December
+
+<sub>Nothing new at: 03:42</sub>
 
 <details>
 <summary><b>02:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1638,17 +1636,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | — | [OPS-GMO / Structured - Credit](https://careers.nomura.com/Nomura/job/Mumbai-OPS-GMO-Structured-Credit/1456666600/) | Nomura | Mumbai |
-
-</details>
-
-<details>
-<summary><b>03:40</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-08 | [Fundamental Research Analyst](https://www.linkedin.com/jobs/view/fundamental-research-analyst-4496427380) | Lotus Wealth | Mumbai, Maharashtra, India |
 
 </details>
 
