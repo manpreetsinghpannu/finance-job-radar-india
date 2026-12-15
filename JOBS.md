@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 15 Dec, 04:51** (UK time) · **1050 open roles** at 566 firms · the radar checks every board about once an hour.
+Updated **Tue 15 Dec, 05:52** (UK time) · **1050 open roles** at 566 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 15 Dec, 04:40** · hourly scan · checked 100 boards · **0 new roles**
+**Tue 15 Dec, 05:41** · hourly scan · checked 100 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Tue 15 Dec, 02:42** (1: Finance 1); open it in the scan log below.
+### Equity CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-15 | [Research Associate- NISM Fresher](https://www.linkedin.com/jobs/view/research-associate-nism-fresher-at-rmoney-4501422626) | RMoney | Agra, Uttar Pradesh, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (304 matching)
+**Finance (FP&A) CV** (303 matching)
 
 1. [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) · S N & Co. · Mumbai, Maharashtra, India · posted 2026-12-14
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683) · dentsu · Bengaluru, Karnataka, India · posted 2026-12-11
@@ -28,7 +32,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-werize-4501216426) · WeRize · Bengaluru, Karnataka, India · posted 2026-12-14
 2. [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-workafy-4501297937) · Workafy · India · posted 2026-12-15
 
-**Equity CV** (67 matching)
+**Equity CV** (68 matching)
 
 1. [Sector Analyst, India Equity Research [Industrials, Metals and Energy]](https://www.linkedin.com/jobs/view/sector-analyst-india-equity-research-industrials-metals-and-energy-at-third-bridge-group-4500130134) · Third Bridge Group · Mumbai, Maharashtra, India · posted 2026-12-11
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-truenova-investment-pvt-ltd-4499181747) · TRUENOVA INVESTMENT PVT LTD · Mumbai, Maharashtra, India · posted 2026-12-11
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 15 December
+
+<details>
+<summary><b>05:41</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
+
+#### Equity CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-15 | [Research Associate- NISM Fresher](https://www.linkedin.com/jobs/view/research-associate-nism-fresher-at-rmoney-4501422626) | RMoney | Agra, Uttar Pradesh, India |
+
+</details>
 
 <sub>Nothing new at: 04:40, 04:00</sub>
 
@@ -452,19 +467,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>18:41</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-13 | [Financial Analyst – Research & Reporting](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-research-reporting-at-bcforward-4501784542) | BCforward | Bengaluru, Karnataka, India |
+<summary><b>18:41</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
 
 #### Credit CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-13 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-a-p-moller-maersk-4501781639) | A.P. Moller - Maersk | Pune Division, Maharashtra, India |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1617,22 +1628,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>05:41</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-08 | [Investment Associate, Private Capital](https://www.linkedin.com/jobs/view/investment-associate-private-capital-at-ontario-teachers-%E2%80%8B-pension-plan-4499803755) | Ontario Teachers' Pension Plan | Mumbai Metropolitan Region |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (454)](#finance-fpa-cv-454) · [Credit (238)](#credit-cv-238) · [Equity (78)](#equity-cv-78) · [Investment (124)](#investment-ib--pe-cv-124) · [Consulting (40)](#consulting-cv-40) · [Real Estate (23)](#real-estate-cv-23) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (453)](#finance-fpa-cv-453) · [Credit (238)](#credit-cv-238) · [Equity (79)](#equity-cv-79) · [Investment (124)](#investment-ib--pe-cv-124) · [Consulting (40)](#consulting-cv-40) · [Real Estate (23)](#real-estate-cv-23) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
-### Finance (FP&A) CV: 454
+### Finance (FP&A) CV: 453
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1659,7 +1659,6 @@ Everything matched so far, newest first within each CV: [Finance (454)](#finance
 | 2026-12-14 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4B_JR10040849) | Genpact | 1401-G-India: Stellar, STPI, Noida |
 | 2026-12-14 | [Specialist - F&A - FP&A 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4A_JR10040845) | Genpact | 1401-G-India: Stellar, STPI, Noida |
 | 2026-12-14 | [Specialist - F&A - FP&A 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-INFOSPACE-IT-PARK-TOWER--4-JHARSA-Gurgaon/Specialist---F-A---FP-A-4A_JR10040680) | Genpact | 1401-G-India: INFOSPACE IT PARK, TOWER -4, JHARSA, |
-| 2026-12-13 | [Financial Analyst – Research & Reporting](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-research-reporting-at-bcforward-4501784542) | BCforward | Bengaluru, Karnataka, India |
 | 2026-12-13 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-bayer-4501791872) | Bayer | Thane, Maharashtra, India |
 | 2026-12-13 | [Treasury Systems Associate](https://www.linkedin.com/jobs/view/treasury-systems-associate-at-promaynov-advisory-services-pvt-ltd-4501746540) | Promaynov Advisory Services Pvt. Ltd | Mumbai Metropolitan Region |
 | 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4499582128) | PG ASSOCIATES | Surat, Gujarat, India |
@@ -2334,10 +2333,11 @@ Everything matched so far, newest first within each CV: [Finance (454)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 78
+### Equity CV: 79
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-15 | [Research Associate- NISM Fresher](https://www.linkedin.com/jobs/view/research-associate-nism-fresher-at-rmoney-4501422626) | RMoney | Agra, Uttar Pradesh, India |
 | 2026-12-14 | [Equity Portfolio Analyst - Equity Research](https://www.linkedin.com/jobs/view/equity-portfolio-analyst-equity-research-at-fidelity-investments-4502245318) | Fidelity Investments | Bengaluru East, Karnataka, India |
 | 2026-12-14 | [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-kernwerk-capital-4499970116) | KERNWERK CAPITAL | Mumbai Metropolitan Region |
 | 2026-12-14 | [Market Research Analyst](https://www.linkedin.com/jobs/view/market-research-analyst-at-mics-international-4501212788) | MICS International | India |
@@ -2729,6 +2729,7 @@ Everything matched so far, newest first within each CV: [Finance (454)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 15 Dec, 05:43 | Financial Analyst – Research & Reporting | BCforward |
 | Tue 15 Dec, 02:44 | Finance Associate (UK/US Accounting) | Intent |
 | Tue 15 Dec, 02:43 | Pricing Analyst-4 | Target India |
 | Tue 15 Dec, 01:45 | Risk Analyst | Whipl |
@@ -2887,6 +2888,5 @@ Everything matched so far, newest first within each CV: [Finance (454)](#finance
 | Tue 8 Dec, 10:46 | Australian SMSF Accountant | Workpaper Solutions Pty Ltd |
 | Tue 8 Dec, 09:42 | Investment Banking Expert (Remote) | Crewlia |
 | Tue 8 Dec, 07:43 | Counterparty Credit Risk (Analyst) | Barclays |
-| Tue 8 Dec, 05:45 | Investment Associate | Lumikai Fund |
 
 </details>
