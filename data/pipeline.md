@@ -1823,5 +1823,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210815784 | JPMorgan Chase | Asset Management MAS Business Management-Associate | Mumbai, Maharashtra, India | posted: 2026-12-15
 - [ ] https://www.linkedin.com/jobs/view/team-member-associate-credit-ratings-at-adani-enterprises-limited-4501431734 | Adani Enterprises Limited | Team Member Associate - Credit Ratings | Ahmedabad, Gujarat, India | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-accountant-t500-31552-at-talent500-4502611961 | Talent500 | Assistant Accountant [T500-31552] | Hyderabad, Telangana, India | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/portfolio-management-analyst-at-pipraiser-4500370995 | Pipraiser | Portfolio Management Analyst | India | posted: 2026-12-15 | note: via LinkedIn
 
 ## Processed

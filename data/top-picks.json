@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T07:21:10.306Z",
+ "generated_at": "2026-12-15T07:52:41.287Z",
  "order": [
   "finance",
   "credit",
@@ -5534,6 +5534,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/portfolio-management-analyst-at-pipraiser-4500370995": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
