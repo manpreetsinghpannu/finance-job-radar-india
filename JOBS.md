@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 15 Dec, 21:46** (UK time) · **1073 open roles** at 570 firms · the radar checks every board about once an hour.
+Updated **Tue 15 Dec, 22:48** (UK time) · **1073 open roles** at 570 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 15 Dec, 21:38** · hourly scan · checked 100 boards · **0 new roles**
+**Tue 15 Dec, 22:40** · hourly scan · checked 100 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Tue 15 Dec, 18:41** (1: Fund 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-15 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-weatherford-4502682148) | Weatherford | Mumbai, Maharashtra, India |
 
 ## Top picks for each CV
 
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 15 December
+
+<details>
+<summary><b>22:40</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-15 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-weatherford-4502682148) | Weatherford | Mumbai, Maharashtra, India |
+
+</details>
 
 <sub>Nothing new at: 21:38, 20:44, 19:40</sub>
 
@@ -231,15 +246,14 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>08:41</b> · hourly scan · <b>5 new</b> → Finance 4 · Credit 1</summary>
+<summary><b>08:41</b> · hourly scan · <b>4 new</b> → Finance 3 · Credit 1</summary>
 
-#### Finance (FP&A) CV: 4
+#### Finance (FP&A) CV: 3
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-15 | [Financial Analyst - Charted Accountant, Financial Modelling, Fp and](https://www.linkedin.com/jobs/view/financial-analyst-charted-accountant-financial-modelling-fp-and-at-acura-solutions-ltd-4501452381) | ACURA SOLUTIONS LTD | Navi Mumbai, Maharashtra, India |
 | 2026-12-15 | [Financial Planning Analyst - Chartered Accountant, FPA, Fpna](https://www.linkedin.com/jobs/view/financial-planning-analyst-chartered-accountant-fpa-fpna-at-auditics-private-limited-4501457284) | Auditics Private Limited | Chennai, Tamil Nadu, India |
-| 2026-12-14 | [Finance Analyst-R2R](https://www.linkedin.com/jobs/view/finance-analyst-r2r-at-cond%C3%A9-nast-india-4501953083) | Condé Nast India | Bengaluru, Karnataka, India |
 | 2026-12-15 | [Finance Business Partner - PRS](https://www.linkedin.com/jobs/view/finance-business-partner-prs-at-haleon-4501430665) | Haleon | Gurgaon, Haryana, India |
 
 #### Credit CV: 1
@@ -247,6 +261,8 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-15 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-credflow-4500375992) | CredFlow | Noida, Uttar Pradesh, India |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1618,7 +1634,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Tuesday 8 December
 
-<sub>Nothing new at: 23:41, 22:41</sub>
+<sub>Nothing new at: 23:41</sub>
 
 ## All open roles by CV
 
@@ -1631,6 +1647,7 @@ Everything matched so far, newest first within each CV: [Finance (463)](#finance
 | 2026-12-15 | [Financial Planning & Analysis Executive (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analysis-executive-fp-a-at-hireflexperts-4502670343) | HireFlexperts | Pune/Pimpri-Chinchwad Area |
 | 2026-12-15 | [Financial Analyst - Charted Accountant, Financial Modelling, Fp and](https://www.linkedin.com/jobs/view/financial-analyst-charted-accountant-financial-modelling-fp-and-at-acura-solutions-ltd-4501452381) | ACURA SOLUTIONS LTD | Navi Mumbai, Maharashtra, India |
 | 2026-12-15 | [Financial Planning Analyst - Chartered Accountant, FPA, Fpna](https://www.linkedin.com/jobs/view/financial-planning-analyst-chartered-accountant-fpa-fpna-at-auditics-private-limited-4501457284) | Auditics Private Limited | Chennai, Tamil Nadu, India |
+| 2026-12-15 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-weatherford-4502682148) | Weatherford | Mumbai, Maharashtra, India |
 | 2026-12-15 | [Financial Analyst 4](https://www.linkedin.com/jobs/view/financial-analyst-4-at-oracle-4500379327) | Oracle | Bengaluru, Karnataka, India |
 | 2026-12-15 | [Analyst II - FP&A](https://www.linkedin.com/jobs/view/analyst-ii-fp-a-at-novo-nordisk-4500705331) | Novo Nordisk | Bengaluru East, Karnataka, India |
 | 2026-12-15 | [Associate MIS/FP&A](https://careers.hcltech.com/job/Associate-MISFP-A/191646-en_US) | HCLTech |  |
@@ -1653,7 +1670,6 @@ Everything matched so far, newest first within each CV: [Finance (463)](#finance
 | 2026-12-14 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-nielseniq-4500965278) | NielsenIQ | Pune/Pimpri-Chinchwad Area |
 | 2026-12-14 | [Financial Analyst /Associate (CA Inter/CFA)-Jasola, Delhi](https://www.linkedin.com/jobs/view/financial-analyst-associate-ca-inter-cfa-jasola-delhi-4500968173) | Inversion Advisory Services Private Limited | Delhi, India |
 | 2026-12-14 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-gates-corporation-4499954951) | Gates Corporation | Gurugram, Haryana, India |
-| 2026-12-14 | [Finance Analyst-R2R](https://www.linkedin.com/jobs/view/finance-analyst-r2r-at-cond%C3%A9-nast-india-4501953083) | Condé Nast India | Bengaluru, Karnataka, India |
 | 2026-12-14 | [Associate, Financial Planning & Analysis](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/84700) | BNY | Pune, MH, India · Hybrid |
 | 2026-12-14 | [Management Accountant (UK/US) (CA/ACCA Preferred)](https://www.linkedin.com/jobs/view/management-accountant-uk-us-ca-acca-preferred-at-ims-decimal-4500945773) | IMS Decimal | Ahmedabad, Gujarat, India |
 | 2026-12-14 | [Global Finance Partner - Functional FP&A](https://www.linkedin.com/jobs/view/global-finance-partner-functional-fp-a-at-bekaert-4500324397) | Bekaert | Pune Division, Maharashtra, India |
@@ -2744,6 +2760,7 @@ Everything matched so far, newest first within each CV: [Finance (463)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 15 Dec, 22:41 | Finance Analyst-R2R | Condé Nast India |
 | Tue 15 Dec, 21:40 | Financial Planning and Analysis Analyst | Fincor |
 | Tue 15 Dec, 21:40 | Business Finance Analyst – FP&A | MoEngage |
 | Tue 15 Dec, 21:39 | Financial Analyst - Real Estate (Asset Management) | RHC India |
@@ -2908,6 +2925,5 @@ Everything matched so far, newest first within each CV: [Finance (463)](#finance
 | Wed 9 Dec, 07:45 | Corporate Finance Specialist | BETA |
 | Wed 9 Dec, 00:42 | Business Finance Analyst | Tempsens Instruments Pvt Ltd |
 | Tue 8 Dec, 23:43 | Specialist - F&A - FP&A 4A | Genpact |
-| Tue 8 Dec, 22:44 | Financial Analyst (Procurement Finance) | Corenza |
 
 </details>

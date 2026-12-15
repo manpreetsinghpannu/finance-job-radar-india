@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T21:46:29.087Z",
+ "generated_at": "2026-12-15T22:48:24.838Z",
  "order": [
   "finance",
   "credit",
@@ -5449,11 +5449,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 23
   },
-  "https://www.linkedin.com/jobs/view/finance-analyst-r2r-at-cond%C3%A9-nast-india-4501953083": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/finance-business-partner-prs-at-haleon-4501430665": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5613,6 +5608,11 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-at-weatherford-4502682148": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 19
   }
  }
 }
