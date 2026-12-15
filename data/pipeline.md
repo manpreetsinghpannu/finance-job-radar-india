@@ -1855,4 +1855,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/equity-research-associate-institutional-at-hdfc-securities-4500728338 | HDFC securities | Equity Research Associate(Institutional) | Mumbai, Maharashtra, India | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950 | SMBC Group | Credit Risk Analyst | Mumbai, Maharashtra, India | posted: 2026-12-15 | note: via LinkedIn
 
+- [ ] https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Analyst--Fund-Accounting_R8846 | Ares Management | Associate/ Analyst, Fund Accounting | Mumbai, India
+- [ ] https://jobs.temasek.com.sg/job/AssociateSenior-Associate%2C-ESG-Investment-Management-238891/1379834257/ | Temasek | Associate/Senior Associate, ESG Investment Management
+- [ ] https://www.linkedin.com/jobs/view/associate-valuations-at-portage-point-partners-4501497583 | Portage Point Partners | Associate, Valuations | Gurugram, Haryana, India | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-at-confidentiel-4501807184 | Confidentiel | Investment Associate | Delhi, India | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/ao-municipal-research-analyst-at-alliancebernstein-4502707372 | AllianceBernstein | AO/Municipal Research Analyst | Pune Division, Maharashtra, India | posted: 2026-12-15 | note: via LinkedIn
+
 ## Processed

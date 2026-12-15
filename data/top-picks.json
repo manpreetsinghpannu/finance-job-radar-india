@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T15:51:02.515Z",
+ "generated_at": "2026-12-15T16:54:23.388Z",
  "order": [
   "finance",
   "credit",
@@ -4875,11 +4875,6 @@
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/private-equity-fund-accounting-associate-ii-at-fundtec-4498387879": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 13
-  },
   "https://www.linkedin.com/jobs/view/analyst-treasury-at-dentsu-4499652343": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5634,6 +5629,31 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 23
+  },
+  "https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Analyst--Fund-Accounting_R8846": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 15
+  },
+  "https://jobs.temasek.com.sg/job/AssociateSenior-Associate%2C-ESG-Investment-Management-238891/1379834257/": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/associate-valuations-at-portage-point-partners-4501497583": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/investment-associate-at-confidentiel-4501807184": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/ao-municipal-research-analyst-at-alliancebernstein-4502707372": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 18
   }
  }
 }
