@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 15 Dec, 07:52** (UK time) · **1058 open roles** at 570 firms · the radar checks every board about once an hour.
+Updated **Tue 15 Dec, 08:53** (UK time) · **1062 open roles** at 572 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,24 +10,33 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 15 Dec, 07:43** · hourly scan · checked 100 boards · **1 new role**
+**Tue 15 Dec, 08:41** · hourly scan · checked 100 boards · **5 new roles**
 
-### Other (fits no CV closely, may still be worth a look): 1
+### Finance (FP&A) CV: 4
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-15 | [Portfolio Management Analyst](https://www.linkedin.com/jobs/view/portfolio-management-analyst-at-pipraiser-4500370995) | Pipraiser | India |
+| 2026-12-15 | [Financial Analyst - Charted Accountant, Financial Modelling, Fp and](https://www.linkedin.com/jobs/view/financial-analyst-charted-accountant-financial-modelling-fp-and-at-acura-solutions-ltd-4501452381) | ACURA SOLUTIONS LTD | Navi Mumbai, Maharashtra, India |
+| 2026-12-15 | [Financial Planning Analyst - Chartered Accountant, FPA, Fpna](https://www.linkedin.com/jobs/view/financial-planning-analyst-chartered-accountant-fpa-fpna-at-auditics-private-limited-4501457284) | Auditics Private Limited | Chennai, Tamil Nadu, India |
+| 2026-12-14 | [Finance Analyst-R2R](https://www.linkedin.com/jobs/view/finance-analyst-r2r-at-cond%C3%A9-nast-india-4501953083) | Condé Nast India | Bengaluru, Karnataka, India |
+| 2026-12-15 | [Finance Business Partner - PRS](https://www.linkedin.com/jobs/view/finance-business-partner-prs-at-haleon-4501430665) | Haleon | Gurgaon, Haryana, India |
+
+### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-15 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-credflow-4500375992) | CredFlow | Noida, Uttar Pradesh, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (306 matching)
+**Finance (FP&A) CV** (309 matching)
 
 1. [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) · S N & Co. · Mumbai, Maharashtra, India · posted 2026-12-14
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683) · dentsu · Bengaluru, Karnataka, India · posted 2026-12-11
 
-**Credit CV** (143 matching)
+**Credit CV** (144 matching)
 
 1. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-werize-4501216426) · WeRize · Bengaluru, Karnataka, India · posted 2026-12-14
 2. [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-workafy-4501297937) · Workafy · India · posted 2026-12-15
@@ -62,6 +71,26 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 15 December
+
+<details>
+<summary><b>08:41</b> · hourly scan · <b>5 new</b> → Finance 4 · Credit 1</summary>
+
+#### Finance (FP&A) CV: 4
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-15 | [Financial Analyst - Charted Accountant, Financial Modelling, Fp and](https://www.linkedin.com/jobs/view/financial-analyst-charted-accountant-financial-modelling-fp-and-at-acura-solutions-ltd-4501452381) | ACURA SOLUTIONS LTD | Navi Mumbai, Maharashtra, India |
+| 2026-12-15 | [Financial Planning Analyst - Chartered Accountant, FPA, Fpna](https://www.linkedin.com/jobs/view/financial-planning-analyst-chartered-accountant-fpa-fpna-at-auditics-private-limited-4501457284) | Auditics Private Limited | Chennai, Tamil Nadu, India |
+| 2026-12-14 | [Finance Analyst-R2R](https://www.linkedin.com/jobs/view/finance-analyst-r2r-at-cond%C3%A9-nast-india-4501953083) | Condé Nast India | Bengaluru, Karnataka, India |
+| 2026-12-15 | [Finance Business Partner - PRS](https://www.linkedin.com/jobs/view/finance-business-partner-prs-at-haleon-4501430665) | Haleon | Gurgaon, Haryana, India |
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-15 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-credflow-4500375992) | CredFlow | Noida, Uttar Pradesh, India |
+
+</details>
 
 <details>
 <summary><b>07:43</b> · hourly scan · <b>1 new</b> → Other 1</summary>
@@ -1658,13 +1687,16 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (456)](#finance-fpa-cv-456) · [Credit (240)](#credit-cv-240) · [Equity (79)](#equity-cv-79) · [Investment (125)](#investment-ib--pe-cv-125) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (459)](#finance-fpa-cv-459) · [Credit (241)](#credit-cv-241) · [Equity (79)](#equity-cv-79) · [Investment (125)](#investment-ib--pe-cv-125) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
-### Finance (FP&A) CV: 456
+### Finance (FP&A) CV: 459
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-15 | [Financial Analyst - Charted Accountant, Financial Modelling, Fp and](https://www.linkedin.com/jobs/view/financial-analyst-charted-accountant-financial-modelling-fp-and-at-acura-solutions-ltd-4501452381) | ACURA SOLUTIONS LTD | Navi Mumbai, Maharashtra, India |
+| 2026-12-15 | [Financial Planning Analyst - Chartered Accountant, FPA, Fpna](https://www.linkedin.com/jobs/view/financial-planning-analyst-chartered-accountant-fpa-fpna-at-auditics-private-limited-4501457284) | Auditics Private Limited | Chennai, Tamil Nadu, India |
 | 2026-12-15 | [Financial Analyst 4](https://www.linkedin.com/jobs/view/financial-analyst-4-at-oracle-4500379327) | Oracle | Bengaluru, Karnataka, India |
+| 2026-12-15 | [Finance Business Partner - PRS](https://www.linkedin.com/jobs/view/finance-business-partner-prs-at-haleon-4501430665) | Haleon | Gurgaon, Haryana, India |
 | 2026-12-15 | [Assistant Accountant [T500-31552]](https://www.linkedin.com/jobs/view/assistant-accountant-t500-31552-at-talent500-4502611961) | Talent500 | Hyderabad, Telangana, India |
 | 2026-12-15 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-the-global-institute-for-health-and-human-rights-4502600150) | The Global Institute for Health and Human Rights | Yachuli, Arunachal Pradesh, India |
 | 2026-12-15 | [Treasury Services End-to-End Implementation Specialist](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210816622) | JPMorgan Chase | Bengaluru, Karnataka, India |
@@ -1678,6 +1710,7 @@ Everything matched so far, newest first within each CV: [Finance (456)](#finance
 | 2026-12-14 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-gates-corporation-4499954951) | Gates Corporation | Gurugram, Haryana, India |
 | 2026-12-14 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-cond%C3%A9-nast-india-4501953083) | Condé Nast India | Bengaluru, Karnataka, India |
 | 2026-12-14 | [Financial Analyst 1](https://www.linkedin.com/jobs/view/financial-analyst-1-at-hp-4502200602) | HP | Bengaluru, Karnataka, India |
+| 2026-12-14 | [Finance Analyst-R2R](https://www.linkedin.com/jobs/view/finance-analyst-r2r-at-cond%C3%A9-nast-india-4501953083) | Condé Nast India | Bengaluru, Karnataka, India |
 | 2026-12-14 | [Associate, Financial Planning & Analysis](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/84700) | BNY | Pune, MH, India · Hybrid |
 | 2026-12-14 | [Management Accountant (UK/US) (CA/ACCA Preferred)](https://www.linkedin.com/jobs/view/management-accountant-uk-us-ca-acca-preferred-at-ims-decimal-4500945773) | IMS Decimal | Ahmedabad, Gujarat, India |
 | 2026-12-14 | [Global Finance Partner - Functional FP&A](https://www.linkedin.com/jobs/view/global-finance-partner-functional-fp-a-at-bekaert-4500324397) | Bekaert | Pune Division, Maharashtra, India |
@@ -1768,7 +1801,6 @@ Everything matched so far, newest first within each CV: [Finance (456)](#finance
 | 2026-12-07 | [FP&A Systems Analyst](https://www.linkedin.com/jobs/view/fp-a-systems-analyst-at-rzr-4499225095) | RZR | Bengaluru, Karnataka, India |
 | 2026-12-07 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-medgenome-4498065680) | MEDGENOME | Bengaluru, Karnataka, India |
 | 2026-12-07 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-incred-financial-services-4498062723) | InCred Financial Services | Maharashtra, India |
-| 2026-12-07 | [Financial Analyst U.S Operations](https://www.linkedin.com/jobs/view/financial-analyst-u-s-operations-at-alviras-solutions-pvt-ltd-4498078940) | Alviras Solutions Pvt Ltd | Noida, Uttar Pradesh, India |
 | 2026-12-07 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-xpressbees-busybees-logistics-solutions-pvt-ltd-4499243210) | Xpressbees | Pune District, Maharashtra, India |
 | 2026-12-07 | [Associate Financial Analyst II](https://www.linkedin.com/jobs/view/associate-financial-analyst-ii-at-swiss-re-4498431255) | Swiss Re | Bengaluru, Karnataka, India |
 | 2026-12-07 | [Financial Planning & Investment Advisory](https://www.linkedin.com/jobs/view/financial-planning-investment-advisory-at-ithought-4498054931) | ithought | Chennai, Tamil Nadu, India |
@@ -2121,11 +2153,12 @@ Everything matched so far, newest first within each CV: [Finance (456)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 240
+### Credit CV: 241
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-15 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-workafy-4501297937) | Workafy | India |
+| 2026-12-15 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-credflow-4500375992) | CredFlow | Noida, Uttar Pradesh, India |
 | 2026-12-15 | [Private Credit Fund Services](https://www.linkedin.com/jobs/view/private-credit-fund-services-at-macquarie-group-4500377382) | Macquarie Group | Gurugram, Haryana, India |
 | 2026-12-15 | [Team Member Associate - Credit Ratings](https://www.linkedin.com/jobs/view/team-member-associate-credit-ratings-at-adani-enterprises-limited-4501431734) | Adani Enterprises Limited | Ahmedabad, Gujarat, India |
 | 2026-12-14 | [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-werize-4501216426) | WeRize | Bengaluru, Karnataka, India |
@@ -2761,10 +2794,11 @@ Everything matched so far, newest first within each CV: [Finance (456)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>159 roles taken off the list because the firm closed the posting</summary>
+<summary>160 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 15 Dec, 08:43 | Financial Analyst U.S Operations | Alviras Solutions Pvt Ltd |
 | Tue 15 Dec, 07:16 | (Indore) Investment And Valuation Assosiate | Hiteshi Infotech Pvt. Ltd. |
 | Tue 15 Dec, 05:43 | Financial Analyst – Research & Reporting | BCforward |
 | Tue 15 Dec, 02:44 | Finance Associate (UK/US Accounting) | Intent |

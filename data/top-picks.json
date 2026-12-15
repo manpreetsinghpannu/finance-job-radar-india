@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T07:52:41.287Z",
+ "generated_at": "2026-12-15T08:53:29.314Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 306,
+   "matching": 309,
    "picks": [
     {
      "title": "Chartered Accountant – FP&A / Business Finance / Commercial Finance",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 143,
+   "matching": 144,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -4290,11 +4290,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 6
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-u-s-operations-at-alviras-solutions-pvt-ltd-4498078940": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 16
-  },
   "https://www.linkedin.com/jobs/view/investment-associate-analyst-at-satguru-builders-4496443391": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -5539,6 +5534,31 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/financial-planning-analyst-chartered-accountant-fpa-fpna-at-auditics-private-limited-4501457284": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-charted-accountant-financial-modelling-fp-and-at-acura-solutions-ltd-4501452381": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 23
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-r2r-at-cond%C3%A9-nast-india-4501953083": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-prs-at-haleon-4501430665": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/credit-analyst-at-credflow-4500375992": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 18
   }
  }
 }

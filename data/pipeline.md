@@ -1824,5 +1824,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/team-member-associate-credit-ratings-at-adani-enterprises-limited-4501431734 | Adani Enterprises Limited | Team Member Associate - Credit Ratings | Ahmedabad, Gujarat, India | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-accountant-t500-31552-at-talent500-4502611961 | Talent500 | Assistant Accountant [T500-31552] | Hyderabad, Telangana, India | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/portfolio-management-analyst-at-pipraiser-4500370995 | Pipraiser | Portfolio Management Analyst | India | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-chartered-accountant-fpa-fpna-at-auditics-private-limited-4501457284 | Auditics Private Limited | Financial Planning Analyst - Chartered Accountant, FPA, Fpna | Chennai, Tamil Nadu, India | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-charted-accountant-financial-modelling-fp-and-at-acura-solutions-ltd-4501452381 | ACURA SOLUTIONS LTD | Financial Analyst - Charted Accountant, Financial Modelling, Fp and | Navi Mumbai, Maharashtra, India | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-r2r-at-cond%C3%A9-nast-india-4501953083 | Condé Nast India | Finance Analyst-R2R | Bengaluru, Karnataka, India | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-prs-at-haleon-4501430665 | Haleon | Finance Business Partner - PRS | Gurgaon, Haryana, India | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-credflow-4500375992 | CredFlow | Credit Analyst | Noida, Uttar Pradesh, India | posted: 2026-12-15 | note: via LinkedIn
 
 ## Processed
