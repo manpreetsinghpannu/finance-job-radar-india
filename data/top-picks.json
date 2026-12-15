@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T20:52:38.822Z",
+ "generated_at": "2026-12-15T21:46:29.087Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 317,
+   "matching": 315,
    "picks": [
     {
      "title": "Chartered Accountant – FP&A / Business Finance / Commercial Finance",
@@ -188,21 +188,8 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 45,
+   "matching": 44,
    "picks": [
-    {
-     "title": "Financial Analyst - Real Estate (Asset Management)",
-     "company": "RHC India",
-     "location": "Ahmedabad, Gujarat, India",
-     "posted": "2026-12-11",
-     "url": "https://www.linkedin.com/jobs/view/financial-analyst-real-estate-asset-management-at-rhc-india-4501374435",
-     "score": 20,
-     "why": [
-      "Real Estate",
-      "Asset Management"
-     ],
-     "sponsor": null
-    },
     {
      "title": "Real Estate Portfolio Analyst",
      "company": "Medline",
@@ -212,6 +199,18 @@
      "score": 18,
      "why": [
       "Real Estate"
+     ],
+     "sponsor": null
+    },
+    {
+     "title": "Property Research Analyst",
+     "company": "PractoMind",
+     "location": "Bhubaneswar, Odisha, India",
+     "posted": "2026-12-05",
+     "url": "https://www.linkedin.com/jobs/view/property-research-analyst-at-practomind-4498913397",
+     "score": 14,
+     "why": [
+      "Property"
      ],
      "sponsor": null
     }
@@ -1069,11 +1068,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/business-finance-analyst-%E2%80%93-fp-a-at-moengage-4490243251": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 24
   },
   "https://www.linkedin.com/jobs/view/team-member-credit-risk-modelling-at-yes-bank-4466389147": {
    "id": "credit",
@@ -5015,11 +5009,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-real-estate-asset-management-at-rhc-india-4501374435": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 20
-  },
   "https://www.linkedin.com/jobs/view/specialist-product-control-gbs-at-standard-chartered-india-4500105583": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5229,11 +5218,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/financial-planning-and-analysis-analyst-at-fincor-4500976031": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-enago-4499940882": {
    "id": "finance",
@@ -5454,11 +5438,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/portfolio-management-analyst-at-pipraiser-4500370995": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/financial-planning-analyst-chartered-accountant-fpa-fpna-at-auditics-private-limited-4501457284": {
    "id": "finance",
