@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 15 Dec, 14:55** (UK time) · **1078 open roles** at 577 firms · the radar checks every board about once an hour.
+Updated **Tue 15 Dec, 15:51** (UK time) · **1077 open roles** at 576 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 15 Dec, 14:44** · hourly scan · checked 100 boards · **1 new role**
+**Tue 15 Dec, 15:41** · hourly scan · checked 100 boards · **0 new roles**
 
-### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-15 | [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950) | SMBC Group | Mumbai, Maharashtra, India |
+Nothing new this time. The last scan that found something was **Tue 15 Dec, 14:44** (1: Credit 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -32,7 +28,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950) · SMBC Group · Mumbai, Maharashtra, India · posted 2026-12-15
 2. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-werize-4501216426) · WeRize · Bengaluru, Karnataka, India · posted 2026-12-14
 
-**Equity CV** (74 matching)
+**Equity CV** (73 matching)
 
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4500722406) · Intellectual Capital HR Consulting Pvt. Ltd. · Mumbai, Maharashtra, India · posted 2026-12-15
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-goodluck-capital-4499935767) · Goodluck Capital · West Bengal, India · posted 2026-12-15
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 15 December
+
+<sub>Nothing new at: 15:41</sub>
 
 <details>
 <summary><b>14:44</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -1667,20 +1665,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>15:41</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-08 | [Associate – Global Equity Research (Mumbai-Based)](https://www.linkedin.com/jobs/view/associate-%E2%80%93-global-equity-research-mumbai-based-4497447331) | BayFort Capital | Mumbai Metropolitan Region |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (466)](#finance-fpa-cv-466) · [Credit (244)](#credit-cv-244) · [Equity (83)](#equity-cv-83) · [Investment (125)](#investment-ib--pe-cv-125) · [Consulting (41)](#consulting-cv-41) · [Real Estate (25)](#real-estate-cv-25) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (466)](#finance-fpa-cv-466) · [Credit (244)](#credit-cv-244) · [Equity (82)](#equity-cv-82) · [Investment (125)](#investment-ib--pe-cv-125) · [Consulting (41)](#consulting-cv-41) · [Real Estate (25)](#real-estate-cv-25) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
 ### Finance (FP&A) CV: 466
 
@@ -2402,7 +2389,7 @@ Everything matched so far, newest first within each CV: [Finance (466)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 83
+### Equity CV: 82
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2430,7 +2417,6 @@ Everything matched so far, newest first within each CV: [Finance (466)](#finance
 | 2026-12-08 | [Associate – Global Equity Research (Mumbai-Based)](https://www.linkedin.com/jobs/view/associate-%E2%80%93-global-equity-research-mumbai-based-4497447331) | BayFort Capital | Mumbai Metropolitan Region |
 | 2026-12-08 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-holland-advisors-4499816586) | Holland Advisors | Delhi, India |
 | 2026-12-08 | [Startup Investment Analyst](https://www.linkedin.com/jobs/view/startup-investment-analyst-at-jindagi-live-angel-fund-4499833817) | Jindagi Live Angel Fund | Gurgaon, Haryana, India |
-| 2026-12-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-darkhorsestocks-4496441081) | DARKHORSESTOCKS | India |
 | 2026-12-07 | [Research Associate - Internet](https://www.linkedin.com/jobs/view/research-associate-internet-at-emkay-global-financial-services-ltd-4496448775) | Emkay Global Financial Services Ltd | Mumbai Metropolitan Region |
 | 2026-12-07 | [Research Associate](https://www.linkedin.com/jobs/view/research-associate-at-hsbc-4499262263) | HSBC | Mumbai, Maharashtra, India |
 | 2026-12-06 | [Finance research analyst](https://www.linkedin.com/jobs/view/finance-research-analyst-at-incline-rise-4498007325) | Incline Rise | Delhi, India |
@@ -2803,10 +2789,11 @@ Everything matched so far, newest first within each CV: [Finance (466)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>162 roles taken off the list because the firm closed the posting</summary>
+<summary>160 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 15 Dec, 15:49 | Equity Research Analyst | DARKHORSESTOCKS |
 | Tue 15 Dec, 14:47 | FP&A Analyst | Alstom |
 | Tue 15 Dec, 13:51 | Investment Banking Analyst | Pune Angels Network |
 | Tue 15 Dec, 13:48 | Credit Analyst | A R A J & Associates LLP |
@@ -2966,8 +2953,5 @@ Everything matched so far, newest first within each CV: [Finance (466)](#finance
 | Tue 8 Dec, 17:50 | Quantitative Research Specialist | AAA Global |
 | Tue 8 Dec, 17:09 | Accountants Executive | Dawn & Dusk Advisors |
 | Tue 8 Dec, 17:09 | Chartered Accountant - Fresher for Valuation & vCFO | Kretha Sphere Advisors LLP |
-| Tue 8 Dec, 15:48 | Chartered Accountant | Wealthy |
-| Tue 8 Dec, 15:48 | Research Analyst (Stock Broking) | Gretex Share Broking Limited |
-| Tue 8 Dec, 15:48 | Credit Analyst | JuicyScore |
 
 </details>
