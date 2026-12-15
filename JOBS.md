@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 15 Dec, 12:53** (UK time) · **1073 open roles** at 578 firms · the radar checks every board about once an hour.
+Updated **Tue 15 Dec, 13:56** (UK time) · **1078 open roles** at 577 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,46 +10,56 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 15 Dec, 12:43** · hourly scan · checked 100 boards · **3 new roles**
+**Tue 15 Dec, 13:44** · hourly scan · checked 100 boards · **8 new roles**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-15 | [Treasury Assistant](https://www.linkedin.com/jobs/view/treasury-assistant-at-mafatlal-industries-limited-4500718633) | Mafatlal Industries Limited | Mumbai, Maharashtra, India |
-| 2026-12-15 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-achchhe-padosi-good-neighbors-bharat-4501424433) | Achchhe Padosi | South Delhi, Delhi, India |
-
-### Real Estate CV: 1
+### Finance (FP&A) CV: 5
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-15 | [Real Estate Portfolio Analyst](https://www.linkedin.com/jobs/view/real-estate-portfolio-analyst-at-medline-4500392840) | Medline | Pune Division, Maharashtra, India |
+| 2026-12-15 | [Financial Planning & Analysis Executive (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analysis-executive-fp-a-at-hireflexperts-4502670343) | HireFlexperts | Pune/Pimpri-Chinchwad Area |
+| 2026-12-15 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Pegasus-2-Plot-A-8A-Noida-UP/Specialist---F-A---FP-A-4B_JR10041098) | Genpact | 1401-G-India: Pegasus 2, Plot A 8A, Noida, UP |
+| 2026-12-15 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Pegasus-2-Plot-A-8A-Noida-UP/Specialist---F-A---FP-A-4B_JR10041091) | Genpact | 1401-G-India: Pegasus 2, Plot A 8A, Noida, UP |
+| 2026-12-15 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Pegasus-2-Plot-A-8A-Noida-UP/Specialist---F-A---FP-A-4B_JR10041090) | Genpact | 1401-G-India: Pegasus 2, Plot A 8A, Noida, UP |
+| 2026-12-15 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Pegasus-2-Plot-A-8A-Noida-UP/Specialist---F-A---FP-A-4B_JR10041089) | Genpact | 1401-G-India: Pegasus 2, Plot A 8A, Noida, UP |
+
+### Equity CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-15 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4500722406) | Intellectual Capital HR Consulting Pvt. Ltd. | Mumbai, Maharashtra, India |
+| 2026-12-15 | [Equity Research Associate(Institutional)](https://www.linkedin.com/jobs/view/equity-research-associate-institutional-at-hdfc-securities-4500728338) | HDFC securities | Mumbai, Maharashtra, India |
+
+### Consulting CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| — | [Consultant / Anaplan / Mumbai / Finance Transformation / Business Finance](https://southasiacareers.deloitte.com/job/Mumbai-Consultant-Anaplan-Mumbai-Finance-Transformation-Business-Finance/62372544/) | Deloitte India | Mumbai |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (313 matching)
+**Finance (FP&A) CV** (318 matching)
 
 1. [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) · S N & Co. · Mumbai, Maharashtra, India · posted 2026-12-14
-2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683) · dentsu · Bengaluru, Karnataka, India · posted 2026-12-11
+2. [Financial Planning & Analysis Executive (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analysis-executive-fp-a-at-hireflexperts-4502670343) · HireFlexperts · Pune/Pimpri-Chinchwad Area · posted 2026-12-15
 
-**Credit CV** (147 matching)
+**Credit CV** (146 matching)
 
 1. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-werize-4501216426) · WeRize · Bengaluru, Karnataka, India · posted 2026-12-14
 2. [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-workafy-4501297937) · Workafy · India · posted 2026-12-15
 
-**Equity CV** (72 matching)
+**Equity CV** (74 matching)
 
-1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-goodluck-capital-4499935767) · Goodluck Capital · West Bengal, India · posted 2026-12-15
-2. [Sector Analyst, India Equity Research [Industrials, Metals and Energy]](https://www.linkedin.com/jobs/view/sector-analyst-india-equity-research-industrials-metals-and-energy-at-third-bridge-group-4500130134) · Third Bridge Group · Mumbai, Maharashtra, India · posted 2026-12-11
+1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4500722406) · Intellectual Capital HR Consulting Pvt. Ltd. · Mumbai, Maharashtra, India · posted 2026-12-15
+2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-goodluck-capital-4499935767) · Goodluck Capital · West Bengal, India · posted 2026-12-15
 
-**Investment (IB / PE) CV** (81 matching)
+**Investment (IB / PE) CV** (80 matching)
 
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-vinz-civilz-4501427845) · VINZ CIVILZ · Coimbatore, Tamil Nadu, India · posted 2026-12-15
 
-**Consulting CV** (36 matching)
+**Consulting CV** (37 matching)
 
 1. [Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268549) · Kotak Mahindra Bank · Mumbai, Maharashtra, India · posted 2026-12-04
 2. [Vulnerability Management Consultant-Consultant-MFT-KGS CH](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052819) · KPMG India · Bangalore, Karnataka, India · posted 2026-12-14
@@ -69,6 +79,34 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 15 December
+
+<details>
+<summary><b>13:44</b> · hourly scan · <b>8 new</b> → Finance 5 · Equity 2 · Consulting 1</summary>
+
+#### Finance (FP&A) CV: 5
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-15 | [Financial Planning & Analysis Executive (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analysis-executive-fp-a-at-hireflexperts-4502670343) | HireFlexperts | Pune/Pimpri-Chinchwad Area |
+| 2026-12-15 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Pegasus-2-Plot-A-8A-Noida-UP/Specialist---F-A---FP-A-4B_JR10041098) | Genpact | 1401-G-India: Pegasus 2, Plot A 8A, Noida, UP |
+| 2026-12-15 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Pegasus-2-Plot-A-8A-Noida-UP/Specialist---F-A---FP-A-4B_JR10041091) | Genpact | 1401-G-India: Pegasus 2, Plot A 8A, Noida, UP |
+| 2026-12-15 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Pegasus-2-Plot-A-8A-Noida-UP/Specialist---F-A---FP-A-4B_JR10041090) | Genpact | 1401-G-India: Pegasus 2, Plot A 8A, Noida, UP |
+| 2026-12-15 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Pegasus-2-Plot-A-8A-Noida-UP/Specialist---F-A---FP-A-4B_JR10041089) | Genpact | 1401-G-India: Pegasus 2, Plot A 8A, Noida, UP |
+
+#### Equity CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-15 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4500722406) | Intellectual Capital HR Consulting Pvt. Ltd. | Mumbai, Maharashtra, India |
+| 2026-12-15 | [Equity Research Associate(Institutional)](https://www.linkedin.com/jobs/view/equity-research-associate-institutional-at-hdfc-securities-4500728338) | HDFC securities | Mumbai, Maharashtra, India |
+
+#### Consulting CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| — | [Consultant / Anaplan / Mumbai / Finance Transformation / Business Finance](https://southasiacareers.deloitte.com/job/Mumbai-Consultant-Anaplan-Mumbai-Finance-Transformation-Business-Finance/62372544/) | Deloitte India | Mumbai |
+
+</details>
 
 <details>
 <summary><b>12:43</b> · hourly scan · <b>3 new</b> → Finance 2 · Real Estate 1</summary>
@@ -421,13 +459,12 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>11:41</b> · hourly scan · <b>5 new</b> → Finance 2 · Equity 1 · Investment 2</summary>
+<summary><b>11:41</b> · hourly scan · <b>4 new</b> → Finance 1 · Equity 1 · Investment 2</summary>
 
-#### Finance (FP&A) CV: 2
+#### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-14 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-cond%C3%A9-nast-india-4501953083) | Condé Nast India | Bengaluru, Karnataka, India |
 | 2026-12-14 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-project-aamhi-4499969443) | Project Aamhi | Pune, Maharashtra, India |
 
 #### Equity CV: 1
@@ -442,6 +479,8 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|
 | 2026-12-14 | [Mergers and Acquisitions Associate](https://www.linkedin.com/jobs/view/mergers-and-acquisitions-associate-at-elchemy-4499973211) | Elchemy | Mumbai, Maharashtra, India |
 | 2026-12-14 | [TM-Asset Mgmt Capital Markets](https://www.linkedin.com/jobs/view/tm-asset-mgmt-capital-markets-at-cognizant-4500970727) | Cognizant | Hyderabad, Telangana, India |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1670,28 +1709,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>13:44</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-08 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-The-Square-4th-Floor-Andheri-East-Mumbai/Specialist---F-A---FP-A-4B_JR10039933) | Genpact | 1401-GIPL: The Square, 4th Floor, Andheri East, Mu |
-| 2026-12-08 | [Advanced Specialist, Controlling (Finance Business Partner)](https://www.linkedin.com/jobs/view/advanced-specialist-controlling-finance-business-partner-at-harman-india-4497441037) | HARMAN India | Bengaluru, Karnataka, India |
-
-<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (463)](#finance-fpa-cv-463) · [Credit (244)](#credit-cv-244) · [Equity (81)](#equity-cv-81) · [Investment (126)](#investment-ib--pe-cv-126) · [Consulting (40)](#consulting-cv-40) · [Real Estate (25)](#real-estate-cv-25) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (467)](#finance-fpa-cv-467) · [Credit (243)](#credit-cv-243) · [Equity (83)](#equity-cv-83) · [Investment (125)](#investment-ib--pe-cv-125) · [Consulting (41)](#consulting-cv-41) · [Real Estate (25)](#real-estate-cv-25) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
-### Finance (FP&A) CV: 463
+### Finance (FP&A) CV: 467
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-15 | [Financial Planning & Analysis Executive (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analysis-executive-fp-a-at-hireflexperts-4502670343) | HireFlexperts | Pune/Pimpri-Chinchwad Area |
 | 2026-12-15 | [Financial Analyst - Charted Accountant, Financial Modelling, Fp and](https://www.linkedin.com/jobs/view/financial-analyst-charted-accountant-financial-modelling-fp-and-at-acura-solutions-ltd-4501452381) | ACURA SOLUTIONS LTD | Navi Mumbai, Maharashtra, India |
 | 2026-12-15 | [Financial Planning Analyst - Chartered Accountant, FPA, Fpna](https://www.linkedin.com/jobs/view/financial-planning-analyst-chartered-accountant-fpa-fpna-at-auditics-private-limited-4501457284) | Auditics Private Limited | Chennai, Tamil Nadu, India |
 | 2026-12-15 | [Financial Analyst 4](https://www.linkedin.com/jobs/view/financial-analyst-4-at-oracle-4500379327) | Oracle | Bengaluru, Karnataka, India |
@@ -1701,6 +1727,10 @@ Everything matched so far, newest first within each CV: [Finance (463)](#finance
 | 2026-12-15 | [Treasury Assistant](https://www.linkedin.com/jobs/view/treasury-assistant-at-mafatlal-industries-limited-4500718633) | Mafatlal Industries Limited | Mumbai, Maharashtra, India |
 | 2026-12-15 | [Assistant Accountant [T500-31552]](https://www.linkedin.com/jobs/view/assistant-accountant-t500-31552-at-talent500-4502611961) | Talent500 | Hyderabad, Telangana, India |
 | 2026-12-15 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-achchhe-padosi-good-neighbors-bharat-4501424433) | Achchhe Padosi | South Delhi, Delhi, India |
+| 2026-12-15 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Pegasus-2-Plot-A-8A-Noida-UP/Specialist---F-A---FP-A-4B_JR10041098) | Genpact | 1401-G-India: Pegasus 2, Plot A 8A, Noida, UP |
+| 2026-12-15 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Pegasus-2-Plot-A-8A-Noida-UP/Specialist---F-A---FP-A-4B_JR10041091) | Genpact | 1401-G-India: Pegasus 2, Plot A 8A, Noida, UP |
+| 2026-12-15 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Pegasus-2-Plot-A-8A-Noida-UP/Specialist---F-A---FP-A-4B_JR10041090) | Genpact | 1401-G-India: Pegasus 2, Plot A 8A, Noida, UP |
+| 2026-12-15 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Pegasus-2-Plot-A-8A-Noida-UP/Specialist---F-A---FP-A-4B_JR10041089) | Genpact | 1401-G-India: Pegasus 2, Plot A 8A, Noida, UP |
 | 2026-12-15 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-the-global-institute-for-health-and-human-rights-4502600150) | The Global Institute for Health and Human Rights | Yachuli, Arunachal Pradesh, India |
 | 2026-12-15 | [Treasury Services End-to-End Implementation Specialist](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210816622) | JPMorgan Chase | Bengaluru, Karnataka, India |
 | 2026-12-14 | [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) | S N & Co. | Mumbai, Maharashtra, India |
@@ -1711,7 +1741,6 @@ Everything matched so far, newest first within each CV: [Finance (463)](#finance
 | 2026-12-14 | [Financial Planning and Analysis Analyst](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-analyst-at-fincor-4500976031) | Fincor | Chandigarh, India |
 | 2026-12-14 | [Financial Analyst /Associate (CA Inter/CFA)-Jasola, Delhi](https://www.linkedin.com/jobs/view/financial-analyst-associate-ca-inter-cfa-jasola-delhi-4500968173) | Inversion Advisory Services Private Limited | Delhi, India |
 | 2026-12-14 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-gates-corporation-4499954951) | Gates Corporation | Gurugram, Haryana, India |
-| 2026-12-14 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-cond%C3%A9-nast-india-4501953083) | Condé Nast India | Bengaluru, Karnataka, India |
 | 2026-12-14 | [Financial Analyst 1](https://www.linkedin.com/jobs/view/financial-analyst-1-at-hp-4502200602) | HP | Bengaluru, Karnataka, India |
 | 2026-12-14 | [Finance Analyst-R2R](https://www.linkedin.com/jobs/view/finance-analyst-r2r-at-cond%C3%A9-nast-india-4501953083) | Condé Nast India | Bengaluru, Karnataka, India |
 | 2026-12-14 | [Associate, Financial Planning & Analysis](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/84700) | BNY | Pune, MH, India · Hybrid |
@@ -2156,7 +2185,7 @@ Everything matched so far, newest first within each CV: [Finance (463)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 244
+### Credit CV: 243
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2198,7 +2227,6 @@ Everything matched so far, newest first within each CV: [Finance (463)](#finance
 | 2026-12-09 | [Credit & Collections Analyst_ Night Shift](https://www.linkedin.com/jobs/view/credit-collections-analyst-night-shift-at-oracle-4499362141) | Oracle | Bengaluru, Karnataka, India |
 | 2026-12-09 | [Counterparty Risk Officer](https://www.linkedin.com/jobs/view/counterparty-risk-officer-at-bnp-paribas-4500406867) | BNP Paribas | Bengaluru, Karnataka, India |
 | 2026-12-08 | [Counterparty Market Risk - Risk Analyst](https://www.linkedin.com/jobs/view/counterparty-market-risk-risk-analyst-at-ubs-4498669801) | UBS | Pune Division, Maharashtra, India |
-| 2026-12-08 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-a-r-a-j-associates-llp-4497414208) | A R A J & Associates LLP | Delhi, India |
 | 2026-12-08 | [Credit Monitoring Executive_Comm. Bank HO & Support-Credit Monitoring Group_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279174) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | 2026-12-08 | [External Reporting Controllers - Market Risk Associate](https://www.linkedin.com/jobs/view/external-reporting-controllers-market-risk-associate-at-jpmorganchase-4490184702) | JPMorganChase | Bengaluru, Karnataka, India |
 | 2026-12-08 | [Debt Syndication Analyst](https://www.linkedin.com/jobs/view/debt-syndication-analyst-at-misha-capital-4498406494) | Misha Capital | Delhi, India |
@@ -2405,11 +2433,13 @@ Everything matched so far, newest first within each CV: [Finance (463)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 81
+### Equity CV: 83
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-15 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4500722406) | Intellectual Capital HR Consulting Pvt. Ltd. | Mumbai, Maharashtra, India |
 | 2026-12-15 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-goodluck-capital-4499935767) | Goodluck Capital | West Bengal, India |
+| 2026-12-15 | [Equity Research Associate(Institutional)](https://www.linkedin.com/jobs/view/equity-research-associate-institutional-at-hdfc-securities-4500728338) | HDFC securities | Mumbai, Maharashtra, India |
 | 2026-12-15 | [AI Research Analyst](https://careers.hcltech.com/job/AI-Research-Analyst/205436-en_US) | HCLTech |  |
 | 2026-12-15 | [Research Associate- NISM Fresher](https://www.linkedin.com/jobs/view/research-associate-nism-fresher-at-rmoney-4501422626) | RMoney | Agra, Uttar Pradesh, India |
 | 2026-12-14 | [Equity Portfolio Analyst - Equity Research](https://www.linkedin.com/jobs/view/equity-portfolio-analyst-equity-research-at-fidelity-investments-4502245318) | Fidelity Investments | Bengaluru East, Karnataka, India |
@@ -2491,7 +2521,7 @@ Everything matched so far, newest first within each CV: [Finance (463)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 126
+### Investment (IB / PE) CV: 125
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2519,7 +2549,6 @@ Everything matched so far, newest first within each CV: [Finance (463)](#finance
 | 2026-12-08 | [Land & Building Valuation](https://www.linkedin.com/jobs/view/land-building-valuation-4496882522) | SAPIENT SERVICES PRIVATE LIMITED | Delhi, India |
 | 2026-12-08 | [Investment Associate, Private Capital](https://www.linkedin.com/jobs/view/investment-associate-private-capital-at-ontario-teachers-%E2%80%8B-pension-plan-4499803755) | Ontario Teachers' Pension Plan | Mumbai Metropolitan Region |
 | 2026-12-07 | [EYP-M&A Deals-Advance Analyst](https://www.linkedin.com/jobs/view/eyp-m-a-deals-advance-analyst-at-ey-4498460887) | EY | Pune City, Maharashtra, India |
-| 2026-12-07 | [Investment Banking Analyst](https://www.linkedin.com/jobs/view/investment-banking-analyst-at-pune-angels-network-4496441663) | Pune Angels Network | Pune District, Maharashtra, India |
 | 2026-12-07 | [Consultant, Portfolio Valuation](https://www.linkedin.com/jobs/view/consultant-portfolio-valuation-at-kroll-4496803136) | Kroll | Mumbai Metropolitan Region |
 | 2026-12-07 | [Alternatives Fund Accountant (Hedge Funds/ Private Equity)](https://www.linkedin.com/jobs/view/alternatives-fund-accountant-hedge-funds-private-equity-at-ss-c-technologies-4499244366) | SS&C Technologies | Gurgaon, Haryana, India |
 | 2026-12-07 | [Investment Associate/Analyst](https://www.linkedin.com/jobs/view/investment-associate-analyst-at-satguru-builders-4496443391) | SATGURU BUILDERS | Bandra, Maharashtra, India |
@@ -2622,10 +2651,11 @@ Everything matched so far, newest first within each CV: [Finance (463)](#finance
 | 2026-11-07 | [Consultant, Valuation Services](https://www.linkedin.com/jobs/view/consultant-valuation-services-at-kroll-4469776072) | Kroll | Mumbai Metropolitan Region |
 | — | [Associate/Senior Associate, Private Equity Capital Solutions (Based in New York)](https://jobs.temasek.com.sg/job/New-York-AssociateSenior-Associate%2C-Private-Equity-Capital-Solutions-%28Based-in-New-York%29-NY-10152/1374510657/) | Temasek |  |
 
-### Consulting CV: 40
+### Consulting CV: 41
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| — | [Consultant / Anaplan / Mumbai / Finance Transformation / Business Finance](https://southasiacareers.deloitte.com/job/Mumbai-Consultant-Anaplan-Mumbai-Finance-Transformation-Business-Finance/62372544/) | Deloitte India | Mumbai |
 | 2026-12-14 | [Vulnerability Management Consultant-Consultant-MFT-KGS CH](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052819) | KPMG India | Bangalore, Karnataka, India |
 | — | [Consultant / Oracle EPM: All / Across Locations / Finance Transformation / Business Finance](https://southasiacareers.deloitte.com/job/Ahmedabad-Consultant-Oracle-EPM-All-Across-Locations-Finance-Transformation-Business-Finance/62342744/) | Deloitte India | Ahmedabad |
 | — | [Consultant / GBS Strategy & Ops / Mumbai / Finance Transformation / Global Business Services](https://southasiacareers.deloitte.com/job/Mumbai-Consultant-GBS-Strategy-&-Ops-Mumbai-Finance-Transformation-Global-Business-Services/62274244/) | Deloitte India | Mumbai |
@@ -2804,10 +2834,13 @@ Everything matched so far, newest first within each CV: [Finance (463)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>160 roles taken off the list because the firm closed the posting</summary>
+<summary>161 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 15 Dec, 13:51 | Investment Banking Analyst | Pune Angels Network |
+| Tue 15 Dec, 13:48 | Credit Analyst | A R A J & Associates LLP |
+| Tue 15 Dec, 13:45 | Financial Analyst | Condé Nast India |
 | Tue 15 Dec, 12:46 | Fund Accounting | Artech |
 | Tue 15 Dec, 11:42 | Credit Analyst_SUPPORT SERVICES_0140_1314_1062713 | Kotak Mahindra Bank |
 | Tue 15 Dec, 08:43 | Financial Analyst U.S Operations | Alviras Solutions Pvt Ltd |
@@ -2966,7 +2999,5 @@ Everything matched so far, newest first within each CV: [Finance (463)](#finance
 | Tue 8 Dec, 15:48 | Chartered Accountant | Wealthy |
 | Tue 8 Dec, 15:48 | Research Analyst (Stock Broking) | Gretex Share Broking Limited |
 | Tue 8 Dec, 15:48 | Credit Analyst | JuicyScore |
-| Tue 8 Dec, 13:48 | Financial Planning and Analysis Specialist | Matrimony.com Limited |
-| Tue 8 Dec, 13:46 | Equity Research Analyst - Small-Cap, Mid-Cap & Pre-IPO | Risk Inn |
 
 </details>

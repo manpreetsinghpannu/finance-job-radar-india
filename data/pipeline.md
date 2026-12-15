@@ -1845,4 +1845,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/treasury-assistant-at-mafatlal-industries-limited-4500718633 | Mafatlal Industries Limited | Treasury Assistant | Mumbai, Maharashtra, India | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/real-estate-portfolio-analyst-at-medline-4500392840 | Medline | Real Estate Portfolio Analyst | Pune Division, Maharashtra, India | posted: 2026-12-15 | note: via LinkedIn
 
+- [ ] https://southasiacareers.deloitte.com/job/Mumbai-Consultant-Anaplan-Mumbai-Finance-Transformation-Business-Finance/62372544/ | Deloitte India | Consultant / Anaplan / Mumbai / Finance Transformation / Business Finance | Mumbai
+- [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Pegasus-2-Plot-A-8A-Noida-UP/Specialist---F-A---FP-A-4B_JR10041098 | Genpact | Specialist - F&A - FP&A 4B | 1401-G-India: Pegasus 2, Plot A 8A, Noida, UP | posted: 2026-12-15
+- [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Pegasus-2-Plot-A-8A-Noida-UP/Specialist---F-A---FP-A-4B_JR10041091 | Genpact | Specialist - F&A - FP&A 4B | 1401-G-India: Pegasus 2, Plot A 8A, Noida, UP | posted: 2026-12-15
+- [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Pegasus-2-Plot-A-8A-Noida-UP/Specialist---F-A---FP-A-4B_JR10041090 | Genpact | Specialist - F&A - FP&A 4B | 1401-G-India: Pegasus 2, Plot A 8A, Noida, UP | posted: 2026-12-15
+- [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Pegasus-2-Plot-A-8A-Noida-UP/Specialist---F-A---FP-A-4B_JR10041089 | Genpact | Specialist - F&A - FP&A 4B | 1401-G-India: Pegasus 2, Plot A 8A, Noida, UP | posted: 2026-12-15
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analysis-executive-fp-a-at-hireflexperts-4502670343 | HireFlexperts | Financial Planning & Analysis Executive (FP&A) | Pune/Pimpri-Chinchwad Area | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4500722406 | Intellectual Capital HR Consulting Pvt. Ltd. | Equity Research Analyst | Mumbai, Maharashtra, India | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-associate-institutional-at-hdfc-securities-4500728338 | HDFC securities | Equity Research Associate(Institutional) | Mumbai, Maharashtra, India | posted: 2026-12-15 | note: via LinkedIn
+
 ## Processed
