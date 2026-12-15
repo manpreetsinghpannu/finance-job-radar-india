@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T08:53:29.314Z",
+ "generated_at": "2026-12-15T09:53:04.566Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 144,
+   "matching": 146,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 68,
+   "matching": 69,
    "picks": [
     {
      "title": "Sector Analyst, India Equity Research [Industrials, Metals and Energy]",
@@ -5559,6 +5559,21 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 18
+  },
+  "https://careers.hcltech.com/job/AI-Research-Analyst/205436-en_US": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/credit-analyst-at-india-shelter-finance-corporation-ltd-4501446876": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/liquidity-risk-at-unity-small-finance-bank-4500701192": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 9
   }
  }
 }

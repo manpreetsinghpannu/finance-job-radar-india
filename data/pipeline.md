@@ -1830,4 +1830,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-prs-at-haleon-4501430665 | Haleon | Finance Business Partner - PRS | Gurgaon, Haryana, India | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-credflow-4500375992 | CredFlow | Credit Analyst | Noida, Uttar Pradesh, India | posted: 2026-12-15 | note: via LinkedIn
 
+- [ ] https://careers.hcltech.com/job/AI-Research-Analyst/205436-en_US | HCLTech | AI Research Analyst | posted: 2026-12-15
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-india-shelter-finance-corporation-ltd-4501446876 | India Shelter Finance Corporation Ltd | Credit Analyst | Gurugram, Haryana, India | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/liquidity-risk-at-unity-small-finance-bank-4500701192 | Unity Small Finance Bank | Liquidity Risk | Mumbai, Maharashtra, India | posted: 2026-12-15 | note: via LinkedIn
+
 ## Processed

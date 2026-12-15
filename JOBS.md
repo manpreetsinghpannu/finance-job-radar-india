@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 15 Dec, 08:53** (UK time) · **1062 open roles** at 572 firms · the radar checks every board about once an hour.
+Updated **Tue 15 Dec, 09:53** (UK time) · **1065 open roles** at 574 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,22 +10,20 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 15 Dec, 08:41** · hourly scan · checked 100 boards · **5 new roles**
+**Tue 15 Dec, 09:42** · hourly scan · checked 100 boards · **3 new roles**
 
-### Finance (FP&A) CV: 4
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-15 | [Financial Analyst - Charted Accountant, Financial Modelling, Fp and](https://www.linkedin.com/jobs/view/financial-analyst-charted-accountant-financial-modelling-fp-and-at-acura-solutions-ltd-4501452381) | ACURA SOLUTIONS LTD | Navi Mumbai, Maharashtra, India |
-| 2026-12-15 | [Financial Planning Analyst - Chartered Accountant, FPA, Fpna](https://www.linkedin.com/jobs/view/financial-planning-analyst-chartered-accountant-fpa-fpna-at-auditics-private-limited-4501457284) | Auditics Private Limited | Chennai, Tamil Nadu, India |
-| 2026-12-14 | [Finance Analyst-R2R](https://www.linkedin.com/jobs/view/finance-analyst-r2r-at-cond%C3%A9-nast-india-4501953083) | Condé Nast India | Bengaluru, Karnataka, India |
-| 2026-12-15 | [Finance Business Partner - PRS](https://www.linkedin.com/jobs/view/finance-business-partner-prs-at-haleon-4501430665) | Haleon | Gurgaon, Haryana, India |
-
-### Credit CV: 1
+### Credit CV: 2
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-15 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-credflow-4500375992) | CredFlow | Noida, Uttar Pradesh, India |
+| 2026-12-15 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-india-shelter-finance-corporation-ltd-4501446876) | India Shelter Finance Corporation Ltd | Gurugram, Haryana, India |
+| 2026-12-15 | [Liquidity Risk](https://www.linkedin.com/jobs/view/liquidity-risk-at-unity-small-finance-bank-4500701192) | Unity Small Finance Bank | Mumbai, Maharashtra, India |
+
+### Equity CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-15 | [AI Research Analyst](https://careers.hcltech.com/job/AI-Research-Analyst/205436-en_US) | HCLTech |  |
 
 ## Top picks for each CV
 
@@ -36,12 +34,12 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) · S N & Co. · Mumbai, Maharashtra, India · posted 2026-12-14
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683) · dentsu · Bengaluru, Karnataka, India · posted 2026-12-11
 
-**Credit CV** (144 matching)
+**Credit CV** (146 matching)
 
 1. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-werize-4501216426) · WeRize · Bengaluru, Karnataka, India · posted 2026-12-14
 2. [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-workafy-4501297937) · Workafy · India · posted 2026-12-15
 
-**Equity CV** (68 matching)
+**Equity CV** (69 matching)
 
 1. [Sector Analyst, India Equity Research [Industrials, Metals and Energy]](https://www.linkedin.com/jobs/view/sector-analyst-india-equity-research-industrials-metals-and-energy-at-third-bridge-group-4500130134) · Third Bridge Group · Mumbai, Maharashtra, India · posted 2026-12-11
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-truenova-investment-pvt-ltd-4499181747) · TRUENOVA INVESTMENT PVT LTD · Mumbai, Maharashtra, India · posted 2026-12-11
@@ -71,6 +69,24 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 15 December
+
+<details>
+<summary><b>09:42</b> · hourly scan · <b>3 new</b> → Credit 2 · Equity 1</summary>
+
+#### Credit CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-15 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-india-shelter-finance-corporation-ltd-4501446876) | India Shelter Finance Corporation Ltd | Gurugram, Haryana, India |
+| 2026-12-15 | [Liquidity Risk](https://www.linkedin.com/jobs/view/liquidity-risk-at-unity-small-finance-bank-4500701192) | Unity Small Finance Bank | Mumbai, Maharashtra, India |
+
+#### Equity CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-15 | [AI Research Analyst](https://careers.hcltech.com/job/AI-Research-Analyst/205436-en_US) | HCLTech |  |
+
+</details>
 
 <details>
 <summary><b>08:41</b> · hourly scan · <b>5 new</b> → Finance 4 · Credit 1</summary>
@@ -1683,11 +1699,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 10:42, 09:41, 09:03</sub>
+<sub>Nothing new at: 10:42</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (459)](#finance-fpa-cv-459) · [Credit (241)](#credit-cv-241) · [Equity (79)](#equity-cv-79) · [Investment (125)](#investment-ib--pe-cv-125) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (459)](#finance-fpa-cv-459) · [Credit (243)](#credit-cv-243) · [Equity (80)](#equity-cv-80) · [Investment (125)](#investment-ib--pe-cv-125) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
 ### Finance (FP&A) CV: 459
 
@@ -2153,14 +2169,16 @@ Everything matched so far, newest first within each CV: [Finance (459)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 241
+### Credit CV: 243
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-15 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-workafy-4501297937) | Workafy | India |
 | 2026-12-15 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-credflow-4500375992) | CredFlow | Noida, Uttar Pradesh, India |
+| 2026-12-15 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-india-shelter-finance-corporation-ltd-4501446876) | India Shelter Finance Corporation Ltd | Gurugram, Haryana, India |
 | 2026-12-15 | [Private Credit Fund Services](https://www.linkedin.com/jobs/view/private-credit-fund-services-at-macquarie-group-4500377382) | Macquarie Group | Gurugram, Haryana, India |
 | 2026-12-15 | [Team Member Associate - Credit Ratings](https://www.linkedin.com/jobs/view/team-member-associate-credit-ratings-at-adani-enterprises-limited-4501431734) | Adani Enterprises Limited | Ahmedabad, Gujarat, India |
+| 2026-12-15 | [Liquidity Risk](https://www.linkedin.com/jobs/view/liquidity-risk-at-unity-small-finance-bank-4500701192) | Unity Small Finance Bank | Mumbai, Maharashtra, India |
 | 2026-12-14 | [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-werize-4501216426) | WeRize | Bengaluru, Karnataka, India |
 | 2026-12-14 | [Credit Analyst - Noida // GyanDhan](https://www.linkedin.com/jobs/view/credit-analyst-noida-gyandhan-at-gyandhan-4500989080) | GyanDhan | Noida, Uttar Pradesh, India |
 | 2026-12-14 | [Credit Rating Analyst](https://www.linkedin.com/jobs/view/credit-rating-analyst-at-acer-credit-rating-pvt-ltd-4500974498) | ACER Credit Rating Pvt. Ltd. | Mumbai, Maharashtra, India |
@@ -2399,10 +2417,11 @@ Everything matched so far, newest first within each CV: [Finance (459)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 79
+### Equity CV: 80
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-15 | [AI Research Analyst](https://careers.hcltech.com/job/AI-Research-Analyst/205436-en_US) | HCLTech |  |
 | 2026-12-15 | [Research Associate- NISM Fresher](https://www.linkedin.com/jobs/view/research-associate-nism-fresher-at-rmoney-4501422626) | RMoney | Agra, Uttar Pradesh, India |
 | 2026-12-14 | [Equity Portfolio Analyst - Equity Research](https://www.linkedin.com/jobs/view/equity-portfolio-analyst-equity-research-at-fidelity-investments-4502245318) | Fidelity Investments | Bengaluru East, Karnataka, India |
 | 2026-12-14 | [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-kernwerk-capital-4499970116) | KERNWERK CAPITAL | Mumbai Metropolitan Region |
@@ -2794,7 +2813,7 @@ Everything matched so far, newest first within each CV: [Finance (459)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>160 roles taken off the list because the firm closed the posting</summary>
+<summary>159 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2957,6 +2976,5 @@ Everything matched so far, newest first within each CV: [Finance (459)](#finance
 | Tue 8 Dec, 13:48 | Financial Planning and Analysis Specialist | Matrimony.com Limited |
 | Tue 8 Dec, 13:46 | Equity Research Analyst - Small-Cap, Mid-Cap & Pre-IPO | Risk Inn |
 | Tue 8 Dec, 10:46 | Australian SMSF Accountant | Workpaper Solutions Pty Ltd |
-| Tue 8 Dec, 09:42 | Investment Banking Expert (Remote) | Crewlia |
 
 </details>
