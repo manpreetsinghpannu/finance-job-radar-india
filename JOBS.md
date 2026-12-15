@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 15 Dec, 06:52** (UK time) · **1055 open roles** at 569 firms · the radar checks every board about once an hour.
+Updated **Tue 15 Dec, 07:21** (UK time) · **1057 open roles** at 569 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,38 +10,36 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 15 Dec, 06:43** · hourly scan · checked 100 boards · **5 new roles**
+**Tue 15 Dec, 07:11** · hourly scan · checked 100 boards · **3 new roles**
 
-### Finance (FP&A) CV: 2
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-15 | [Financial Analyst 4](https://www.linkedin.com/jobs/view/financial-analyst-4-at-oracle-4500379327) | Oracle | Bengaluru, Karnataka, India |
-| 2026-12-15 | [Treasury Services End-to-End Implementation Specialist](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210816622) | JPMorgan Chase | Bengaluru, Karnataka, India |
+| 2026-12-15 | [Assistant Accountant [T500-31552]](https://www.linkedin.com/jobs/view/assistant-accountant-t500-31552-at-talent500-4502611961) | Talent500 | Hyderabad, Telangana, India |
 
 ### Credit CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-15 | [Private Credit Fund Services](https://www.linkedin.com/jobs/view/private-credit-fund-services-at-macquarie-group-4500377382) | Macquarie Group | Gurugram, Haryana, India |
+| 2026-12-15 | [Team Member Associate - Credit Ratings](https://www.linkedin.com/jobs/view/team-member-associate-credit-ratings-at-adani-enterprises-limited-4501431734) | Adani Enterprises Limited | Ahmedabad, Gujarat, India |
 
-### Investment (IB / PE) CV: 2
+### Real Estate CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-15 | [(Indore) Investment And Valuation Assosiate](https://www.linkedin.com/jobs/view/indore-investment-and-valuation-assosiate-at-hiteshi-infotech-pvt-ltd-4500380374) | Hiteshi Infotech Pvt. Ltd. | Indore, Madhya Pradesh, India |
-| 2026-12-15 | [Corporate Finance Specialist](https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-altkred-4500361919) | AltKred | Kolkata, West Bengal, India |
+| 2026-12-15 | [Asset Management MAS Business Management-Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210815784) | JPMorgan Chase | Mumbai, Maharashtra, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (305 matching)
+**Finance (FP&A) CV** (306 matching)
 
 1. [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) · S N & Co. · Mumbai, Maharashtra, India · posted 2026-12-14
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dentsu-4499796683) · dentsu · Bengaluru, Karnataka, India · posted 2026-12-11
 
-**Credit CV** (142 matching)
+**Credit CV** (143 matching)
 
 1. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-werize-4501216426) · WeRize · Bengaluru, Karnataka, India · posted 2026-12-14
 2. [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-workafy-4501297937) · Workafy · India · posted 2026-12-15
@@ -51,7 +49,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Sector Analyst, India Equity Research [Industrials, Metals and Energy]](https://www.linkedin.com/jobs/view/sector-analyst-india-equity-research-industrials-metals-and-energy-at-third-bridge-group-4500130134) · Third Bridge Group · Mumbai, Maharashtra, India · posted 2026-12-11
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-truenova-investment-pvt-ltd-4499181747) · TRUENOVA INVESTMENT PVT LTD · Mumbai, Maharashtra, India · posted 2026-12-11
 
-**Investment (IB / PE) CV** (81 matching)
+**Investment (IB / PE) CV** (80 matching)
 
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [EYP-M&A Deals-Advance Analyst](https://www.linkedin.com/jobs/view/eyp-m-a-deals-advance-analyst-at-ey-4498460887) · EY · Pune City, Maharashtra, India · posted 2026-12-07
@@ -78,7 +76,30 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Tuesday 15 December
 
 <details>
-<summary><b>06:43</b> · hourly scan · <b>5 new</b> → Finance 2 · Credit 1 · Investment 2</summary>
+<summary><b>07:11</b> · hourly scan · <b>3 new</b> → Finance 1 · Credit 1 · Real Estate 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-15 | [Assistant Accountant [T500-31552]](https://www.linkedin.com/jobs/view/assistant-accountant-t500-31552-at-talent500-4502611961) | Talent500 | Hyderabad, Telangana, India |
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-15 | [Team Member Associate - Credit Ratings](https://www.linkedin.com/jobs/view/team-member-associate-credit-ratings-at-adani-enterprises-limited-4501431734) | Adani Enterprises Limited | Ahmedabad, Gujarat, India |
+
+#### Real Estate CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-15 | [Asset Management MAS Business Management-Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210815784) | JPMorgan Chase | Mumbai, Maharashtra, India |
+
+</details>
+
+<details>
+<summary><b>06:43</b> · hourly scan · <b>4 new</b> → Finance 2 · Credit 1 · Investment 1</summary>
 
 #### Finance (FP&A) CV: 2
 
@@ -93,12 +114,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|
 | 2026-12-15 | [Private Credit Fund Services](https://www.linkedin.com/jobs/view/private-credit-fund-services-at-macquarie-group-4500377382) | Macquarie Group | Gurugram, Haryana, India |
 
-#### Investment (IB / PE) CV: 2
+#### Investment (IB / PE) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-15 | [(Indore) Investment And Valuation Assosiate](https://www.linkedin.com/jobs/view/indore-investment-and-valuation-assosiate-at-hiteshi-infotech-pvt-ltd-4500380374) | Hiteshi Infotech Pvt. Ltd. | Indore, Madhya Pradesh, India |
 | 2026-12-15 | [Corporate Finance Specialist](https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-altkred-4500361919) | AltKred | Kolkata, West Bengal, India |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1656,13 +1678,14 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (455)](#finance-fpa-cv-455) · [Credit (239)](#credit-cv-239) · [Equity (79)](#equity-cv-79) · [Investment (126)](#investment-ib--pe-cv-126) · [Consulting (40)](#consulting-cv-40) · [Real Estate (23)](#real-estate-cv-23) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (456)](#finance-fpa-cv-456) · [Credit (240)](#credit-cv-240) · [Equity (79)](#equity-cv-79) · [Investment (125)](#investment-ib--pe-cv-125) · [Consulting (40)](#consulting-cv-40) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
-### Finance (FP&A) CV: 455
+### Finance (FP&A) CV: 456
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-15 | [Financial Analyst 4](https://www.linkedin.com/jobs/view/financial-analyst-4-at-oracle-4500379327) | Oracle | Bengaluru, Karnataka, India |
+| 2026-12-15 | [Assistant Accountant [T500-31552]](https://www.linkedin.com/jobs/view/assistant-accountant-t500-31552-at-talent500-4502611961) | Talent500 | Hyderabad, Telangana, India |
 | 2026-12-15 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-the-global-institute-for-health-and-human-rights-4502600150) | The Global Institute for Health and Human Rights | Yachuli, Arunachal Pradesh, India |
 | 2026-12-15 | [Treasury Services End-to-End Implementation Specialist](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210816622) | JPMorgan Chase | Bengaluru, Karnataka, India |
 | 2026-12-14 | [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) | S N & Co. | Mumbai, Maharashtra, India |
@@ -2118,12 +2141,13 @@ Everything matched so far, newest first within each CV: [Finance (455)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 239
+### Credit CV: 240
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-15 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-workafy-4501297937) | Workafy | India |
 | 2026-12-15 | [Private Credit Fund Services](https://www.linkedin.com/jobs/view/private-credit-fund-services-at-macquarie-group-4500377382) | Macquarie Group | Gurugram, Haryana, India |
+| 2026-12-15 | [Team Member Associate - Credit Ratings](https://www.linkedin.com/jobs/view/team-member-associate-credit-ratings-at-adani-enterprises-limited-4501431734) | Adani Enterprises Limited | Ahmedabad, Gujarat, India |
 | 2026-12-14 | [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-werize-4501216426) | WeRize | Bengaluru, Karnataka, India |
 | 2026-12-14 | [Credit Analyst - Noida // GyanDhan](https://www.linkedin.com/jobs/view/credit-analyst-noida-gyandhan-at-gyandhan-4500989080) | GyanDhan | Noida, Uttar Pradesh, India |
 | 2026-12-14 | [Credit Rating Analyst](https://www.linkedin.com/jobs/view/credit-rating-analyst-at-acer-credit-rating-pvt-ltd-4500974498) | ACER Credit Rating Pvt. Ltd. | Mumbai, Maharashtra, India |
@@ -2446,11 +2470,10 @@ Everything matched so far, newest first within each CV: [Finance (455)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 126
+### Investment (IB / PE) CV: 125
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-15 | [(Indore) Investment And Valuation Assosiate](https://www.linkedin.com/jobs/view/indore-investment-and-valuation-assosiate-at-hiteshi-infotech-pvt-ltd-4500380374) | Hiteshi Infotech Pvt. Ltd. | Indore, Madhya Pradesh, India |
 | 2026-12-15 | [Corporate Finance Specialist](https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-altkred-4500361919) | AltKred | Kolkata, West Bengal, India |
 | 2026-12-14 | [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) | PwC Acceleration Center India | Bengaluru East, Karnataka, India |
 | 2026-12-14 | [Mergers and Acquisitions Associate](https://www.linkedin.com/jobs/view/mergers-and-acquisitions-associate-at-elchemy-4499973211) | Elchemy | Mumbai, Maharashtra, India |
@@ -2622,10 +2645,11 @@ Everything matched so far, newest first within each CV: [Finance (455)](#finance
 | — | [Consultant / Anaplan / Kolkata / Finance Transformation / Business Finance](https://southasiacareers.deloitte.com/job/Kolkata-Consultant-Anaplan-Kolkata-Finance-Transformation-Business-Finance/61240244/) | Deloitte India | Kolkata |
 | — | [Consultant / Oracle - EPBCS / Pune / Finance Transformation / Business Finance](https://southasiacareers.deloitte.com/job/Pune-Consultant-Oracle-EPBCS-Pune-Finance-Transformation-Business-Finance/59463644/) | Deloitte India | Pune |
 
-### Real Estate CV: 23
+### Real Estate CV: 24
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-15 | [Asset Management MAS Business Management-Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210815784) | JPMorgan Chase | Mumbai, Maharashtra, India |
 | 2026-12-11 | [Financial Analyst - Real Estate (Asset Management)](https://www.linkedin.com/jobs/view/financial-analyst-real-estate-asset-management-at-rhc-india-4501374435) | RHC India | Ahmedabad, Gujarat, India |
 | 2026-12-10 | [Associate - Asset Management Data Vendor](https://www.linkedin.com/jobs/view/associate-asset-management-data-vendor-at-bnp-paribas-4498705879) | BNP Paribas | Mumbai, Maharashtra, India |
 | 2026-12-09 | [Real Estate Fund Accounting & Reporting](https://www.linkedin.com/jobs/view/real-estate-fund-accounting-reporting-at-deutsche-bank-4497937816) | Deutsche Bank | Bengaluru, Karnataka, India |
@@ -2756,10 +2780,11 @@ Everything matched so far, newest first within each CV: [Finance (455)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>159 roles taken off the list because the firm closed the posting</summary>
+<summary>160 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 15 Dec, 07:16 | (Indore) Investment And Valuation Assosiate | Hiteshi Infotech Pvt. Ltd. |
 | Tue 15 Dec, 05:43 | Financial Analyst – Research & Reporting | BCforward |
 | Tue 15 Dec, 02:44 | Finance Associate (UK/US Accounting) | Intent |
 | Tue 15 Dec, 02:43 | Pricing Analyst-4 | Target India |

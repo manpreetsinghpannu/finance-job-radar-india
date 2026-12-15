@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T06:52:10.118Z",
+ "generated_at": "2026-12-15T07:21:10.306Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 305,
+   "matching": 306,
    "picks": [
     {
      "title": "Chartered Accountant – FP&A / Business Finance / Commercial Finance",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 142,
+   "matching": 143,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 81,
+   "matching": 80,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -5515,14 +5515,24 @@
    "cv": "Finance (FP&A) CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/indore-investment-and-valuation-assosiate-at-hiteshi-infotech-pvt-ltd-4500380374": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/private-credit-fund-services-at-macquarie-group-4500377382": {
    "id": "credit",
    "cv": "Credit CV",
+   "score": 12
+  },
+  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210815784": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/team-member-associate-credit-ratings-at-adani-enterprises-limited-4501431734": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/assistant-accountant-t500-31552-at-talent500-4502611961": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
    "score": 12
   }
  }
