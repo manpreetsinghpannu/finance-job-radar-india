@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T10:49:44.272Z",
+ "generated_at": "2026-12-16T11:52:31.845Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 296,
+   "matching": 299,
    "picks": [
     {
      "title": "Chartered Accountant – FP&A / Business Finance / Commercial Finance",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 137,
+   "matching": 136,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -219,7 +219,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 45,
+   "matching": 47,
    "picks": [
     {
      "title": "Fund Analyst",
@@ -1988,11 +1988,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/fp-a-associate-at-baker-tilly-us-4483430829": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-fp-a-at-signify-4485325843": {
    "id": "finance",
@@ -5184,11 +5179,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/credit-rating-analyst-at-acer-credit-rating-pvt-ltd-4500974498": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 13
-  },
   "https://www.linkedin.com/jobs/view/investment-analyst-%E2%80%93-venture-capital-at-alphatron-capital-4500979153": {
    "id": "equity",
    "cv": "Equity CV",
@@ -5678,6 +5668,31 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
+  },
+  "https://visa.wd5.myworkdayjobs.com/visa/job/IN---Bengaluru-India/Finance-Analyst--Accounts-Receivable--Billing--Cash-Application--Pricing---3-5-years-_REF091527W": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://careers.idfcfirst.bank.in/global/en/job/P-238730/Trader-Fixed-Income-Derivatives": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Specialist---F-A---Treasury-4A_JR10041297": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 2
+  },
+  "https://www.linkedin.com/jobs/view/fund-accounting-supervisor-immediate-joiner-at-fundtec-4501155408": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/fund-accountant-at-brevan-howard-4503083160": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 14
   }
  }
 }

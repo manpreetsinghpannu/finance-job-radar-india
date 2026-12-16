@@ -1896,4 +1896,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/venture-capital-investment-banking-analyst-remote-at-crewlia-4503047636 | Crewlia | Venture Capital & Investment Banking Analyst (Remote) | India | posted: 2026-12-16 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-associate-at-thoughtfocus-4502104560 | ThoughtFocus | Finance Associate | Bengaluru, Karnataka, India | posted: 2026-12-16 | note: via LinkedIn
 
+- [ ] https://visa.wd5.myworkdayjobs.com/visa/job/IN---Bengaluru-India/Finance-Analyst--Accounts-Receivable--Billing--Cash-Application--Pricing---3-5-years-_REF091527W | Visa | Finance Analyst (Accounts Receivable, Billing, Cash Application, Pricing) (3-5 years) | IN - Bengaluru, India | posted: 2026-12-16
+- [ ] https://careers.idfcfirst.bank.in/global/en/job/P-238730/Trader-Fixed-Income-Derivatives | IDFC FIRST Bank | Trader-Fixed Income & Derivatives | Mumbai, Maharashtra, India | posted: 2026-12-16
+- [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Specialist---F-A---Treasury-4A_JR10041297 | Genpact | Specialist - F&A - Treasury 4A | 1401-G-India: GF, 2-4 , 22B, STPI, Gurgaon | posted: 2026-12-16
+- [ ] https://www.linkedin.com/jobs/view/fund-accounting-supervisor-immediate-joiner-at-fundtec-4501155408 | Fundtec | Fund Accounting Supervisor (Immediate Joiner) | Pune City, Maharashtra, India | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accountant-at-brevan-howard-4503083160 | Brevan Howard | Fund Accountant | Bengaluru East, Karnataka, India | posted: 2026-12-16 | note: via LinkedIn
+
 ## Processed
