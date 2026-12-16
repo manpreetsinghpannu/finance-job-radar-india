@@ -1883,4 +1883,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/chartered-accountant-4500399063 | Trikaya Wealth Advisors | Chartered Accountant | Raipur, Chhattisgarh, India | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-workafy-4501850984 | Workafy | Risk Analyst | India | posted: 2026-12-16 | note: via LinkedIn
 
+- [ ] https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Asset-Management_R8900-1 | Ares Management | Associate, Ares Asia - Asset Management | Mumbai, India
+- [ ] https://www.linkedin.com/jobs/view/4-technical-research-analyst-%E2%80%93-equity-futures-options-at-one-paper-4501878822 | One Paper | 4. Technical Research Analyst – Equity, Futures & Options | Bengaluru, Karnataka, India | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-at-omnicom-global-solutions-4503036856 | Omnicom Global Solutions | FP&A | Hyderabad, Telangana, India | posted: 2026-12-16 | note: via LinkedIn
+
 ## Processed
