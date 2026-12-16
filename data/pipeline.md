@@ -1878,4 +1878,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Chennai/Capital-Markets-Services-Analyst_AIOC-S01678957 | Accenture | Capital Markets Services Analyst | Chennai | posted: 2026-12-16
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-remote-at-crewlia-4503014631 | Crewlia | Financial Analyst (Remote) | India | posted: 2026-12-16 | note: via LinkedIn
 
+- [ ] https://spgi.wd5.myworkdayjobs.com/spgi_careers/job/Gurugram-Haryana/Research-Analyst---Low-Carbon-M-A_332890-2 | S&P Global | Research Analyst – Low-Carbon M&A | Gurugram, Haryana | posted: 2026-12-16
+- [ ] https://www.linkedin.com/jobs/view/m-a-investment-due-diligence-execution-associate-at-indigo-group-4501875802 | Indigo Group | M&A / Investment Due Diligence & Execution Associate | Mumbai Metropolitan Region | posted: 2026-12-16 | note: via LinkedIn
+
 ## Processed

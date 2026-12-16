@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T04:51:31.941Z",
+ "generated_at": "2026-12-16T05:51:16.030Z",
  "order": [
   "finance",
   "credit",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 81,
+   "matching": 82,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -141,14 +141,14 @@
      "sponsor": null
     },
     {
-     "title": "Valuation Analyst",
-     "company": "VINZ CIVILZ",
-     "location": "Coimbatore, Tamil Nadu, India",
-     "posted": "2026-12-15",
-     "url": "https://www.linkedin.com/jobs/view/valuation-analyst-at-vinz-civilz-4501427845",
+     "title": "Research Analyst – Low-Carbon M&A",
+     "company": "S&P Global",
+     "location": "Gurugram, Haryana",
+     "posted": "2026-12-16",
+     "url": "https://spgi.wd5.myworkdayjobs.com/spgi_careers/job/Gurugram-Haryana/Research-Analyst---Low-Carbon-M-A_332890-2",
      "score": 18,
      "why": [
-      "Valuation"
+      "M&A"
      ],
      "sponsor": null
     }
@@ -219,7 +219,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 46,
+   "matching": 45,
    "picks": [
     {
      "title": "Fund Analyst",
@@ -1848,11 +1848,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/corporate-banking-analyst-securities-research-associate-at-wells-fargo-4492901835": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/market-risk-analyst-at-the-citco-group-limited-4491913684": {
    "id": "credit",
@@ -4824,11 +4819,6 @@
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/private-equity-fund-accounting-associate-ii-at-fundtec-4498387879": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 13
-  },
   "https://www.linkedin.com/jobs/view/analyst-treasury-at-dentsu-4499652343": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5633,6 +5623,16 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 12
+  },
+  "https://spgi.wd5.myworkdayjobs.com/spgi_careers/job/Gurugram-Haryana/Research-Analyst---Low-Carbon-M-A_332890-2": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/m-a-investment-due-diligence-execution-associate-at-indigo-group-4501875802": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 16
   }
  }
 }
