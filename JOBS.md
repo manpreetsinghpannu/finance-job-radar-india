@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 16 Dec, 22:54** (UK time) · **1090 open roles** at 570 firms · the radar checks every board about once an hour.
+Updated **Wed 16 Dec, 23:18** (UK time) · **1090 open roles** at 571 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 16 Dec, 22:42** · hourly scan · checked 100 boards · **0 new roles**
+**Wed 16 Dec, 23:05** · hourly scan · checked 100 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Wed 16 Dec, 19:05** (1: Equity 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-16 | [Accountant - Delhi](https://www.linkedin.com/jobs/view/accountant-delhi-at-zeqon-luxury-in-land-4501891424) | Zeqon Luxury In Land | Delhi, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (301 matching)
+**Finance (FP&A) CV** (302 matching)
 
 1. [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) · S N & Co. · Mumbai, Maharashtra, India · posted 2026-12-14
 2. [Financial Planning & Analysis Executive (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analysis-executive-fp-a-at-hireflexperts-4502670343) · HireFlexperts · Pune/Pimpri-Chinchwad Area · posted 2026-12-15
@@ -59,7 +63,18 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Wednesday 16 December
 
-<sub>Nothing new at: 22:42, 21:41, 20:42, 19:42</sub>
+<details>
+<summary><b>23:05</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-16 | [Accountant - Delhi](https://www.linkedin.com/jobs/view/accountant-delhi-at-zeqon-luxury-in-land-4501891424) | Zeqon Luxury In Land | Delhi, India |
+
+</details>
+
+<sub>Nothing new at: 21:41, 20:42, 19:42</sub>
 
 <details>
 <summary><b>19:05</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
@@ -1670,6 +1685,7 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 | 2026-12-16 | [FP&A](https://www.linkedin.com/jobs/view/fp-a-at-omnicom-global-solutions-4503036856) | Omnicom Global Solutions | Hyderabad, Telangana, India |
 | 2026-12-16 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-the-global-institute-for-health-and-human-rights-4503018291) | The Global Institute for Health and Human Rights | Yachuli, Arunachal Pradesh, India |
 | 2026-12-16 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-thoughtfocus-4502104560) | ThoughtFocus | Bengaluru, Karnataka, India |
+| 2026-12-16 | [Accountant - Delhi](https://www.linkedin.com/jobs/view/accountant-delhi-at-zeqon-luxury-in-land-4501891424) | Zeqon Luxury In Land | Delhi, India |
 | 2026-12-16 | [Specialist - F&A - Treasury 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Specialist---F-A---Treasury-4A_JR10041297) | Genpact | 1401-G-India: GF, 2-4 , 22B, STPI, Gurgaon |
 | 2026-12-15 | [Financial Planning & Analysis Executive (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analysis-executive-fp-a-at-hireflexperts-4502670343) | HireFlexperts | Pune/Pimpri-Chinchwad Area |
 | 2026-12-15 | [Finance Business Partner - Business Controlling, Budgeting, Financial Planning](https://www.linkedin.com/jobs/view/finance-business-partner-business-controlling-budgeting-financial-planning-at-proteam-solutions-private-limited-4501450191) | ProTEAM Solutions Private Limited | Chennai, Tamil Nadu, India |
@@ -2063,7 +2079,6 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 | — | [FIS Quantum/Integrity Treasury Application Specialist](https://careers.ey.com/ey/job/Pune-FIS-QuantumIntegrity-Treasury-Application-Specialist-MH-411014/1419691233/) | EY | Pune |
 | 2026-11-16 | [Finance Analyst - Treasury Tower Operations-1](https://www.linkedin.com/jobs/view/finance-analyst-treasury-tower-operations-1-at-caterpillar-inc-4490295429) | Caterpillar Inc. | Bengaluru East, Karnataka, India |
 | 2026-11-16 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-4490272098) | Mahalakshmi Profiles Pvt. Ltd. | Patna, Bihar, India |
-| 2026-11-16 | [Finance Analyst II-6](https://www.linkedin.com/jobs/view/finance-analyst-ii-6-at-caterpillar-inc-4490299211) | Caterpillar Inc. | Bengaluru East, Karnataka, India |
 | 2026-11-16 | [Financial Analyst-Business Finance](https://www.linkedin.com/jobs/view/financial-analyst-business-finance-at-hp-4490909175) | HP | Gurugram, Haryana, India |
 | 2026-11-16 | [Financial Analyst II](https://www.linkedin.com/jobs/view/financial-analyst-ii-at-icon-plc-4490117675) | ICON plc | Chennai, Tamil Nadu, India |
 | 2026-11-16 | [Project Financial Analyst 1](https://www.linkedin.com/jobs/view/project-financial-analyst-1-at-fortrea-4490109980) | Fortrea | Bengaluru, Karnataka, India |
@@ -2785,10 +2800,11 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>176 roles taken off the list because the firm closed the posting</summary>
+<summary>177 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 16 Dec, 23:09 | Finance Analyst II-6 | Caterpillar Inc. |
 | Wed 16 Dec, 21:45 | Investment Banking Analyst | Firstshot Financial Partners |
 | Wed 16 Dec, 21:43 | Financial Analyst | Enago |
 | Wed 16 Dec, 20:46 | Chartered Accountant | Indiabulls Group |
