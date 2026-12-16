@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 16 Dec, 05:51** (UK time) · **1077 open roles** at 568 firms · the radar checks every board about once an hour.
+Updated **Wed 16 Dec, 06:54** (UK time) · **1078 open roles** at 568 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,30 +10,30 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 16 Dec, 05:42** · hourly scan · checked 100 boards · **2 new roles**
+**Wed 16 Dec, 06:43** · hourly scan · checked 100 boards · **2 new roles**
 
-### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-16 | [Research Analyst – Low-Carbon M&A](https://spgi.wd5.myworkdayjobs.com/spgi_careers/job/Gurugram-Haryana/Research-Analyst---Low-Carbon-M-A_332890-2) | S&P Global | Gurugram, Haryana |
-
-### Investment (IB / PE) CV: 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-16 | [M&A / Investment Due Diligence & Execution Associate](https://www.linkedin.com/jobs/view/m-a-investment-due-diligence-execution-associate-at-indigo-group-4501875802) | Indigo Group | Mumbai Metropolitan Region |
+| 2026-12-15 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-4500399063) | Trikaya Wealth Advisors | Raipur, Chhattisgarh, India |
+
+### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-16 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-workafy-4501850984) | Workafy | India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (290 matching)
+**Finance (FP&A) CV** (291 matching)
 
 1. [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) · S N & Co. · Mumbai, Maharashtra, India · posted 2026-12-14
 2. [Financial Planning & Analysis Executive (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analysis-executive-fp-a-at-hireflexperts-4502670343) · HireFlexperts · Pune/Pimpri-Chinchwad Area · posted 2026-12-15
 
-**Credit CV** (135 matching)
+**Credit CV** (136 matching)
 
 1. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950) · SMBC Group · Mumbai, Maharashtra, India · posted 2026-12-15
 2. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-werize-4501216426) · WeRize · Bengaluru, Karnataka, India · posted 2026-12-14
@@ -68,6 +68,23 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 16 December
+
+<details>
+<summary><b>06:43</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-15 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-4500399063) | Trikaya Wealth Advisors | Raipur, Chhattisgarh, India |
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-16 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-workafy-4501850984) | Workafy | India |
+
+</details>
 
 <details>
 <summary><b>05:42</b> · hourly scan · <b>2 new</b> → Equity 1 · Investment 1</summary>
@@ -1640,29 +1657,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 06:45</sub>
-
-<details>
-<summary><b>06:18</b> · hourly scan · <b>3 new</b> → Finance 2 · Equity 1</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-09 | [Finance Accountant](https://www.linkedin.com/jobs/view/finance-accountant-at-atlantaa-limited-4497912754) | Atlantaa Limited | Mumbai Metropolitan Region |
-| 2026-12-09 | [Specialist - Corporate FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-DLF-Commercial-Building-3-Phase-V-Gurugram/Specialist---Corporate-FP-A-4B_JR10040029) | Genpact | 1401-G-India: DLF Commercial Building 3, Phase V,  |
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| — | [Associate / Senior Associate, Global Trading & Solutions (Equity Derivatives Trader)](https://jobs.temasek.com.sg/job/Associate-Senior-Associate%2C-Global-Trading-&-Solutions-%28Equity-Derivatives-Trader%29-238891/1379614457/) | Temasek |  |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (463)](#finance-fpa-cv-463) · [Credit (242)](#credit-cv-242) · [Equity (83)](#equity-cv-83) · [Investment (130)](#investment-ib--pe-cv-130) · [Consulting (41)](#consulting-cv-41) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (463)](#finance-fpa-cv-463) · [Credit (243)](#credit-cv-243) · [Equity (83)](#equity-cv-83) · [Investment (130)](#investment-ib--pe-cv-130) · [Consulting (41)](#consulting-cv-41) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
 ### Finance (FP&A) CV: 463
 
@@ -1689,6 +1686,7 @@ Everything matched so far, newest first within each CV: [Finance (463)](#finance
 | 2026-12-15 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Pegasus-2-Plot-A-8A-Noida-UP/Specialist---F-A---FP-A-4B_JR10041090) | Genpact | 1401-G-India: Pegasus 2, Plot A 8A, Noida, UP |
 | 2026-12-15 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Pegasus-2-Plot-A-8A-Noida-UP/Specialist---F-A---FP-A-4B_JR10041089) | Genpact | 1401-G-India: Pegasus 2, Plot A 8A, Noida, UP |
 | 2026-12-15 | [Financial Planning and Analysis Specialist](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-specialist-at-adp-4501809216) | ADP | Pune District, Maharashtra, India |
+| 2026-12-15 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-4500399063) | Trikaya Wealth Advisors | Raipur, Chhattisgarh, India |
 | 2026-12-15 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-the-global-institute-for-health-and-human-rights-4502600150) | The Global Institute for Health and Human Rights | Yachuli, Arunachal Pradesh, India |
 | 2026-12-15 | [Treasury Services End-to-End Implementation Specialist](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210816622) | JPMorgan Chase | Bengaluru, Karnataka, India |
 | 2026-12-14 | [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) | S N & Co. | Mumbai, Maharashtra, India |
@@ -1970,7 +1968,6 @@ Everything matched so far, newest first within each CV: [Finance (463)](#finance
 | 2026-11-24 | [Officer - Financial Reporting](https://www.linkedin.com/jobs/view/officer-financial-reporting-at-alter-domus-4494451054) | Alter Domus | Hyderabad, Telangana, India |
 | 2026-11-24 | [Financial Reporting Specialist](https://www.linkedin.com/jobs/view/financial-reporting-specialist-at-alter-domus-4494120875) | Alter Domus | Hyderabad, Telangana, India |
 | 2026-11-24 | [Treasury Specialist](https://www.linkedin.com/jobs/view/treasury-specialist-at-sulzer-4433442780) | Sulzer | Pune Division, Maharashtra, India |
-| 2026-11-23 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-mott-macdonald-4493603859) | Mott MacDonald | Bengaluru, Karnataka, India |
 | 2026-11-23 | [OR Finance Analyst](https://jobs.bt.com/job/OR-Finance-Analyst/64042-en_GB) | BT Group | Gurugram IQ, Gurugram, India, |
 | 2026-11-23 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-cleantech-industry-resources-cir-4399865536) | Cleantech Industry Resources | Noida, Uttar Pradesh, India |
 | 2026-11-23 | [Financial Analyst - Corporate Development](https://www.linkedin.com/jobs/view/financial-analyst-corporate-development-at-highradius-4492624357) | HighRadius | Hyderabad, Telangana, India |
@@ -2132,10 +2129,11 @@ Everything matched so far, newest first within each CV: [Finance (463)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 242
+### Credit CV: 243
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-16 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-workafy-4501850984) | Workafy | India |
 | 2026-12-15 | [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950) | SMBC Group | Mumbai, Maharashtra, India |
 | 2026-12-15 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-workafy-4501297937) | Workafy | India |
 | 2026-12-15 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-credflow-4500375992) | CredFlow | Noida, Uttar Pradesh, India |
@@ -2784,10 +2782,11 @@ Everything matched so far, newest first within each CV: [Finance (463)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>171 roles taken off the list because the firm closed the posting</summary>
+<summary>172 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 16 Dec, 06:46 | Finance Analyst | Mott MacDonald |
 | Wed 16 Dec, 05:50 | Private Equity Fund Accounting - Associate II | Fundtec |
 | Wed 16 Dec, 05:44 | Corporate Banking Analyst -Securities Research Associate | Wells Fargo |
 | Wed 16 Dec, 03:56 | Financial Analyst | Zacks Research Pvt. Ltd |

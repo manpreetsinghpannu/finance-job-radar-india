@@ -1880,5 +1880,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://spgi.wd5.myworkdayjobs.com/spgi_careers/job/Gurugram-Haryana/Research-Analyst---Low-Carbon-M-A_332890-2 | S&P Global | Research Analyst – Low-Carbon M&A | Gurugram, Haryana | posted: 2026-12-16
 - [ ] https://www.linkedin.com/jobs/view/m-a-investment-due-diligence-execution-associate-at-indigo-group-4501875802 | Indigo Group | M&A / Investment Due Diligence & Execution Associate | Mumbai Metropolitan Region | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/chartered-accountant-4500399063 | Trikaya Wealth Advisors | Chartered Accountant | Raipur, Chhattisgarh, India | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-workafy-4501850984 | Workafy | Risk Analyst | India | posted: 2026-12-16 | note: via LinkedIn
 
 ## Processed

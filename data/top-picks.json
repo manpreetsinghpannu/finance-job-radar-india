@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T05:51:16.030Z",
+ "generated_at": "2026-12-16T06:54:14.298Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 290,
+   "matching": 291,
    "picks": [
     {
      "title": "Chartered Accountant – FP&A / Business Finance / Commercial Finance",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 135,
+   "matching": 136,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -2208,11 +2208,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/finance-analyst-at-mott-macdonald-4493603859": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/us-credit-originations-sme-at-art-technology-and-software-4492382420": {
    "id": "credit",
@@ -5633,6 +5628,16 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/chartered-accountant-4500399063": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/risk-analyst-at-workafy-4501850984": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
   }
  }
 }
