@@ -1913,6 +1913,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-analysis-fp-a-analyst-financial-modelling-ai-technology-at-magma-consultancy-4501175744 | Magma Consultancy | Financial Planning & Analysis (FP&A) Analyst | Financial Modelling | AI & Technology | India | posted: 2026-12-16 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-portfolio-associate-at-wells-fargo-4503242193 | Wells Fargo | Credit Portfolio Associate | Bengaluru, Karnataka, India | posted: 2026-12-16 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/em-macro-sovereign-strategy-research-analyst-at-acuity-analytics-4501172321 | Acuity Analytics | EM Macro/Sovereign Strategy Research Analyst | Bengaluru, Karnataka, India | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-options-trader-4501161395 | Trend Research | Equity Options Trader | Thane, Maharashtra, India | posted: 2026-12-16 | note: via LinkedIn
 
 - [ ] https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Financial-Analyst---Financial-and-Valuation-Advisory--Portfolio-Valuation-_R3852 | Houlihan Lokey (Lateral) | Financial Analyst - Financial and Valuation Advisory (Portfolio Valuation) | Mumbai, India | posted: 2026-12-16
 
