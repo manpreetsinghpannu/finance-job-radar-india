@@ -1887,4 +1887,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/4-technical-research-analyst-%E2%80%93-equity-futures-options-at-one-paper-4501878822 | One Paper | 4. Technical Research Analyst – Equity, Futures & Options | Bengaluru, Karnataka, India | posted: 2026-12-16 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/fp-a-at-omnicom-global-solutions-4503036856 | Omnicom Global Solutions | FP&A | Hyderabad, Telangana, India | posted: 2026-12-16 | note: via LinkedIn
 
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer----MUMBAI_261016373 | Citi | Credit Officer - MUMBAI | Mumbai Maharashtra India | posted: 2026-12-16
+- [ ] https://www.linkedin.com/jobs/view/business-finance-analyst-ca-mba-at-corenza-4503046812 | Corenza | Business Finance Analyst - CA/MBA | Bengaluru, Karnataka, India | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-monitoring-specialist-at-acura-solutions-ltd-4501893702 | ACURA SOLUTIONS LTD | Credit Monitoring Specialist | Mumbai, Maharashtra, India | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-information-memorandum-teasers-pitch-books-at-prp-professional-edge-associates-pvt-ltd-4501887844 | PRP Professional Edge Associates Pvt Ltd | Financial Analyst - Information Memorandum, Teasers, Pitch Books | Vasai, Maharashtra, India | posted: 2026-12-16 | note: via LinkedIn
+
 ## Processed
