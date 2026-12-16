@@ -1916,5 +1916,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/equity-options-trader-4501161395 | Trend Research | Equity Options Trader | Thane, Maharashtra, India | posted: 2026-12-16 | note: via LinkedIn
 
 - [ ] https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Financial-Analyst---Financial-and-Valuation-Advisory--Portfolio-Valuation-_R3852 | Houlihan Lokey (Lateral) | Financial Analyst - Financial and Valuation Advisory (Portfolio Valuation) | Mumbai, India | posted: 2026-12-16
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-%E2%80%93-merchant-cash-advance-mca-us-market-at-magma-consultancy-4501605556 | Magma Consultancy | Credit Analyst – Merchant Cash Advance (MCA) | US Market | India | posted: 2026-12-16 | note: via LinkedIn
 
 ## Processed
