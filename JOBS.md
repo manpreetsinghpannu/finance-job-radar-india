@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 16 Dec, 23:18** (UK time) · **1090 open roles** at 571 firms · the radar checks every board about once an hour.
+Updated **Wed 16 Dec, 23:54** (UK time) · **1090 open roles** at 571 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 16 Dec, 23:05** · hourly scan · checked 100 boards · **1 new role**
+**Wed 16 Dec, 23:43** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-16 | [Accountant - Delhi](https://www.linkedin.com/jobs/view/accountant-delhi-at-zeqon-luxury-in-land-4501891424) | Zeqon Luxury In Land | Delhi, India |
+Nothing new this time. The last scan that found something was **Wed 16 Dec, 23:05** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 16 December
+
+<sub>Nothing new at: 23:43</sub>
 
 <details>
 <summary><b>23:05</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1650,19 +1648,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 01:42, 00:43</sub>
 
-### Wednesday 9 December
-
-<details>
-<summary><b>23:41</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-09 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-combined-freight-forwarders-4499625550) | Combined Freight Forwarders | Chennai, Tamil Nadu, India |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (467)](#finance-fpa-cv-467) · [Credit (244)](#credit-cv-244) · [Equity (89)](#equity-cv-89) · [Investment (130)](#investment-ib--pe-cv-130) · [Consulting (41)](#consulting-cv-41) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
@@ -2800,7 +2785,7 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>177 roles taken off the list because the firm closed the posting</summary>
+<summary>175 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2979,7 +2964,5 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 | Thu 10 Dec, 01:51 | Financial Analyst | Sage Shakti Business Management Solutions |
 | Thu 10 Dec, 01:45 | FP&A Analyst | Signify |
 | Thu 10 Dec, 01:43 | Financial Planning Analyst | InvestMitra |
-| Wed 9 Dec, 23:47 | Risk Management CA Industrial Trainee – Credit Risk | Nomura |
-| Wed 9 Dec, 23:43 | Finance Analyst (Finance Analyst Business Unit) | Caterpillar Inc. |
 
 </details>
