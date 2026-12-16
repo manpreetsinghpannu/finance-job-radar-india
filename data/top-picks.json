@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T19:53:04.380Z",
+ "generated_at": "2026-12-16T20:53:12.518Z",
  "order": [
   "finance",
   "credit",
@@ -1119,11 +1119,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/chartered-accountant-at-indiabulls-group-4490604132": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
-  },
   "https://www.linkedin.com/jobs/view/investment-banking-specialist-4490280697": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -1143,11 +1138,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/credit-risk-analyst-fig-at-deloitte-4489771000": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 18
   },
   "https://www.linkedin.com/jobs/view/credit-analyst-at-emsme-4490626691": {
    "id": "credit",
