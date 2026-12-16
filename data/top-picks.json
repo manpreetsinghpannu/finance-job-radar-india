@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T01:48:09.159Z",
+ "generated_at": "2026-12-16T02:52:15.111Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 287,
+   "matching": 288,
    "picks": [
     {
      "title": "Chartered Accountant – FP&A / Business Finance / Commercial Finance",
@@ -423,11 +423,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 7
-  },
-  "https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-signode-4488822866": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 21
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-intuitive-4454529407": {
    "id": "finance",
@@ -5603,6 +5598,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 24
+  },
+  "https://www.linkedin.com/jobs/view/treasury-analyst-at-the-global-institute-for-health-and-human-rights-4503018291": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
   }
  }
 }
