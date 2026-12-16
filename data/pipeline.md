@@ -1911,5 +1911,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Banking---Corporate-Banking--Full-Time-Analyst--India---APAC--2027_261002954 | Citi | Banking - Corporate Banking, Full Time Analyst, India – APAC, 2027 | Mumbai Maharashtra India | posted: 2026-12-16
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-innefu-labs-4502126334 | Innefu Labs | Financial Analyst | Jammu & Kashmir, India | posted: 2026-12-16 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-analysis-fp-a-analyst-financial-modelling-ai-technology-at-magma-consultancy-4501175744 | Magma Consultancy | Financial Planning & Analysis (FP&A) Analyst | Financial Modelling | AI & Technology | India | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-portfolio-associate-at-wells-fargo-4503242193 | Wells Fargo | Credit Portfolio Associate | Bengaluru, Karnataka, India | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/em-macro-sovereign-strategy-research-analyst-at-acuity-analytics-4501172321 | Acuity Analytics | EM Macro/Sovereign Strategy Research Analyst | Bengaluru, Karnataka, India | posted: 2026-12-16 | note: via LinkedIn
 
 ## Processed

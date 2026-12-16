@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T16:51:57.782Z",
+ "generated_at": "2026-12-16T17:53:45.566Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 138,
+   "matching": 139,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 70,
+   "matching": 71,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -157,7 +157,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 34,
+   "matching": 35,
    "picks": [
     {
      "title": "Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739",
@@ -5717,6 +5717,16 @@
   "https://www.linkedin.com/jobs/view/financial-analyst-at-innefu-labs-4502126334": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/credit-portfolio-associate-at-wells-fargo-4503242193": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/em-macro-sovereign-strategy-research-analyst-at-acuity-analytics-4501172321": {
+   "id": "equity",
+   "cv": "Equity CV",
    "score": 18
   }
  }
