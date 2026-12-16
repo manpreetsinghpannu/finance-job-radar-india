@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 16 Dec, 15:54** (UK time) · **1094 open roles** at 574 firms · the radar checks every board about once an hour.
+Updated **Wed 16 Dec, 16:51** (UK time) · **1094 open roles** at 574 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 16 Dec, 15:43** · hourly scan · checked 100 boards · **2 new roles**
+**Wed 16 Dec, 16:41** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-16 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-innefu-labs-4502126334) | Innefu Labs | Jammu & Kashmir, India |
-
-### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-16 | [Banking - Corporate Banking, Full Time Analyst, India – APAC, 2027](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Banking---Corporate-Banking--Full-Time-Analyst--India---APAC--2027_261002954) | Citi | Mumbai Maharashtra India |
+Nothing new this time. The last scan that found something was **Wed 16 Dec, 15:43** (2: Finance 1 · Credit 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -68,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 16 December
+
+<sub>Nothing new at: 16:41</sub>
 
 <details>
 <summary><b>15:43</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
