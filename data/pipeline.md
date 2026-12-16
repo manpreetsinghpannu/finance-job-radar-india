@@ -1867,6 +1867,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-weatherford-4502682148 | Weatherford | Financial Analyst | Mumbai, Maharashtra, India | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-business-controlling-budgeting-financial-planning-at-proteam-solutions-private-limited-4501450191 | ProTEAM Solutions Private Limited | Finance Business Partner - Business Controlling, Budgeting, Financial Planning | Chennai, Tamil Nadu, India | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-the-global-institute-for-health-and-human-rights-4503018291 | The Global Institute for Health and Human Rights | Treasury Analyst | Yachuli, Arunachal Pradesh, India | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-jobgether-4501874355 | Jobgether | Financial Analyst | India | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-remote-at-crewlia-4503014631 | Crewlia | Financial Analyst (Remote) | India | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/portfolio-management-private-equity-associate-remote-at-crewlia-4503005891 | Crewlia | Portfolio Management & Private Equity Associate (Remote) | India | posted: 2026-12-16 | note: via LinkedIn
 
 - [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01678953 | Accenture | Capital Markets Services Analyst | Bengaluru | posted: 2026-12-16
 - [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01678954 | Accenture | Capital Markets Services Analyst | Bengaluru | posted: 2026-12-16

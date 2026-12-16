@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 16 Dec, 03:34** (UK time) · **1075 open roles** at 567 firms · the radar checks every board about once an hour.
+Updated **Wed 16 Dec, 03:56** (UK time) · **1072 open roles** at 567 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,29 +10,26 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 16 Dec, 03:24** · hourly scan · checked 100 boards · **6 new roles**
+**Wed 16 Dec, 03:46** · hourly scan · checked 100 boards · **3 new roles**
 
-### Finance (FP&A) CV: 1
+### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-16 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-jobgether-4501874355) | Jobgether | India |
 | 2026-12-16 | [Financial Analyst (Remote)](https://www.linkedin.com/jobs/view/financial-analyst-remote-at-crewlia-4503014631) | Crewlia | India |
 
-### Investment (IB / PE) CV: 5
+### Investment (IB / PE) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-16 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01678953) | Accenture | Bengaluru |
-| 2026-12-16 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01678954) | Accenture | Bengaluru |
-| 2026-12-16 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01678955) | Accenture | Bengaluru |
-| 2026-12-16 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Chennai/Capital-Markets-Services-Analyst_AIOC-S01678956) | Accenture | Chennai |
-| 2026-12-16 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Chennai/Capital-Markets-Services-Analyst_AIOC-S01678957) | Accenture | Chennai |
+| 2026-12-16 | [Portfolio Management & Private Equity Associate (Remote)](https://www.linkedin.com/jobs/view/portfolio-management-private-equity-associate-remote-at-crewlia-4503005891) | Crewlia | India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (289 matching)
+**Finance (FP&A) CV** (290 matching)
 
 1. [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) · S N & Co. · Mumbai, Maharashtra, India · posted 2026-12-14
 2. [Financial Planning & Analysis Executive (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analysis-executive-fp-a-at-hireflexperts-4502670343) · HireFlexperts · Pune/Pimpri-Chinchwad Area · posted 2026-12-15
@@ -42,12 +39,12 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950) · SMBC Group · Mumbai, Maharashtra, India · posted 2026-12-15
 2. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-werize-4501216426) · WeRize · Bengaluru, Karnataka, India · posted 2026-12-14
 
-**Equity CV** (65 matching)
+**Equity CV** (66 matching)
 
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4500722406) · Intellectual Capital HR Consulting Pvt. Ltd. · Mumbai, Maharashtra, India · posted 2026-12-15
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-goodluck-capital-4499935767) · Goodluck Capital · West Bengal, India · posted 2026-12-15
 
-**Investment (IB / PE) CV** (80 matching)
+**Investment (IB / PE) CV** (76 matching)
 
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-vinz-civilz-4501427845) · VINZ CIVILZ · Coimbatore, Tamil Nadu, India · posted 2026-12-15
@@ -74,23 +71,20 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Wednesday 16 December
 
 <details>
-<summary><b>03:24</b> · hourly scan · <b>6 new</b> → Finance 1 · Investment 5</summary>
+<summary><b>03:46</b> · hourly scan · <b>3 new</b> → Finance 2 · Investment 1</summary>
 
-#### Finance (FP&A) CV: 1
+#### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-16 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-jobgether-4501874355) | Jobgether | India |
 | 2026-12-16 | [Financial Analyst (Remote)](https://www.linkedin.com/jobs/view/financial-analyst-remote-at-crewlia-4503014631) | Crewlia | India |
 
-#### Investment (IB / PE) CV: 5
+#### Investment (IB / PE) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-16 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01678953) | Accenture | Bengaluru |
-| 2026-12-16 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01678954) | Accenture | Bengaluru |
-| 2026-12-16 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01678955) | Accenture | Bengaluru |
-| 2026-12-16 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Chennai/Capital-Markets-Services-Analyst_AIOC-S01678956) | Accenture | Chennai |
-| 2026-12-16 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Chennai/Capital-Markets-Services-Analyst_AIOC-S01678957) | Accenture | Chennai |
+| 2026-12-16 | [Portfolio Management & Private Equity Associate (Remote)](https://www.linkedin.com/jobs/view/portfolio-management-private-equity-associate-remote-at-crewlia-4503005891) | Crewlia | India |
 
 </details>
 
@@ -1674,16 +1668,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 04:41, 03:42</sub>
+<sub>Nothing new at: 04:41</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (462)](#finance-fpa-cv-462) · [Credit (243)](#credit-cv-243) · [Equity (82)](#equity-cv-82) · [Investment (129)](#investment-ib--pe-cv-129) · [Consulting (41)](#consulting-cv-41) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (463)](#finance-fpa-cv-463) · [Credit (243)](#credit-cv-243) · [Equity (82)](#equity-cv-82) · [Investment (125)](#investment-ib--pe-cv-125) · [Consulting (41)](#consulting-cv-41) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
-### Finance (FP&A) CV: 462
+### Finance (FP&A) CV: 463
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-16 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-jobgether-4501874355) | Jobgether | India |
 | 2026-12-16 | [Financial Analyst (Remote)](https://www.linkedin.com/jobs/view/financial-analyst-remote-at-crewlia-4503014631) | Crewlia | India |
 | 2026-12-16 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-the-global-institute-for-health-and-human-rights-4503018291) | The Global Institute for Health and Human Rights | Yachuli, Arunachal Pradesh, India |
 | 2026-12-15 | [Financial Planning & Analysis Executive (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analysis-executive-fp-a-at-hireflexperts-4502670343) | HireFlexperts | Pune/Pimpri-Chinchwad Area |
@@ -2482,15 +2477,11 @@ Everything matched so far, newest first within each CV: [Finance (462)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 129
+### Investment (IB / PE) CV: 125
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-16 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01678953) | Accenture | Bengaluru |
-| 2026-12-16 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01678954) | Accenture | Bengaluru |
-| 2026-12-16 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01678955) | Accenture | Bengaluru |
-| 2026-12-16 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Chennai/Capital-Markets-Services-Analyst_AIOC-S01678956) | Accenture | Chennai |
-| 2026-12-16 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Chennai/Capital-Markets-Services-Analyst_AIOC-S01678957) | Accenture | Chennai |
+| 2026-12-16 | [Portfolio Management & Private Equity Associate (Remote)](https://www.linkedin.com/jobs/view/portfolio-management-private-equity-associate-remote-at-crewlia-4503005891) | Crewlia | India |
 | 2026-12-15 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-vinz-civilz-4501427845) | VINZ CIVILZ | Coimbatore, Tamil Nadu, India |
 | 2026-12-15 | [Investment Associate](https://www.linkedin.com/jobs/view/investment-associate-at-confidentiel-4501807184) | Confidentiel | Delhi, India |
 | 2026-12-15 | [Corporate Finance Specialist](https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-altkred-4500361919) | AltKred | Kolkata, West Bengal, India |
@@ -2802,8 +2793,8 @@ Everything matched so far, newest first within each CV: [Finance (462)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Wed 16 Dec, 03:34 | Financial Analyst | Zacks Research Pvt. Ltd |
-| Wed 16 Dec, 03:27 | Associate - Quantitative and Qualitative analyst | Oaktree |
+| Wed 16 Dec, 03:56 | Financial Analyst | Zacks Research Pvt. Ltd |
+| Wed 16 Dec, 03:49 | Associate - Quantitative and Qualitative analyst | Oaktree |
 | Wed 16 Dec, 02:45 | Financial Planning & Analyst (FP&A) | Signode |
 | Wed 16 Dec, 00:41 | Financial Analyst | Whipl |
 | Wed 16 Dec, 00:41 | Financial Analyst | Momentive Software |
