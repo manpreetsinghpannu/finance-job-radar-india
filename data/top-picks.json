@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T12:50:53.119Z",
+ "generated_at": "2026-12-16T13:55:26.754Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 301,
+   "matching": 302,
    "picks": [
     {
      "title": "Chartered Accountant – FP&A / Business Finance / Commercial Finance",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 83,
+   "matching": 84,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -141,14 +141,14 @@
      "sponsor": null
     },
     {
-     "title": "Research Analyst – Low-Carbon M&A",
-     "company": "S&P Global",
-     "location": "Gurugram, Haryana",
+     "title": "Financial Analyst - Financial and Valuation Advisory (Portfolio Valuation)",
+     "company": "Houlihan Lokey",
+     "location": "Mumbai Metropolitan Region",
      "posted": "2026-12-16",
-     "url": "https://spgi.wd5.myworkdayjobs.com/spgi_careers/job/Gurugram-Haryana/Research-Analyst---Low-Carbon-M-A_332890-2",
-     "score": 18,
+     "url": "https://www.linkedin.com/jobs/view/financial-analyst-financial-and-valuation-advisory-portfolio-valuation-at-houlihan-lokey-4503084601",
+     "score": 19,
      "why": [
-      "M&A"
+      "Valuation"
      ],
      "sponsor": null
     }
@@ -157,7 +157,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 33,
+   "matching": 34,
    "picks": [
     {
      "title": "Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739",
@@ -188,7 +188,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 42,
+   "matching": 43,
    "picks": [
     {
      "title": "Real Estate Portfolio Analyst",
@@ -5695,6 +5695,11 @@
    "score": 19
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-confidential-4501177115": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-financial-and-valuation-advisory-portfolio-valuation-at-houlihan-lokey-4503084601": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 19

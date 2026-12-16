@@ -1903,5 +1903,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/fund-accountant-at-brevan-howard-4503083160 | Brevan Howard | Fund Accountant | Bengaluru East, Karnataka, India | posted: 2026-12-16 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-metal-power-analytical-pvt-ltd-4501179092 | Metal Power Analytical Pvt. Ltd. | Financial Analyst | Mumbai, Maharashtra, India | posted: 2026-12-16 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-confidential-4501177115 | Confidential | Financial Analyst | Mumbai, Maharashtra, India | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-financial-and-valuation-advisory-portfolio-valuation-at-houlihan-lokey-4503084601 | Houlihan Lokey | Financial Analyst - Financial and Valuation Advisory (Portfolio Valuation) | Mumbai Metropolitan Region | posted: 2026-12-16 | note: via LinkedIn
 
 ## Processed
