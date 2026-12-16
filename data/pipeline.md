@@ -1901,5 +1901,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Specialist---F-A---Treasury-4A_JR10041297 | Genpact | Specialist - F&A - Treasury 4A | 1401-G-India: GF, 2-4 , 22B, STPI, Gurgaon | posted: 2026-12-16
 - [ ] https://www.linkedin.com/jobs/view/fund-accounting-supervisor-immediate-joiner-at-fundtec-4501155408 | Fundtec | Fund Accounting Supervisor (Immediate Joiner) | Pune City, Maharashtra, India | posted: 2026-12-16 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/fund-accountant-at-brevan-howard-4503083160 | Brevan Howard | Fund Accountant | Bengaluru East, Karnataka, India | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-metal-power-analytical-pvt-ltd-4501179092 | Metal Power Analytical Pvt. Ltd. | Financial Analyst | Mumbai, Maharashtra, India | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-confidential-4501177115 | Confidential | Financial Analyst | Mumbai, Maharashtra, India | posted: 2026-12-16 | note: via LinkedIn
 
 ## Processed
