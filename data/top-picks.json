@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T13:55:26.754Z",
+ "generated_at": "2026-12-16T14:53:52.345Z",
  "order": [
   "finance",
   "credit",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 68,
+   "matching": 70,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -5259,11 +5259,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4A_JR10040845": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/market-research-analyst-at-mics-international-4501212788": {
    "id": "equity",
    "cv": "Equity CV",
@@ -5703,6 +5698,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/research-analyst-at-ubs-4486361833": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/equity-options-trader-4501161395": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-at-innefu-labs-4502126334": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }
