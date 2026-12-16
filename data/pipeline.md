@@ -1904,8 +1904,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-metal-power-analytical-pvt-ltd-4501179092 | Metal Power Analytical Pvt. Ltd. | Financial Analyst | Mumbai, Maharashtra, India | posted: 2026-12-16 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-confidential-4501177115 | Confidential | Financial Analyst | Mumbai, Maharashtra, India | posted: 2026-12-16 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-financial-and-valuation-advisory-portfolio-valuation-at-houlihan-lokey-4503084601 | Houlihan Lokey | Financial Analyst - Financial and Valuation Advisory (Portfolio Valuation) | Mumbai Metropolitan Region | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/business-clients-credit-advisor-as-at-deutsche-bank-4488153523 | Deutsche Bank | Business Clients Credit Advisor, AS | Ahmedabad, Gujarat, India | posted: 2026-12-16 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/research-analyst-at-ubs-4486361833 | UBS | Research Analyst | Hyderabad, Telangana, India | posted: 2026-12-16 | note: via LinkedIn
-- [ ] https://www.linkedin.com/jobs/view/equity-options-trader-4501161395 | Trend Research | Equity Options Trader | Thane, Maharashtra, India | posted: 2026-12-16 | note: via LinkedIn
-- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-innefu-labs-4502126334 | Innefu Labs | Financial Analyst | Jammu & Kashmir, India | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantitative-investment-solutions-qis-trading-as-at-deutsche-bank-4497808782 | Deutsche Bank | Quantitative Investment Solutions (QIS) Trading, AS | Mumbai, Maharashtra, India | posted: 2026-12-16 | note: via LinkedIn
 
 ## Processed
