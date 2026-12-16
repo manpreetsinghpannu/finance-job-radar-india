@@ -1908,4 +1908,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/research-analyst-at-ubs-4486361833 | UBS | Research Analyst | Hyderabad, Telangana, India | posted: 2026-12-16 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantitative-investment-solutions-qis-trading-as-at-deutsche-bank-4497808782 | Deutsche Bank | Quantitative Investment Solutions (QIS) Trading, AS | Mumbai, Maharashtra, India | posted: 2026-12-16 | note: via LinkedIn
 
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Banking---Corporate-Banking--Full-Time-Analyst--India---APAC--2027_261002954 | Citi | Banking - Corporate Banking, Full Time Analyst, India – APAC, 2027 | Mumbai Maharashtra India | posted: 2026-12-16
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-innefu-labs-4502126334 | Innefu Labs | Financial Analyst | Jammu & Kashmir, India | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analysis-fp-a-analyst-financial-modelling-ai-technology-at-magma-consultancy-4501175744 | Magma Consultancy | Financial Planning & Analysis (FP&A) Analyst | Financial Modelling | AI & Technology | India | posted: 2026-12-16 | note: via LinkedIn
+
 ## Processed
