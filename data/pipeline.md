@@ -1892,5 +1892,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-monitoring-specialist-at-acura-solutions-ltd-4501893702 | ACURA SOLUTIONS LTD | Credit Monitoring Specialist | Mumbai, Maharashtra, India | posted: 2026-12-16 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-information-memorandum-teasers-pitch-books-at-prp-professional-edge-associates-pvt-ltd-4501887844 | PRP Professional Edge Associates Pvt Ltd | Financial Analyst - Information Memorandum, Teasers, Pitch Books | Vasai, Maharashtra, India | posted: 2026-12-16 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-cma-at-arthtattva-4501145290 | Arthtattva | Financial Analyst - CMA | Bengaluru, Karnataka, India | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/technical-research-analyst-%E2%80%93-equity-futures-options-at-one-paper-4501878822 | One Paper | Technical Research Analyst – Equity, Futures & Options | Bengaluru, Karnataka, India | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/venture-capital-investment-banking-analyst-remote-at-crewlia-4503047636 | Crewlia | Venture Capital & Investment Banking Analyst (Remote) | India | posted: 2026-12-16 | note: via LinkedIn
 
 ## Processed
