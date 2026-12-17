@@ -1921,5 +1921,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-executive-at-shivaya-capital-private-limited-4501614203 | Shivaya Capital Private Limited | Credit Executive | Raipur, Chhattisgarh, India | posted: 2026-12-16 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-at-workafy-4502314389 | Workafy | Investment Banking Analyst | India | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/in-specialist-3-financial-modelling-valuations-advisory-mumbai-at-pwc-india-4501650164 | PwC India | IN_Specialist 3_ Financial Modelling_Valuations_ Advisory_ Mumbai | Mumbai Metropolitan Region | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-at-antal-international-4494316919 | Antal International | Investment Associate | Bengaluru, Karnataka, India | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-inspirigence-advisors-4501646795 | Inspirigence Advisors | Financial Analyst | Mumbai, Maharashtra, India | posted: 2026-12-17 | note: via LinkedIn
 
 ## Processed
