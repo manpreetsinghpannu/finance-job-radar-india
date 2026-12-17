@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 17 Dec, 04:49** (UK time) · **1085 open roles** at 570 firms · the radar checks every board about once an hour.
+Updated **Thu 17 Dec, 05:50** (UK time) · **1084 open roles** at 570 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 17 Dec, 04:42** · hourly scan · checked 100 boards · **1 new role**
+**Thu 17 Dec, 05:41** · hourly scan · checked 100 boards · **0 new roles**
 
-### Consulting CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-17 | [IN_Specialist 3_ Financial Modelling_Valuations_ Advisory_ Mumbai](https://www.linkedin.com/jobs/view/in-specialist-3-financial-modelling-valuations-advisory-mumbai-at-pwc-india-4501650164) | PwC India | Mumbai Metropolitan Region |
+Nothing new this time. The last scan that found something was **Thu 17 Dec, 04:42** (1: Consulting 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 17 December
+
+<sub>Nothing new at: 05:41</sub>
 
 <details>
 <summary><b>04:42</b> · hourly scan · <b>1 new</b> → Consulting 1</summary>
@@ -1665,13 +1663,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 05:43</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (465)](#finance-fpa-cv-465) · [Credit (244)](#credit-cv-244) · [Equity (87)](#equity-cv-87) · [Investment (129)](#investment-ib--pe-cv-129) · [Consulting (42)](#consulting-cv-42) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (464)](#finance-fpa-cv-464) · [Credit (244)](#credit-cv-244) · [Equity (87)](#equity-cv-87) · [Investment (129)](#investment-ib--pe-cv-129) · [Consulting (42)](#consulting-cv-42) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
-### Finance (FP&A) CV: 465
+### Finance (FP&A) CV: 464
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2046,7 +2042,6 @@ Everything matched so far, newest first within each CV: [Finance (465)](#finance
 | 2026-11-19 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-siemens-digital-industries-software-4456894817) | Siemens Digital Industries Software | Pune Division, Maharashtra, India |
 | 2026-11-19 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-4491616877) | Bajaj Finserv gold loan | Cuttack, Odisha, India |
 | 2026-11-19 | [Financial Planning & Analysis_SUPPORT SERVICES_0607_1314_1061164](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/276053) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
-| 2026-11-19 | [Associate FP&A](https://www.linkedin.com/jobs/view/associate-fp-a-at-revantage-a-blackstone-portfolio-company-4468206252) | Revantage, A Blackstone Portfolio Company | Bengaluru, Karnataka, India |
 | 2026-11-19 | [Financial Planning & Analysis Representa](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Gurugram/Financial-Planning---Analysis-Representa_ATCI-5672707-S2068125-1) | Accenture | Gurugram |
 | 2026-11-19 | [OCT Trade Support - Finance Business Partner](https://www.linkedin.com/jobs/view/oct-trade-support-finance-business-partner-at-a-p-moller-maersk-4492496080) | A.P. Moller - Maersk | Pune Division, Maharashtra, India |
 | 2026-11-19 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-vistra-4491621249) | VISTRA | Mumbai, Maharashtra, India |
@@ -2799,10 +2794,11 @@ Everything matched so far, newest first within each CV: [Finance (465)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>180 roles taken off the list because the firm closed the posting</summary>
+<summary>181 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 17 Dec, 05:43 | Associate FP&A | Revantage, A Blackstone Portfolio Company |
 | Thu 17 Dec, 04:43 | Finance - Private Markets Fund Controllership (SPVs) - Associate | KKR |
 | Thu 17 Dec, 02:49 | Equity Research Analyst | Equity research by Sagar |
 | Thu 17 Dec, 02:44 | Fund Accounting or Reporting Analyst | Deutsche Bank |

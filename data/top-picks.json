@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T04:49:26.421Z",
+ "generated_at": "2026-12-17T05:50:31.864Z",
  "order": [
   "finance",
   "credit",
@@ -1638,11 +1638,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 24
-  },
-  "https://www.linkedin.com/jobs/view/associate-fp-a-at-revantage-a-blackstone-portfolio-company-4468206252": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/credit-management-analyst-at-sbm-offshore-4479976307": {
    "id": "credit",
