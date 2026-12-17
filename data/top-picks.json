@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:54:23.219Z",
+ "generated_at": "2026-12-17T19:52:25.482Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 296,
+   "matching": 298,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -40,11 +40,11 @@
      "sponsor": null
     },
     {
-     "title": "Financial Planning & Analysis Executive (FP&A)",
-     "company": "HireFlexperts",
-     "location": "Pune/Pimpri-Chinchwad Area",
-     "posted": "2026-12-15",
-     "url": "https://www.linkedin.com/jobs/view/financial-planning-analysis-executive-fp-a-at-hireflexperts-4502670343",
+     "title": "FP&A Analyst – Financial Planning, Reporting & Analysis",
+     "company": "Geist Brewing Co.",
+     "location": "Bengaluru, Karnataka, India",
+     "posted": "2026-12-17",
+     "url": "https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-financial-planning-reporting-analysis-at-geist-brewing-co-4502035002",
      "score": 28,
      "why": [
       "FP&A",
@@ -156,7 +156,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 34,
+   "matching": 35,
    "picks": [
     {
      "title": "Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739",
@@ -218,8 +218,20 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 46,
+   "matching": 47,
    "picks": [
+    {
+     "title": "Executive-National-Assurance - FAAS -Fund Accounting- Mutual Funds- Mumbai",
+     "company": "EY",
+     "location": "Bengaluru, Karnataka, India",
+     "posted": "2026-12-17",
+     "url": "https://www.linkedin.com/jobs/view/executive-national-assurance-faas-fund-accounting-mutual-funds-mumbai-at-ey-4493817226",
+     "score": 18,
+     "why": [
+      "Fund Accounting"
+     ],
+     "sponsor": null
+    },
     {
      "title": "Fund Analyst",
      "company": "Planify Capital Limited",
@@ -229,18 +241,6 @@
      "score": 18,
      "why": [
       "Fund Analyst"
-     ],
-     "sponsor": null
-    },
-    {
-     "title": "Investment Operations & Research Associate (Trainee)",
-     "company": "Money Mystic",
-     "location": "Varanasi, Uttar Pradesh, India",
-     "posted": "2026-12-14",
-     "url": "https://www.linkedin.com/jobs/view/investment-operations-research-associate-trainee-at-money-mystic-4501267468",
-     "score": 16,
-     "why": [
-      "Investment Operations"
      ],
      "sponsor": null
     }
@@ -5704,6 +5704,21 @@
    "score": 14
   },
   "https://www.linkedin.com/jobs/view/treasury-specialist-at-booking-holdings-nasdaq-bkng-4502020589": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 2
+  },
+  "https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-financial-planning-reporting-analysis-at-geist-brewing-co-4502035002": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 28
+  },
+  "https://www.linkedin.com/jobs/view/executive-national-assurance-faas-fund-accounting-mutual-funds-mumbai-at-ey-4493817226": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/treasury-specialist-transformation-operations-at-booking-holdings-nasdaq-bkng-4502027192": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 2
