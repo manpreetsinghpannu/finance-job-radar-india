@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T07:50:56.206Z",
+ "generated_at": "2026-12-17T08:49:55.173Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 283,
+   "matching": 286,
    "picks": [
     {
      "title": "Chartered Accountant – FP&A / Business Finance / Commercial Finance",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 131,
+   "matching": 134,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 64,
+   "matching": 65,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -2523,11 +2523,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/private-equity-associate-at-kotak-alternate-asset-managers-limited-4494769456": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/equity-research-associate-at-axis-capital-ltd-4494475567": {
    "id": "equity",
@@ -5668,6 +5663,36 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-ad-hoc-reporting-mis-at-proteam-solutions-private-limited-4502359029": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/credit-analyst-working-capital-credit-underwriting-at-acura-solutions-ltd-4502358042": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-portfolio-finance-at-quess-corp-limited-4438207032": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/risk-analyst-4501650447": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/credit-analyst-chartered-accountant-mba-at-acura-solutions-ltd-4502359063": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/research-associate-at-rmoney-4502336916": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 9
   }
  }
 }

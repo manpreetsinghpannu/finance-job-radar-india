@@ -1923,5 +1923,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/in-specialist-3-financial-modelling-valuations-advisory-mumbai-at-pwc-india-4501650164 | PwC India | IN_Specialist 3_ Financial Modelling_Valuations_ Advisory_ Mumbai | Mumbai Metropolitan Region | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-associate-at-antal-international-4494316919 | Antal International | Investment Associate | Bengaluru, Karnataka, India | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-inspirigence-advisors-4501646795 | Inspirigence Advisors | Financial Analyst | Mumbai, Maharashtra, India | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-ad-hoc-reporting-mis-at-proteam-solutions-private-limited-4502359029 | ProTEAM Solutions Private Limited | Financial Analyst - AD HOC Reporting, MIS | Bhiwandi, Maharashtra, India | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-working-capital-credit-underwriting-at-acura-solutions-ltd-4502358042 | ACURA SOLUTIONS LTD | Credit Analyst - Working Capital, Credit Underwriting | Navi Mumbai, Maharashtra, India | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-portfolio-finance-at-quess-corp-limited-4438207032 | Quess Corp Limited | Financial Analyst – Portfolio Finance | Bengaluru, Karnataka, India | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-4501650447 | G2 Risk Solutions | Risk Analyst | Bengaluru, Karnataka, India | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-chartered-accountant-mba-at-acura-solutions-ltd-4502359063 | ACURA SOLUTIONS LTD | Credit Analyst - Chartered Accountant, MBA | Mumbai, Maharashtra, India | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/research-associate-at-rmoney-4502336916 | RMoney | Research Associate | Agra, Uttar Pradesh, India | posted: 2026-12-17 | note: via LinkedIn
 
 ## Processed
