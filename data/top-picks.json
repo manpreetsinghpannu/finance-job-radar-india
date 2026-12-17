@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T14:56:38.443Z",
+ "generated_at": "2026-12-17T15:53:18.811Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 140,
+   "matching": 142,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -1178,11 +1178,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/growthally-advisors-analyst-debt-syndication-at-growthally-advisors-private-limited-4490972860": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
   },
   "https://www.linkedin.com/jobs/view/wholesale-credit-risk-analyst-at-jpmorganchase-4490184706": {
    "id": "credit",
@@ -2989,6 +2984,11 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
+  "https://citi.wd5.myworkdayjobs.com/2/job/Gurugram-Haryana-India/Wealth---Model-Risk-Management-Analyst-II_261013045": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 8
+  },
   "https://www.linkedin.com/jobs/view/credit-to-collections-analyst-vois-at-vois-4493895826": {
    "id": "credit",
    "cv": "Credit CV",
@@ -4589,11 +4589,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-combined-freight-forwarders-4499625550": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://southasiacareers.deloitte.com/job/Mumbai-I-Think-Consultant-Strategy-Consultant-Mumbai-Operations%2C-Industry-&-Domain-Solutions/61181244/": {
    "id": "consulting",
    "cv": "Consulting CV",
@@ -4878,11 +4873,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/valuation-reporting-at-the-hird-4499541199": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/associate-specialist-financial-analyst-at-msd-4501393431": {
    "id": "finance",
@@ -5713,6 +5703,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 2
+  },
+  "https://www.linkedin.com/jobs/view/credit-analyst-working-capital-term-loan-at-oxyzo-financial-services-4502416949": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/valuation-analyst-at-citrin-cooperman-india-llp-4501692826": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-consolidation-and-reporting-at-weatherford-4503465932": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }
