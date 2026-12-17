@@ -1953,4 +1953,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-consolidation-and-reporting-at-weatherford-4503465932 | Weatherford | Financial Analyst Consolidation and Reporting | Bengaluru, Karnataka, India | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/chartered-accountant-ca-trainee-at-jda-capital-services-4502009094 | JDA CAPITAL SERVICES | Chartered Accountant (CA) - Trainee | Ahmedabad, Gujarat, India | posted: 2026-12-17 | note: via LinkedIn
 
+- [ ] https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/MUFG-Global-Service-Private-Ltd---Bengaluru-BCIT/Credit-Onboarding---Analyst--CST-_10081491-WD | MUFG | Credit Onboarding - Analyst (CST) | MUFG Global Service Private Ltd. - Bengaluru (BCIT) | posted: 2026-12-17
+- [ ] https://www.linkedin.com/jobs/view/fp-a-specialist-function-transparency-cp-o-at-hitachi-energy-4479051377 | Hitachi Energy | FP&A Specialist - Function Transparency - CP&O | Bengaluru, Karnataka, India | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-thinkwise-consulting-llp-4502005792 | ThinkWise Consulting LLP | Financial Analyst | Hyderabad, Telangana, India | posted: 2026-12-17 | note: via LinkedIn
+
 ## Processed
