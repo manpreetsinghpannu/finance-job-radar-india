@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 17 Dec, 02:53** (UK time) · **1085 open roles** at 570 firms · the radar checks every board about once an hour.
+Updated **Thu 17 Dec, 03:58** (UK time) · **1085 open roles** at 570 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 17 Dec, 02:42** · hourly scan · checked 100 boards · **0 new roles**
+**Thu 17 Dec, 03:48** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Thu 17 Dec, 01:42** (1: Investment 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Thursday 17 December
 
-<sub>Nothing new at: 02:42</sub>
+<sub>Nothing new at: 03:48, 02:42</sub>
 
 <details>
 <summary><b>01:42</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
@@ -1650,7 +1650,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 05:43, 04:41, 03:41</sub>
+<sub>Nothing new at: 05:43, 04:41</sub>
 
 ## All open roles by CV
 
