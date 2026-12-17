@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T04:21:56.580Z",
+ "generated_at": "2026-12-17T04:49:26.421Z",
  "order": [
   "finance",
   "credit",
@@ -157,7 +157,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 32,
+   "matching": 33,
    "picks": [
     {
      "title": "Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739",
@@ -628,11 +628,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": -5
-  },
-  "https://www.linkedin.com/jobs/view/finance-private-markets-fund-controllership-spvs-associate-at-kkr-4461174581": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 2
   },
   "https://www.linkedin.com/jobs/view/junior-research-associate-at-franklin-templeton-4489487943": {
    "id": "equity",
@@ -5673,6 +5668,11 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/in-specialist-3-financial-modelling-valuations-advisory-mumbai-at-pwc-india-4501650164": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 3
   }
  }
 }

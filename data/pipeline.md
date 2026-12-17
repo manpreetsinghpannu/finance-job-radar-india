@@ -1920,5 +1920,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/accountant-delhi-at-zeqon-luxury-in-land-4501891424 | Zeqon Luxury In Land | Accountant - Delhi | Delhi, India | posted: 2026-12-16 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-executive-at-shivaya-capital-private-limited-4501614203 | Shivaya Capital Private Limited | Credit Executive | Raipur, Chhattisgarh, India | posted: 2026-12-16 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-at-workafy-4502314389 | Workafy | Investment Banking Analyst | India | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/in-specialist-3-financial-modelling-valuations-advisory-mumbai-at-pwc-india-4501650164 | PwC India | IN_Specialist 3_ Financial Modelling_Valuations_ Advisory_ Mumbai | Mumbai Metropolitan Region | posted: 2026-12-17 | note: via LinkedIn
 
 ## Processed
