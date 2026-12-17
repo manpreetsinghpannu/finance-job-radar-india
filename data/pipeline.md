@@ -1937,4 +1937,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/specialist-credit-management-otc-at-avient-corporation-4501674618 | Avient Corporation | Specialist, Credit Management (OTC) | Thane, Maharashtra, India | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/cash-management-consultant-at-docsys-kalmin-solutions-4502338507 | Docsys Kalmin Solutions | Cash Management Consultant | Kolkata, West Bengal, India | posted: 2026-12-17 | note: via LinkedIn
 
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281180 | Kotak Mahindra Bank | Credit Analyst-MM_SUPPORT SERVICES_0140__1043918 | Maharashtra, India | posted: 2026-12-17
+- [ ] https://www.linkedin.com/jobs/view/credit-officer-at-freed-4502372547 | FREED | Credit Officer | Gurugram, Haryana, India | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/underwriter-credit-surety-at-swiss-re-4502369723 | Swiss Re | Underwriter Credit & Surety | Mumbai Metropolitan Region | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-%E2%80%93-debt-advisory-at-misha-capital-4502363833 | Misha Capital | Investment Banking – Debt Advisory | Greater Delhi Area | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-services-otc-valuation-specialist-at-the-citco-group-limited-4501695130 | The Citco Group Limited | Fund Services.OTC Valuation Specialist | Mumbai, Maharashtra, India | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accountant-at-tmf-group-4503486113 | TMF Group | Fund Accountant | Pune City, Maharashtra, India | posted: 2026-12-17 | note: via LinkedIn
+
 ## Processed
