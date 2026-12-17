@@ -1962,6 +1962,5 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/treasury-specialist-at-booking-holdings-nasdaq-bkng-4502020589 | Booking Holdings (NASDAQ: BKNG) | Treasury Specialist | Bengaluru, Karnataka, India | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-financial-planning-reporting-analysis-at-geist-brewing-co-4502035002 | Geist Brewing Co. | FP&A Analyst – Financial Planning, Reporting & Analysis | Bengaluru, Karnataka, India | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/executive-national-assurance-faas-fund-accounting-mutual-funds-mumbai-at-ey-4493817226 | EY | Executive-National-Assurance - FAAS -Fund Accounting- Mutual Funds- Mumbai | Bengaluru, Karnataka, India | posted: 2026-12-17 | note: via LinkedIn
-- [ ] https://www.linkedin.com/jobs/view/treasury-specialist-transformation-operations-at-booking-holdings-nasdaq-bkng-4502027192 | Booking Holdings (NASDAQ: BKNG) | Treasury Specialist - Transformation & Operations | Bengaluru, Karnataka, India | posted: 2026-12-17 | note: via LinkedIn
 
 ## Processed

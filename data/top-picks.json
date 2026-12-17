@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T19:52:25.482Z",
+ "generated_at": "2026-12-17T20:21:04.170Z",
  "order": [
   "finance",
   "credit",
@@ -5703,11 +5703,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/treasury-specialist-at-booking-holdings-nasdaq-bkng-4502020589": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 2
-  },
   "https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-financial-planning-reporting-analysis-at-geist-brewing-co-4502035002": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5717,11 +5712,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/treasury-specialist-transformation-operations-at-booking-holdings-nasdaq-bkng-4502027192": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 2
   }
  }
 }

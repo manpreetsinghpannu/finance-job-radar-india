@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 17 Dec, 19:52** (UK time) · **1095 open roles** at 568 firms · the radar checks every board about once an hour.
+Updated **Thu 17 Dec, 20:21** (UK time) · **1093 open roles** at 568 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 17 Dec, 19:42** · hourly scan · checked 100 boards · **3 new roles**
+**Thu 17 Dec, 20:10** · hourly scan · checked 100 boards · **2 new roles**
 
-### Finance (FP&A) CV: 2
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-17 | [FP&A Analyst – Financial Planning, Reporting & Analysis](https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-financial-planning-reporting-analysis-at-geist-brewing-co-4502035002) | Geist Brewing Co. | Bengaluru, Karnataka, India |
-| 2026-12-17 | [Treasury Specialist - Transformation & Operations](https://www.linkedin.com/jobs/view/treasury-specialist-transformation-operations-at-booking-holdings-nasdaq-bkng-4502027192) | Booking Holdings | Bengaluru, Karnataka, India |
 
 ### Fund CV (written for India; tweak the header for UK roles): 1
 
@@ -71,14 +70,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Thursday 17 December
 
 <details>
-<summary><b>19:42</b> · hourly scan · <b>3 new</b> → Finance 2 · Fund 1</summary>
+<summary><b>20:10</b> · hourly scan · <b>2 new</b> → Finance 1 · Fund 1</summary>
 
-#### Finance (FP&A) CV: 2
+#### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-17 | [FP&A Analyst – Financial Planning, Reporting & Analysis](https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-financial-planning-reporting-analysis-at-geist-brewing-co-4502035002) | Geist Brewing Co. | Bengaluru, Karnataka, India |
-| 2026-12-17 | [Treasury Specialist - Transformation & Operations](https://www.linkedin.com/jobs/view/treasury-specialist-transformation-operations-at-booking-holdings-nasdaq-bkng-4502027192) | Booking Holdings | Bengaluru, Karnataka, India |
 
 #### Fund CV (written for India; tweak the header for UK roles): 1
 
@@ -89,16 +87,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>18:44</b> · hourly scan · <b>4 new</b> → Finance 4</summary>
+<summary><b>18:44</b> · hourly scan · <b>3 new</b> → Finance 3</summary>
 
-#### Finance (FP&A) CV: 4
+#### Finance (FP&A) CV: 3
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-17 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-johnson-matthey-4502018251) | Johnson Matthey | Bawal, Haryana, India |
 | 2026-12-17 | [Cost Accounting Financial Analyst](https://www.linkedin.com/jobs/view/cost-accounting-financial-analyst-at-hp-4503739538) | HP | Bengaluru, Karnataka, India |
 | 2026-12-17 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-hitachi-energy-4503736599) | Hitachi Energy | Bengaluru, Karnataka, India |
-| 2026-12-17 | [Treasury Specialist](https://www.linkedin.com/jobs/view/treasury-specialist-at-booking-holdings-nasdaq-bkng-4502020589) | Booking Holdings | Bengaluru, Karnataka, India |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1701,7 +1700,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (249)](#credit-cv-249) · [Equity (84)](#equity-cv-84) · [Investment (128)](#investment-ib--pe-cv-128) · [Consulting (42)](#consulting-cv-42) · [Real Estate (23)](#real-estate-cv-23) · [Fund (52)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-52) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (471)](#finance-fpa-cv-471) · [Credit (249)](#credit-cv-249) · [Equity (84)](#equity-cv-84) · [Investment (128)](#investment-ib--pe-cv-128) · [Consulting (42)](#consulting-cv-42) · [Real Estate (23)](#real-estate-cv-23) · [Fund (52)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-52) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
 ### Finance (FP&A) CV: 473
 
@@ -1722,8 +1721,6 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-12-17 | [Chartered Accountant (CA) - Trainee](https://www.linkedin.com/jobs/view/chartered-accountant-ca-trainee-at-jda-capital-services-4502009094) | JDA CAPITAL SERVICES | Ahmedabad, Gujarat, India |
 | 2026-12-17 | [FP&A Specialist - Function Transparency - CP&O](https://www.linkedin.com/jobs/view/fp-a-specialist-function-transparency-cp-o-at-hitachi-energy-4479051377) | Hitachi Energy | Bengaluru, Karnataka, India |
 | 2026-12-17 | [Treasury Specialist - Middle Office Operations](https://www.linkedin.com/jobs/view/treasury-specialist-middle-office-operations-at-booking-holdings-nasdaq-bkng-4501687316) | Booking Holdings | Bengaluru, Karnataka, India |
-| 2026-12-17 | [Treasury Specialist](https://www.linkedin.com/jobs/view/treasury-specialist-at-booking-holdings-nasdaq-bkng-4502020589) | Booking Holdings | Bengaluru, Karnataka, India |
-| 2026-12-17 | [Treasury Specialist - Transformation & Operations](https://www.linkedin.com/jobs/view/treasury-specialist-transformation-operations-at-booking-holdings-nasdaq-bkng-4502027192) | Booking Holdings | Bengaluru, Karnataka, India |
 | 2026-12-16 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-metal-power-analytical-pvt-ltd-4501179092) | Metal Power Analytical Pvt. Ltd. | Mumbai, Maharashtra, India |
 | 2026-12-16 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-confidential-4501177115) | Confidential | Mumbai, Maharashtra, India |
 | 2026-12-16 | [Financial Analyst - Financial and Valuation Advisory (Portfolio Valuation)](https://www.linkedin.com/jobs/view/financial-analyst-financial-and-valuation-advisory-portfolio-valuation-at-houlihan-lokey-4503084601) | Houlihan Lokey | Mumbai Metropolitan Region |
@@ -2841,10 +2838,11 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>192 roles taken off the list because the firm closed the posting</summary>
+<summary>193 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 17 Dec, 20:15 | Treasury Specialist | Booking Holdings |
 | Thu 17 Dec, 18:51 | Research Associate- NISM Fresher | RMoney |
 | Thu 17 Dec, 18:47 | Investment Associate | Antal International |
 | Thu 17 Dec, 18:46 | Risk Analyst | Workafy |
