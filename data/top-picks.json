@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T22:11:52.999Z",
+ "generated_at": "2026-12-17T22:53:46.580Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 142,
+   "matching": 141,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 82,
+   "matching": 81,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -5143,11 +5143,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/credit-analyst-at-credflow-4500375992": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 18
-  },
   "https://careers.hcltech.com/job/AI-Research-Analyst/205436-en_US": {
    "id": "equity",
    "cv": "Equity CV",
@@ -5391,11 +5386,6 @@
   "https://www.linkedin.com/jobs/view/financial-analyst-cma-at-arthtattva-4501145290": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/venture-capital-investment-banking-analyst-remote-at-crewlia-4503047636": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
    "score": 18
   },
   "https://www.linkedin.com/jobs/view/finance-associate-at-thoughtfocus-4502104560": {
