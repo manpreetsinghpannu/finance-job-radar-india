@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T15:53:18.811Z",
+ "generated_at": "2026-12-17T16:51:43.441Z",
  "order": [
   "finance",
   "credit",
@@ -1303,11 +1303,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 6
-  },
-  "https://www.linkedin.com/jobs/view/wholesale-credit-risk-apac-emea-real-estate-analyst-at-jpmorganchase-4490184706": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 25
   },
   "https://www.linkedin.com/jobs/view/wholesale-credit-risk-associate-at-jpmorganchase-4490836839": {
    "id": "credit",
@@ -5374,11 +5369,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-remote-at-crewlia-4503014631": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/portfolio-management-private-equity-associate-remote-at-crewlia-4503005891": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -5718,6 +5708,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/chartered-accountant-ca-trainee-at-jda-capital-services-4502009094": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
   }
  }
 }

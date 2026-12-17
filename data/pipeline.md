@@ -1951,5 +1951,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-analyst-working-capital-term-loan-at-oxyzo-financial-services-4502416949 | Oxyzo Financial Services | Credit Analyst: Working Capital/Term Loan | Bengaluru South, Karnataka, India | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/valuation-analyst-at-citrin-cooperman-india-llp-4501692826 | Citrin Cooperman India LLP | Valuation Analyst | Hyderabad, Telangana, India | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-consolidation-and-reporting-at-weatherford-4503465932 | Weatherford | Financial Analyst Consolidation and Reporting | Bengaluru, Karnataka, India | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/chartered-accountant-ca-trainee-at-jda-capital-services-4502009094 | JDA CAPITAL SERVICES | Chartered Accountant (CA) - Trainee | Ahmedabad, Gujarat, India | posted: 2026-12-17 | note: via LinkedIn
 
 ## Processed

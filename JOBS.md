@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 17 Dec, 15:53** (UK time) · **1094 open roles** at 569 firms · the radar checks every board about once an hour.
+Updated **Thu 17 Dec, 16:51** (UK time) · **1093 open roles** at 570 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,25 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 17 Dec, 15:40** · hourly scan · checked 100 boards · **3 new roles**
+**Thu 17 Dec, 16:42** · hourly scan · checked 100 boards · **1 new role**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-17 | [Financial Analyst Consolidation and Reporting](https://www.linkedin.com/jobs/view/financial-analyst-consolidation-and-reporting-at-weatherford-4503465932) | Weatherford | Bengaluru, Karnataka, India |
-
-### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-17 | [Credit Analyst: Working Capital/Term Loan](https://www.linkedin.com/jobs/view/credit-analyst-working-capital-term-loan-at-oxyzo-financial-services-4502416949) | Oxyzo Financial Services | Bengaluru South, Karnataka, India |
-
-### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-17 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-citrin-cooperman-india-llp-4501692826) | Citrin Cooperman India LLP | Hyderabad, Telangana, India |
+| 2026-12-17 | [Chartered Accountant (CA) - Trainee](https://www.linkedin.com/jobs/view/chartered-accountant-ca-trainee-at-jda-capital-services-4502009094) | JDA CAPITAL SERVICES | Ahmedabad, Gujarat, India |
 
 ## Top picks for each CV
 
@@ -74,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 17 December
+
+<details>
+<summary><b>16:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-17 | [Chartered Accountant (CA) - Trainee](https://www.linkedin.com/jobs/view/chartered-accountant-ca-trainee-at-jda-capital-services-4502009094) | JDA CAPITAL SERVICES | Ahmedabad, Gujarat, India |
+
+</details>
 
 <details>
 <summary><b>15:40</b> · hourly scan · <b>3 new</b> → Finance 1 · Credit 1 · Investment 1</summary>
@@ -521,20 +520,21 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 <sub>Nothing new at: 04:41</sub>
 
 <details>
-<summary><b>03:46</b> · hourly scan · <b>3 new</b> → Finance 2 · Investment 1</summary>
+<summary><b>03:46</b> · hourly scan · <b>2 new</b> → Finance 1 · Investment 1</summary>
 
-#### Finance (FP&A) CV: 2
+#### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-16 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-jobgether-4501874355) | Jobgether | India |
-| 2026-12-16 | [Financial Analyst (Remote)](https://www.linkedin.com/jobs/view/financial-analyst-remote-at-crewlia-4503014631) | Crewlia | India |
 
 #### Investment (IB / PE) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-16 | [Portfolio Management & Private Equity Associate (Remote)](https://www.linkedin.com/jobs/view/portfolio-management-private-equity-associate-remote-at-crewlia-4503005891) | Crewlia | India |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1699,11 +1699,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 16:41</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (468)](#finance-fpa-cv-468) · [Credit (250)](#credit-cv-250) · [Equity (85)](#equity-cv-85) · [Investment (130)](#investment-ib--pe-cv-130) · [Consulting (43)](#consulting-cv-43) · [Real Estate (23)](#real-estate-cv-23) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (468)](#finance-fpa-cv-468) · [Credit (249)](#credit-cv-249) · [Equity (85)](#equity-cv-85) · [Investment (130)](#investment-ib--pe-cv-130) · [Consulting (43)](#consulting-cv-43) · [Real Estate (23)](#real-estate-cv-23) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
 ### Finance (FP&A) CV: 468
 
@@ -1716,13 +1714,13 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 | 2026-12-17 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-revvity-4495256804) | Revvity | Thane, Maharashtra, India |
 | 2026-12-17 | [Analyst - FP&A (6-month contractual engagement)](https://www.linkedin.com/jobs/view/analyst-fp-a-6-month-contractual-engagement-at-sirion-4502355637) | Sirion | Gurugram, Haryana, India |
 | 2026-12-17 | [Financial Analyst Consolidation and Reporting](https://www.linkedin.com/jobs/view/financial-analyst-consolidation-and-reporting-at-weatherford-4503465932) | Weatherford | Bengaluru, Karnataka, India |
+| 2026-12-17 | [Chartered Accountant (CA) - Trainee](https://www.linkedin.com/jobs/view/chartered-accountant-ca-trainee-at-jda-capital-services-4502009094) | JDA CAPITAL SERVICES | Ahmedabad, Gujarat, India |
 | 2026-12-17 | [Treasury Specialist - Middle Office Operations](https://www.linkedin.com/jobs/view/treasury-specialist-middle-office-operations-at-booking-holdings-nasdaq-bkng-4501687316) | Booking Holdings | Bengaluru, Karnataka, India |
 | 2026-12-16 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-metal-power-analytical-pvt-ltd-4501179092) | Metal Power Analytical Pvt. Ltd. | Mumbai, Maharashtra, India |
 | 2026-12-16 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-confidential-4501177115) | Confidential | Mumbai, Maharashtra, India |
 | 2026-12-16 | [Financial Analyst - Financial and Valuation Advisory (Portfolio Valuation)](https://www.linkedin.com/jobs/view/financial-analyst-financial-and-valuation-advisory-portfolio-valuation-at-houlihan-lokey-4503084601) | Houlihan Lokey | Mumbai Metropolitan Region |
 | 2026-12-16 | [Financial Analyst - Financial and Valuation Advisory (Portfolio Valuation)](https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Financial-Analyst---Financial-and-Valuation-Advisory--Portfolio-Valuation-_R3852) | Houlihan Lokey | Mumbai, India |
 | 2026-12-16 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-jobgether-4501874355) | Jobgether | India |
-| 2026-12-16 | [Financial Analyst (Remote)](https://www.linkedin.com/jobs/view/financial-analyst-remote-at-crewlia-4503014631) | Crewlia | India |
 | 2026-12-16 | [Business Finance Analyst - CA/MBA](https://www.linkedin.com/jobs/view/business-finance-analyst-ca-mba-at-corenza-4503046812) | Corenza | Bengaluru, Karnataka, India |
 | 2026-12-16 | [Financial Analyst - Information Memorandum, Teasers, Pitch Books](https://www.linkedin.com/jobs/view/financial-analyst-information-memorandum-teasers-pitch-books-at-prp-professional-edge-associates-pvt-ltd-4501887844) | PRP Professional Edge Associates Pvt Ltd | Vasai, Maharashtra, India |
 | 2026-12-16 | [Financial Analyst - CMA](https://www.linkedin.com/jobs/view/financial-analyst-cma-at-arthtattva-4501145290) | Arthtattva | Bengaluru, Karnataka, India |
@@ -2178,7 +2176,7 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 250
+### Credit CV: 249
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2375,7 +2373,6 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 | 2026-11-18 | [Analyst, Specialist, Operations, Trns Svcs-Trade Operations, Corporate Banking](https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Gandhi-Nagar---GIFT-City/Analyst--Specialist--Operations--Trns-Svcs-Trade-Operations--Corporate-Banking_WD90088) | DBS Bank | Gandhi Nagar - GIFT City |
 | 2026-11-18 | [Associate, Specialist, Operations, Client Services, Corporate Banking, Gift City](https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Gandhi-Nagar---GIFT-City/Associate--Specialist--Operations--Client-Services--Corporate-Banking--Gift-City_WD89506-1) | DBS Bank | Gandhi Nagar - GIFT City |
 | 2026-11-17 | [Wholesale Credit Risk Analyst](https://www.linkedin.com/jobs/view/wholesale-credit-risk-analyst-at-jpmorganchase-4490184706) | JPMorganChase | Mumbai, Maharashtra, India |
-| 2026-11-17 | [Wholesale Credit Risk APAC/EMEA - Real Estate - Analyst](https://www.linkedin.com/jobs/view/wholesale-credit-risk-apac-emea-real-estate-analyst-at-jpmorganchase-4490184706) | JPMorganChase | Mumbai, Maharashtra, India |
 | 2026-11-17 | [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-kpmg-india-4491571238) | KPMG India | Bengaluru, Karnataka, India |
 | 2026-11-17 | [Quality Executive - Retail MFB - Credit - Bhilwara - Shahpura - J Grades](https://eofh.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/57346) | Tata Capital | Shahpura Bhilwara District, Rajasthan, India |
 | 2026-11-17 | [Quality Executive - Retail MFB - Credit - Jhalawar - Manak Complex - J Grades](https://eofh.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/57348) | Tata Capital | Jhalawar, Rajasthan, India |
@@ -2842,10 +2839,13 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>185 roles taken off the list because the firm closed the posting</summary>
+<summary>186 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 17 Dec, 16:44 | Financial Analyst (Remote) | Crewlia |
+| Thu 17 Dec, 16:44 | Financial Analyst (Remote) | Crewlia |
+| Thu 17 Dec, 16:43 | Wholesale Credit Risk APAC/EMEA - Real Estate - Analyst | JPMorganChase |
 | Thu 17 Dec, 15:49 | Valuation Reporting | The HIRD |
 | Thu 17 Dec, 15:47 | Growthally Advisors - Analyst - Debt Syndication | GrowthAlly Advisors Private Limited |
 | Thu 17 Dec, 15:41 | Financial Analyst | Combined Freight Forwarders |
@@ -3029,7 +3029,5 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 | Thu 10 Dec, 20:45 | Finance Analyst - IT | Eurofins |
 | Thu 10 Dec, 18:45 | Trading Analyst | Pipraiser |
 | Thu 10 Dec, 17:48 | Corporate Credit Analyst | Capup Financial Services Private Limited |
-| Thu 10 Dec, 16:47 | Accountant | NES Fircroft |
-| Thu 10 Dec, 16:42 | Institutional Equity Research Analyst- Defence | MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED |
 
 </details>
