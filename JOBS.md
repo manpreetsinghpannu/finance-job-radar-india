@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 17 Dec, 21:50** (UK time) · **1089 open roles** at 565 firms · the radar checks every board about once an hour.
+Updated **Thu 17 Dec, 22:11** (UK time) · **1089 open roles** at 565 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 17 Dec, 21:40** · hourly scan · checked 100 boards · **1 new role**
+**Thu 17 Dec, 22:01** · hourly scan · checked 100 boards · **1 new role**
 
 ### Finance (FP&A) CV: 1
 
@@ -64,7 +64,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Thursday 17 December
 
 <details>
-<summary><b>21:40</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+<summary><b>22:01</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
 
 #### Finance (FP&A) CV: 1
 
@@ -1703,7 +1703,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Thursday 10 December
 
-<sub>Nothing new at: 23:44, 22:44, 21:50</sub>
+<sub>Nothing new at: 23:44, 22:44</sub>
 
 ## All open roles by CV
 
@@ -2841,12 +2841,12 @@ Everything matched so far, newest first within each CV: [Finance (469)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>197 roles taken off the list because the firm closed the posting</summary>
+<summary>193 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Thu 17 Dec, 21:43 | Securities Research Associate | Wells Fargo |
-| Thu 17 Dec, 21:42 | Treasury Analyst - FX Risk | Puma Energy |
+| Thu 17 Dec, 22:05 | Securities Research Associate | Wells Fargo |
+| Thu 17 Dec, 22:04 | Treasury Analyst - FX Risk | Puma Energy |
 | Thu 17 Dec, 20:47 | Financial Analyst | Alantix Technologies |
 | Thu 17 Dec, 20:45 | Fund Accounting - India | Guggenheim Investments |
 | Thu 17 Dec, 20:44 | Finance Analyst | Siemens Digital Industries Software |
@@ -3038,9 +3038,5 @@ Everything matched so far, newest first within each CV: [Finance (469)](#finance
 | Fri 11 Dec, 00:48 | Financial Risk Analyst | Swiss Re |
 | Thu 10 Dec, 22:48 | Strategy Consultant | MatchPoint |
 | Thu 10 Dec, 22:47 | Credit Officer-Housing | Ujjivan Small Finance Bank |
-| Thu 10 Dec, 21:56 | Property Accountant, Commercial Real Estate | Versatile Club Employer of Record |
-| Thu 10 Dec, 21:55 | Corporate Treasury Desk Strategist, Associate, Quantitative Strategists | Morgan Stanley |
-| Thu 10 Dec, 21:52 | Management Trainee - Credit MSME Working Capital | Ujjivan Small Finance Bank |
-| Thu 10 Dec, 21:52 | Investment Analyst | Zetheta Algorithms Private Limited |
 
 </details>
