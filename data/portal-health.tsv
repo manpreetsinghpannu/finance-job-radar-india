@@ -102492,3 +102492,103 @@ timestamp	company	status
 2026-12-16T23:33:02.324Z	Target India	reachable
 2026-12-16T23:33:02.324Z	Lowe's India	reachable
 2026-12-16T23:33:02.324Z	Maruti Suzuki	reachable
+2026-12-17T00:33:05.421Z	Barclays	unknown
+2026-12-17T00:33:05.421Z	JPMorgan Chase	network
+2026-12-17T00:33:05.421Z	MUFG	reachable
+2026-12-17T00:33:05.421Z	BlackRock	reachable
+2026-12-17T00:33:05.421Z	Fidelity International	reachable
+2026-12-17T00:33:05.421Z	Invesco	unknown
+2026-12-17T00:33:05.421Z	Invesco (Early Careers)	reachable
+2026-12-17T00:33:05.421Z	Vanguard	unknown
+2026-12-17T00:33:05.421Z	Franklin Templeton	unknown
+2026-12-17T00:33:05.421Z	Wellington Management	unknown
+2026-12-17T00:33:05.421Z	PIMCO	unknown
+2026-12-17T00:33:05.421Z	Blackstone	reachable
+2026-12-17T00:33:05.421Z	Blackstone (Campus)	reachable
+2026-12-17T00:33:05.421Z	Ares Management	reachable
+2026-12-17T00:33:05.421Z	Bain Capital	unknown
+2026-12-17T00:33:05.421Z	Squarepoint Capital	reachable
+2026-12-17T00:33:05.421Z	Point72	reachable
+2026-12-17T00:33:05.421Z	WorldQuant	reachable
+2026-12-17T00:33:05.421Z	LSEG	unknown
+2026-12-17T00:33:05.421Z	LSEG (Graduates)	unknown
+2026-12-17T00:33:05.421Z	S&P Global	unknown
+2026-12-17T00:33:05.421Z	Nasdaq	unknown
+2026-12-17T00:33:05.421Z	CME Group	unknown
+2026-12-17T00:33:05.421Z	IMC Trading	reachable
+2026-12-17T00:33:05.421Z	Tower Research Capital	reachable
+2026-12-17T00:33:05.421Z	AIG	unknown
+2026-12-17T00:33:05.421Z	Accenture	unknown
+2026-12-17T00:33:05.421Z	Marsh McLennan	unknown
+2026-12-17T00:33:05.421Z	Mastercard	unknown
+2026-12-17T00:33:05.421Z	Visa	unknown
+2026-12-17T00:33:05.421Z	PayPal	reachable
+2026-12-17T00:33:05.421Z	Stripe	reachable
+2026-12-17T00:33:05.421Z	Revolut	empty
+2026-12-17T00:33:05.421Z	Airwallex	reachable
+2026-12-17T00:33:05.421Z	AstraZeneca	unknown
+2026-12-17T00:33:05.421Z	AstraZeneca (Emerging Talent)	unknown
+2026-12-17T00:33:05.421Z	GSK	unknown
+2026-12-17T00:33:05.421Z	Unilever	unknown
+2026-12-17T00:33:05.421Z	Unilever (Early Careers)	unknown
+2026-12-17T00:33:05.421Z	Diageo	unknown
+2026-12-17T00:33:05.421Z	Shell	unknown
+2026-12-17T00:33:05.421Z	Rolls-Royce	unknown
+2026-12-17T00:33:05.421Z	Houlihan Lokey (Campus)	unknown
+2026-12-17T00:33:05.421Z	Houlihan Lokey (Lateral)	unknown
+2026-12-17T00:33:05.421Z	Teneo	reachable
+2026-12-17T00:33:05.421Z	Experian	reachable
+2026-12-17T00:33:05.421Z	WPP	reachable
+2026-12-17T00:33:05.421Z	Morgan Stanley	reachable
+2026-12-17T00:33:05.421Z	Citi	unknown
+2026-12-17T00:33:05.421Z	Mizuho	unknown
+2026-12-17T00:33:05.421Z	State Street	unknown
+2026-12-17T00:33:05.421Z	BNY	reachable
+2026-12-17T00:33:05.421Z	Northern Trust	unknown
+2026-12-17T00:33:05.421Z	ING	reachable
+2026-12-17T00:33:05.421Z	Lazard	reachable
+2026-12-17T00:33:05.421Z	Boston Consulting Group	reachable
+2026-12-17T00:33:05.421Z	MSCI	reachable
+2026-12-17T00:33:05.421Z	Moody's	reachable
+2026-12-17T00:33:05.421Z	EQT	reachable
+2026-12-17T00:33:05.421Z	Millennium	reachable
+2026-12-17T00:33:05.421Z	Chubb	reachable
+2026-12-17T00:33:05.421Z	QBE	reachable
+2026-12-17T00:33:05.421Z	BP	unknown
+2026-12-17T00:33:05.421Z	Nomura	reachable
+2026-12-17T00:33:05.421Z	SMBC	reachable
+2026-12-17T00:33:05.421Z	Sopra Steria	reachable
+2026-12-17T00:33:05.421Z	Janus Henderson	reachable
+2026-12-17T00:33:05.421Z	BT Group	reachable
+2026-12-17T00:33:05.421Z	Reckitt	reachable
+2026-12-17T00:33:05.421Z	EY	reachable
+2026-12-17T00:33:05.421Z	Wipro	slug_gone
+2026-12-17T00:33:05.421Z	Google	reachable
+2026-12-17T00:33:05.421Z	Societe Generale	network
+2026-12-17T00:33:05.421Z	DBS Bank	unknown
+2026-12-17T00:33:05.421Z	Synchrony	reachable
+2026-12-17T00:33:05.421Z	Ameriprise Financial	reachable
+2026-12-17T00:33:05.421Z	Principal Global Services	empty
+2026-12-17T00:33:05.421Z	Deloitte India	reachable
+2026-12-17T00:33:05.421Z	KPMG India	reachable
+2026-12-17T00:33:05.421Z	Duff & Phelps (Kroll)	slug_gone
+2026-12-17T00:33:05.421Z	Bloomberg	reachable
+2026-12-17T00:33:05.421Z	ZS Associates	empty
+2026-12-17T00:33:05.421Z	Genpact	reachable
+2026-12-17T00:33:05.421Z	EXL	reachable
+2026-12-17T00:33:05.421Z	HCLTech	reachable
+2026-12-17T00:33:05.421Z	Kotak Mahindra Bank	reachable
+2026-12-17T00:33:05.421Z	IDFC FIRST Bank	reachable
+2026-12-17T00:33:05.421Z	Tata Capital	reachable
+2026-12-17T00:33:05.421Z	ICICI Securities	reachable
+2026-12-17T00:33:05.421Z	KKR	reachable
+2026-12-17T00:33:05.421Z	Brookfield	unknown
+2026-12-17T00:33:05.421Z	Temasek	reachable
+2026-12-17T00:33:05.421Z	GIC	reachable
+2026-12-17T00:33:05.421Z	Mahindra Group	reachable
+2026-12-17T00:33:05.421Z	Asian Paints	reachable
+2026-12-17T00:33:05.421Z	Procter & Gamble India	reachable
+2026-12-17T00:33:05.421Z	Walmart Global Tech	slug_gone
+2026-12-17T00:33:05.421Z	Target India	unknown
+2026-12-17T00:33:05.421Z	Lowe's India	reachable
+2026-12-17T00:33:05.421Z	Maruti Suzuki	reachable
