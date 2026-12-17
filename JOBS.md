@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 17 Dec, 06:52** (UK time) · **1086 open roles** at 572 firms · the radar checks every board about once an hour.
+Updated **Thu 17 Dec, 07:24** (UK time) · **1085 open roles** at 572 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 17 Dec, 06:42** · hourly scan · checked 100 boards · **2 new roles**
+**Thu 17 Dec, 07:14** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-17 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-inspirigence-advisors-4501646795) | Inspirigence Advisors | Mumbai, Maharashtra, India |
-
-### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-17 | [Investment Associate](https://www.linkedin.com/jobs/view/investment-associate-at-antal-international-4494316919) | Antal International | Bengaluru, Karnataka, India |
+Nothing new this time. The last scan that found something was **Thu 17 Dec, 06:42** (2: Finance 1 · Investment 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -68,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 17 December
+
+<sub>Nothing new at: 07:14</sub>
 
 <details>
 <summary><b>06:42</b> · hourly scan · <b>2 new</b> → Finance 1 · Investment 1</summary>
@@ -1677,22 +1669,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 08:42, 07:40</sub>
 
-<details>
-<summary><b>07:06</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-09 | [Credit & Collections Analyst_ Night Shift](https://www.linkedin.com/jobs/view/credit-collections-analyst-night-shift-at-oracle-4499362141) | Oracle | Bengaluru, Karnataka, India |
-
-<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (465)](#finance-fpa-cv-465) · [Credit (244)](#credit-cv-244) · [Equity (87)](#equity-cv-87) · [Investment (130)](#investment-ib--pe-cv-130) · [Consulting (42)](#consulting-cv-42) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (465)](#finance-fpa-cv-465) · [Credit (243)](#credit-cv-243) · [Equity (87)](#equity-cv-87) · [Investment (130)](#investment-ib--pe-cv-130) · [Consulting (42)](#consulting-cv-42) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
 ### Finance (FP&A) CV: 465
 
@@ -2164,7 +2143,7 @@ Everything matched so far, newest first within each CV: [Finance (465)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 244
+### Credit CV: 243
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2354,7 +2333,6 @@ Everything matched so far, newest first within each CV: [Finance (465)](#finance
 | 2026-11-17 | [Wholesale Credit Risk Analyst](https://www.linkedin.com/jobs/view/wholesale-credit-risk-analyst-at-jpmorganchase-4490184706) | JPMorganChase | Mumbai, Maharashtra, India |
 | 2026-11-17 | [Wholesale Credit Risk APAC/EMEA - Real Estate - Analyst](https://www.linkedin.com/jobs/view/wholesale-credit-risk-apac-emea-real-estate-analyst-at-jpmorganchase-4490184706) | JPMorganChase | Mumbai, Maharashtra, India |
 | 2026-11-17 | [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-kpmg-india-4491571238) | KPMG India | Bengaluru, Karnataka, India |
-| 2026-11-17 | [Analyst - Credit Risk Capital Management](https://www.linkedin.com/jobs/view/analyst-credit-risk-capital-management-at-hdfc-bank-4490172146) | HDFC Bank | Mumbai, Maharashtra, India |
 | 2026-11-17 | [Credit Analyst - Credit Underwriting](https://www.linkedin.com/jobs/view/credit-analyst-credit-underwriting-at-emirates-nbd-4490197101) | Emirates NBD | Mumbai, Maharashtra, India |
 | 2026-11-17 | [Growthally Advisors - Analyst - Debt Syndication](https://www.linkedin.com/jobs/view/growthally-advisors-analyst-debt-syndication-at-growthally-advisors-private-limited-4490972860) | GrowthAlly Advisors Private Limited | Mumbai Metropolitan Region |
 | 2026-11-17 | [Quality Executive - Retail MFB - Credit - Bhilwara - Shahpura - J Grades](https://eofh.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/57346) | Tata Capital | Shahpura Bhilwara District, Rajasthan, India |
@@ -2827,6 +2805,7 @@ Everything matched so far, newest first within each CV: [Finance (465)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 17 Dec, 07:15 | Analyst - Credit Risk Capital Management | HDFC Bank |
 | Thu 17 Dec, 05:43 | Associate FP&A | Revantage, A Blackstone Portfolio Company |
 | Thu 17 Dec, 04:43 | Finance - Private Markets Fund Controllership (SPVs) - Associate | KKR |
 | Thu 17 Dec, 02:49 | Equity Research Analyst | Equity research by Sagar |
@@ -3007,6 +2986,5 @@ Everything matched so far, newest first within each CV: [Finance (465)](#finance
 | Thu 10 Dec, 11:07 | Finance Analyst | BEREAN Global Finance |
 | Thu 10 Dec, 09:43 | Analyst-Controlling (Finance Business Partner) | HARMAN India |
 | Thu 10 Dec, 07:44 | Credit Officer-Housing- Tamil Nadu & Kerala | Ujjivan Small Finance Bank |
-| Thu 10 Dec, 07:07 | Financial Analyst 4 | HP |
 
 </details>

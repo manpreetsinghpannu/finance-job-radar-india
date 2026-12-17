@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T06:52:55.589Z",
+ "generated_at": "2026-12-17T07:24:21.441Z",
  "order": [
   "finance",
   "credit",
@@ -1178,11 +1178,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/analyst-credit-risk-capital-management-at-hdfc-bank-4490172146": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/growthally-advisors-analyst-debt-syndication-at-growthally-advisors-private-limited-4490972860": {
    "id": "credit",
