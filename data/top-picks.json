@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T09:53:49.976Z",
+ "generated_at": "2026-12-17T10:51:04.446Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 286,
+   "matching": 285,
    "picks": [
     {
      "title": "Chartered Accountant – FP&A / Business Finance / Commercial Finance",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 135,
+   "matching": 136,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 65,
+   "matching": 64,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -1643,11 +1643,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/associate-asset-management-reporting-data-services-at-bnp-paribas-4492451986": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-ncr-atleos-4483042151": {
    "id": "finance",
@@ -4604,11 +4599,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/accountant-budgeting-and-forecasting-at-jobgether-4499070647": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
   "https://www.linkedin.com/jobs/view/associate-valuation-at-bnp-paribas-4500423072": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -5519,11 +5509,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/technical-research-analyst-%E2%80%93-equity-futures-options-at-one-paper-4501878822": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 22
-  },
   "https://www.linkedin.com/jobs/view/venture-capital-investment-banking-analyst-remote-at-crewlia-4503047636": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -5688,6 +5673,11 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 28
+  },
+  "https://www.linkedin.com/jobs/view/credit-analyst-credit-underwriting-working-capital-large-corporates-at-acura-solutions-ltd-4502350503": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 19
   }
  }
 }
