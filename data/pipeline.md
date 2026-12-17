@@ -1919,5 +1919,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-analyst-%E2%80%93-merchant-cash-advance-mca-us-market-at-magma-consultancy-4501605556 | Magma Consultancy | Credit Analyst – Merchant Cash Advance (MCA) | US Market | India | posted: 2026-12-16 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-delhi-at-zeqon-luxury-in-land-4501891424 | Zeqon Luxury In Land | Accountant - Delhi | Delhi, India | posted: 2026-12-16 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-executive-at-shivaya-capital-private-limited-4501614203 | Shivaya Capital Private Limited | Credit Executive | Raipur, Chhattisgarh, India | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-at-workafy-4502314389 | Workafy | Investment Banking Analyst | India | posted: 2026-12-17 | note: via LinkedIn
 
 ## Processed

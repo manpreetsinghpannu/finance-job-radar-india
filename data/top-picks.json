@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T01:12:39.506Z",
+ "generated_at": "2026-12-17T01:54:03.815Z",
  "order": [
   "finance",
   "credit",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 66,
+   "matching": 65,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -1099,6 +1099,11 @@
    "cv": "Investment (IB / PE) CV",
    "score": 10
   },
+  "https://www.linkedin.com/jobs/view/finance-analyst-treasury-tower-operations-1-at-caterpillar-inc-4490295429": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210808191": {
    "id": "credit",
    "cv": "Credit CV",
@@ -1149,7 +1154,7 @@
    "cv": "Equity CV",
    "score": 6
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-business-finance-at-hp-4490909175": {
+  "https://www.linkedin.com/jobs/view/financial-analyst-ii-at-icon-plc-4490117675": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
@@ -1178,6 +1183,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
+  },
+  "https://www.linkedin.com/jobs/view/investment-analyst-fund-analysis-at-pfi-innovation-centre-india-4491516516": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 8
   },
   "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/275535": {
    "id": "fund",
@@ -3829,11 +3839,6 @@
    "cv": "Credit CV",
    "score": 9
   },
-  "https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/AQE-Research-Analyst--Officer_R-794210": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 18
-  },
   "https://www.tower-research.com/open-positions/?gh_jid=8441554": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -5139,11 +5144,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/mergers-and-acquisitions-associate-at-elchemy-4499973211": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 16
-  },
   "https://www.linkedin.com/jobs/view/research-analyst-at-kernwerk-capital-4499970116": {
    "id": "equity",
    "cv": "Equity CV",
@@ -5688,6 +5688,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-analyst-at-workafy-4502314389": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 18
   }
  }
 }
