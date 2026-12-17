@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 17 Dec, 11:15** (UK time) · **1086 open roles** at 571 firms · the radar checks every board about once an hour.
+Updated **Thu 17 Dec, 11:51** (UK time) · **1089 open roles** at 571 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,29 +10,42 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 17 Dec, 11:04** · hourly scan · checked 100 boards · **1 new role**
+**Thu 17 Dec, 11:41** · hourly scan · checked 100 boards · **4 new roles**
+
+### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-17 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-ubs-4502373375) | UBS | Pune Division, Maharashtra, India |
+| 2026-12-16 | [Maersk Project Logistics (MPL) - Finance Business Partner](https://www.linkedin.com/jobs/view/maersk-project-logistics-mpl-finance-business-partner-at-a-p-moller-maersk-4503085136) | A.P. Moller - Maersk | Pune Division, Maharashtra, India |
 
 ### Credit CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-17 | [Credit Analyst - Credit Underwriting, Working Capital, Large Corporates](https://www.linkedin.com/jobs/view/credit-analyst-credit-underwriting-working-capital-large-corporates-at-acura-solutions-ltd-4502350503) | ACURA SOLUTIONS LTD | Navi Mumbai, Maharashtra, India |
+| 2026-12-17 | [Specialist, Credit Management (OTC)](https://www.linkedin.com/jobs/view/specialist-credit-management-otc-at-avient-corporation-4501674618) | Avient Corporation | Thane, Maharashtra, India |
+
+### Consulting CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-17 | [Cash Management Consultant](https://www.linkedin.com/jobs/view/cash-management-consultant-at-docsys-kalmin-solutions-4502338507) | Docsys Kalmin Solutions | Kolkata, West Bengal, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (285 matching)
+**Finance (FP&A) CV** (287 matching)
 
 1. [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) · S N & Co. · Mumbai, Maharashtra, India · posted 2026-12-14
 2. [Financial Planning & Analysis Executive (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analysis-executive-fp-a-at-hireflexperts-4502670343) · HireFlexperts · Pune/Pimpri-Chinchwad Area · posted 2026-12-15
 
-**Credit CV** (136 matching)
+**Credit CV** (137 matching)
 
 1. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950) · SMBC Group · Mumbai, Maharashtra, India · posted 2026-12-15
 2. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-werize-4501216426) · WeRize · Bengaluru, Karnataka, India · posted 2026-12-14
 
-**Equity CV** (64 matching)
+**Equity CV** (63 matching)
 
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4500722406) · Intellectual Capital HR Consulting Pvt. Ltd. · Mumbai, Maharashtra, India · posted 2026-12-15
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-india-s-future-investors-money-entertainment-reality-show-4502359334) · India's Future Investors - Money Entertainment Reality Show · India · posted 2026-12-17
@@ -42,12 +55,12 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [Financial Analyst - Financial and Valuation Advisory (Portfolio Valuation)](https://www.linkedin.com/jobs/view/financial-analyst-financial-and-valuation-advisory-portfolio-valuation-at-houlihan-lokey-4503084601) · Houlihan Lokey · Mumbai Metropolitan Region · posted 2026-12-16
 
-**Consulting CV** (33 matching)
+**Consulting CV** (34 matching)
 
 1. [Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268549) · Kotak Mahindra Bank · Mumbai, Maharashtra, India · posted 2026-12-04
-2. [Vulnerability Management Consultant-Consultant-MFT-KGS CH](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052819) · KPMG India · Bangalore, Karnataka, India · posted 2026-12-14
+2. [Cash Management Consultant](https://www.linkedin.com/jobs/view/cash-management-consultant-at-docsys-kalmin-solutions-4502338507) · Docsys Kalmin Solutions · Kolkata, West Bengal, India · posted 2026-12-17
 
-**Real Estate CV** (40 matching)
+**Real Estate CV** (39 matching)
 
 1. [Real Estate Portfolio Analyst](https://www.linkedin.com/jobs/view/real-estate-portfolio-analyst-at-medline-4500392840) · Medline · Pune Division, Maharashtra, India · posted 2026-12-15
 2. [Property Research Analyst](https://www.linkedin.com/jobs/view/property-research-analyst-at-practomind-4498913397) · PractoMind · Bhubaneswar, Odisha, India · posted 2026-12-05
@@ -62,6 +75,30 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 17 December
+
+<details>
+<summary><b>11:41</b> · hourly scan · <b>4 new</b> → Finance 2 · Credit 1 · Consulting 1</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-17 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-ubs-4502373375) | UBS | Pune Division, Maharashtra, India |
+| 2026-12-16 | [Maersk Project Logistics (MPL) - Finance Business Partner](https://www.linkedin.com/jobs/view/maersk-project-logistics-mpl-finance-business-partner-at-a-p-moller-maersk-4503085136) | A.P. Moller - Maersk | Pune Division, Maharashtra, India |
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-17 | [Specialist, Credit Management (OTC)](https://www.linkedin.com/jobs/view/specialist-credit-management-otc-at-avient-corporation-4501674618) | Avient Corporation | Thane, Maharashtra, India |
+
+#### Consulting CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-17 | [Cash Management Consultant](https://www.linkedin.com/jobs/view/cash-management-consultant-at-docsys-kalmin-solutions-4502338507) | Docsys Kalmin Solutions | Kolkata, West Bengal, India |
+
+</details>
 
 <details>
 <summary><b>11:04</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -918,7 +955,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>10:42</b> · hourly scan · <b>5 new</b> → Finance 2 · Equity 1 · Investment 1 · Fund 1</summary>
+<summary><b>10:42</b> · hourly scan · <b>4 new</b> → Finance 2 · Investment 1 · Fund 1</summary>
 
 #### Finance (FP&A) CV: 2
 
@@ -926,12 +963,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|
 | 2026-12-14 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-gates-corporation-4499954951) | Gates Corporation | Gurugram, Haryana, India |
 | 2026-12-14 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4500976276) | Bhagyam Exports | Chennai, Tamil Nadu, India |
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-14 | [Investment Analyst – Venture Capital](https://www.linkedin.com/jobs/view/investment-analyst-%E2%80%93-venture-capital-at-alphatron-capital-4500979153) | Alphatron Capital | Bengaluru, Karnataka, India |
 
 #### Investment (IB / PE) CV: 1
 
@@ -945,7 +976,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|
 | 2026-12-14 | [Fund Accountant](https://www.linkedin.com/jobs/view/fund-accountant-at-gallagher-mohan-4501948179) | Gallagher & Mohan | Delhi, India |
 
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
+<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1669,30 +1700,18 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>11:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-10 | [Financial Analyst-Cost Accounting](https://www.linkedin.com/jobs/view/financial-analyst-cost-accounting-at-hp-4500803481) | HP | Bengaluru, Karnataka, India |
-
-<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (464)](#finance-fpa-cv-464) · [Credit (248)](#credit-cv-248) · [Equity (86)](#equity-cv-86) · [Investment (129)](#investment-ib--pe-cv-129) · [Consulting (42)](#consulting-cv-42) · [Real Estate (23)](#real-estate-cv-23) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (466)](#finance-fpa-cv-466) · [Credit (249)](#credit-cv-249) · [Equity (85)](#equity-cv-85) · [Investment (129)](#investment-ib--pe-cv-129) · [Consulting (43)](#consulting-cv-43) · [Real Estate (23)](#real-estate-cv-23) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
-### Finance (FP&A) CV: 464
+### Finance (FP&A) CV: 466
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-17 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-inspirigence-advisors-4501646795) | Inspirigence Advisors | Mumbai, Maharashtra, India |
 | 2026-12-17 | [Financial Analyst - AD HOC Reporting, MIS](https://www.linkedin.com/jobs/view/financial-analyst-ad-hoc-reporting-mis-at-proteam-solutions-private-limited-4502359029) | ProTEAM Solutions Private Limited | Bhiwandi, Maharashtra, India |
 | 2026-12-17 | [Financial Analyst – Portfolio Finance](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-portfolio-finance-at-quess-corp-limited-4438207032) | Quess Corp Limited | Bengaluru, Karnataka, India |
+| 2026-12-17 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-ubs-4502373375) | UBS | Pune Division, Maharashtra, India |
 | 2026-12-16 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-metal-power-analytical-pvt-ltd-4501179092) | Metal Power Analytical Pvt. Ltd. | Mumbai, Maharashtra, India |
 | 2026-12-16 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-confidential-4501177115) | Confidential | Mumbai, Maharashtra, India |
 | 2026-12-16 | [Financial Analyst - Financial and Valuation Advisory (Portfolio Valuation)](https://www.linkedin.com/jobs/view/financial-analyst-financial-and-valuation-advisory-portfolio-valuation-at-houlihan-lokey-4503084601) | Houlihan Lokey | Mumbai Metropolitan Region |
@@ -1705,6 +1724,7 @@ Everything matched so far, newest first within each CV: [Finance (464)](#finance
 | 2026-12-16 | [Finance Analyst (Accounts Receivable, Billing, Cash Application, Pricing) (3-5 years)](https://visa.wd5.myworkdayjobs.com/visa/job/IN---Bengaluru-India/Finance-Analyst--Accounts-Receivable--Billing--Cash-Application--Pricing---3-5-years-_REF091527W) | Visa | IN - Bengaluru, India |
 | 2026-12-16 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-innefu-labs-4502126334) | Innefu Labs | Jammu & Kashmir, India |
 | 2026-12-16 | [FP&A](https://www.linkedin.com/jobs/view/fp-a-at-omnicom-global-solutions-4503036856) | Omnicom Global Solutions | Hyderabad, Telangana, India |
+| 2026-12-16 | [Maersk Project Logistics (MPL) - Finance Business Partner](https://www.linkedin.com/jobs/view/maersk-project-logistics-mpl-finance-business-partner-at-a-p-moller-maersk-4503085136) | A.P. Moller - Maersk | Pune Division, Maharashtra, India |
 | 2026-12-16 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-the-global-institute-for-health-and-human-rights-4503018291) | The Global Institute for Health and Human Rights | Yachuli, Arunachal Pradesh, India |
 | 2026-12-16 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-thoughtfocus-4502104560) | ThoughtFocus | Bengaluru, Karnataka, India |
 | 2026-12-16 | [Accountant - Delhi](https://www.linkedin.com/jobs/view/accountant-delhi-at-zeqon-luxury-in-land-4501891424) | Zeqon Luxury In Land | Delhi, India |
@@ -2155,7 +2175,7 @@ Everything matched so far, newest first within each CV: [Finance (464)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 248
+### Credit CV: 249
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2164,6 +2184,7 @@ Everything matched so far, newest first within each CV: [Finance (464)](#finance
 | 2026-12-17 | [Credit Analyst - Credit Underwriting, Working Capital, Large Corporates](https://www.linkedin.com/jobs/view/credit-analyst-credit-underwriting-working-capital-large-corporates-at-acura-solutions-ltd-4502350503) | ACURA SOLUTIONS LTD | Navi Mumbai, Maharashtra, India |
 | 2026-12-17 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-4501650447) | G2 Risk Solutions | Bengaluru, Karnataka, India |
 | 2026-12-17 | [Risk Associate](https://www.linkedin.com/jobs/view/risk-associate-at-juicyscore-4503447737) | JuicyScore | India |
+| 2026-12-17 | [Specialist, Credit Management (OTC)](https://www.linkedin.com/jobs/view/specialist-credit-management-otc-at-avient-corporation-4501674618) | Avient Corporation | Thane, Maharashtra, India |
 | 2026-12-16 | [Credit Portfolio Associate](https://www.linkedin.com/jobs/view/credit-portfolio-associate-at-wells-fargo-4503242193) | Wells Fargo | Bengaluru, Karnataka, India |
 | 2026-12-16 | [Banking - Corporate Banking, Full Time Analyst, India – APAC, 2027](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Banking---Corporate-Banking--Full-Time-Analyst--India---APAC--2027_261002954) | Citi | Mumbai Maharashtra India |
 | 2026-12-16 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-workafy-4501850984) | Workafy | India |
@@ -2408,7 +2429,7 @@ Everything matched so far, newest first within each CV: [Finance (464)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 86
+### Equity CV: 85
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2428,7 +2449,6 @@ Everything matched so far, newest first within each CV: [Finance (464)](#finance
 | 2026-12-14 | [Equity Portfolio Analyst - Equity Research](https://www.linkedin.com/jobs/view/equity-portfolio-analyst-equity-research-at-fidelity-investments-4502245318) | Fidelity Investments | Bengaluru East, Karnataka, India |
 | 2026-12-14 | [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-kernwerk-capital-4499970116) | KERNWERK CAPITAL | Mumbai Metropolitan Region |
 | 2026-12-14 | [Market Research Analyst](https://www.linkedin.com/jobs/view/market-research-analyst-at-mics-international-4501212788) | MICS International | India |
-| 2026-12-14 | [Investment Analyst – Venture Capital](https://www.linkedin.com/jobs/view/investment-analyst-%E2%80%93-venture-capital-at-alphatron-capital-4500979153) | Alphatron Capital | Bengaluru, Karnataka, India |
 | 2026-12-11 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-truenova-investment-pvt-ltd-4499181747) | TRUENOVA INVESTMENT PVT LTD | Mumbai, Maharashtra, India |
 | 2026-12-11 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4499126895) | CA Firm in Kolkata | Kolkata metropolitan area, West Bengal, India |
 | 2026-12-11 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4500126939) | Elbee Securities Pvt. Ltd. | Kolkata metropolitan area, West Bengal, India |
@@ -2633,10 +2653,11 @@ Everything matched so far, newest first within each CV: [Finance (464)](#finance
 | 2026-11-07 | [Consultant, Valuation Services](https://www.linkedin.com/jobs/view/consultant-valuation-services-at-kroll-4469776072) | Kroll | Mumbai Metropolitan Region |
 | — | [Associate/Senior Associate, Private Equity Capital Solutions (Based in New York)](https://jobs.temasek.com.sg/job/New-York-AssociateSenior-Associate%2C-Private-Equity-Capital-Solutions-%28Based-in-New-York%29-NY-10152/1374510657/) | Temasek |  |
 
-### Consulting CV: 42
+### Consulting CV: 43
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-17 | [Cash Management Consultant](https://www.linkedin.com/jobs/view/cash-management-consultant-at-docsys-kalmin-solutions-4502338507) | Docsys Kalmin Solutions | Kolkata, West Bengal, India |
 | 2026-12-17 | [IN_Specialist 3_ Financial Modelling_Valuations_ Advisory_ Mumbai](https://www.linkedin.com/jobs/view/in-specialist-3-financial-modelling-valuations-advisory-mumbai-at-pwc-india-4501650164) | PwC India | Mumbai Metropolitan Region |
 | — | [Consultant / Anaplan / Mumbai / Finance Transformation / Business Finance](https://southasiacareers.deloitte.com/job/Mumbai-Consultant-Anaplan-Mumbai-Finance-Transformation-Business-Finance/62372544/) | Deloitte India | Mumbai |
 | 2026-12-14 | [Vulnerability Management Consultant-Consultant-MFT-KGS CH](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052819) | KPMG India | Bangalore, Karnataka, India |
@@ -2815,10 +2836,11 @@ Everything matched so far, newest first within each CV: [Finance (464)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>187 roles taken off the list because the firm closed the posting</summary>
+<summary>184 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 17 Dec, 11:44 | Investment Analyst – Venture Capital | Alphatron Capital |
 | Thu 17 Dec, 11:07 | Technical Research Analyst – Equity, Futures & Options | One Paper |
 | Thu 17 Dec, 11:07 | Accountant, Budgeting and Forecasting | Jobgether |
 | Thu 17 Dec, 11:06 | Associate - Asset Management Reporting Data Services | BNP Paribas |
@@ -3002,6 +3024,5 @@ Everything matched so far, newest first within each CV: [Finance (464)](#finance
 | Thu 10 Dec, 12:44 | Investment Analyst (Paper Trading & Venture Scouting – India & US Markets) | Consultixs |
 | Thu 10 Dec, 12:43 | Chartered Accountant (Equity Investments, Valuation, Financial Modelling) | Synapse XTL |
 | Thu 10 Dec, 12:43 | Swiss-FS Asset Management- Executive-GGN | KPMG India |
-| Thu 10 Dec, 11:46 | Financial Reporting | Intelex Technologies ULC |
 
 </details>

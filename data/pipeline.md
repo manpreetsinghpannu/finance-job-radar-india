@@ -1932,5 +1932,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/risk-associate-at-juicyscore-4503447737 | JuicyScore | Risk Associate | India | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-at-india-s-future-investors-money-entertainment-reality-show-4502359334 | India's Future Investors - Money Entertainment Reality Show | Equity Research Analyst | India | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-analyst-credit-underwriting-working-capital-large-corporates-at-acura-solutions-ltd-4502350503 | ACURA SOLUTIONS LTD | Credit Analyst - Credit Underwriting, Working Capital, Large Corporates | Navi Mumbai, Maharashtra, India | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/maersk-project-logistics-mpl-finance-business-partner-at-a-p-moller-maersk-4503085136 | A.P. Moller - Maersk | Maersk Project Logistics (MPL) - Finance Business Partner | Pune Division, Maharashtra, India | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-ubs-4502373375 | UBS | Finance Analyst | Pune Division, Maharashtra, India | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/specialist-credit-management-otc-at-avient-corporation-4501674618 | Avient Corporation | Specialist, Credit Management (OTC) | Thane, Maharashtra, India | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/cash-management-consultant-at-docsys-kalmin-solutions-4502338507 | Docsys Kalmin Solutions | Cash Management Consultant | Kolkata, West Bengal, India | posted: 2026-12-17 | note: via LinkedIn
 
 ## Processed
