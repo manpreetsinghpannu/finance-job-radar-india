@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 17 Dec, 07:24** (UK time) · **1085 open roles** at 572 firms · the radar checks every board about once an hour.
+Updated **Thu 17 Dec, 07:50** (UK time) · **1084 open roles** at 572 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 17 Dec, 07:14** · hourly scan · checked 100 boards · **0 new roles**
+**Thu 17 Dec, 07:41** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Thu 17 Dec, 06:42** (2: Finance 1 · Investment 1); open it in the scan log below.
 
@@ -28,7 +28,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950) · SMBC Group · Mumbai, Maharashtra, India · posted 2026-12-15
 2. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-werize-4501216426) · WeRize · Bengaluru, Karnataka, India · posted 2026-12-14
 
-**Equity CV** (65 matching)
+**Equity CV** (64 matching)
 
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4500722406) · Intellectual Capital HR Consulting Pvt. Ltd. · Mumbai, Maharashtra, India · posted 2026-12-15
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-goodluck-capital-4499935767) · Goodluck Capital · West Bengal, India · posted 2026-12-15
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Thursday 17 December
 
-<sub>Nothing new at: 07:14</sub>
+<sub>Nothing new at: 07:41, 07:14</sub>
 
 <details>
 <summary><b>06:42</b> · hourly scan · <b>2 new</b> → Finance 1 · Investment 1</summary>
@@ -306,7 +306,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>07:42</b> · hourly scan · <b>3 new</b> → Finance 1 · Equity 1 · Real Estate 1</summary>
+<summary><b>07:42</b> · hourly scan · <b>2 new</b> → Finance 1 · Real Estate 1</summary>
 
 #### Finance (FP&A) CV: 1
 
@@ -314,17 +314,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|
 | 2026-12-16 | [FP&A](https://www.linkedin.com/jobs/view/fp-a-at-omnicom-global-solutions-4503036856) | Omnicom Global Solutions | Hyderabad, Telangana, India |
 
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-16 | [4. Technical Research Analyst – Equity, Futures & Options](https://www.linkedin.com/jobs/view/4-technical-research-analyst-%E2%80%93-equity-futures-options-at-one-paper-4501878822) | One Paper | Bengaluru, Karnataka, India |
-
 #### Real Estate CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | — | [Associate, Ares Asia - Asset Management](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Asset-Management_R8900-1) | Ares Management | Mumbai, India |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1667,11 +1663,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 08:42, 07:40</sub>
+<sub>Nothing new at: 08:42</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (465)](#finance-fpa-cv-465) · [Credit (243)](#credit-cv-243) · [Equity (87)](#equity-cv-87) · [Investment (130)](#investment-ib--pe-cv-130) · [Consulting (42)](#consulting-cv-42) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (465)](#finance-fpa-cv-465) · [Credit (243)](#credit-cv-243) · [Equity (86)](#equity-cv-86) · [Investment (130)](#investment-ib--pe-cv-130) · [Consulting (42)](#consulting-cv-42) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
 ### Finance (FP&A) CV: 465
 
@@ -2391,11 +2387,10 @@ Everything matched so far, newest first within each CV: [Finance (465)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 87
+### Equity CV: 86
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-16 | [4. Technical Research Analyst – Equity, Futures & Options](https://www.linkedin.com/jobs/view/4-technical-research-analyst-%E2%80%93-equity-futures-options-at-one-paper-4501878822) | One Paper | Bengaluru, Karnataka, India |
 | 2026-12-16 | [Technical Research Analyst – Equity, Futures & Options](https://www.linkedin.com/jobs/view/technical-research-analyst-%E2%80%93-equity-futures-options-at-one-paper-4501878822) | One Paper | Bengaluru, Karnataka, India |
 | 2026-12-16 | [Research Analyst – Low-Carbon M&A](https://spgi.wd5.myworkdayjobs.com/spgi_careers/job/Gurugram-Haryana/Research-Analyst---Low-Carbon-M-A_332890-2) | S&P Global | Gurugram, Haryana |
 | 2026-12-16 | [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-ubs-4486361833) | UBS | Hyderabad, Telangana, India |
@@ -2805,6 +2800,7 @@ Everything matched so far, newest first within each CV: [Finance (465)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 17 Dec, 07:44 | 4. Technical Research Analyst – Equity, Futures & Options | One Paper |
 | Thu 17 Dec, 07:15 | Analyst - Credit Risk Capital Management | HDFC Bank |
 | Thu 17 Dec, 05:43 | Associate FP&A | Revantage, A Blackstone Portfolio Company |
 | Thu 17 Dec, 04:43 | Finance - Private Markets Fund Controllership (SPVs) - Associate | KKR |
@@ -2985,6 +2981,5 @@ Everything matched so far, newest first within each CV: [Finance (465)](#finance
 | Thu 10 Dec, 11:09 | Risk & Reporting Analyst – Alternative Investments, Portfolio Analytics & Excel/SQL | Synechron |
 | Thu 10 Dec, 11:07 | Finance Analyst | BEREAN Global Finance |
 | Thu 10 Dec, 09:43 | Analyst-Controlling (Finance Business Partner) | HARMAN India |
-| Thu 10 Dec, 07:44 | Credit Officer-Housing- Tamil Nadu & Kerala | Ujjivan Small Finance Bank |
 
 </details>
