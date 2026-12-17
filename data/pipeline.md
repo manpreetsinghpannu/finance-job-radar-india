@@ -1956,5 +1956,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/MUFG-Global-Service-Private-Ltd---Bengaluru-BCIT/Credit-Onboarding---Analyst--CST-_10081491-WD | MUFG | Credit Onboarding - Analyst (CST) | MUFG Global Service Private Ltd. - Bengaluru (BCIT) | posted: 2026-12-17
 - [ ] https://www.linkedin.com/jobs/view/fp-a-specialist-function-transparency-cp-o-at-hitachi-energy-4479051377 | Hitachi Energy | FP&A Specialist - Function Transparency - CP&O | Bengaluru, Karnataka, India | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-thinkwise-consulting-llp-4502005792 | ThinkWise Consulting LLP | Financial Analyst | Hyderabad, Telangana, India | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/cost-accounting-financial-analyst-at-hp-4503739538 | HP | Cost Accounting Financial Analyst | Bengaluru, Karnataka, India | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-johnson-matthey-4502018251 | Johnson Matthey | Commercial Finance Analyst | Bawal, Haryana, India | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-hitachi-energy-4503736599 | Hitachi Energy | Finance Business Partner | Bengaluru, Karnataka, India | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-specialist-at-booking-holdings-nasdaq-bkng-4502020589 | Booking Holdings (NASDAQ: BKNG) | Treasury Specialist | Bengaluru, Karnataka, India | posted: 2026-12-17 | note: via LinkedIn
 
 ## Processed
