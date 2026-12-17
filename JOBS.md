@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 17 Dec, 10:51** (UK time) · **1086 open roles** at 571 firms · the radar checks every board about once an hour.
+Updated **Thu 17 Dec, 11:15** (UK time) · **1086 open roles** at 571 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 17 Dec, 10:41** · hourly scan · checked 100 boards · **1 new role**
+**Thu 17 Dec, 11:04** · hourly scan · checked 100 boards · **1 new role**
 
 ### Credit CV: 1
 
@@ -64,7 +64,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Thursday 17 December
 
 <details>
-<summary><b>10:41</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
+<summary><b>11:04</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
 
 #### Credit CV: 1
 
@@ -1682,26 +1682,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>11:04</b> · hourly scan · <b>5 new</b> → Finance 3 · Credit 2</summary>
-
-#### Finance (FP&A) CV: 3
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-10 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-gartner-4491446178) | Gartner | Gurgaon, Haryana, India |
-| 2026-12-10 | [Associate Service Finance Analyst](https://www.linkedin.com/jobs/view/associate-service-finance-analyst-at-ge-healthcare-4498718258) | GE HealthCare | Bengaluru, Karnataka, India |
-| 2026-12-10 | [Financial Planning & Analysis Specialist](https://www.linkedin.com/jobs/view/financial-planning-analysis-specialist-at-abb-4500800072) | ABB | Bengaluru East, Karnataka, India |
-
-#### Credit CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-10 | [Credit Monitoring Executive_Comm. Bank HO & Support_0163_1288_1044292](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279825) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
-| 2026-12-09 | [Counterparty Risk Officer](https://www.linkedin.com/jobs/view/counterparty-risk-officer-at-bnp-paribas-4500406867) | BNP Paribas | Bengaluru, Karnataka, India |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (464)](#finance-fpa-cv-464) · [Credit (248)](#credit-cv-248) · [Equity (86)](#equity-cv-86) · [Investment (129)](#investment-ib--pe-cv-129) · [Consulting (42)](#consulting-cv-42) · [Real Estate (23)](#real-estate-cv-23) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
@@ -2839,9 +2819,9 @@ Everything matched so far, newest first within each CV: [Finance (464)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Thu 17 Dec, 10:45 | Technical Research Analyst – Equity, Futures & Options | One Paper |
-| Thu 17 Dec, 10:44 | Accountant, Budgeting and Forecasting | Jobgether |
-| Thu 17 Dec, 10:43 | Associate - Asset Management Reporting Data Services | BNP Paribas |
+| Thu 17 Dec, 11:07 | Technical Research Analyst – Equity, Futures & Options | One Paper |
+| Thu 17 Dec, 11:07 | Accountant, Budgeting and Forecasting | Jobgether |
+| Thu 17 Dec, 11:06 | Associate - Asset Management Reporting Data Services | BNP Paribas |
 | Thu 17 Dec, 09:45 | Associate of R&D Strategic Finance (FP&A) | Toast |
 | Thu 17 Dec, 09:45 | Financial Analyst-Projects | Jubilant Pharmova Limited |
 | Thu 17 Dec, 09:44 | Equity Trader | Finesse Stock Broking Services Private Limited |
@@ -3023,8 +3003,5 @@ Everything matched so far, newest first within each CV: [Finance (464)](#finance
 | Thu 10 Dec, 12:43 | Chartered Accountant (Equity Investments, Valuation, Financial Modelling) | Synapse XTL |
 | Thu 10 Dec, 12:43 | Swiss-FS Asset Management- Executive-GGN | KPMG India |
 | Thu 10 Dec, 11:46 | Financial Reporting | Intelex Technologies ULC |
-| Thu 10 Dec, 11:12 | Assistant Finance Business Partner | QS Quacquarelli Symonds |
-| Thu 10 Dec, 11:09 | Risk & Reporting Analyst – Alternative Investments, Portfolio Analytics & Excel/SQL | Synechron |
-| Thu 10 Dec, 11:07 | Finance Analyst | BEREAN Global Finance |
 
 </details>
