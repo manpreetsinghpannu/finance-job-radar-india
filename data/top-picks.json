@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T17:15:37.107Z",
+ "generated_at": "2026-12-17T17:50:55.864Z",
  "order": [
   "finance",
   "credit",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 84,
+   "matching": 83,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -1189,11 +1189,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/275452": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
-  },
   "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052005": {
    "id": "consulting",
    "cv": "Consulting CV",
@@ -1243,11 +1238,6 @@
    "id": "consulting",
    "cv": "Consulting CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-acg-world-4490459320": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/credit-analysis-consultant-at-kpmg-india-4491564604": {
    "id": "credit",
@@ -5303,11 +5293,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/investment-associate-at-confidentiel-4501807184": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 9
   },
   "https://www.linkedin.com/jobs/view/ao-municipal-research-analyst-at-alliancebernstein-4502707372": {
    "id": "equity",
