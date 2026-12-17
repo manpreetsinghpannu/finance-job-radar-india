@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 17 Dec, 14:34** (UK time) · **1093 open roles** at 569 firms · the radar checks every board about once an hour.
+Updated **Thu 17 Dec, 14:56** (UK time) · **1094 open roles** at 570 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,14 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 17 Dec, 14:22** · hourly scan · checked 100 boards · **4 new roles**
+**Thu 17 Dec, 14:47** · hourly scan · checked 100 boards · **4 new roles**
 
 ### Finance (FP&A) CV: 3
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-17 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-revvity-4495256804) | Revvity | Thane, Maharashtra, India |
-| 2026-12-17 | [Financial Analyst Consolidation and Reporting](https://www.linkedin.com/jobs/view/financial-analyst-consolidation-and-reporting-at-weatherford-4503465932) | Weatherford | Bengaluru, Karnataka, India |
+| 2026-12-17 | [Analyst - FP&A (6-month contractual engagement)](https://www.linkedin.com/jobs/view/analyst-fp-a-6-month-contractual-engagement-at-sirion-4502355637) | Sirion | Gurugram, Haryana, India |
 | 2026-12-17 | [Treasury Specialist - Middle Office Operations](https://www.linkedin.com/jobs/view/treasury-specialist-middle-office-operations-at-booking-holdings-nasdaq-bkng-4501687316) | Booking Holdings | Bengaluru, Karnataka, India |
 
 ### Consulting CV: 1
@@ -72,14 +72,14 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Thursday 17 December
 
 <details>
-<summary><b>14:22</b> · hourly scan · <b>4 new</b> → Finance 3 · Consulting 1</summary>
+<summary><b>14:47</b> · hourly scan · <b>4 new</b> → Finance 3 · Consulting 1</summary>
 
 #### Finance (FP&A) CV: 3
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-17 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-revvity-4495256804) | Revvity | Thane, Maharashtra, India |
-| 2026-12-17 | [Financial Analyst Consolidation and Reporting](https://www.linkedin.com/jobs/view/financial-analyst-consolidation-and-reporting-at-weatherford-4503465932) | Weatherford | Bengaluru, Karnataka, India |
+| 2026-12-17 | [Analyst - FP&A (6-month contractual engagement)](https://www.linkedin.com/jobs/view/analyst-fp-a-6-month-contractual-engagement-at-sirion-4502355637) | Sirion | Gurugram, Haryana, India |
 | 2026-12-17 | [Treasury Specialist - Middle Office Operations](https://www.linkedin.com/jobs/view/treasury-specialist-middle-office-operations-at-booking-holdings-nasdaq-bkng-4501687316) | Booking Holdings | Bengaluru, Karnataka, India |
 
 #### Consulting CV: 1
@@ -1691,22 +1691,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>14:43</b> · hourly scan · <b>1 new</b> → Consulting 1</summary>
-
-#### Consulting CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| — | [Consultant / GBS Strategy & Ops / Mumbai / Finance Transformation / Global Business Services](https://southasiacareers.deloitte.com/job/Mumbai-Consultant-GBS-Strategy-&-Ops-Mumbai-Finance-Transformation-Global-Business-Services/62274244/) | Deloitte India | Mumbai |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (468)](#finance-fpa-cv-468) · [Credit (249)](#credit-cv-249) · [Equity (85)](#equity-cv-85) · [Investment (130)](#investment-ib--pe-cv-130) · [Consulting (43)](#consulting-cv-43) · [Real Estate (23)](#real-estate-cv-23) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (468)](#finance-fpa-cv-468) · [Credit (250)](#credit-cv-250) · [Equity (85)](#equity-cv-85) · [Investment (130)](#investment-ib--pe-cv-130) · [Consulting (43)](#consulting-cv-43) · [Real Estate (23)](#real-estate-cv-23) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
 ### Finance (FP&A) CV: 468
 
@@ -1717,7 +1704,7 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 | 2026-12-17 | [Financial Analyst – Portfolio Finance](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-portfolio-finance-at-quess-corp-limited-4438207032) | Quess Corp Limited | Bengaluru, Karnataka, India |
 | 2026-12-17 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-ubs-4502373375) | UBS | Pune Division, Maharashtra, India |
 | 2026-12-17 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-revvity-4495256804) | Revvity | Thane, Maharashtra, India |
-| 2026-12-17 | [Financial Analyst Consolidation and Reporting](https://www.linkedin.com/jobs/view/financial-analyst-consolidation-and-reporting-at-weatherford-4503465932) | Weatherford | Bengaluru, Karnataka, India |
+| 2026-12-17 | [Analyst - FP&A (6-month contractual engagement)](https://www.linkedin.com/jobs/view/analyst-fp-a-6-month-contractual-engagement-at-sirion-4502355637) | Sirion | Gurugram, Haryana, India |
 | 2026-12-17 | [Treasury Specialist - Middle Office Operations](https://www.linkedin.com/jobs/view/treasury-specialist-middle-office-operations-at-booking-holdings-nasdaq-bkng-4501687316) | Booking Holdings | Bengaluru, Karnataka, India |
 | 2026-12-16 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-metal-power-analytical-pvt-ltd-4501179092) | Metal Power Analytical Pvt. Ltd. | Mumbai, Maharashtra, India |
 | 2026-12-16 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-confidential-4501177115) | Confidential | Mumbai, Maharashtra, India |
@@ -2844,12 +2831,11 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>186 roles taken off the list because the firm closed the posting</summary>
+<summary>182 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Thu 17 Dec, 14:29 | Management Consulting Expert — AI Training & Evaluation | Rise Data Labs |
-| Thu 17 Dec, 14:25 | Wealth - Model Risk Management Analyst II | Citi |
+| Thu 17 Dec, 14:53 | Management Consulting Expert — AI Training & Evaluation | Rise Data Labs |
 | Thu 17 Dec, 13:54 | Credit Analyst - Credit Underwriting | Emirates NBD |
 | Thu 17 Dec, 13:47 | Finance Analyst for Chennai | Green Start Management Consultancy |
 | Thu 17 Dec, 13:45 | Credit Management Analyst | SBM Offshore |
@@ -3031,8 +3017,5 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 | Thu 10 Dec, 17:48 | Corporate Credit Analyst | Capup Financial Services Private Limited |
 | Thu 10 Dec, 16:47 | Accountant | NES Fircroft |
 | Thu 10 Dec, 16:42 | Institutional Equity Research Analyst- Defence | MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED |
-| Thu 10 Dec, 14:48 | IN_Specialist 2_ Financial Modelling_Valuations_Advisory_ Hyderabad | PwC India |
-| Thu 10 Dec, 14:46 | IN_Associate_FDD_Transaction Services_Advisory_Bangalore | PwC India |
-| Thu 10 Dec, 14:45 | Financial Analyst II, FOAA Leo | Amazon |
 
 </details>

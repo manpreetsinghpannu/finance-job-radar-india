@@ -1946,7 +1946,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052678 | KPMG India | Vulnerability Management Consultant_MAST | Bangalore, Karnataka, India | posted: 2026-12-17
 - [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-revvity-4495256804 | Revvity | FP&A Analyst | Thane, Maharashtra, India | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/analyst-fp-a-6-month-contractual-engagement-at-sirion-4502355637 | Sirion | Analyst - FP&A (6-month contractual engagement) | Gurugram, Haryana, India | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-specialist-middle-office-operations-at-booking-holdings-nasdaq-bkng-4501687316 | Booking Holdings (NASDAQ: BKNG) | Treasury Specialist - Middle Office Operations | Bengaluru, Karnataka, India | posted: 2026-12-17 | note: via LinkedIn
-- [ ] https://www.linkedin.com/jobs/view/financial-analyst-consolidation-and-reporting-at-weatherford-4503465932 | Weatherford | Financial Analyst Consolidation and Reporting | Bengaluru, Karnataka, India | posted: 2026-12-17 | note: via LinkedIn
 
 ## Processed
