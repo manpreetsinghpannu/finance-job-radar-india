@@ -1929,5 +1929,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/risk-analyst-4501650447 | G2 Risk Solutions | Risk Analyst | Bengaluru, Karnataka, India | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-analyst-chartered-accountant-mba-at-acura-solutions-ltd-4502359063 | ACURA SOLUTIONS LTD | Credit Analyst - Chartered Accountant, MBA | Mumbai, Maharashtra, India | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/research-associate-at-rmoney-4502336916 | RMoney | Research Associate | Agra, Uttar Pradesh, India | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-associate-at-juicyscore-4503447737 | JuicyScore | Risk Associate | India | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-at-india-s-future-investors-money-entertainment-reality-show-4502359334 | India's Future Investors - Money Entertainment Reality Show | Equity Research Analyst | India | posted: 2026-12-17 | note: via LinkedIn
 
 ## Processed

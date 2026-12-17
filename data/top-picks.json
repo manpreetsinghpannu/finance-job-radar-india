@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T08:49:55.173Z",
+ "generated_at": "2026-12-17T09:53:49.976Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 134,
+   "matching": 135,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -108,10 +108,10 @@
     },
     {
      "title": "Equity Research Analyst",
-     "company": "Goodluck Capital",
-     "location": "West Bengal, India",
-     "posted": "2026-12-15",
-     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-at-goodluck-capital-4499935767",
+     "company": "India's Future Investors - Money Entertainment Reality Show",
+     "location": "India",
+     "posted": "2026-12-17",
+     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-at-india-s-future-investors-money-entertainment-reality-show-4502359334",
      "score": 28,
      "why": [
       "Equity Research",
@@ -1204,11 +1204,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-projects-at-jubilant-pharmova-limited-4491103841": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/275452": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -1243,11 +1238,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/associate-of-r-d-strategic-finance-fp-a-at-toast-4475566606": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/junior-financial-analyst-at-mitsubishi-chemical-group-apac-4490419414": {
    "id": "finance",
@@ -5079,11 +5069,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/equity-trader-at-finesse-stock-broking-services-private-limited-4493092562": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/assistant-accountant-australian-accounting-surat-at-auzin-advisory-private-limited-4500967465": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5693,6 +5678,16 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/risk-associate-at-juicyscore-4503447737": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/equity-research-analyst-at-india-s-future-investors-money-entertainment-reality-show-4502359334": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 28
   }
  }
 }
