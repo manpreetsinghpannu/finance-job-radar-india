@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:54:36.771Z",
+ "generated_at": "2026-12-17T14:34:02.840Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 287,
+   "matching": 290,
    "picks": [
     {
      "title": "Financial Planning & Analysis Executive (FP&A)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 141,
+   "matching": 140,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -219,7 +219,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 45,
+   "matching": 46,
    "picks": [
     {
      "title": "Fund Analyst",
@@ -2989,11 +2989,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://citi.wd5.myworkdayjobs.com/2/job/Gurugram-Haryana-India/Wealth---Model-Risk-Management-Analyst-II_261013045": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/credit-to-collections-analyst-vois-at-vois-4493895826": {
    "id": "credit",
    "cv": "Credit CV",
@@ -4033,11 +4028,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/management-consulting-expert-%E2%80%94-ai-training-evaluation-at-rise-data-labs-4496188927": {
-   "id": "consulting",
-   "cv": "Consulting CV",
-   "score": -2
   },
   "https://www.linkedin.com/jobs/view/strategy-analyst-in-chennai-delhi-kolkata-mumbai-bangalore-at-honhr-4499216106": {
    "id": "consulting",
@@ -5703,6 +5693,26 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 14
+  },
+  "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052678": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-revvity-4495256804": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/treasury-specialist-middle-office-operations-at-booking-holdings-nasdaq-bkng-4501687316": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 2
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-consolidation-and-reporting-at-weatherford-4503465932": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }
