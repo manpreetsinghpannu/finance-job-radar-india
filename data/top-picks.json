@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T17:10:13.752Z",
+ "generated_at": "2026-12-18T17:52:34.865Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 289,
+   "matching": 288,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 158,
+   "matching": 159,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 95,
+   "matching": 96,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -186,7 +186,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 39,
+   "matching": 40,
    "picks": [
     {
      "title": "Real Estate Portfolio Analyst",
@@ -752,11 +752,6 @@
    "cv": "Credit CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/financial-planning-and-analysis-analyst-at-imi-4473548161": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/financial-planning-analyst-4488505244": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -798,11 +793,6 @@
    "score": 11
   },
   "https://www.linkedin.com/jobs/view/credit-executive-at-vinmar-international-4472115447": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 6
-  },
-  "https://www.linkedin.com/jobs/view/business-risk-analyst-supply-chain-finance-at-idfc-first-bank-4471999589": {
    "id": "credit",
    "cv": "Credit CV",
    "score": 6
@@ -1256,11 +1246,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/experienced-professional-financial-planning-and-analysis-at-wsp-in-india-4490869883": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-i-at-american-express-4491830717": {
    "id": "finance",
@@ -4352,11 +4337,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/finance-analyst-at-ellipse-4497916628": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
   "https://www.linkedin.com/jobs/view/fraud-risk-analyst-at-u-s-bank-4500264221": {
    "id": "credit",
    "cv": "Credit CV",
@@ -5887,7 +5867,7 @@
    "cv": "Equity CV",
    "score": 5
   },
-  "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Bangalore-India/Analyst--Credit-Analysis---Bangalore_R165523": {
+  "https://www.linkedin.com/jobs/view/analyst-credit-analysis-bangalore-at-northern-trust-4502533920": {
    "id": "credit",
    "cv": "Credit CV",
    "score": 12
@@ -5897,10 +5877,20 @@
    "cv": "Finance (FP&A) CV",
    "score": 18
   },
+  "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Bangalore-India/Analyst--Credit-Analysis---Bangalore_R165523": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
+  },
   "https://www.linkedin.com/jobs/view/assistant-officer-%E2%80%93-financial-reporting-at-confidential-4503906909": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/assurance-financial-markets-valuation-process-analyst-associate-at-pwc-acceleration-center-india-4502537960": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 18
   }
  }
 }

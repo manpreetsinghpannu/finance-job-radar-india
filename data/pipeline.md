@@ -2040,5 +2040,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Bangalore-India/Analyst--Credit-Analysis---Bangalore_R165523 | Northern Trust | Analyst, Credit Analysis - Bangalore | Bangalore, India | posted: 2026-12-18
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-qualcomm-4502950789 | Qualcomm | Financial Analyst | Bengaluru, Karnataka, India | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-officer-%E2%80%93-financial-reporting-at-confidential-4503906909 | Confidential | Assistant Officer – Financial Reporting | Pune District, Maharashtra, India | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assurance-financial-markets-valuation-process-analyst-associate-at-pwc-acceleration-center-india-4502537960 | PwC Acceleration Center India | Assurance - Financial Markets - Valuation Process Analyst - Associate | Bengaluru East, Karnataka, India | posted: 2026-12-18 | note: via LinkedIn
 
 ## Processed
