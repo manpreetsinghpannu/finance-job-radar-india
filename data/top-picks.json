@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T03:53:47.951Z",
+ "generated_at": "2026-12-18T04:48:46.451Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 276,
+   "matching": 278,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -1207,11 +1207,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/equity-research-associate-cement-at-emkay-global-financial-services-ltd-4491172477": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 16
   },
   "https://www.linkedin.com/jobs/view/project-finance-analyst-cp-o-at-hitachi-energy-4491164074": {
    "id": "finance",
@@ -5737,6 +5732,16 @@
    "id": "consulting",
    "cv": "Consulting CV",
    "score": 4
+  },
+  "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Specialist---F-A---Treasury-4B_JR10041774": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 2
+  },
+  "https://www.linkedin.com/jobs/view/fp-a-analyst-cpet-at-pt-indorama-petrochemical-4502063301": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }

@@ -1986,4 +1986,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://southasiacareers.deloitte.com/job/Chennai-Consultant-Quants-Gen-AI-Chennai-Regulatory-&-Financial-Risk/61687344/ | Deloitte India | Consultant / Quants Gen AI / Chennai / Regulatory & Financial Risk | Chennai
 
+- [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Specialist---F-A---Treasury-4B_JR10041774 | Genpact | Specialist - F&A - Treasury 4B | 1401-G-India: GF, 2-4 , 22B, STPI, Gurgaon | posted: 2026-12-18
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-cpet-at-pt-indorama-petrochemical-4502063301 | PT Indorama Petrochemical | FP&A Analyst - CPET | Greater Kolkata Area | posted: 2026-12-18 | note: via LinkedIn
+
 ## Processed
