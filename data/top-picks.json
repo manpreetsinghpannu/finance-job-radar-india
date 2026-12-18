@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T06:48:58.625Z",
+ "generated_at": "2026-12-18T07:31:38.357Z",
  "order": [
   "finance",
   "credit",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 94,
+   "matching": 95,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -5747,6 +5747,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/deal-origination-%E2%80%93-investment-banking-mumbai-ahmedabad-at-monarch-networth-capital-ltd-4502082199": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 15
   }
  }
 }

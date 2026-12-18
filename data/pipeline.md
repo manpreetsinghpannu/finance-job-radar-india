@@ -1989,5 +1989,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Specialist---F-A---Treasury-4B_JR10041774 | Genpact | Specialist - F&A - Treasury 4B | 1401-G-India: GF, 2-4 , 22B, STPI, Gurgaon | posted: 2026-12-18
 - [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-cpet-at-pt-indorama-petrochemical-4502063301 | PT Indorama Petrochemical | FP&A Analyst - CPET | Greater Kolkata Area | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-finance-analyst-at-arivupro-4503938748 | ArivuPro | Treasury & Finance Analyst | Bengaluru, Karnataka, India | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/deal-origination-%E2%80%93-investment-banking-mumbai-ahmedabad-at-monarch-networth-capital-ltd-4502082199 | Monarch Networth Capital Ltd | Deal Origination – Investment Banking | Mumbai & Ahmedabad | Mumbai, Maharashtra, India | posted: 2026-12-18 | note: via LinkedIn
 
 ## Processed
