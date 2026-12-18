@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T05:50:49.943Z",
+ "generated_at": "2026-12-18T06:48:58.625Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 278,
+   "matching": 279,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -5742,6 +5742,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/treasury-finance-analyst-at-arivupro-4503938748": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 22
   }
  }
 }
