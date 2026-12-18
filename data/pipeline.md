@@ -2005,4 +2005,30 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/hiring-for-assistamt-manger-portfolio-management-formulation-at-hetero-4502512026 | Hetero | Hiring for Assistamt Manger - Portfolio Management Formulation | Hyderabad, Telangana, India | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-qs-quacquarelli-symonds-4502091781 | QS Quacquarelli Symonds | Finance Analyst | Mumbai Metropolitan Region | posted: 2026-12-18 | note: via LinkedIn
 
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281400 | Kotak Mahindra Bank | Credit Analyst_SUPPORT SERVICES_0140__1096807 | Maharashtra, India | posted: 2026-12-18
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281411 | Kotak Mahindra Bank | Credit Analyst_SUPPORT SERVICES_0211__1044163 | Delhi, India | posted: 2026-12-18
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281406 | Kotak Mahindra Bank | Credit Analyst-MM_SUPPORT SERVICES_0140__1094421 | Delhi, India | posted: 2026-12-18
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281410 | Kotak Mahindra Bank | Credit Analyst_SUPPORT SERVICES_0140__1068879 | Telangana, India | posted: 2026-12-18
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281422 | Kotak Mahindra Bank | Credit Analyst_SUPPORT SERVICES_0140__1059555 | Maharashtra, India | posted: 2026-12-18
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281437 | Kotak Mahindra Bank | Credit Analyst-MM_SUPPORT SERVICES_0140__1040991 | Tamil Nadu, India | posted: 2026-12-18
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281439 | Kotak Mahindra Bank | Credit Analyst-MM_SUPPORT SERVICES_0140__1080644 | Maharashtra, India | posted: 2026-12-18
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281441 | Kotak Mahindra Bank | Credit Analyst_SUPPORT SERVICES_0211__1100739 | Rajasthan, India | posted: 2026-12-18
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281442 | Kotak Mahindra Bank | Credit Analyst_SUPPORT SERVICES_0140__1076836 | Maharashtra, India | posted: 2026-12-18
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281445 | Kotak Mahindra Bank | Credit Analyst_SUPPORT SERVICES_0140__1078301 | Tamil Nadu, India | posted: 2026-12-18
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281444 | Kotak Mahindra Bank | Credit Analyst-MM_SUPPORT SERVICES_0140__1069842 | Karnataka, India | posted: 2026-12-18
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281457 | Kotak Mahindra Bank | Credit Analyst_SUPPORT SERVICES_0140__1074556 | Maharashtra, India | posted: 2026-12-18
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281463 | Kotak Mahindra Bank | Credit Analyst-MM_SUPPORT SERVICES_0140__1039692 | Telangana, India | posted: 2026-12-18
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281465 | Kotak Mahindra Bank | Credit Analyst_SUPPORT SERVICES_0140__1079163 | Tamil Nadu, India | posted: 2026-12-18
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281452 | Kotak Mahindra Bank | Credit Analyst_SUPPORT SERVICES_0140__1069495 | Karnataka, India | posted: 2026-12-18
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281462 | Kotak Mahindra Bank | Credit Analyst_SUPPORT SERVICES_0140__1050802 | Maharashtra, India | posted: 2026-12-18
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281472 | Kotak Mahindra Bank | Credit Analyst_SUPPORT SERVICES_0140__1076813 | Delhi, India | posted: 2026-12-18
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281478 | Kotak Mahindra Bank | Credit Analyst_SUPPORT SERVICES_0211__1040463 | Maharashtra, India | posted: 2026-12-18
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-india-controllership-at-hp-4503978604 | HP | Financial Analyst-India Controllership | Bengaluru, Karnataka, India | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/walk-in-drive-for-credit-analyst-on-22nd-december-at-bangalore-at-infosys-bpm-4502941097 | Infosys BPM | Walk in Drive For Credit Analyst on 22nd December at Bangalore | Bengaluru, Karnataka, India | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-peoplemint-consultants-4502532060 | Peoplemint Consultants | Credit Analyst | Patna, Bihar, India | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/structured-finance-specialist-at-the-hird-4502513911 | The HIRD | Structured Finance Specialist | Bengaluru, Karnataka, India | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-xander-continental-llp-4502923644 | Xander Continental LLP | Financial Analyst | India | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-executive-group-treasury-at-equiniti-4503988330 | Equiniti | Finance Executive - Group Treasury | Chennai, Tamil Nadu, India | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/group-treasury-%E2%80%93-capital-forecasting-specialist-at-ubs-4502918651 | UBS | Group Treasury – Capital Forecasting Specialist | Pune Division, Maharashtra, India | posted: 2026-12-18 | note: via LinkedIn
+
 ## Processed
