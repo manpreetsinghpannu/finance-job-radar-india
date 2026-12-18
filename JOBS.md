@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 18 Dec, 12:49** (UK time) · **1131 open roles** at 569 firms · the radar checks every board about once an hour.
+Updated **Fri 18 Dec, 13:53** (UK time) · **1132 open roles** at 568 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,58 +10,35 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 18 Dec, 12:41** · hourly scan · checked 100 boards · **25 new roles**
+**Fri 18 Dec, 13:43** · hourly scan · checked 100 boards · **2 new roles**
 
-### Finance (FP&A) CV: 4
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-18 | [Financial Analyst-India Controllership](https://www.linkedin.com/jobs/view/financial-analyst-india-controllership-at-hp-4503978604) | HP | Bengaluru, Karnataka, India |
-| 2026-12-18 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-xander-continental-llp-4502923644) | Xander Continental LLP | India |
-| 2026-12-18 | [Finance Executive - Group Treasury](https://www.linkedin.com/jobs/view/finance-executive-group-treasury-at-equiniti-4503988330) | Equiniti | Chennai, Tamil Nadu, India |
-| 2026-12-18 | [Group Treasury – Capital Forecasting Specialist](https://www.linkedin.com/jobs/view/group-treasury-%E2%80%93-capital-forecasting-specialist-at-ubs-4502918651) | UBS | Pune Division, Maharashtra, India |
-
-### Credit CV: 21
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0140__1096807](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281400) | Kotak Mahindra Bank | Maharashtra, India |
-| 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0211__1044163](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281411) | Kotak Mahindra Bank | Delhi, India |
-| 2026-12-18 | [Credit Analyst-MM_SUPPORT SERVICES_0140__1094421](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281406) | Kotak Mahindra Bank | Delhi, India |
-| 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0140__1068879](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281410) | Kotak Mahindra Bank | Telangana, India |
-| 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0140__1059555](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281422) | Kotak Mahindra Bank | Maharashtra, India |
-| 2026-12-18 | [Credit Analyst-MM_SUPPORT SERVICES_0140__1040991](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281437) | Kotak Mahindra Bank | Tamil Nadu, India |
-| 2026-12-18 | [Credit Analyst-MM_SUPPORT SERVICES_0140__1080644](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281439) | Kotak Mahindra Bank | Maharashtra, India |
-| 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0211__1100739](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281441) | Kotak Mahindra Bank | Rajasthan, India |
-| 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0140__1076836](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281442) | Kotak Mahindra Bank | Maharashtra, India |
-| 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0140__1078301](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281445) | Kotak Mahindra Bank | Tamil Nadu, India |
-| 2026-12-18 | [Credit Analyst-MM_SUPPORT SERVICES_0140__1069842](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281444) | Kotak Mahindra Bank | Karnataka, India |
-| 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0140__1074556](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281457) | Kotak Mahindra Bank | Maharashtra, India |
-| 2026-12-18 | [Credit Analyst-MM_SUPPORT SERVICES_0140__1039692](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281463) | Kotak Mahindra Bank | Telangana, India |
-| 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0140__1079163](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281465) | Kotak Mahindra Bank | Tamil Nadu, India |
-| 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0140__1069495](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281452) | Kotak Mahindra Bank | Karnataka, India |
-| 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0140__1050802](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281462) | Kotak Mahindra Bank | Maharashtra, India |
-| 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0140__1076813](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281472) | Kotak Mahindra Bank | Delhi, India |
-| 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0211__1040463](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281478) | Kotak Mahindra Bank | Maharashtra, India |
-| 2026-12-18 | [Walk in Drive For Credit Analyst on 22nd December at Bangalore](https://www.linkedin.com/jobs/view/walk-in-drive-for-credit-analyst-on-22nd-december-at-bangalore-at-infosys-bpm-4502941097) | Infosys BPM | Bengaluru, Karnataka, India |
-| 2026-12-18 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-peoplemint-consultants-4502532060) | Peoplemint Consultants | Patna, Bihar, India |
-| 2026-12-18 | [Structured Finance Specialist](https://www.linkedin.com/jobs/view/structured-finance-specialist-at-the-hird-4502513911) | The HIRD | Bengaluru, Karnataka, India |
+| 2026-12-18 | [Intermediate Professional, Financial Planning and Analysis](https://www.linkedin.com/jobs/view/intermediate-professional-financial-planning-and-analysis-at-wsp-in-india-4502509556) | WSP in India | Mumbai, Maharashtra, India |
+
+### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-18 | [Walk in Drive For Credit Risk Underwriter on 22nd December- Bangalore](https://www.linkedin.com/jobs/view/walk-in-drive-for-credit-risk-underwriter-on-22nd-december-bangalore-at-infosys-bpm-4502933518) | Infosys BPM | Bengaluru, Karnataka, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (288 matching)
+**Finance (FP&A) CV** (289 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-johnson-matthey-4502018251) · Johnson Matthey · Bawal, Haryana, India · posted 2026-12-17
 2. [FP&A Analyst – Financial Planning, Reporting & Analysis](https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-financial-planning-reporting-analysis-at-geist-brewing-co-4502035002) · Geist Brewing Co. · Bengaluru, Karnataka, India · posted 2026-12-17
 
-**Credit CV** (156 matching)
+**Credit CV** (157 matching)
 
 1. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950) · SMBC Group · Mumbai, Maharashtra, India · posted 2026-12-15
 2. [Credit Analyst_SUPPORT SERVICES_0140__1062713](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281002) · Kotak Mahindra Bank · Mumbai, Maharashtra, India · posted 2026-12-18
 
-**Equity CV** (58 matching)
+**Equity CV** (57 matching)
 
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-india-s-future-investors-money-entertainment-reality-show-4502359334) · India's Future Investors - Money Entertainment Reality Show · India · posted 2026-12-17
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4500722406) · Intellectual Capital HR Consulting Pvt. Ltd. · Mumbai, Maharashtra, India · posted 2026-12-15
@@ -91,6 +68,23 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 18 December
+
+<details>
+<summary><b>13:43</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-18 | [Intermediate Professional, Financial Planning and Analysis](https://www.linkedin.com/jobs/view/intermediate-professional-financial-planning-and-analysis-at-wsp-in-india-4502509556) | WSP in India | Mumbai, Maharashtra, India |
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-18 | [Walk in Drive For Credit Risk Underwriter on 22nd December- Bangalore](https://www.linkedin.com/jobs/view/walk-in-drive-for-credit-risk-underwriter-on-22nd-december-bangalore-at-infosys-bpm-4502933518) | Infosys BPM | Bengaluru, Karnataka, India |
+
+</details>
 
 <details>
 <summary><b>12:41</b> · hourly scan · <b>25 new</b> → Finance 4 · Credit 21</summary>
@@ -1155,7 +1149,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 <sub>Nothing new at: 15:43</sub>
 
 <details>
-<summary><b>14:43</b> · hourly scan · <b>2 new</b> → Finance 1 · Equity 1</summary>
+<summary><b>14:43</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
 
 #### Finance (FP&A) CV: 1
 
@@ -1163,13 +1157,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|
 | 2026-12-14 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4B_JR10040849) | Genpact | 1401-G-India: Stellar, STPI, Noida |
 
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-14 | [Market Research Analyst](https://www.linkedin.com/jobs/view/market-research-analyst-at-mics-international-4501212788) | MICS International | India |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
+<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1672,24 +1660,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>13:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-11 | [Specialist, Product Control](https://www.linkedin.com/jobs/view/specialist-product-control-at-standard-chartered-india-4500143144) | Standard Chartered India | Bengaluru East, Karnataka, India |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (478)](#finance-fpa-cv-478) · [Credit (267)](#credit-cv-267) · [Equity (80)](#equity-cv-80) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (43)](#consulting-cv-43) · [Real Estate (23)](#real-estate-cv-23) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (479)](#finance-fpa-cv-479) · [Credit (268)](#credit-cv-268) · [Equity (79)](#equity-cv-79) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (43)](#consulting-cv-43) · [Real Estate (23)](#real-estate-cv-23) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
-### Finance (FP&A) CV: 478
+### Finance (FP&A) CV: 479
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1701,6 +1676,7 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | 2026-12-18 | [Financial Analyst-India Controllership](https://www.linkedin.com/jobs/view/financial-analyst-india-controllership-at-hp-4503978604) | HP | Bengaluru, Karnataka, India |
 | 2026-12-18 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-xander-continental-llp-4502923644) | Xander Continental LLP | India |
 | 2026-12-18 | [Financial Planning & Analysis_SUPPORT SERVICES_0607__1061164](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281383) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
+| 2026-12-18 | [Intermediate Professional, Financial Planning and Analysis](https://www.linkedin.com/jobs/view/intermediate-professional-financial-planning-and-analysis-at-wsp-in-india-4502509556) | WSP in India | Mumbai, Maharashtra, India |
 | 2026-12-18 | [Finance Executive - Group Treasury](https://www.linkedin.com/jobs/view/finance-executive-group-treasury-at-equiniti-4503988330) | Equiniti | Chennai, Tamil Nadu, India |
 | 2026-12-18 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-prohreach-hiring-solution-4502055676) | ProHreach Hiring Solution | Mumbai, Maharashtra, India |
 | 2026-12-18 | [US Appfolio Accountant - Night Shift](https://www.linkedin.com/jobs/view/us-appfolio-accountant-night-shift-at-rhc-india-4503961679) | RHC India | Ahmedabad, Gujarat, India |
@@ -2172,7 +2148,7 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 267
+### Credit CV: 268
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2198,6 +2174,7 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0211__1040463](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281478) | Kotak Mahindra Bank | Maharashtra, India |
 | 2026-12-18 | [Walk in Drive For Credit Analyst on 22nd December at Bangalore](https://www.linkedin.com/jobs/view/walk-in-drive-for-credit-analyst-on-22nd-december-at-bangalore-at-infosys-bpm-4502941097) | Infosys BPM | Bengaluru, Karnataka, India |
 | 2026-12-18 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-peoplemint-consultants-4502532060) | Peoplemint Consultants | Patna, Bihar, India |
+| 2026-12-18 | [Walk in Drive For Credit Risk Underwriter on 22nd December- Bangalore](https://www.linkedin.com/jobs/view/walk-in-drive-for-credit-risk-underwriter-on-22nd-december-bangalore-at-infosys-bpm-4502933518) | Infosys BPM | Bengaluru, Karnataka, India |
 | 2026-12-18 | [Credit Management Analyst](https://www.linkedin.com/jobs/view/credit-management-analyst-at-sbm-offshore-n-v-4503956638) | SBM Offshore N.V. | Bengaluru, Karnataka, India |
 | 2026-12-18 | [Structured Finance Specialist](https://www.linkedin.com/jobs/view/structured-finance-specialist-at-the-hird-4502513911) | The HIRD | Bengaluru, Karnataka, India |
 | 2026-12-17 | [Credit Analyst - Working Capital, Credit Underwriting](https://www.linkedin.com/jobs/view/credit-analyst-working-capital-credit-underwriting-at-acura-solutions-ltd-4502358042) | ACURA SOLUTIONS LTD | Navi Mumbai, Maharashtra, India |
@@ -2444,7 +2421,7 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 80
+### Equity CV: 79
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2462,7 +2439,6 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | 2026-12-15 | [AI Research Analyst](https://careers.hcltech.com/job/AI-Research-Analyst/205436-en_US) | HCLTech |  |
 | 2026-12-15 | [AO/Municipal Research Analyst](https://www.linkedin.com/jobs/view/ao-municipal-research-analyst-at-alliancebernstein-4502707372) | AllianceBernstein | Pune Division, Maharashtra, India |
 | 2026-12-14 | [Equity Portfolio Analyst - Equity Research](https://www.linkedin.com/jobs/view/equity-portfolio-analyst-equity-research-at-fidelity-investments-4502245318) | Fidelity Investments | Bengaluru East, Karnataka, India |
-| 2026-12-14 | [Market Research Analyst](https://www.linkedin.com/jobs/view/market-research-analyst-at-mics-international-4501212788) | MICS International | India |
 | 2026-12-11 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-truenova-investment-pvt-ltd-4499181747) | TRUENOVA INVESTMENT PVT LTD | Mumbai, Maharashtra, India |
 | 2026-12-11 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4499126895) | CA Firm in Kolkata | Kolkata metropolitan area, West Bengal, India |
 | 2026-12-11 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4500126939) | Elbee Securities Pvt. Ltd. | Kolkata metropolitan area, West Bengal, India |
@@ -2863,10 +2839,11 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>200 roles taken off the list because the firm closed the posting</summary>
+<summary>196 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 18 Dec, 13:44 | Market Research Analyst | MICS International |
 | Fri 18 Dec, 11:43 | Credit Analyst | FINAYO |
 | Fri 18 Dec, 11:21 | Credit Risk Analyst | WeRize |
 | Fri 18 Dec, 10:48 | Research Analyst | Anand Shree Partners |
@@ -3062,10 +3039,5 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | Fri 11 Dec, 16:43 | Structured Credit | Tipsons Group |
 | Fri 11 Dec, 15:06 | Financial Planning Analyst | Amphenol Interconnect India Pvt. Ltd. |
 | Fri 11 Dec, 15:05 | Credit Analyst | Russell Investments |
-| Fri 11 Dec, 13:50 | Debt Capital Markets Specialist | LKP Securities Limited |
-| Fri 11 Dec, 13:46 | Global banking - Investment Banking Associate | UBS |
-| Fri 11 Dec, 13:43 | Fund Accountant | RRD Global Delivery Centers |
-| Fri 11 Dec, 13:43 | Credit Analyst - SME BWC | Standard Chartered India |
-| Fri 11 Dec, 12:49 | Associate Consultant - Debt | KPMG India |
 
 </details>

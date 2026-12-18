@@ -2030,5 +2030,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-xander-continental-llp-4502923644 | Xander Continental LLP | Financial Analyst | India | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-executive-group-treasury-at-equiniti-4503988330 | Equiniti | Finance Executive - Group Treasury | Chennai, Tamil Nadu, India | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/group-treasury-%E2%80%93-capital-forecasting-specialist-at-ubs-4502918651 | UBS | Group Treasury – Capital Forecasting Specialist | Pune Division, Maharashtra, India | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/walk-in-drive-for-credit-risk-underwriter-on-22nd-december-bangalore-at-infosys-bpm-4502933518 | Infosys BPM | Walk in Drive For Credit Risk Underwriter on 22nd December- Bangalore | Bengaluru, Karnataka, India | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/intermediate-professional-financial-planning-and-analysis-at-wsp-in-india-4502509556 | WSP in India | Intermediate Professional, Financial Planning and Analysis | Mumbai, Maharashtra, India | posted: 2026-12-18 | note: via LinkedIn
 
 ## Processed
