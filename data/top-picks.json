@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T19:52:36.870Z",
+ "generated_at": "2026-12-18T20:53:03.759Z",
  "order": [
   "finance",
   "credit",
@@ -1242,6 +1242,11 @@
    "cv": "Real Estate CV",
    "score": 4
   },
+  "https://www.linkedin.com/jobs/view/business-finance-analyst-at-people-at-turno-4490862602": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
   "https://www.linkedin.com/jobs/view/financial-analyst-i-at-american-express-4491830717": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -1266,11 +1271,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/hedge-fund-accountant-at-thoughtfocus-4491839830": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/associate-team-lead-treasury-at-bunge-4476150674": {
    "id": "finance",
@@ -4078,11 +4078,6 @@
    "score": 8
   },
   "https://www.linkedin.com/jobs/view/accountant-at-kbr-inc-4496497577": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/treasury-export-financing-at-huntingcube-4499249562": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
