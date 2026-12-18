@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 18 Dec, 01:50** (UK time) · **1098 open roles** at 560 firms · the radar checks every board about once an hour.
+Updated **Fri 18 Dec, 02:53** (UK time) · **1098 open roles** at 560 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 18 Dec, 01:41** · hourly scan · checked 100 boards · **0 new roles**
+**Fri 18 Dec, 02:43** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 18 Dec, 00:08** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 18 December
 
-<sub>Nothing new at: 01:41, 01:11</sub>
+<sub>Nothing new at: 02:43, 01:41, 01:11</sub>
 
 <details>
 <summary><b>00:08</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1664,17 +1664,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <sub>Nothing new at: 03:41</sub>
-
-<details>
-<summary><b>02:43</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-11 | [Equity Research Associate](https://www.linkedin.com/jobs/view/equity-research-associate-4498791874) | F&O Expert | Thane, Maharashtra, India |
-
-</details>
 
 ## All open roles by CV
 
