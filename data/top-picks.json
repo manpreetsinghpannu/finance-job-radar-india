@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T17:52:34.865Z",
+ "generated_at": "2026-12-18T18:52:42.977Z",
  "order": [
   "finance",
   "credit",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 96,
+   "matching": 95,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -3251,11 +3251,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/associate-%E2%80%93-corporate-finance-coe-at-bain-company-4488146568": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/oliver-wyman-research-analyst-corporate-and-institutional-banking-gurugram-at-oliver-wyman-4496721768": {
    "id": "equity",
