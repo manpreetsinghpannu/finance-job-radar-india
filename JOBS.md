@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 18 Dec, 18:52** (UK time) · **1128 open roles** at 562 firms · the radar checks every board about once an hour.
+Updated **Fri 18 Dec, 19:32** (UK time) · **1127 open roles** at 561 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 18 Dec, 18:43** · hourly scan · checked 100 boards · **0 new roles**
+**Fri 18 Dec, 19:24** · hourly scan · checked 100 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Fri 18 Dec, 17:42** (1: Investment 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-18 | [Business Finance Analyst, Associate](https://www.linkedin.com/jobs/view/business-finance-analyst-associate-at-deutsche-bank-4503988550) | Deutsche Bank | Mumbai, Maharashtra, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (288 matching)
+**Finance (FP&A) CV** (289 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-johnson-matthey-4502018251) · Johnson Matthey · Bawal, Haryana, India · posted 2026-12-17
 2. [FP&A Analyst – Financial Planning, Reporting & Analysis](https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-financial-planning-reporting-analysis-at-geist-brewing-co-4502035002) · Geist Brewing Co. · Bengaluru, Karnataka, India · posted 2026-12-17
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 18 December
+
+<details>
+<summary><b>19:24</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-18 | [Business Finance Analyst, Associate](https://www.linkedin.com/jobs/view/business-finance-analyst-associate-at-deutsche-bank-4503988550) | Deutsche Bank | Mumbai, Maharashtra, India |
+
+</details>
 
 <sub>Nothing new at: 18:43</sub>
 
@@ -1635,14 +1650,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (476)](#finance-fpa-cv-476) · [Credit (269)](#credit-cv-269) · [Equity (80)](#equity-cv-80) · [Investment (143)](#investment-ib--pe-cv-143) · [Consulting (43)](#consulting-cv-43) · [Real Estate (23)](#real-estate-cv-23) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (475)](#finance-fpa-cv-475) · [Credit (269)](#credit-cv-269) · [Equity (80)](#equity-cv-80) · [Investment (143)](#investment-ib--pe-cv-143) · [Consulting (43)](#consulting-cv-43) · [Real Estate (23)](#real-estate-cv-23) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
-### Finance (FP&A) CV: 476
+### Finance (FP&A) CV: 475
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-18 | [Associate – Financial Planning & Analysis (FP&A) (Performance Reporting) – Mumbai (Dadar)](https://www.linkedin.com/jobs/view/associate-%E2%80%93-financial-planning-analysis-fp-a-performance-reporting-%E2%80%93-mumbai-dadar-at-bdo-india-4503954140) | BDO India | Mumbai, Maharashtra, India |
 | 2026-12-18 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-qs-quacquarelli-symonds-4502091781) | QS Quacquarelli Symonds | Mumbai Metropolitan Region |
+| 2026-12-18 | [Business Finance Analyst, Associate](https://www.linkedin.com/jobs/view/business-finance-analyst-associate-at-deutsche-bank-4503988550) | Deutsche Bank | Mumbai, Maharashtra, India |
 | 2026-12-18 | [FP&A Analyst - CPET](https://www.linkedin.com/jobs/view/fp-a-analyst-cpet-at-pt-indorama-petrochemical-4502063301) | PT Indorama Petrochemical | Greater Kolkata Area |
 | 2026-12-18 | [Project Finance Analyst](https://www.linkedin.com/jobs/view/project-finance-analyst-at-horizon-renewable-power-pvt-ltd-4502089186) | Horizon Renewable Power Pvt. Ltd. | New Delhi, Delhi, India |
 | 2026-12-18 | [Financial Planning Analyst II](https://www.linkedin.com/jobs/view/financial-planning-analyst-ii-at-wolters-kluwer-4502907854) | Wolters Kluwer | Pune/Pimpri-Chinchwad Area |
@@ -2023,7 +2039,6 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 | 2026-11-20 | [FP&A Operations Analyst](https://www.linkedin.com/jobs/view/fp-a-operations-analyst-at-ge-vernova-4492852484) | GE Vernova | Chennai, Tamil Nadu, India |
 | 2026-11-20 | [Financial Planning & Analysis Partner II](https://www.linkedin.com/jobs/view/financial-planning-analysis-partner-ii-at-nielsen-4466670309) | Nielsen | Mumbai Metropolitan Region |
 | 2026-11-20 | [Financial Planning & Analysis Representa](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Financial-Planning---Analysis-Representa_ATCI-5879238-S2076167-1) | Accenture | Mumbai |
-| 2026-11-20 | [Analyst - Corporate Treasury](https://www.linkedin.com/jobs/view/analyst-corporate-treasury-at-damac-properties-4492906442) | DAMAC Properties | Delhi, Delhi, India |
 | 2026-11-20 | [Australian SMSF Accountant](https://www.linkedin.com/jobs/view/australian-smsf-accountant-at-counthq-4492793909) | CountHQ | Ahmedabad, Gujarat, India |
 | 2026-11-20 | [Accountant ( Jaipur)](https://www.linkedin.com/jobs/view/accountant-jaipur-at-naukripay-group-4492895094) | Naukripay group | Jaipur, Rajasthan, India |
 | 2026-11-19 | [FP&A COE Finance Analyst](https://www.linkedin.com/jobs/view/fp-a-coe-finance-analyst-at-ebay-4482523913) | eBay | Bengaluru, Karnataka, India |
@@ -2044,7 +2059,6 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 | 2026-11-19 | [Financial Controller - Credit Operating Company - Associate](https://www.kkr.com/careers/career-opportunities/post?gh_jid=6263975004) | KKR | Gurugram |
 | 2026-11-18 | [Financial Analyst, Corporate FP&A](https://www.linkedin.com/jobs/view/financial-analyst-corporate-fp-a-at-veradigm%C2%AE-4476326973) | Veradigm® | Pune Division, Maharashtra, India |
 | 2026-11-18 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-hinduja-group-limited-4492033186) | Hinduja Group Limited | Mumbai, Maharashtra, India |
-| 2026-11-18 | [Business Finance Analyst](https://www.linkedin.com/jobs/view/business-finance-analyst-at-people-at-turno-4490862602) | People at Turno | Bengaluru, Karnataka, India |
 | 2026-11-18 | [Financial Analyst I](https://www.linkedin.com/jobs/view/financial-analyst-i-at-american-express-4491830717) | American Express | Gurugram, Haryana, India |
 | 2026-11-18 | [Financial Analyst-Lease Enablement](https://www.linkedin.com/jobs/view/financial-analyst-lease-enablement-at-hp-4492072091) | HP | Bengaluru, Karnataka, India |
 | 2026-11-18 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-rsm-us-llp-4481103051) | RSM US LLP | Bengaluru, Karnataka, India |
@@ -2808,10 +2822,12 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>200 roles taken off the list because the firm closed the posting</summary>
+<summary>202 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 18 Dec, 19:31 | Analyst - Corporate Treasury | DAMAC Properties |
+| Fri 18 Dec, 19:25 | Business Finance Analyst | People at Turno |
 | Fri 18 Dec, 18:52 | Associate – Corporate Finance CoE | Bain & Company |
 | Fri 18 Dec, 17:45 | Financial Planning and Analysis Analyst | IMI |
 | Fri 18 Dec, 17:45 | Business Risk Analyst - Supply Chain Finance | IDFC FIRST Bank |
