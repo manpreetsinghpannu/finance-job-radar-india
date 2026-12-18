@@ -1965,4 +1965,23 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/treasury-specialist-transformation-operations-at-booking-holdings-nasdaq-bkng-4502027192 | Booking Holdings (NASDAQ: BKNG) | Treasury Specialist - Transformation & Operations | Bengaluru, Karnataka, India | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/analyst-central-fp-a-india-at-mondel%C4%93z-international-4503907003 | Mondelēz International | Analyst, Central FP&A, India | Mumbai Metropolitan Region | posted: 2026-12-17 | note: via LinkedIn
 
+- [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Analyst_AIOC-S01679529-1 | Accenture | Capital Markets Services Analyst | Mumbai | posted: 2026-12-18
+- [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Analyst_AIOC-S01679534-1 | Accenture | Capital Markets Services Analyst | Mumbai | posted: 2026-12-18
+- [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Analyst_AIOC-S01679535-1 | Accenture | Capital Markets Services Analyst | Mumbai | posted: 2026-12-18
+- [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Analyst_AIOC-S01679536-1 | Accenture | Capital Markets Services Analyst | Mumbai | posted: 2026-12-18
+- [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679538-1 | Accenture | Capital Markets Services Analyst | Bengaluru | posted: 2026-12-18
+- [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679539-1 | Accenture | Capital Markets Services Analyst | Bengaluru | posted: 2026-12-18
+- [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679544-1 | Accenture | Capital Markets Services Analyst | Bengaluru | posted: 2026-12-18
+- [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679545-1 | Accenture | Capital Markets Services Analyst | Bengaluru | posted: 2026-12-18
+- [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679546-1 | Accenture | Capital Markets Services Analyst | Bengaluru | posted: 2026-12-18
+- [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679547-1 | Accenture | Capital Markets Services Analyst | Bengaluru | posted: 2026-12-18
+- [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Associate_AIOC-S01679521-1 | Accenture | Capital Markets Services Associate | Mumbai | posted: 2026-12-18
+- [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Associate_AIOC-S01679530-1 | Accenture | Capital Markets Services Associate | Mumbai | posted: 2026-12-18
+- [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Associate_AIOC-S01679531-1 | Accenture | Capital Markets Services Associate | Mumbai | posted: 2026-12-18
+- [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Associate_AIOC-S01679541-1 | Accenture | Capital Markets Services Associate | Bengaluru | posted: 2026-12-18
+- [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Associate_AIOC-S01679542-1 | Accenture | Capital Markets Services Associate | Bengaluru | posted: 2026-12-18
+- [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Associate_AIOC-S01679543-1 | Accenture | Capital Markets Services Associate | Bengaluru | posted: 2026-12-18
+- [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-New-Associate_AIOC-S01679532-1 | Accenture | Capital Markets Services New Associate | Mumbai | posted: 2026-12-18
+- [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-New-Associate_AIOC-S01679533-1 | Accenture | Capital Markets Services New Associate | Mumbai | posted: 2026-12-18
+
 ## Processed

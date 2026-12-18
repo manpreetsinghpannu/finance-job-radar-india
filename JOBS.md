@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 18 Dec, 00:18** (UK time) · **1085 open roles** at 562 firms · the radar checks every board about once an hour.
+Updated **Fri 18 Dec, 01:00** (UK time) · **1101 open roles** at 561 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,30 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 18 Dec, 00:08** · hourly scan · checked 100 boards · **1 new role**
+**Fri 18 Dec, 00:48** · hourly scan · checked 100 boards · **18 new roles**
 
-### Finance (FP&A) CV: 1
+### Investment (IB / PE) CV: 18
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-17 | [Analyst, Central FP&A, India](https://www.linkedin.com/jobs/view/analyst-central-fp-a-india-at-mondel%C4%93z-international-4503907003) | Mondelēz International | Mumbai Metropolitan Region |
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Analyst_AIOC-S01679529-1) | Accenture | Mumbai |
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Analyst_AIOC-S01679534-1) | Accenture | Mumbai |
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Analyst_AIOC-S01679535-1) | Accenture | Mumbai |
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Analyst_AIOC-S01679536-1) | Accenture | Mumbai |
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679538-1) | Accenture | Bengaluru |
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679539-1) | Accenture | Bengaluru |
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679544-1) | Accenture | Bengaluru |
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679545-1) | Accenture | Bengaluru |
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679546-1) | Accenture | Bengaluru |
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679547-1) | Accenture | Bengaluru |
+| 2026-12-18 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Associate_AIOC-S01679521-1) | Accenture | Mumbai |
+| 2026-12-18 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Associate_AIOC-S01679530-1) | Accenture | Mumbai |
+| 2026-12-18 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Associate_AIOC-S01679531-1) | Accenture | Mumbai |
+| 2026-12-18 | [Capital Markets Services New Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-New-Associate_AIOC-S01679532-1) | Accenture | Mumbai |
+| 2026-12-18 | [Capital Markets Services New Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-New-Associate_AIOC-S01679533-1) | Accenture | Mumbai |
+| 2026-12-18 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Associate_AIOC-S01679541-1) | Accenture | Bengaluru |
+| 2026-12-18 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Associate_AIOC-S01679542-1) | Accenture | Bengaluru |
+| 2026-12-18 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Associate_AIOC-S01679543-1) | Accenture | Bengaluru |
 
 ## Top picks for each CV
 
@@ -32,12 +49,12 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950) · SMBC Group · Mumbai, Maharashtra, India · posted 2026-12-15
 2. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-werize-4501216426) · WeRize · Bengaluru, Karnataka, India · posted 2026-12-14
 
-**Equity CV** (58 matching)
+**Equity CV** (57 matching)
 
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4500722406) · Intellectual Capital HR Consulting Pvt. Ltd. · Mumbai, Maharashtra, India · posted 2026-12-15
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-india-s-future-investors-money-entertainment-reality-show-4502359334) · India's Future Investors - Money Entertainment Reality Show · India · posted 2026-12-17
 
-**Investment (IB / PE) CV** (76 matching)
+**Investment (IB / PE) CV** (94 matching)
 
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [Financial Analyst - Financial and Valuation Advisory (Portfolio Valuation)](https://www.linkedin.com/jobs/view/financial-analyst-financial-and-valuation-advisory-portfolio-valuation-at-houlihan-lokey-4503084601) · Houlihan Lokey · Mumbai Metropolitan Region · posted 2026-12-16
@@ -64,6 +81,34 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Friday 18 December
 
 <details>
+<summary><b>00:48</b> · hourly scan · <b>18 new</b> → Investment 18</summary>
+
+#### Investment (IB / PE) CV: 18
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Analyst_AIOC-S01679529-1) | Accenture | Mumbai |
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Analyst_AIOC-S01679534-1) | Accenture | Mumbai |
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Analyst_AIOC-S01679535-1) | Accenture | Mumbai |
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Analyst_AIOC-S01679536-1) | Accenture | Mumbai |
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679538-1) | Accenture | Bengaluru |
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679539-1) | Accenture | Bengaluru |
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679544-1) | Accenture | Bengaluru |
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679545-1) | Accenture | Bengaluru |
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679546-1) | Accenture | Bengaluru |
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679547-1) | Accenture | Bengaluru |
+| 2026-12-18 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Associate_AIOC-S01679521-1) | Accenture | Mumbai |
+| 2026-12-18 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Associate_AIOC-S01679530-1) | Accenture | Mumbai |
+| 2026-12-18 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Associate_AIOC-S01679531-1) | Accenture | Mumbai |
+| 2026-12-18 | [Capital Markets Services New Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-New-Associate_AIOC-S01679532-1) | Accenture | Mumbai |
+| 2026-12-18 | [Capital Markets Services New Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-New-Associate_AIOC-S01679533-1) | Accenture | Mumbai |
+| 2026-12-18 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Associate_AIOC-S01679541-1) | Accenture | Bengaluru |
+| 2026-12-18 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Associate_AIOC-S01679542-1) | Accenture | Bengaluru |
+| 2026-12-18 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Associate_AIOC-S01679543-1) | Accenture | Bengaluru |
+
+</details>
+
+<details>
 <summary><b>00:08</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
 
 #### Finance (FP&A) CV: 1
@@ -75,17 +120,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 ### Thursday 17 December
-
-<details>
-<summary><b>23:40</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-17 | [Analyst, Central FP&A, India](https://www.linkedin.com/jobs/view/analyst-central-fp-a-india-at-mondel%C4%93z-international-4503907003) | Mondelēz International | Mumbai Metropolitan Region |
-
-</details>
 
 <sub>Nothing new at: 22:43</sub>
 
@@ -1050,7 +1084,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>11:41</b> · hourly scan · <b>3 new</b> → Finance 1 · Equity 1 · Investment 1</summary>
+<summary><b>11:41</b> · hourly scan · <b>2 new</b> → Finance 1 · Investment 1</summary>
 
 #### Finance (FP&A) CV: 1
 
@@ -1058,19 +1092,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|
 | 2026-12-14 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-project-aamhi-4499969443) | Project Aamhi | Pune, Maharashtra, India |
 
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-14 | [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-kernwerk-capital-4499970116) | KERNWERK CAPITAL | Mumbai Metropolitan Region |
-
 #### Investment (IB / PE) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-14 | [TM-Asset Mgmt Capital Markets](https://www.linkedin.com/jobs/view/tm-asset-mgmt-capital-markets-at-cognizant-4500970727) | Cognizant | Hyderabad, Telangana, India |
 
-<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
+<sub>3 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1708,11 +1736,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 01:43, 00:43</sub>
+<sub>Nothing new at: 01:43</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (468)](#finance-fpa-cv-468) · [Credit (248)](#credit-cv-248) · [Equity (82)](#equity-cv-82) · [Investment (127)](#investment-ib--pe-cv-127) · [Consulting (42)](#consulting-cv-42) · [Real Estate (23)](#real-estate-cv-23) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (468)](#finance-fpa-cv-468) · [Credit (247)](#credit-cv-247) · [Equity (81)](#equity-cv-81) · [Investment (145)](#investment-ib--pe-cv-145) · [Consulting (42)](#consulting-cv-42) · [Real Estate (23)](#real-estate-cv-23) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
 ### Finance (FP&A) CV: 468
 
@@ -2187,7 +2215,7 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 248
+### Credit CV: 247
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2382,7 +2410,6 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 | 2026-11-18 | [State Head - Retail Credit - Credit - Housing - EM - Nandyal - Sanjeev Nagar - MM](https://eofh.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/57467) | Tata Capital | Nandyal, Andhra Pradesh, India |
 | 2026-11-18 | [Analyst, Specialist, Operations, Trns Svcs-Trade Operations, Corporate Banking](https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Gandhi-Nagar---GIFT-City/Analyst--Specialist--Operations--Trns-Svcs-Trade-Operations--Corporate-Banking_WD90088) | DBS Bank | Gandhi Nagar - GIFT City |
 | 2026-11-18 | [Associate, Specialist, Operations, Client Services, Corporate Banking, Gift City](https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Gandhi-Nagar---GIFT-City/Associate--Specialist--Operations--Client-Services--Corporate-Banking--Gift-City_WD89506-1) | DBS Bank | Gandhi Nagar - GIFT City |
-| 2026-11-17 | [Wholesale Credit Risk Analyst](https://www.linkedin.com/jobs/view/wholesale-credit-risk-analyst-at-jpmorganchase-4490184706) | JPMorganChase | Mumbai, Maharashtra, India |
 | 2026-11-17 | [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-kpmg-india-4491571238) | KPMG India | Bengaluru, Karnataka, India |
 | 2026-11-17 | [Quality Executive - Retail MFB - Credit - Bhilwara - Shahpura - J Grades](https://eofh.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/57346) | Tata Capital | Shahpura Bhilwara District, Rajasthan, India |
 | 2026-11-17 | [Quality Executive - Retail MFB - Credit - Jhalawar - Manak Complex - J Grades](https://eofh.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/57348) | Tata Capital | Jhalawar, Rajasthan, India |
@@ -2440,7 +2467,7 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 82
+### Equity CV: 81
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2457,7 +2484,6 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 | 2026-12-15 | [AI Research Analyst](https://careers.hcltech.com/job/AI-Research-Analyst/205436-en_US) | HCLTech |  |
 | 2026-12-15 | [AO/Municipal Research Analyst](https://www.linkedin.com/jobs/view/ao-municipal-research-analyst-at-alliancebernstein-4502707372) | AllianceBernstein | Pune Division, Maharashtra, India |
 | 2026-12-14 | [Equity Portfolio Analyst - Equity Research](https://www.linkedin.com/jobs/view/equity-portfolio-analyst-equity-research-at-fidelity-investments-4502245318) | Fidelity Investments | Bengaluru East, Karnataka, India |
-| 2026-12-14 | [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-kernwerk-capital-4499970116) | KERNWERK CAPITAL | Mumbai Metropolitan Region |
 | 2026-12-14 | [Market Research Analyst](https://www.linkedin.com/jobs/view/market-research-analyst-at-mics-international-4501212788) | MICS International | India |
 | 2026-12-11 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-truenova-investment-pvt-ltd-4499181747) | TRUENOVA INVESTMENT PVT LTD | Mumbai, Maharashtra, India |
 | 2026-12-11 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4499126895) | CA Firm in Kolkata | Kolkata metropolitan area, West Bengal, India |
@@ -2527,10 +2553,28 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 127
+### Investment (IB / PE) CV: 145
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Analyst_AIOC-S01679529-1) | Accenture | Mumbai |
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Analyst_AIOC-S01679534-1) | Accenture | Mumbai |
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Analyst_AIOC-S01679535-1) | Accenture | Mumbai |
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Analyst_AIOC-S01679536-1) | Accenture | Mumbai |
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679538-1) | Accenture | Bengaluru |
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679539-1) | Accenture | Bengaluru |
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679544-1) | Accenture | Bengaluru |
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679545-1) | Accenture | Bengaluru |
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679546-1) | Accenture | Bengaluru |
+| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679547-1) | Accenture | Bengaluru |
+| 2026-12-18 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Associate_AIOC-S01679521-1) | Accenture | Mumbai |
+| 2026-12-18 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Associate_AIOC-S01679530-1) | Accenture | Mumbai |
+| 2026-12-18 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Associate_AIOC-S01679531-1) | Accenture | Mumbai |
+| 2026-12-18 | [Capital Markets Services New Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-New-Associate_AIOC-S01679532-1) | Accenture | Mumbai |
+| 2026-12-18 | [Capital Markets Services New Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-New-Associate_AIOC-S01679533-1) | Accenture | Mumbai |
+| 2026-12-18 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Associate_AIOC-S01679541-1) | Accenture | Bengaluru |
+| 2026-12-18 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Associate_AIOC-S01679542-1) | Accenture | Bengaluru |
+| 2026-12-18 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Associate_AIOC-S01679543-1) | Accenture | Bengaluru |
 | 2026-12-17 | [Investment Banking Analyst](https://www.linkedin.com/jobs/view/investment-banking-analyst-at-workafy-4502314389) | Workafy | India |
 | 2026-12-17 | [Investment Banking – Debt Advisory](https://www.linkedin.com/jobs/view/investment-banking-%E2%80%93-debt-advisory-at-misha-capital-4502363833) | Misha Capital | Greater Delhi Area |
 | 2026-12-17 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-citrin-cooperman-india-llp-4501692826) | Citrin Cooperman India LLP | Hyderabad, Telangana, India |
@@ -2842,10 +2886,12 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>196 roles taken off the list because the firm closed the posting</summary>
+<summary>197 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 18 Dec, 00:51 | Wholesale Credit Risk Analyst | JPMorganChase |
+| Fri 18 Dec, 00:49 | Research Analyst | KERNWERK CAPITAL |
 | Fri 18 Dec, 00:12 | Finance Analyst - Treasury Tower Operations-1 | Caterpillar Inc. |
 | Fri 18 Dec, 00:11 | Investment Analyst Fund Analysis | PFI Innovation Centre India |
 | Fri 18 Dec, 00:11 | Financial Analyst II | ICON plc |
@@ -3041,6 +3087,5 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 | Fri 11 Dec, 05:45 | Team Member - Credit Monitoring_SUPPORT SERVICES_0212_1288_1070410 | Kotak Mahindra Bank |
 | Fri 11 Dec, 03:44 | Financial Analyst | Visa |
 | Fri 11 Dec, 01:45 | Corporate Dealer - TAG - Treasury | HDFC Bank |
-| Fri 11 Dec, 00:48 | Financial Risk Analyst | Swiss Re |
 
 </details>
