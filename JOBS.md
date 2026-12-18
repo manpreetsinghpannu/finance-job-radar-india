@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 18 Dec, 04:48** (UK time) · **1099 open roles** at 561 firms · the radar checks every board about once an hour.
+Updated **Fri 18 Dec, 05:23** (UK time) · **1099 open roles** at 561 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 18 Dec, 04:42** · hourly scan · checked 100 boards · **2 new roles**
+**Fri 18 Dec, 05:12** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-18 | [FP&A Analyst - CPET](https://www.linkedin.com/jobs/view/fp-a-analyst-cpet-at-pt-indorama-petrochemical-4502063301) | PT Indorama Petrochemical | Greater Kolkata Area |
-| 2026-12-18 | [Specialist - F&A - Treasury 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Specialist---F-A---Treasury-4B_JR10041774) | Genpact | 1401-G-India: GF, 2-4 , 22B, STPI, Gurgaon |
+Nothing new this time. The last scan that found something was **Fri 18 Dec, 04:42** (2: Finance 2); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -63,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 18 December
+
+<sub>Nothing new at: 05:12</sub>
 
 <details>
 <summary><b>04:42</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -1679,17 +1676,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <sub>Nothing new at: 05:43</sub>
-
-<details>
-<summary><b>05:03</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-11 | [Treasury Desk officer](https://www.linkedin.com/jobs/view/treasury-desk-officer-at-yosan%C3%A9y-4499794537) | Yosanéy | Chennai, Tamil Nadu, India |
-
-</details>
 
 ## All open roles by CV
 
