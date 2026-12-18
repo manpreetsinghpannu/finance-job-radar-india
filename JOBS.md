@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 18 Dec, 14:37** (UK time) · **1131 open roles** at 566 firms · the radar checks every board about once an hour.
+Updated **Fri 18 Dec, 14:58** (UK time) · **1131 open roles** at 566 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 18 Dec, 14:29** · hourly scan · checked 100 boards · **1 new role**
+**Fri 18 Dec, 14:50** · hourly scan · checked 100 boards · **1 new role**
 
 ### Equity CV: 1
 
@@ -64,7 +64,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Friday 18 December
 
 <details>
-<summary><b>14:29</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
+<summary><b>14:50</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
 
 #### Equity CV: 1
 
@@ -2847,8 +2847,8 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Fri 18 Dec, 14:32 | Investment Associate - InvIT | Alpha Alternatives |
-| Fri 18 Dec, 14:31 | Financial Planning Analyst | InCred Financial Services |
+| Fri 18 Dec, 14:53 | Investment Associate - InvIT | Alpha Alternatives |
+| Fri 18 Dec, 14:52 | Financial Planning Analyst | InCred Financial Services |
 | Fri 18 Dec, 13:44 | Market Research Analyst | MICS International |
 | Fri 18 Dec, 11:43 | Credit Analyst | FINAYO |
 | Fri 18 Dec, 11:21 | Credit Risk Analyst | WeRize |
