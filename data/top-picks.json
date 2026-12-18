@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T13:53:42.777Z",
+ "generated_at": "2026-12-18T14:37:52.334Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 289,
+   "matching": 288,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -89,7 +89,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 57,
+   "matching": 58,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -1226,11 +1226,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/investment-associate-invit-at-alpha-alternatives-4490834750": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 6
   },
   "https://www.linkedin.com/jobs/view/wholesale-credit-risk-associate-at-jpmorganchase-4490836839": {
    "id": "credit",
@@ -3947,11 +3942,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-incred-financial-services-4498062723": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/financial-planning-investment-advisory-at-ithought-4498054931": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5906,6 +5896,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
+  },
+  "https://jobs.temasek.com.sg/job/London-AssociateSenior-Associate%2C-Public-Markets-Equity-Trader-%28Derivatives-focused%29-ENG-SW1Y-6QY/1358279757/": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 5
   }
  }
 }

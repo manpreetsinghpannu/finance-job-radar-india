@@ -2033,4 +2033,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/walk-in-drive-for-credit-risk-underwriter-on-22nd-december-bangalore-at-infosys-bpm-4502933518 | Infosys BPM | Walk in Drive For Credit Risk Underwriter on 22nd December- Bangalore | Bengaluru, Karnataka, India | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/intermediate-professional-financial-planning-and-analysis-at-wsp-in-india-4502509556 | WSP in India | Intermediate Professional, Financial Planning and Analysis | Mumbai, Maharashtra, India | posted: 2026-12-18 | note: via LinkedIn
 
+- [ ] https://jobs.temasek.com.sg/job/London-AssociateSenior-Associate%2C-Public-Markets-Equity-Trader-%28Derivatives-focused%29-ENG-SW1Y-6QY/1358279757/ | Temasek | Associate/Senior Associate, Public Markets - Equity Trader (Derivatives focused)
+
 ## Processed
