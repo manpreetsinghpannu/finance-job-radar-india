@@ -2043,5 +2043,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/assurance-financial-markets-valuation-process-analyst-associate-at-pwc-acceleration-center-india-4502537960 | PwC Acceleration Center India | Assurance - Financial Markets - Valuation Process Analyst - Associate | Bengaluru East, Karnataka, India | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/business-finance-analyst-associate-at-deutsche-bank-4503988550 | Deutsche Bank | Business Finance Analyst, Associate | Mumbai, Maharashtra, India | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-specialist-at-dow-4502572340 | Dow | Treasury Specialist | Navi Mumbai, Maharashtra, India | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-yes-bank-4504178580 | YES BANK | Credit Analyst | Mumbai Metropolitan Region | posted: 2026-12-18 | note: via LinkedIn
 
 ## Processed

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T23:20:06.304Z",
+ "generated_at": "2026-12-18T23:48:22.438Z",
  "order": [
   "finance",
   "credit",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 95,
+   "matching": 94,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -5307,11 +5307,6 @@
    "cv": "Credit CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/investment-banking-analyst-at-workafy-4502314389": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/in-specialist-3-financial-modelling-valuations-advisory-mumbai-at-pwc-india-4501650164": {
    "id": "consulting",
    "cv": "Consulting CV",
@@ -5386,11 +5381,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/credit-officer-at-freed-4502372547": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/underwriter-credit-surety-at-swiss-re-4502369723": {
    "id": "credit",
@@ -5856,6 +5846,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 3
+  },
+  "https://www.linkedin.com/jobs/view/credit-analyst-at-yes-bank-4504178580": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 19
   }
  }
 }
