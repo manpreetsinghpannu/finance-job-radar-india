@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T14:58:59.298Z",
+ "generated_at": "2026-12-18T15:48:55.774Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 288,
+   "matching": 287,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -89,7 +89,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 58,
+   "matching": 57,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 96,
+   "matching": 95,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -536,11 +536,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/associate-sat-national-sat-tcf-valuation-mumbai-at-ey-4478258501": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 9
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-techno-functional-financial-analyst-%E2%80%93-finance-ai-advanced-analytics-6%2Byrs-exp-at-cisco-4472712125": {
    "id": "finance",
@@ -4262,11 +4257,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-qsf-administration-at-talenthunt-india-4497447028": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/associate-%E2%80%93-global-equity-research-mumbai-based-4497447331": {
    "id": "equity",
    "cv": "Equity CV",
@@ -5211,11 +5201,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/portfolio-management-private-equity-associate-remote-at-crewlia-4503005891": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 15
   },
   "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01678953": {
    "id": "investment",
