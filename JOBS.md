@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 18 Dec, 11:28** (UK time) · **1107 open roles** at 566 firms · the radar checks every board about once an hour.
+Updated **Fri 18 Dec, 11:49** (UK time) · **1106 open roles** at 565 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 18 Dec, 11:17** · hourly scan · checked 100 boards · **1 new role**
+**Fri 18 Dec, 11:40** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-18 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-qs-quacquarelli-symonds-4502091781) | QS Quacquarelli Symonds | Mumbai Metropolitan Region |
+Nothing new this time. The last scan that found something was **Fri 18 Dec, 11:17** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 18 December
+
+<sub>Nothing new at: 11:40</sub>
 
 <details>
 <summary><b>11:17</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1637,11 +1635,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 11:42</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (474)](#finance-fpa-cv-474) · [Credit (247)](#credit-cv-247) · [Equity (80)](#equity-cv-80) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (43)](#consulting-cv-43) · [Real Estate (23)](#real-estate-cv-23) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (474)](#finance-fpa-cv-474) · [Credit (246)](#credit-cv-246) · [Equity (80)](#equity-cv-80) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (43)](#consulting-cv-43) · [Real Estate (23)](#real-estate-cv-23) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
 ### Finance (FP&A) CV: 474
 
@@ -2122,7 +2118,7 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 247
+### Credit CV: 246
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2312,7 +2308,6 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | 2026-11-19 | [Model Risk (ECL)](https://www.linkedin.com/jobs/view/model-risk-ecl-at-idfc-first-bank-4491376189) | IDFC FIRST Bank | Mumbai, Maharashtra, India |
 | 2026-11-19 | [Credit Management Specialist](https://www.linkedin.com/jobs/view/credit-management-specialist-at-infosys-bpm-4491389731) | Infosys BPM | Bengaluru, Karnataka, India |
 | 2026-11-18 | [Wholesale Credit Risk Associate](https://www.linkedin.com/jobs/view/wholesale-credit-risk-associate-at-jpmorganchase-4490836839) | JPMorganChase | Mumbai, Maharashtra, India |
-| 2026-11-18 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-finayo-4491805403) | FINAYO | Noida, Uttar Pradesh, India |
 | 2026-11-18 | [Process Executive - Credit Risk](https://www.linkedin.com/jobs/view/process-executive-credit-risk-at-bunge-4411307645) | Bunge | Sahibzada Ajit Singh Nagar, Punjab, India |
 | 2026-11-18 | [Executive- Credit Vetting Analyst](https://www.linkedin.com/jobs/view/executive-credit-vetting-analyst-at-vois-4490895984) | VOIS | Ahmedabad, Gujarat, India |
 | 2026-11-18 | [State Head - Retail Credit - Credit - Housing - EM - Nandyal - Sanjeev Nagar - MM](https://eofh.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/57467) | Tata Capital | Nandyal, Andhra Pradesh, India |
@@ -2797,6 +2792,7 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 18 Dec, 11:43 | Credit Analyst | FINAYO |
 | Fri 18 Dec, 11:21 | Credit Risk Analyst | WeRize |
 | Fri 18 Dec, 10:48 | Research Analyst | Anand Shree Partners |
 | Fri 18 Dec, 09:48 | Financial Analyst - CMA | Arthtattva |
@@ -2998,6 +2994,5 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | Fri 11 Dec, 12:49 | Associate Consultant - Debt | KPMG India |
 | Fri 11 Dec, 12:45 | Analyst/Assistant Vice-President, Subsidiary Lending Group (SLG), Enterprise Credit, India | Bank of America |
 | Fri 11 Dec, 12:44 | Finance Analyst - Semi CA/CMA | Arthtattva |
-| Fri 11 Dec, 11:46 | Articled Assistant - Valuation and vCFO | Kretha Sphere Advisors LLP |
 
 </details>

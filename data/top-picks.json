@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T11:28:12.084Z",
+ "generated_at": "2026-12-18T11:49:18.875Z",
  "order": [
   "finance",
   "credit",
@@ -1236,11 +1236,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 26
-  },
-  "https://www.linkedin.com/jobs/view/credit-analyst-at-finayo-4491805403": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/credit-risk-analyst-at-kpmg-india-4491571238": {
    "id": "credit",
