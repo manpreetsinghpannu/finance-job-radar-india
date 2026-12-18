@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 18 Dec, 22:49** (UK time) · **1122 open roles** at 559 firms · the radar checks every board about once an hour.
+Updated **Fri 18 Dec, 23:20** (UK time) · **1122 open roles** at 559 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 18 Dec, 22:42** · hourly scan · checked 100 boards · **1 new role**
+**Fri 18 Dec, 23:13** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-18 | [Treasury Specialist](https://www.linkedin.com/jobs/view/treasury-specialist-at-dow-4502572340) | Dow | Navi Mumbai, Maharashtra, India |
+Nothing new this time. The last scan that found something was **Fri 18 Dec, 22:42** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 18 December
+
+<sub>Nothing new at: 23:13</sub>
 
 <details>
 <summary><b>22:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1601,7 +1599,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 11 December
 
-<sub>Nothing new at: 23:42, 22:52</sub>
+<sub>Nothing new at: 23:42</sub>
 
 ## All open roles by CV
 
