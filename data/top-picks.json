@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:50:22.804Z",
+ "generated_at": "2026-12-18T17:10:13.752Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 288,
+   "matching": 289,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -5887,7 +5887,7 @@
    "cv": "Equity CV",
    "score": 5
   },
-  "https://www.linkedin.com/jobs/view/analyst-credit-analysis-bangalore-at-northern-trust-4502533920": {
+  "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Bangalore-India/Analyst--Credit-Analysis---Bangalore_R165523": {
    "id": "credit",
    "cv": "Credit CV",
    "score": 12
@@ -5896,6 +5896,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/assistant-officer-%E2%80%93-financial-reporting-at-confidential-4503906909": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
   }
  }
 }
