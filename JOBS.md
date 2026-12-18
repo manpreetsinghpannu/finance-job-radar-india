@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 18 Dec, 21:22** (UK time) · **1123 open roles** at 560 firms · the radar checks every board about once an hour.
+Updated **Fri 18 Dec, 21:50** (UK time) · **1121 open roles** at 558 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 18 Dec, 21:13** · hourly scan · checked 100 boards · **0 new roles**
+**Fri 18 Dec, 21:42** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 18 Dec, 17:42** (1: Investment 1); open it in the scan log below.
 
@@ -23,7 +23,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-johnson-matthey-4502018251) · Johnson Matthey · Bawal, Haryana, India · posted 2026-12-17
 2. [FP&A Analyst – Financial Planning, Reporting & Analysis](https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-financial-planning-reporting-analysis-at-geist-brewing-co-4502035002) · Geist Brewing Co. · Bengaluru, Karnataka, India · posted 2026-12-17
 
-**Credit CV** (158 matching)
+**Credit CV** (157 matching)
 
 1. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950) · SMBC Group · Mumbai, Maharashtra, India · posted 2026-12-15
 2. [Credit Analyst_SUPPORT SERVICES_0140__1062713](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281002) · Kotak Mahindra Bank · Mumbai, Maharashtra, India · posted 2026-12-18
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 18 December
 
-<sub>Nothing new at: 21:13, 20:44, 19:44, 18:43</sub>
+<sub>Nothing new at: 21:42, 21:13, 20:44, 19:44, 18:43</sub>
 
 <details>
 <summary><b>17:42</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
@@ -1586,13 +1586,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 11 December
 
-<sub>Nothing new at: 23:42, 22:52, 21:41</sub>
+<sub>Nothing new at: 23:42, 22:52</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (268)](#credit-cv-268) · [Equity (80)](#equity-cv-80) · [Investment (143)](#investment-ib--pe-cv-143) · [Consulting (43)](#consulting-cv-43) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (472)](#finance-fpa-cv-472) · [Credit (267)](#credit-cv-267) · [Equity (80)](#equity-cv-80) · [Investment (143)](#investment-ib--pe-cv-143) · [Consulting (43)](#consulting-cv-43) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
-### Finance (FP&A) CV: 473
+### Finance (FP&A) CV: 472
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1995,7 +1995,6 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-11-19 | [Corporate Treasury Operations-CT Settlements-Analyst-Bengaluru](https://www.linkedin.com/jobs/view/corporate-treasury-operations-ct-settlements-analyst-bengaluru-at-goldman-sachs-4492155195) | Goldman Sachs | Bengaluru, Karnataka, India |
 | 2026-11-19 | [Financial Controller - Credit Operating Company - Associate](https://www.kkr.com/careers/career-opportunities/post?gh_jid=6263975004) | KKR | Gurugram |
 | 2026-11-18 | [Financial Analyst, Corporate FP&A](https://www.linkedin.com/jobs/view/financial-analyst-corporate-fp-a-at-veradigm%C2%AE-4476326973) | Veradigm® | Pune Division, Maharashtra, India |
-| 2026-11-18 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-hinduja-group-limited-4492033186) | Hinduja Group Limited | Mumbai, Maharashtra, India |
 | 2026-11-18 | [Business Finance Analyst](https://www.linkedin.com/jobs/view/business-finance-analyst-at-people-at-turno-4490862602) | People at Turno | Bengaluru, Karnataka, India |
 | 2026-11-18 | [Financial Analyst I](https://www.linkedin.com/jobs/view/financial-analyst-i-at-american-express-4491830717) | American Express | Gurugram, Haryana, India |
 | 2026-11-18 | [Financial Analyst-Lease Enablement](https://www.linkedin.com/jobs/view/financial-analyst-lease-enablement-at-hp-4492072091) | HP | Bengaluru, Karnataka, India |
@@ -2070,7 +2069,7 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 268
+### Credit CV: 267
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2180,7 +2179,6 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-12-03 | [Risk Analyst, Stress Testing Portfolio Analytics](https://www.linkedin.com/jobs/view/risk-analyst-stress-testing-portfolio-analytics-at-ubs-4497144410) | UBS | Mumbai, Maharashtra, India |
 | 2026-12-03 | [Management Trainee-Credit Housing](https://www.linkedin.com/jobs/view/management-trainee-credit-housing-at-ujjivan-small-finance-bank-4497133228) | Ujjivan Small Finance Bank | Pune City, Maharashtra, India |
 | 2026-12-03 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-chevron-4486232758) | Chevron | Bengaluru, Karnataka, India |
-| 2026-12-03 | [Credit & Collection/ AR / Order management](https://www.linkedin.com/jobs/view/credit-collection-ar-order-management-at-quess-global-recruitment-services-4498109228) | Quess Global Recruitment Services | Pune City, Maharashtra, India |
 | 2026-12-03 | [IN_Senior Associate_ IRDA-Debt_ Debt - Advisory_Gurugram](https://www.linkedin.com/jobs/view/in-senior-associate-irda-debt-debt-advisory-gurugram-at-pwc-india-4495472541) | PwC India | Gurugram, Haryana, India |
 | 2026-12-02 | [Analyst, Credit Analyst, Small Medium Enterprises](https://www.linkedin.com/jobs/view/analyst-credit-analyst-small-medium-enterprises-at-dbs-bank-4497800074) | DBS Bank | Mumbai, Maharashtra, India |
 | 2026-12-02 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-cnh-4497613694) | CNH | Gurgaon, Haryana, India |
@@ -2758,10 +2756,12 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>203 roles taken off the list because the firm closed the posting</summary>
+<summary>202 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 18 Dec, 21:47 | Financial Analyst | Hinduja Group Limited |
+| Fri 18 Dec, 21:43 | Credit & Collection/ AR / Order management | Quess Global Recruitment Services |
 | Fri 18 Dec, 21:14 | Analyst - Treasury PC | Barclays |
 | Fri 18 Dec, 20:46 | Hedge Fund Accountant | ThoughtFocus |
 | Fri 18 Dec, 20:44 | Treasury - Export Financing | HuntingCube |
@@ -2962,8 +2962,5 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | Sat 12 Dec, 00:44 | IN_Associate_Valuations_Valuations_Advisory_Mumbai | PwC India |
 | Fri 11 Dec, 23:45 | Financial Analyst | Ujjivan Small Finance Bank |
 | Fri 11 Dec, 23:44 | Jr. Financial Analyst | CAclubindia |
-| Fri 11 Dec, 21:44 | Valuation Analyst | SigmaValue |
-| Fri 11 Dec, 21:44 | Investment Analyst | MYCPE ONE |
-| Fri 11 Dec, 21:43 | Transfer pricing Analyst | Numerator |
 
 </details>
