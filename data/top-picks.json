@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T20:53:03.759Z",
+ "generated_at": "2026-12-18T21:22:40.505Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 287,
+   "matching": 286,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -4686,11 +4686,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 6
-  },
-  "https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Chennai-DLF-IT-Park/Analyst---Treasury-PC_JR-0000137321": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/quantitative-researcher-at-ideation-street-capital-4500556443": {
    "id": "other",
