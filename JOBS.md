@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 18 Dec, 15:48** (UK time) · **1128 open roles** at 564 firms · the radar checks every board about once an hour.
+Updated **Fri 18 Dec, 16:50** (UK time) · **1130 open roles** at 564 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,20 +10,30 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 18 Dec, 15:42** · hourly scan · checked 100 boards · **0 new roles**
+**Fri 18 Dec, 16:42** · hourly scan · checked 100 boards · **2 new roles**
 
-Nothing new this time. The last scan that found something was **Fri 18 Dec, 14:50** (1: Equity 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-18 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-qualcomm-4502950789) | Qualcomm | Bengaluru, Karnataka, India |
+
+### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-18 | [Analyst, Credit Analysis - Bangalore](https://www.linkedin.com/jobs/view/analyst-credit-analysis-bangalore-at-northern-trust-4502533920) | Northern Trust | Bengaluru, Karnataka, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (287 matching)
+**Finance (FP&A) CV** (288 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-johnson-matthey-4502018251) · Johnson Matthey · Bawal, Haryana, India · posted 2026-12-17
 2. [FP&A Analyst – Financial Planning, Reporting & Analysis](https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-financial-planning-reporting-analysis-at-geist-brewing-co-4502035002) · Geist Brewing Co. · Bengaluru, Karnataka, India · posted 2026-12-17
 
-**Credit CV** (157 matching)
+**Credit CV** (158 matching)
 
 1. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950) · SMBC Group · Mumbai, Maharashtra, India · posted 2026-12-15
 2. [Credit Analyst_SUPPORT SERVICES_0140__1062713](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281002) · Kotak Mahindra Bank · Mumbai, Maharashtra, India · posted 2026-12-18
@@ -58,6 +68,23 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 18 December
+
+<details>
+<summary><b>16:42</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-18 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-qualcomm-4502950789) | Qualcomm | Bengaluru, Karnataka, India |
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-18 | [Analyst, Credit Analysis - Bangalore](https://www.linkedin.com/jobs/view/analyst-credit-analysis-bangalore-at-northern-trust-4502533920) | Northern Trust | Bengaluru, Karnataka, India |
+
+</details>
 
 <sub>Nothing new at: 15:42</sub>
 
@@ -1630,13 +1657,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 16:42</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (477)](#finance-fpa-cv-477) · [Credit (268)](#credit-cv-268) · [Equity (80)](#equity-cv-80) · [Investment (143)](#investment-ib--pe-cv-143) · [Consulting (43)](#consulting-cv-43) · [Real Estate (23)](#real-estate-cv-23) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (478)](#finance-fpa-cv-478) · [Credit (269)](#credit-cv-269) · [Equity (80)](#equity-cv-80) · [Investment (143)](#investment-ib--pe-cv-143) · [Consulting (43)](#consulting-cv-43) · [Real Estate (23)](#real-estate-cv-23) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
-### Finance (FP&A) CV: 477
+### Finance (FP&A) CV: 478
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1647,6 +1672,7 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | 2026-12-18 | [Financial Planning Analyst II](https://www.linkedin.com/jobs/view/financial-planning-analyst-ii-at-wolters-kluwer-4502907854) | Wolters Kluwer | Pune/Pimpri-Chinchwad Area |
 | 2026-12-18 | [Financial Analyst-India Controllership](https://www.linkedin.com/jobs/view/financial-analyst-india-controllership-at-hp-4503978604) | HP | Bengaluru, Karnataka, India |
 | 2026-12-18 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-xander-continental-llp-4502923644) | Xander Continental LLP | India |
+| 2026-12-18 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-qualcomm-4502950789) | Qualcomm | Bengaluru, Karnataka, India |
 | 2026-12-18 | [Financial Planning & Analysis_SUPPORT SERVICES_0607__1061164](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281383) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | 2026-12-18 | [Intermediate Professional, Financial Planning and Analysis](https://www.linkedin.com/jobs/view/intermediate-professional-financial-planning-and-analysis-at-wsp-in-india-4502509556) | WSP in India | Mumbai, Maharashtra, India |
 | 2026-12-18 | [Finance Executive - Group Treasury](https://www.linkedin.com/jobs/view/finance-executive-group-treasury-at-equiniti-4503988330) | Equiniti | Chennai, Tamil Nadu, India |
@@ -2118,7 +2144,7 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 268
+### Credit CV: 269
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2146,6 +2172,7 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | 2026-12-18 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-peoplemint-consultants-4502532060) | Peoplemint Consultants | Patna, Bihar, India |
 | 2026-12-18 | [Walk in Drive For Credit Risk Underwriter on 22nd December- Bangalore](https://www.linkedin.com/jobs/view/walk-in-drive-for-credit-risk-underwriter-on-22nd-december-bangalore-at-infosys-bpm-4502933518) | Infosys BPM | Bengaluru, Karnataka, India |
 | 2026-12-18 | [Credit Management Analyst](https://www.linkedin.com/jobs/view/credit-management-analyst-at-sbm-offshore-n-v-4503956638) | SBM Offshore N.V. | Bengaluru, Karnataka, India |
+| 2026-12-18 | [Analyst, Credit Analysis - Bangalore](https://www.linkedin.com/jobs/view/analyst-credit-analysis-bangalore-at-northern-trust-4502533920) | Northern Trust | Bengaluru, Karnataka, India |
 | 2026-12-18 | [Structured Finance Specialist](https://www.linkedin.com/jobs/view/structured-finance-specialist-at-the-hird-4502513911) | The HIRD | Bengaluru, Karnataka, India |
 | 2026-12-17 | [Credit Analyst - Working Capital, Credit Underwriting](https://www.linkedin.com/jobs/view/credit-analyst-working-capital-credit-underwriting-at-acura-solutions-ltd-4502358042) | ACURA SOLUTIONS LTD | Navi Mumbai, Maharashtra, India |
 | 2026-12-17 | [Credit Analyst - Chartered Accountant, MBA](https://www.linkedin.com/jobs/view/credit-analyst-chartered-accountant-mba-at-acura-solutions-ltd-4502359063) | ACURA SOLUTIONS LTD | Mumbai, Maharashtra, India |
@@ -2807,7 +2834,7 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>199 roles taken off the list because the firm closed the posting</summary>
+<summary>197 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -3008,7 +3035,5 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | Fri 11 Dec, 19:44 | Supply Chain Financial Analyst | Aristocrat |
 | Fri 11 Dec, 18:47 | Equity Research Analyst (Industrial Goods) | Aviva India |
 | Fri 11 Dec, 18:47 | Credit Analyst_CORPORATE REAL ESTATE (CRE)_0140_4598_1111414 | Kotak Mahindra Bank |
-| Fri 11 Dec, 16:46 | Financial Analyst | CareerXperts Consulting |
-| Fri 11 Dec, 16:43 | Structured Credit | Tipsons Group |
 
 </details>

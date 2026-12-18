@@ -2034,5 +2034,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/intermediate-professional-financial-planning-and-analysis-at-wsp-in-india-4502509556 | WSP in India | Intermediate Professional, Financial Planning and Analysis | Mumbai, Maharashtra, India | posted: 2026-12-18 | note: via LinkedIn
 
 - [ ] https://jobs.temasek.com.sg/job/London-AssociateSenior-Associate%2C-Public-Markets-Equity-Trader-%28Derivatives-focused%29-ENG-SW1Y-6QY/1358279757/ | Temasek | Associate/Senior Associate, Public Markets - Equity Trader (Derivatives focused)
+- [ ] https://www.linkedin.com/jobs/view/analyst-credit-analysis-bangalore-at-northern-trust-4502533920 | Northern Trust | Analyst, Credit Analysis - Bangalore | Bengaluru, Karnataka, India | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-qualcomm-4502950789 | Qualcomm | Financial Analyst | Bengaluru, Karnataka, India | posted: 2026-12-18 | note: via LinkedIn
 
 ## Processed
