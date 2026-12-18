@@ -1993,4 +1993,15 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/project-finance-analyst-at-horizon-renewable-power-pvt-ltd-4502089186 | Horizon Renewable Power Pvt. Ltd. | Project Finance Analyst | New Delhi, Delhi, India | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-research-analyst-at-seternity-solutions-4502095754 | Seternity Solutions | Financial Research Analyst | India | posted: 2026-12-18 | note: via LinkedIn
 
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281002 | Kotak Mahindra Bank | Credit Analyst_SUPPORT SERVICES_0140__1062713 | Mumbai, Maharashtra, India | posted: 2026-12-18
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281383 | Kotak Mahindra Bank | Financial Planning & Analysis_SUPPORT SERVICES_0607__1061164 | Mumbai, Maharashtra, India | posted: 2026-12-18
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-ii-at-wolters-kluwer-4502907854 | Wolters Kluwer | Financial Planning Analyst II | Pune/Pimpri-Chinchwad Area | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-%E2%80%93-financial-planning-analysis-fp-a-performance-reporting-%E2%80%93-mumbai-dadar-at-bdo-india-4503954140 | BDO India | Associate – Financial Planning & Analysis (FP&A) (Performance Reporting) – Mumbai (Dadar) | Mumbai, Maharashtra, India | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-chinmay-finlease-limited-4502512397 | Chinmay Finlease Limited | Credit Analyst | Ahmedabad, Gujarat, India | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-management-analyst-at-sbm-offshore-n-v-4503956638 | SBM Offshore N.V. | Credit Management Analyst | Bengaluru, Karnataka, India | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/chartered-accountant-at-prohreach-hiring-solution-4502055676 | ProHreach Hiring Solution | Chartered Accountant | Mumbai, Maharashtra, India | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/ngo-research-associate-at-helpyourngo-4502095894 | HelpYourNGO | NGO Research Associate | Mumbai, Maharashtra, India | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/us-appfolio-accountant-night-shift-at-rhc-india-4503961679 | RHC India | US Appfolio Accountant - Night Shift | Ahmedabad, Gujarat, India | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/hiring-for-assistamt-manger-portfolio-management-formulation-at-hetero-4502512026 | Hetero | Hiring for Assistamt Manger - Portfolio Management Formulation | Hyderabad, Telangana, India | posted: 2026-12-18 | note: via LinkedIn
+
 ## Processed

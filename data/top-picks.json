@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T09:52:10.717Z",
+ "generated_at": "2026-12-18T10:50:59.953Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 278,
+   "matching": 283,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 133,
+   "matching": 136,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 57,
+   "matching": 58,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -1271,11 +1271,6 @@
   "https://www.linkedin.com/jobs/view/business-finance-analyst-at-people-at-turno-4490862602": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/research-analyst-at-anand-shree-partners-4491827289": {
-   "id": "equity",
-   "cv": "Equity CV",
    "score": 14
   },
   "https://www.linkedin.com/jobs/view/experienced-professional-financial-planning-and-analysis-at-wsp-in-india-4490869883": {
@@ -5737,6 +5732,56 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 18
+  },
+  "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281002": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 19
+  },
+  "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281383": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/financial-planning-analyst-ii-at-wolters-kluwer-4502907854": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/associate-%E2%80%93-financial-planning-analysis-fp-a-performance-reporting-%E2%80%93-mumbai-dadar-at-bdo-india-4503954140": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 26
+  },
+  "https://www.linkedin.com/jobs/view/credit-analyst-at-chinmay-finlease-limited-4502512397": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/credit-management-analyst-at-sbm-offshore-n-v-4503956638": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/chartered-accountant-at-prohreach-hiring-solution-4502055676": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/ngo-research-associate-at-helpyourngo-4502095894": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/us-appfolio-accountant-night-shift-at-rhc-india-4503961679": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/hiring-for-assistamt-manger-portfolio-management-formulation-at-hetero-4502512026": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
