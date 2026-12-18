@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T01:20:13.719Z",
+ "generated_at": "2026-12-18T01:50:45.603Z",
  "order": [
   "finance",
   "credit",
@@ -1182,11 +1182,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/fund-accountant-executive-at-tmf-group-4490408755": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 15
   },
   "https://eofh.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/57371": {
    "id": "credit",

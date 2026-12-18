@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 18 Dec, 01:20** (UK time) · **1081 open roles** at 560 firms · the radar checks every board about once an hour.
+Updated **Fri 18 Dec, 01:50** (UK time) · **1098 open roles** at 560 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 18 Dec, 01:11** · hourly scan · checked 100 boards · **0 new roles**
+**Fri 18 Dec, 01:41** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 18 Dec, 00:08** (1: Finance 1); open it in the scan log below.
 
@@ -59,35 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 18 December
 
-<sub>Nothing new at: 01:11</sub>
-
-<details>
-<summary><b>00:48</b> · hourly scan · <b>18 new</b> → Investment 18</summary>
-
-#### Investment (IB / PE) CV: 18
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Analyst_AIOC-S01679529-1) | Accenture | Mumbai |
-| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Analyst_AIOC-S01679534-1) | Accenture | Mumbai |
-| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Analyst_AIOC-S01679535-1) | Accenture | Mumbai |
-| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Analyst_AIOC-S01679536-1) | Accenture | Mumbai |
-| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679538-1) | Accenture | Bengaluru |
-| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679539-1) | Accenture | Bengaluru |
-| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679544-1) | Accenture | Bengaluru |
-| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679545-1) | Accenture | Bengaluru |
-| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679546-1) | Accenture | Bengaluru |
-| 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01679547-1) | Accenture | Bengaluru |
-| 2026-12-18 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Associate_AIOC-S01679521-1) | Accenture | Mumbai |
-| 2026-12-18 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Associate_AIOC-S01679530-1) | Accenture | Mumbai |
-| 2026-12-18 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Associate_AIOC-S01679531-1) | Accenture | Mumbai |
-| 2026-12-18 | [Capital Markets Services New Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-New-Associate_AIOC-S01679532-1) | Accenture | Mumbai |
-| 2026-12-18 | [Capital Markets Services New Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-New-Associate_AIOC-S01679533-1) | Accenture | Mumbai |
-| 2026-12-18 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Associate_AIOC-S01679541-1) | Accenture | Bengaluru |
-| 2026-12-18 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Associate_AIOC-S01679542-1) | Accenture | Bengaluru |
-| 2026-12-18 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Associate_AIOC-S01679543-1) | Accenture | Bengaluru |
-
-</details>
+<sub>Nothing new at: 01:41, 01:11</sub>
 
 <details>
 <summary><b>00:08</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1704,11 +1676,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 01:43</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (467)](#finance-fpa-cv-467) · [Credit (247)](#credit-cv-247) · [Equity (81)](#equity-cv-81) · [Investment (127)](#investment-ib--pe-cv-127) · [Consulting (42)](#consulting-cv-42) · [Real Estate (23)](#real-estate-cv-23) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (467)](#finance-fpa-cv-467) · [Credit (247)](#credit-cv-247) · [Equity (81)](#equity-cv-81) · [Investment (145)](#investment-ib--pe-cv-145) · [Consulting (42)](#consulting-cv-42) · [Real Estate (23)](#real-estate-cv-23) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
 ### Finance (FP&A) CV: 467
 
@@ -2745,7 +2715,7 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 | — | [AM-Asset Management](https://careers.nomura.com/Nomura/job/Gurugram-AM-Asset-Management/1437613200/) | Nomura | Gurugram |
 | — | [Analyst/Associate, Real Estate Debt](https://careers.gic.com.sg/job/London-AnalystAssociate%2C-Real-Estate-Debt/1369516266/) | GIC |  |
 
-### Fund CV (written for India; tweak the header for UK roles): 51
+### Fund CV (written for India; tweak the header for UK roles): 50
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2791,7 +2761,6 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 | 2026-11-19 | [Associate - Fund Accounting](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Bengaluru-India/Associate---Fund-Accounting_R266780) | BlackRock | Bengaluru, India |
 | 2026-11-19 | [AM- Fund Accounting](https://www.linkedin.com/jobs/view/am-fund-accounting-at-bnp-paribas-4492415248) | BNP Paribas | Tamil Nadu, India |
 | 2026-11-18 | [Hedge Fund Accountant](https://www.linkedin.com/jobs/view/hedge-fund-accountant-at-thoughtfocus-4491839830) | ThoughtFocus | Bengaluru, Karnataka, India |
-| 2026-11-17 | [Fund Accountant - Executive](https://www.linkedin.com/jobs/view/fund-accountant-executive-at-tmf-group-4490408755) | TMF Group | Mumbai Metropolitan Region |
 | 2026-11-17 | [Operations Team Member_Capital Market Operation-Fund Accounting_Thane](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/275535) | Kotak Mahindra Bank | Thane, Maharashtra, India |
 | 2026-11-16 | [BPO PE and Fund accounting Advisor](https://www.linkedin.com/jobs/view/bpo-pe-and-fund-accounting-advisor-at-ntt-data-north-america-4411625336) | NTT DATA North America | Gurgaon, Haryana, India |
 | 2026-11-13 | [BPO PE and Fund Accounting Analyst](https://www.linkedin.com/jobs/view/bpo-pe-and-fund-accounting-analyst-at-ntt-data-north-america-4465675648) | NTT DATA North America | Gurgaon, Haryana, India |
@@ -2856,6 +2825,7 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 18 Dec, 01:45 | Fund Accountant - Executive | TMF Group |
 | Fri 18 Dec, 01:14 | Wholesale Credit Risk Analyst | JPMorganChase |
 | Fri 18 Dec, 01:13 | Modeling & Valuations Analyst | Genpact |
 | Fri 18 Dec, 01:12 | Research Analyst | KERNWERK CAPITAL |
@@ -3054,6 +3024,5 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 | Fri 11 Dec, 06:45 | Fund Accounting : Private Equity/ Real estate | MNC |
 | Fri 11 Dec, 05:45 | Team Member - Credit Monitoring_SUPPORT SERVICES_0212_1288_1070410 | Kotak Mahindra Bank |
 | Fri 11 Dec, 03:44 | Financial Analyst | Visa |
-| Fri 11 Dec, 01:45 | Corporate Dealer - TAG - Treasury | HDFC Bank |
 
 </details>
