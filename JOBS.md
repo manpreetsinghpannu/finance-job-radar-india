@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 17 Dec, 23:50** (UK time) · **1085 open roles** at 562 firms · the radar checks every board about once an hour.
+Updated **Fri 18 Dec, 00:18** (UK time) · **1085 open roles** at 562 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 17 Dec, 23:40** · hourly scan · checked 100 boards · **1 new role**
+**Fri 18 Dec, 00:08** · hourly scan · checked 100 boards · **1 new role**
 
 ### Finance (FP&A) CV: 1
 
@@ -22,37 +22,37 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (298 matching)
+**Finance (FP&A) CV** (276 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-johnson-matthey-4502018251) · Johnson Matthey · Bawal, Haryana, India · posted 2026-12-17
 2. [FP&A Analyst – Financial Planning, Reporting & Analysis](https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-financial-planning-reporting-analysis-at-geist-brewing-co-4502035002) · Geist Brewing Co. · Bengaluru, Karnataka, India · posted 2026-12-17
 
-**Credit CV** (141 matching)
+**Credit CV** (134 matching)
 
 1. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950) · SMBC Group · Mumbai, Maharashtra, India · posted 2026-12-15
 2. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-werize-4501216426) · WeRize · Bengaluru, Karnataka, India · posted 2026-12-14
 
-**Equity CV** (62 matching)
+**Equity CV** (58 matching)
 
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4500722406) · Intellectual Capital HR Consulting Pvt. Ltd. · Mumbai, Maharashtra, India · posted 2026-12-15
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-india-s-future-investors-money-entertainment-reality-show-4502359334) · India's Future Investors - Money Entertainment Reality Show · India · posted 2026-12-17
 
-**Investment (IB / PE) CV** (81 matching)
+**Investment (IB / PE) CV** (76 matching)
 
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [Financial Analyst - Financial and Valuation Advisory (Portfolio Valuation)](https://www.linkedin.com/jobs/view/financial-analyst-financial-and-valuation-advisory-portfolio-valuation-at-houlihan-lokey-4503084601) · Houlihan Lokey · Mumbai Metropolitan Region · posted 2026-12-16
 
-**Consulting CV** (35 matching)
+**Consulting CV** (34 matching)
 
 1. [Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268549) · Kotak Mahindra Bank · Mumbai, Maharashtra, India · posted 2026-12-04
 2. [Cash Management Consultant](https://www.linkedin.com/jobs/view/cash-management-consultant-at-docsys-kalmin-solutions-4502338507) · Docsys Kalmin Solutions · Kolkata, West Bengal, India · posted 2026-12-17
 
-**Real Estate CV** (40 matching)
+**Real Estate CV** (39 matching)
 
 1. [Real Estate Portfolio Analyst](https://www.linkedin.com/jobs/view/real-estate-portfolio-analyst-at-medline-4500392840) · Medline · Pune Division, Maharashtra, India · posted 2026-12-15
 2. [Property Research Analyst](https://www.linkedin.com/jobs/view/property-research-analyst-at-practomind-4498913397) · PractoMind · Bhubaneswar, Odisha, India · posted 2026-12-05
 
-**Fund CV (written for India; tweak the header for UK roles)** (47 matching)
+**Fund CV (written for India; tweak the header for UK roles)** (44 matching)
 
 1. [Executive-National-Assurance - FAAS -Fund Accounting- Mutual Funds- Mumbai](https://www.linkedin.com/jobs/view/executive-national-assurance-faas-fund-accounting-mutual-funds-mumbai-at-ey-4493817226) · EY · Bengaluru, Karnataka, India · posted 2026-12-17
 2. [Fund Analyst](https://www.linkedin.com/jobs/view/fund-analyst-at-planify-capital-limited-4501466698) · Planify Capital Limited · Gurugram, Haryana, India · posted 2026-12-15
@@ -60,6 +60,19 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 ## Scan log (last 7 days)
 
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
+
+### Friday 18 December
+
+<details>
+<summary><b>00:08</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-17 | [Analyst, Central FP&A, India](https://www.linkedin.com/jobs/view/analyst-central-fp-a-india-at-mondel%C4%93z-international-4503907003) | Mondelēz International | Mumbai Metropolitan Region |
+
+</details>
 
 ### Thursday 17 December
 
@@ -1695,7 +1708,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 01:43, 00:43, 00:09</sub>
+<sub>Nothing new at: 01:43, 00:43</sub>
 
 ## All open roles by CV
 
@@ -2833,9 +2846,9 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Thu 17 Dec, 23:44 | Finance Analyst - Treasury Tower Operations-1 | Caterpillar Inc. |
-| Thu 17 Dec, 23:44 | Investment Analyst Fund Analysis | PFI Innovation Centre India |
-| Thu 17 Dec, 23:44 | Financial Analyst II | ICON plc |
+| Fri 18 Dec, 00:12 | Finance Analyst - Treasury Tower Operations-1 | Caterpillar Inc. |
+| Fri 18 Dec, 00:11 | Investment Analyst Fund Analysis | PFI Innovation Centre India |
+| Fri 18 Dec, 00:11 | Financial Analyst II | ICON plc |
 | Thu 17 Dec, 22:52 | Credit Analyst | CredFlow |
 | Thu 17 Dec, 22:44 | Venture Capital & Investment Banking Analyst (Remote) | Crewlia |
 | Thu 17 Dec, 22:05 | Securities Research Associate | Wells Fargo |
