@@ -2003,5 +2003,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/ngo-research-associate-at-helpyourngo-4502095894 | HelpYourNGO | NGO Research Associate | Mumbai, Maharashtra, India | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/us-appfolio-accountant-night-shift-at-rhc-india-4503961679 | RHC India | US Appfolio Accountant - Night Shift | Ahmedabad, Gujarat, India | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/hiring-for-assistamt-manger-portfolio-management-formulation-at-hetero-4502512026 | Hetero | Hiring for Assistamt Manger - Portfolio Management Formulation | Hyderabad, Telangana, India | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-qs-quacquarelli-symonds-4502091781 | QS Quacquarelli Symonds | Finance Analyst | Mumbai Metropolitan Region | posted: 2026-12-18 | note: via LinkedIn
 
 ## Processed
