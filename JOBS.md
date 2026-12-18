@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 18 Dec, 02:53** (UK time) · **1098 open roles** at 560 firms · the radar checks every board about once an hour.
+Updated **Fri 18 Dec, 03:53** (UK time) · **1098 open roles** at 560 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 18 Dec, 02:43** · hourly scan · checked 100 boards · **0 new roles**
+**Fri 18 Dec, 03:41** · hourly scan · checked 100 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Fri 18 Dec, 00:08** (1: Finance 1); open it in the scan log below.
+### Consulting CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| — | [Consultant / Quants Gen AI / Chennai / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Chennai-Consultant-Quants-Gen-AI-Chennai-Regulatory-&-Financial-Risk/61687344/) | Deloitte India | Chennai |
 
 ## Top picks for each CV
 
@@ -23,7 +27,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-johnson-matthey-4502018251) · Johnson Matthey · Bawal, Haryana, India · posted 2026-12-17
 2. [FP&A Analyst – Financial Planning, Reporting & Analysis](https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-financial-planning-reporting-analysis-at-geist-brewing-co-4502035002) · Geist Brewing Co. · Bengaluru, Karnataka, India · posted 2026-12-17
 
-**Credit CV** (134 matching)
+**Credit CV** (133 matching)
 
 1. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950) · SMBC Group · Mumbai, Maharashtra, India · posted 2026-12-15
 2. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-werize-4501216426) · WeRize · Bengaluru, Karnataka, India · posted 2026-12-14
@@ -38,7 +42,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [Financial Analyst - Financial and Valuation Advisory (Portfolio Valuation)](https://www.linkedin.com/jobs/view/financial-analyst-financial-and-valuation-advisory-portfolio-valuation-at-houlihan-lokey-4503084601) · Houlihan Lokey · Mumbai Metropolitan Region · posted 2026-12-16
 
-**Consulting CV** (34 matching)
+**Consulting CV** (35 matching)
 
 1. [Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268549) · Kotak Mahindra Bank · Mumbai, Maharashtra, India · posted 2026-12-04
 2. [Cash Management Consultant](https://www.linkedin.com/jobs/view/cash-management-consultant-at-docsys-kalmin-solutions-4502338507) · Docsys Kalmin Solutions · Kolkata, West Bengal, India · posted 2026-12-17
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 18 December
+
+<details>
+<summary><b>03:41</b> · hourly scan · <b>1 new</b> → Consulting 1</summary>
+
+#### Consulting CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| — | [Consultant / Quants Gen AI / Chennai / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Chennai-Consultant-Quants-Gen-AI-Chennai-Regulatory-&-Financial-Risk/61687344/) | Deloitte India | Chennai |
+
+</details>
 
 <sub>Nothing new at: 02:43, 01:41, 01:11</sub>
 
@@ -1663,11 +1678,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 03:41</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (467)](#finance-fpa-cv-467) · [Credit (247)](#credit-cv-247) · [Equity (81)](#equity-cv-81) · [Investment (145)](#investment-ib--pe-cv-145) · [Consulting (42)](#consulting-cv-42) · [Real Estate (23)](#real-estate-cv-23) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (467)](#finance-fpa-cv-467) · [Credit (246)](#credit-cv-246) · [Equity (81)](#equity-cv-81) · [Investment (145)](#investment-ib--pe-cv-145) · [Consulting (43)](#consulting-cv-43) · [Real Estate (23)](#real-estate-cv-23) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
 ### Finance (FP&A) CV: 467
 
@@ -2141,7 +2154,7 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 247
+### Credit CV: 246
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2201,7 +2214,6 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 | 2026-12-08 | [Counterparty Market Risk - Risk Analyst](https://www.linkedin.com/jobs/view/counterparty-market-risk-risk-analyst-at-ubs-4498669801) | UBS | Pune Division, Maharashtra, India |
 | 2026-12-08 | [Credit Monitoring Executive_Comm. Bank HO & Support-Credit Monitoring Group_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279174) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | 2026-12-08 | [External Reporting Controllers - Market Risk Associate](https://www.linkedin.com/jobs/view/external-reporting-controllers-market-risk-associate-at-jpmorganchase-4490184702) | JPMorganChase | Bengaluru, Karnataka, India |
-| 2026-12-08 | [Debt Syndication Analyst](https://www.linkedin.com/jobs/view/debt-syndication-analyst-at-misha-capital-4498406494) | Misha Capital | Delhi, India |
 | 2026-12-08 | [Credit & Collections Analyst 2-Fin](https://www.linkedin.com/jobs/view/credit-collections-analyst-2-fin-at-oracle-4497464561) | Oracle | Bengaluru, Karnataka, India |
 | — | [OPS-GMO / Structured - Credit](https://careers.nomura.com/Nomura/job/Mumbai-OPS-GMO-Structured-Credit/1456666600/) | Nomura | Mumbai |
 | 2026-12-08 | [Associate - Credit underwriting](https://www.linkedin.com/jobs/view/associate-credit-underwriting-at-acuity-analytics-4500004172) | Acuity Analytics | Gurugram, Haryana, India |
@@ -2629,10 +2641,11 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 | 2026-11-07 | [Consultant, Valuation Services](https://www.linkedin.com/jobs/view/consultant-valuation-services-at-kroll-4469776072) | Kroll | Mumbai Metropolitan Region |
 | — | [Associate/Senior Associate, Private Equity Capital Solutions (Based in New York)](https://jobs.temasek.com.sg/job/New-York-AssociateSenior-Associate%2C-Private-Equity-Capital-Solutions-%28Based-in-New-York%29-NY-10152/1374510657/) | Temasek |  |
 
-### Consulting CV: 42
+### Consulting CV: 43
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| — | [Consultant / Quants Gen AI / Chennai / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Chennai-Consultant-Quants-Gen-AI-Chennai-Regulatory-&-Financial-Risk/61687344/) | Deloitte India | Chennai |
 | 2026-12-17 | [Cash Management Consultant](https://www.linkedin.com/jobs/view/cash-management-consultant-at-docsys-kalmin-solutions-4502338507) | Docsys Kalmin Solutions | Kolkata, West Bengal, India |
 | 2026-12-17 | [Vulnerability Management Consultant_MAST](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052678) | KPMG India | Bangalore, Karnataka, India |
 | 2026-12-17 | [IN_Specialist 3_ Financial Modelling_Valuations_ Advisory_ Mumbai](https://www.linkedin.com/jobs/view/in-specialist-3-financial-modelling-valuations-advisory-mumbai-at-pwc-india-4501650164) | PwC India | Mumbai Metropolitan Region |
@@ -2814,6 +2827,7 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 18 Dec, 03:43 | Debt Syndication Analyst | Misha Capital |
 | Fri 18 Dec, 01:45 | Fund Accountant - Executive | TMF Group |
 | Fri 18 Dec, 01:14 | Wholesale Credit Risk Analyst | JPMorganChase |
 | Fri 18 Dec, 01:13 | Modeling & Valuations Analyst | Genpact |
@@ -3012,6 +3026,5 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 | Fri 11 Dec, 06:47 | Financial Controller - PROD SUPPORT & LGR CONTROL -Associate | JPMorgan Chase |
 | Fri 11 Dec, 06:45 | Fund Accounting : Private Equity/ Real estate | MNC |
 | Fri 11 Dec, 05:45 | Team Member - Credit Monitoring_SUPPORT SERVICES_0212_1288_1070410 | Kotak Mahindra Bank |
-| Fri 11 Dec, 03:44 | Financial Analyst | Visa |
 
 </details>

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T02:53:53.564Z",
+ "generated_at": "2026-12-18T03:53:47.951Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 134,
+   "matching": 133,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -156,7 +156,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 34,
+   "matching": 35,
    "picks": [
     {
      "title": "Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739",
@@ -4268,11 +4268,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/debt-syndication-analyst-at-misha-capital-4498406494": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/financial-planning-analysis-professional-at-umicore-4497421908": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5737,6 +5732,11 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 10
+  },
+  "https://southasiacareers.deloitte.com/job/Chennai-Consultant-Quants-Gen-AI-Chennai-Regulatory-&-Financial-Risk/61687344/": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 4
   }
  }
 }

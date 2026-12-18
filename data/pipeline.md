@@ -1984,4 +1984,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-New-Associate_AIOC-S01679532-1 | Accenture | Capital Markets Services New Associate | Mumbai | posted: 2026-12-18
 - [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-New-Associate_AIOC-S01679533-1 | Accenture | Capital Markets Services New Associate | Mumbai | posted: 2026-12-18
 
+- [ ] https://southasiacareers.deloitte.com/job/Chennai-Consultant-Quants-Gen-AI-Chennai-Regulatory-&-Financial-Risk/61687344/ | Deloitte India | Consultant / Quants Gen AI / Chennai / Regulatory & Financial Risk | Chennai
+
 ## Processed
