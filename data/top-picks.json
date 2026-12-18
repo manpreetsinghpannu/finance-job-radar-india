@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T01:00:13.750Z",
+ "generated_at": "2026-12-18T01:20:13.719Z",
  "order": [
   "finance",
   "credit",
@@ -2242,11 +2242,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/treasury-analyst-at-livspace-4494331184": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/financial-control-accountant-at-fnz-4484646120": {
    "id": "finance",
@@ -4799,11 +4794,6 @@
    "score": 10
   },
   "https://www.linkedin.com/jobs/view/quantitative-researcher-at-ideation-street-capital-4500556443": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/modeling-valuations-analyst-at-genpact-4499544160": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
