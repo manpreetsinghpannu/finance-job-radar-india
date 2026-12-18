@@ -1990,5 +1990,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-cpet-at-pt-indorama-petrochemical-4502063301 | PT Indorama Petrochemical | FP&A Analyst - CPET | Greater Kolkata Area | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-finance-analyst-at-arivupro-4503938748 | ArivuPro | Treasury & Finance Analyst | Bengaluru, Karnataka, India | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/deal-origination-%E2%80%93-investment-banking-mumbai-ahmedabad-at-monarch-networth-capital-ltd-4502082199 | Monarch Networth Capital Ltd | Deal Origination – Investment Banking | Mumbai & Ahmedabad | Mumbai, Maharashtra, India | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/project-finance-analyst-at-horizon-renewable-power-pvt-ltd-4502089186 | Horizon Renewable Power Pvt. Ltd. | Project Finance Analyst | New Delhi, Delhi, India | posted: 2026-12-18 | note: via LinkedIn
 
 ## Processed
