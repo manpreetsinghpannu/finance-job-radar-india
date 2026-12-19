@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T23:00:37.516Z",
+ "generated_at": "2026-12-19T23:46:48.820Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 146,
+   "matching": 145,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -89,7 +89,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 57,
+   "matching": 56,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 89,
+   "matching": 88,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -248,6 +248,11 @@
  ],
  "assign": {
   "https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Senior-Associate--Fund-Accounting--Public-Credit-_R8303": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 12
+  },
+  "https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Fund-Accounting---Strategic-Partnership-_R8560": {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 12
@@ -1307,6 +1312,11 @@
    "cv": "Finance (FP&A) CV",
    "score": 21
   },
+  "https://www.linkedin.com/jobs/view/financial-analyst-ii-at-hewlett-packard-enterprise-4492223682": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
   "https://www.linkedin.com/jobs/view/financial-planning-analysis-analyst-at-ralph-lauren-4491358883": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -1453,11 +1463,6 @@
    "score": 5
   },
   "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Operations-Analyst_AIOC-S01675114-1": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 5
-  },
-  "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Operations-Analyst_AIOC-S01675115-1": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 5
@@ -3181,11 +3186,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 5
-  },
-  "https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Analyst-1---C10_261010638-1": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 15
   },
   "https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer---C12---MUMBAI_261010653": {
    "id": "credit",
@@ -5051,11 +5051,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 10
-  },
-  "https://spgi.wd5.myworkdayjobs.com/spgi_careers/job/Gurugram-Haryana/Research-Analyst---Low-Carbon-M-A_332890-2": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 16
   },
   "https://www.linkedin.com/jobs/view/m-a-investment-due-diligence-execution-associate-at-indigo-group-4501875802": {
    "id": "investment",
