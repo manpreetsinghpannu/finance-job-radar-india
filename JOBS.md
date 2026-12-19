@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 19 Dec, 03:46** (UK time) · **1122 open roles** at 558 firms · the radar checks every board about once an hour.
+Updated **Sat 19 Dec, 04:46** (UK time) · **1122 open roles** at 559 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 19 Dec, 03:39** · hourly scan · checked 100 boards · **0 new roles**
+**Sat 19 Dec, 04:39** · hourly scan · checked 100 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Sat 19 Dec, 00:44** (1: Credit 1); open it in the scan log below.
+### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-19 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-4503320772) | uttkarsh micro finance bank | Basti, Uttar Pradesh, India |
 
 ## Top picks for each CV
 
@@ -23,7 +27,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-johnson-matthey-4502018251) · Johnson Matthey · Bawal, Haryana, India · posted 2026-12-17
 2. [FP&A Analyst – Financial Planning, Reporting & Analysis](https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-financial-planning-reporting-analysis-at-geist-brewing-co-4502035002) · Geist Brewing Co. · Bengaluru, Karnataka, India · posted 2026-12-17
 
-**Credit CV** (143 matching)
+**Credit CV** (144 matching)
 
 1. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950) · SMBC Group · Mumbai, Maharashtra, India · posted 2026-12-15
 2. [Credit Analyst_SUPPORT SERVICES_0140__1062713](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281002) · Kotak Mahindra Bank · Mumbai, Maharashtra, India · posted 2026-12-18
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 19 December
+
+<details>
+<summary><b>04:39</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-19 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-4503320772) | uttkarsh micro finance bank | Basti, Uttar Pradesh, India |
+
+</details>
 
 <sub>Nothing new at: 03:39, 03:00, 01:41</sub>
 
@@ -1611,8 +1626,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 04:41</sub>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (268)](#credit-cv-268) · [Equity (80)](#equity-cv-80) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (43)](#consulting-cv-43) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
@@ -2099,6 +2112,7 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-19 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-4503320772) | uttkarsh micro finance bank | Basti, Uttar Pradesh, India |
 | 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0140__1062713](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281002) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | 2026-12-18 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-yes-bank-4504178580) | YES BANK | Mumbai Metropolitan Region |
 | 2026-12-18 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-elysium-capital-4502089872) | Elysium Capital | Mumbai, Maharashtra, India |
@@ -2296,7 +2310,6 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-11-20 | [Credit and Collections Analyst](https://www.linkedin.com/jobs/view/credit-and-collections-analyst-at-hireright-4485324940) | HireRight | Mumbai Metropolitan Region |
 | 2026-11-20 | [IT Embedded Risk Associate](https://www.linkedin.com/jobs/view/it-embedded-risk-associate-at-the-depository-trust-clearing-corporation-dtcc-4477659877) | The Depository Trust & Clearing Corporation | Hyderabad, Telangana, India |
 | 2026-11-20 | [State Head - Retail Credit - Mortgages - Housing - EM - Credit - Vellore - Anna Salai - MM](https://eofh.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/57608) | Tata Capital | India |
-| 2026-11-20 | [Reporting Specialist - IB Credit and Market Risk Portfolio Analytics](https://www.linkedin.com/jobs/view/reporting-specialist-ib-credit-and-market-risk-portfolio-analytics-at-ubs-4492818197) | UBS | Mumbai, Maharashtra, India |
 | 2026-11-19 | [Quant Model Risk Analyst/Associate - Counterparty Credit Risk](https://www.linkedin.com/jobs/view/quant-model-risk-analyst-associate-counterparty-credit-risk-at-jpmorganchase-4465924785) | JPMorganChase | Bengaluru, Karnataka, India |
 | 2026-11-19 | [SA- Credit Analyst- APAC PF](https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/MUFG-Global-Service-Private-Ltd---Mumbai-NKP/SA--Credit-Analyst--APAC-PF_10080519-WD-2) | MUFG | MUFG Global Service Private Ltd. - Mumbai (NKP) |
 | 2026-11-19 | [Model Risk Analyst](https://www.linkedin.com/jobs/view/model-risk-analyst-at-idfc-first-bank-4466894514) | IDFC FIRST Bank | Mumbai, Maharashtra, India |
@@ -2782,10 +2795,11 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>193 roles taken off the list because the firm closed the posting</summary>
+<summary>194 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 19 Dec, 04:43 | Reporting Specialist - IB Credit and Market Risk Portfolio Analytics | UBS |
 | Fri 18 Dec, 23:48 | Credit Officer | FREED |
 | Fri 18 Dec, 23:43 | Investment Banking Analyst | Workafy |
 | Fri 18 Dec, 21:47 | Financial Analyst | Hinduja Group Limited |

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T03:46:52.149Z",
+ "generated_at": "2026-12-19T04:46:38.065Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 143,
+   "matching": 144,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -1661,11 +1661,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/reporting-specialist-ib-credit-and-market-risk-portfolio-analytics-at-ubs-4492818197": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 3
   },
   "https://www.linkedin.com/jobs/view/investigator-financial-analyst-ii-at-parexel-4492820415": {
    "id": "finance",
@@ -5856,6 +5851,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/credit-officer-4503320772": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 8
   }
  }
 }
