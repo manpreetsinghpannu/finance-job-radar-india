@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T20:25:40.138Z",
+ "generated_at": "2026-12-19T20:46:11.195Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 147,
+   "matching": 146,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -4756,11 +4756,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 6
-  },
-  "https://www.linkedin.com/jobs/view/credit-analyst-noida-gyandhan-at-gyandhan-4500989080": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 16
   },
   "https://www.linkedin.com/jobs/view/associate-senior-associate-credit-review-at-acuity-analytics-4501216324": {
    "id": "credit",
