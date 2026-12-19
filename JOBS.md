@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 19 Dec, 14:46** (UK time) · **1125 open roles** at 561 firms · the radar checks every board about once an hour.
+Updated **Sat 19 Dec, 15:02** (UK time) · **1128 open roles** at 564 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,26 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 19 Dec, 14:39** · hourly scan · checked 100 boards · **0 new roles**
+**Sat 19 Dec, 14:54** · hourly scan · checked 100 boards · **3 new roles**
 
-Nothing new this time. The last scan that found something was **Sat 19 Dec, 13:39** (2: Finance 2); open it in the scan log below.
+### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-19 | [Costing and financial analyst](https://www.linkedin.com/jobs/view/costing-and-financial-analyst-at-fishin-india-pvt-ltd-4502598119) | Fishin' India Pvt Ltd | Hyderabad, Telangana, India |
+| 2026-12-19 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-macsen-labs-ltd-4502578766) | Macsen Labs Ltd. | Udaipur, Rajasthan, India |
+
+### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-19 | [Corporate Finance Specialist](https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-pinterview-management-consultant-coaching-4502588583) | PInterview- Management Consultant Coaching | Delhi, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (275 matching)
+**Finance (FP&A) CV** (277 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-johnson-matthey-4502018251) · Johnson Matthey · Bawal, Haryana, India · posted 2026-12-17
 2. [FP&A Analyst – Financial Planning, Reporting & Analysis](https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-financial-planning-reporting-analysis-at-geist-brewing-co-4502035002) · Geist Brewing Co. · Bengaluru, Karnataka, India · posted 2026-12-17
@@ -33,7 +44,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-india-s-future-investors-money-entertainment-reality-show-4502359334) · India's Future Investors - Money Entertainment Reality Show · India · posted 2026-12-17
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4500722406) · Intellectual Capital HR Consulting Pvt. Ltd. · Mumbai, Maharashtra, India · posted 2026-12-15
 
-**Investment (IB / PE) CV** (86 matching)
+**Investment (IB / PE) CV** (87 matching)
 
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [Investment Banking – Debt Advisory](https://www.linkedin.com/jobs/view/investment-banking-%E2%80%93-debt-advisory-at-misha-capital-4502363833) · Misha Capital · Greater Delhi Area · posted 2026-12-17
@@ -60,6 +71,24 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Saturday 19 December
 
 <sub>Nothing new at: 14:39</sub>
+
+<details>
+<summary><b>14:54</b> · hourly scan · <b>3 new</b> → Finance 2 · Investment 1</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-19 | [Costing and financial analyst](https://www.linkedin.com/jobs/view/costing-and-financial-analyst-at-fishin-india-pvt-ltd-4502598119) | Fishin' India Pvt Ltd | Hyderabad, Telangana, India |
+| 2026-12-19 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-macsen-labs-ltd-4502578766) | Macsen Labs Ltd. | Udaipur, Rajasthan, India |
+
+#### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-19 | [Corporate Finance Specialist](https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-pinterview-management-consultant-coaching-4502588583) | PInterview- Management Consultant Coaching | Delhi, India |
+
+</details>
 
 <details>
 <summary><b>13:39</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -1644,14 +1673,16 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (267)](#credit-cv-267) · [Equity (83)](#equity-cv-83) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (475)](#finance-fpa-cv-475) · [Credit (267)](#credit-cv-267) · [Equity (83)](#equity-cv-83) · [Investment (143)](#investment-ib--pe-cv-143) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
-### Finance (FP&A) CV: 473
+### Finance (FP&A) CV: 475
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-19 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-rishihood-university-4504326121) | Rishihood University | Sonipat, Haryana, India |
+| 2026-12-19 | [Costing and financial analyst](https://www.linkedin.com/jobs/view/costing-and-financial-analyst-at-fishin-india-pvt-ltd-4502598119) | Fishin' India Pvt Ltd | Hyderabad, Telangana, India |
 | 2026-12-19 | [Financial Planning And Analysis Professional](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-professional-at-the-hiring-room-4503358678) | The Hiring Room | Gurgaon, Haryana, India |
+| 2026-12-19 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-macsen-labs-ltd-4502578766) | Macsen Labs Ltd. | Udaipur, Rajasthan, India |
 | 2026-12-19 | [Banking & Treasury Operations](https://www.linkedin.com/jobs/view/banking-treasury-operations-at-adani-enterprises-limited-4503345243) | Adani Enterprises Limited | Ahmedabad, Gujarat, India |
 | 2026-12-19 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-panache-financial-advisory-pvt-ltd-4503317792) | Panache Financial Advisory Pvt Ltd | New Delhi, Delhi, India |
 | 2026-12-19 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-trinity-skillworks-private-limited-4503348370) | Trinity SkillWorks Private Limited | Kochi, Kerala, India |
@@ -2484,11 +2515,12 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 142
+### Investment (IB / PE) CV: 143
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-19 | [Investment Banking Specialist](https://www.linkedin.com/jobs/view/investment-banking-specialist-4502575971) | Volvie Capital Management | Mumbai, Maharashtra, India |
+| 2026-12-19 | [Corporate Finance Specialist](https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-pinterview-management-consultant-coaching-4502588583) | PInterview- Management Consultant Coaching | Delhi, India |
 | 2026-12-18 | [Assurance - Financial Markets - Valuation Process Analyst - Associate](https://www.linkedin.com/jobs/view/assurance-financial-markets-valuation-process-analyst-associate-at-pwc-acceleration-center-india-4502537960) | PwC Acceleration Center India | Bengaluru East, Karnataka, India |
 | 2026-12-18 | [Deal Origination – Investment Banking](https://www.linkedin.com/jobs/view/deal-origination-%E2%80%93-investment-banking-mumbai-ahmedabad-at-monarch-networth-capital-ltd-4502082199) | Monarch Networth Capital Ltd | Mumbai & Ahmedabad |
 | 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Analyst_AIOC-S01679529-1) | Accenture | Mumbai |
@@ -2818,7 +2850,7 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sat 19 Dec, 14:40 | Finance Analyst, Associate | Qualcomm |
+| Sat 19 Dec, 14:55 | Finance Analyst, Associate | Qualcomm |
 | Sat 19 Dec, 12:02 | Financial Analyst | Xander Continental LLP |
 | Sat 19 Dec, 12:02 | Credit Analyst | Peoplemint Consultants |
 | Sat 19 Dec, 11:40 | Accountant | Achchhe Padosi |

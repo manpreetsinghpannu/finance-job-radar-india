@@ -2063,5 +2063,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-specialist-4502575971 | Volvie Capital Management | Investment Banking Specialist | Mumbai, Maharashtra, India | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/chartered-accountant-at-trinity-skillworks-private-limited-4503348370 | Trinity SkillWorks Private Limited | Chartered Accountant | Kochi, Kerala, India | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/personal-accountant-at-openhire-4502994163 | OpenHire | Personal Accountant | Mumbai, Maharashtra, India | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/costing-and-financial-analyst-at-fishin-india-pvt-ltd-4502598119 | Fishin' India Pvt Ltd | Costing and financial analyst | Hyderabad, Telangana, India | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-pinterview-management-consultant-coaching-4502588583 | PInterview- Management Consultant Coaching | Corporate Finance Specialist | Delhi, India | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-associate-at-macsen-labs-ltd-4502578766 | Macsen Labs Ltd. | Finance Associate | Udaipur, Rajasthan, India | posted: 2026-12-19 | note: via LinkedIn
 
 ## Processed
