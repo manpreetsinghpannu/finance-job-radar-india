@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 19 Dec, 13:45** (UK time) · **1126 open roles** at 561 firms · the radar checks every board about once an hour.
+Updated **Sat 19 Dec, 14:46** (UK time) · **1125 open roles** at 561 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 19 Dec, 13:39** · hourly scan · checked 100 boards · **2 new roles**
+**Sat 19 Dec, 14:39** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-18 | [Personal Accountant](https://www.linkedin.com/jobs/view/personal-accountant-at-openhire-4502994163) | OpenHire | Mumbai, Maharashtra, India |
-| 2026-12-19 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-trinity-skillworks-private-limited-4503348370) | Trinity SkillWorks Private Limited | Kochi, Kerala, India |
+Nothing new this time. The last scan that found something was **Sat 19 Dec, 13:39** (2: Finance 2); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -63,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 19 December
+
+<sub>Nothing new at: 14:39</sub>
 
 <details>
 <summary><b>13:39</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -1645,22 +1642,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 17:42, 16:42, 15:41</sub>
 
-<details>
-<summary><b>14:40</b> · hourly scan · <b>1 new</b> → Other 1</summary>
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-12 | [FX Product Controller](https://www.linkedin.com/jobs/view/fx-product-controller-at-ubs-4492584163) | UBS | Pune Division, Maharashtra, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (474)](#finance-fpa-cv-474) · [Credit (267)](#credit-cv-267) · [Equity (83)](#equity-cv-83) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (267)](#credit-cv-267) · [Equity (83)](#equity-cv-83) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
-### Finance (FP&A) CV: 474
+### Finance (FP&A) CV: 473
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2057,7 +2043,6 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | 2026-11-19 | [Financial Analyst II](https://www.linkedin.com/jobs/view/financial-analyst-ii-at-hewlett-packard-enterprise-4492223682) | Hewlett Packard Enterprise | Bengaluru, Karnataka, India |
 | 2026-11-19 | [Financial Planning & Analysis Analyst](https://www.linkedin.com/jobs/view/financial-planning-analysis-analyst-at-ralph-lauren-4491358883) | Ralph Lauren | Bengaluru, Karnataka, India |
 | 2026-11-19 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-qualcomm-4483895462) | Qualcomm | Bengaluru, Karnataka, India |
-| 2026-11-19 | [Finance Analyst, Associate](https://www.linkedin.com/jobs/view/finance-analyst-associate-at-qualcomm-4475447116) | Qualcomm | Bengaluru, Karnataka, India |
 | 2026-11-19 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-4491616877) | Bajaj Finserv gold loan | Cuttack, Odisha, India |
 | 2026-11-19 | [Financial Planning & Analysis_SUPPORT SERVICES_0607_1314_1061164](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/276053) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | 2026-11-19 | [Financial Planning & Analysis Representa](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Gurugram/Financial-Planning---Analysis-Representa_ATCI-5672707-S2068125-1) | Accenture | Gurugram |
@@ -2833,6 +2818,7 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 19 Dec, 14:40 | Finance Analyst, Associate | Qualcomm |
 | Sat 19 Dec, 12:02 | Financial Analyst | Xander Continental LLP |
 | Sat 19 Dec, 12:02 | Credit Analyst | Peoplemint Consultants |
 | Sat 19 Dec, 11:40 | Accountant | Achchhe Padosi |
@@ -3026,6 +3012,5 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | Sat 12 Dec, 17:46 | Fund Accountant | SGGG Fund Services Inc. |
 | Sat 12 Dec, 16:47 | Risk Analyst | Vignim Consulting pvt ltd |
 | Sat 12 Dec, 16:45 | Financial Analyst II | Saarthi |
-| Sat 12 Dec, 13:45 | Commercial and Investment Bank Credit Risk Control Management - Associate | JPMorganChase |
 
 </details>

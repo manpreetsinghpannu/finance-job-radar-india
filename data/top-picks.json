@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T13:45:32.649Z",
+ "generated_at": "2026-12-19T14:46:32.542Z",
  "order": [
   "finance",
   "credit",
@@ -1387,11 +1387,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/finance-analyst-associate-at-qualcomm-4475447116": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/investment-banking-rating-advisory-gurgaon-at-acuity-analytics-4474080988": {
    "id": "investment",
