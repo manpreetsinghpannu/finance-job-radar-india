@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T10:46:46.299Z",
+ "generated_at": "2026-12-19T11:45:22.489Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 275,
+   "matching": 274,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 147,
+   "matching": 146,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -4982,11 +4982,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 16
   },
-  "https://www.linkedin.com/jobs/view/accountant-at-achchhe-padosi-good-neighbors-bharat-4501424433": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
   "https://www.linkedin.com/jobs/view/treasury-assistant-at-mafatlal-industries-limited-4500718633": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5261,11 +5256,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/credit-executive-at-shivaya-capital-private-limited-4501614203": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/in-specialist-3-financial-modelling-valuations-advisory-mumbai-at-pwc-india-4501650164": {
    "id": "consulting",
