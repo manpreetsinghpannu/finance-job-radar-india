@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 19 Dec, 19:46** (UK time) · **1122 open roles** at 561 firms · the radar checks every board about once an hour.
+Updated **Sat 19 Dec, 20:25** (UK time) · **1123 open roles** at 562 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 19 Dec, 19:40** · hourly scan · checked 100 boards · **0 new roles**
+**Sat 19 Dec, 20:19** · hourly scan · checked 100 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Sat 19 Dec, 17:38** (2: Finance 1 · Credit 1); open it in the scan log below.
+### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-19 | [Investment Banking Analyst](https://www.linkedin.com/jobs/view/investment-banking-analyst-at-corniche-capital-4502595631) | Corniche Capital | Mumbai, Maharashtra, India |
 
 ## Top picks for each CV
 
@@ -33,10 +37,10 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-india-s-future-investors-money-entertainment-reality-show-4502359334) · India's Future Investors - Money Entertainment Reality Show · India · posted 2026-12-17
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4500722406) · Intellectual Capital HR Consulting Pvt. Ltd. · Mumbai, Maharashtra, India · posted 2026-12-15
 
-**Investment (IB / PE) CV** (88 matching)
+**Investment (IB / PE) CV** (89 matching)
 
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
-2. [Investment Banking Analyst](https://www.linkedin.com/jobs/view/investment-banking-analyst-at-india-s-future-investors-money-entertainment-reality-show-4503370828) · India's Future Investors - Money Entertainment Reality Show · India · posted 2026-12-19
+2. [Investment Banking Analyst](https://www.linkedin.com/jobs/view/investment-banking-analyst-at-corniche-capital-4502595631) · Corniche Capital · Mumbai, Maharashtra, India · posted 2026-12-19
 
 **Consulting CV** (33 matching)
 
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 19 December
+
+<details>
+<summary><b>20:19</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
+
+#### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-19 | [Investment Banking Analyst](https://www.linkedin.com/jobs/view/investment-banking-analyst-at-corniche-capital-4502595631) | Corniche Capital | Mumbai, Maharashtra, India |
+
+</details>
 
 <sub>Nothing new at: 19:40, 18:57, 18:39</sub>
 
@@ -1681,7 +1696,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (471)](#finance-fpa-cv-471) · [Credit (268)](#credit-cv-268) · [Equity (82)](#equity-cv-82) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (471)](#finance-fpa-cv-471) · [Credit (268)](#credit-cv-268) · [Equity (82)](#equity-cv-82) · [Investment (143)](#investment-ib--pe-cv-143) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
 ### Finance (FP&A) CV: 471
 
@@ -2519,10 +2534,11 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 142
+### Investment (IB / PE) CV: 143
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-19 | [Investment Banking Analyst](https://www.linkedin.com/jobs/view/investment-banking-analyst-at-corniche-capital-4502595631) | Corniche Capital | Mumbai, Maharashtra, India |
 | 2026-12-19 | [Investment Banking Analyst](https://www.linkedin.com/jobs/view/investment-banking-analyst-at-india-s-future-investors-money-entertainment-reality-show-4503370828) | India's Future Investors - Money Entertainment Reality Show | India |
 | 2026-12-19 | [Investment Banking Specialist](https://www.linkedin.com/jobs/view/investment-banking-specialist-4502575971) | Volvie Capital Management | Mumbai, Maharashtra, India |
 | 2026-12-19 | [Corporate Finance Specialist](https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-pinterview-management-consultant-coaching-4502588583) | PInterview- Management Consultant Coaching | Delhi, India |

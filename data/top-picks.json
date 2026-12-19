@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T19:46:29.013Z",
+ "generated_at": "2026-12-19T20:25:40.138Z",
  "order": [
   "finance",
   "credit",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 88,
+   "matching": 89,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -140,11 +140,11 @@
     },
     {
      "title": "Investment Banking Analyst",
-     "company": "India's Future Investors - Money Entertainment Reality Show",
-     "location": "India",
+     "company": "Corniche Capital",
+     "location": "Mumbai, Maharashtra, India",
      "posted": "2026-12-19",
-     "url": "https://www.linkedin.com/jobs/view/investment-banking-analyst-at-india-s-future-investors-money-entertainment-reality-show-4503370828",
-     "score": 18,
+     "url": "https://www.linkedin.com/jobs/view/investment-banking-analyst-at-corniche-capital-4502595631",
+     "score": 19,
      "why": [
       "Investment Banking"
      ],
@@ -5856,6 +5856,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 2
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-analyst-at-corniche-capital-4502595631": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 19
   }
  }
 }
