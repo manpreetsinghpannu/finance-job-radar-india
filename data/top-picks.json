@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T15:02:42.767Z",
+ "generated_at": "2026-12-19T15:45:05.732Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 145,
+   "matching": 146,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -89,7 +89,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 59,
+   "matching": 58,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -2053,11 +2053,6 @@
    "cv": "Credit CV",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/global-capital-market-associate-infra-capital-markets-mumbai-at-morgan-stanley-4478529104": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 6
-  },
   "https://www.linkedin.com/jobs/view/associate-financial-analyst-daily-valuation-india-at-ascensus-4493682881": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2447,11 +2442,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/investment-banking-division-analyst-investment-banking-mumbai-at-morgan-stanley-4479241355": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/specialist-m-a-and-strategic-finance-at-darwinbox-4486889409": {
    "id": "investment",
@@ -4548,11 +4538,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/equity-research-analyst-4499126895": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 24
-  },
   "https://www.linkedin.com/jobs/view/associate-treasury-analyst-at-mitel-4499153016": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5886,6 +5871,11 @@
   "https://www.linkedin.com/jobs/view/finance-associate-at-macsen-labs-ltd-4502578766": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/credit-infra-senior-associate-at-pwc-acceleration-center-india-4477314039": {
+   "id": "credit",
+   "cv": "Credit CV",
    "score": 9
   }
  }
