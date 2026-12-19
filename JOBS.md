@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 19 Dec, 21:44** (UK time) · **1122 open roles** at 561 firms · the radar checks every board about once an hour.
+Updated **Sat 19 Dec, 22:45** (UK time) · **1119 open roles** at 560 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 19 Dec, 21:38** · hourly scan · checked 100 boards · **0 new roles**
+**Sat 19 Dec, 22:37** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 19 Dec, 20:19** (1: Investment 1); open it in the scan log below.
 
@@ -28,7 +28,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950) · SMBC Group · Mumbai, Maharashtra, India · posted 2026-12-15
 2. [Credit Analyst_SUPPORT SERVICES_0140__1062713](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281002) · Kotak Mahindra Bank · Mumbai, Maharashtra, India · posted 2026-12-18
 
-**Equity CV** (58 matching)
+**Equity CV** (57 matching)
 
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-india-s-future-investors-money-entertainment-reality-show-4502359334) · India's Future Investors - Money Entertainment Reality Show · India · posted 2026-12-17
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4500722406) · Intellectual Capital HR Consulting Pvt. Ltd. · Mumbai, Maharashtra, India · posted 2026-12-15
@@ -43,7 +43,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268549) · Kotak Mahindra Bank · Mumbai, Maharashtra, India · posted 2026-12-04
 2. [Cash Management Consultant](https://www.linkedin.com/jobs/view/cash-management-consultant-at-docsys-kalmin-solutions-4502338507) · Docsys Kalmin Solutions · Kolkata, West Bengal, India · posted 2026-12-17
 
-**Real Estate CV** (39 matching)
+**Real Estate CV** (38 matching)
 
 1. [Real Estate Portfolio Analyst](https://www.linkedin.com/jobs/view/real-estate-portfolio-analyst-at-medline-4500392840) · Medline · Pune Division, Maharashtra, India · posted 2026-12-15
 2. [Property Research Analyst](https://www.linkedin.com/jobs/view/property-research-analyst-at-practomind-4498913397) · PractoMind · Bhubaneswar, Odisha, India · posted 2026-12-05
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 19 December
 
-<sub>Nothing new at: 21:38, 20:40</sub>
+<sub>Nothing new at: 22:37, 21:38, 20:40</sub>
 
 <details>
 <summary><b>20:19</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
@@ -157,20 +157,21 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>11:59</b> · hourly scan · <b>3 new</b> → Equity 2 · Fund 1</summary>
+<summary><b>11:59</b> · hourly scan · <b>2 new</b> → Equity 1 · Fund 1</summary>
 
-#### Equity CV: 2
+#### Equity CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-19 | [Business Research Analyst](https://www.linkedin.com/jobs/view/business-research-analyst-4503342773) | employer | Indore, Madhya Pradesh, India |
-| 2026-12-19 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-india-s-future-investors-money-entertainment-reality-show-4503370349) | India's Future Investors - Money Entertainment Reality Show | India |
 
 #### Fund CV (written for India; tweak the header for UK roles): 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-19 | [Investment Operations Associate](https://www.linkedin.com/jobs/view/investment-operations-associate-at-womoneysta-4504337474) | Womoneysta | Gurugram, Haryana, India |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1679,13 +1680,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 12 December
 
-<sub>Nothing new at: 23:41, 22:43</sub>
+<sub>Nothing new at: 23:41</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (471)](#finance-fpa-cv-471) · [Credit (267)](#credit-cv-267) · [Equity (82)](#equity-cv-82) · [Investment (143)](#investment-ib--pe-cv-143) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (470)](#finance-fpa-cv-470) · [Credit (267)](#credit-cv-267) · [Equity (81)](#equity-cv-81) · [Investment (143)](#investment-ib--pe-cv-143) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
-### Finance (FP&A) CV: 471
+### Finance (FP&A) CV: 470
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2079,7 +2080,6 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 | 2026-11-19 | [Financial Analyst - FP&A](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-at-hitachi-energy-4492432172) | Hitachi Energy | Bengaluru, Karnataka, India |
 | 2026-11-19 | [Commercial Finance Analyst GTR Europe](https://www.linkedin.com/jobs/view/commercial-finance-analyst-gtr-europe-at-bacardi-4484939432) | Bacardi | Gurgaon, Haryana, India |
 | 2026-11-19 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-ncr-atleos-4483042151) | NCR Atleos | Mumbai Metropolitan Region |
-| 2026-11-19 | [Financial Analyst II](https://www.linkedin.com/jobs/view/financial-analyst-ii-at-hewlett-packard-enterprise-4492223682) | Hewlett Packard Enterprise | Bengaluru, Karnataka, India |
 | 2026-11-19 | [Financial Planning & Analysis Analyst](https://www.linkedin.com/jobs/view/financial-planning-analysis-analyst-at-ralph-lauren-4491358883) | Ralph Lauren | Bengaluru, Karnataka, India |
 | 2026-11-19 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-qualcomm-4483895462) | Qualcomm | Bengaluru, Karnataka, India |
 | 2026-11-19 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-4491616877) | Bajaj Finserv gold loan | Cuttack, Odisha, India |
@@ -2433,13 +2433,12 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 82
+### Equity CV: 81
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-19 | [AI Investment / Value Creation Research Associate Strategic Research, AI Value Creation, and Finance and Investment Research](https://www.linkedin.com/jobs/view/ai-investment-value-creation-research-associate-strategic-research-ai-value-creation-and-finance-and-investment-research-4504320503) | Axience | Mumbai, Maharashtra, India |
 | 2026-12-19 | [Business Research Analyst](https://www.linkedin.com/jobs/view/business-research-analyst-4503342773) | employer | Indore, Madhya Pradesh, India |
-| 2026-12-19 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-india-s-future-investors-money-entertainment-reality-show-4503370349) | India's Future Investors - Money Entertainment Reality Show | India |
 | 2026-12-18 | [Financial Research Analyst](https://www.linkedin.com/jobs/view/financial-research-analyst-at-seternity-solutions-4502095754) | Seternity Solutions | India |
 | 2026-12-18 | [NGO Research Associate](https://www.linkedin.com/jobs/view/ngo-research-associate-at-helpyourngo-4502095894) | HelpYourNGO | Mumbai, Maharashtra, India |
 | — | [Associate/Senior Associate, Public Markets - Equity Trader (Derivatives focused)](https://jobs.temasek.com.sg/job/London-AssociateSenior-Associate%2C-Public-Markets-Equity-Trader-%28Derivatives-focused%29-ENG-SW1Y-6QY/1358279757/) | Temasek |  |
@@ -2745,7 +2744,7 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 | — | [AM-Asset Management](https://careers.nomura.com/Nomura/job/Gurugram-AM-Asset-Management/1437613200/) | Nomura | Gurugram |
 | — | [Analyst/Associate, Real Estate Debt](https://careers.gic.com.sg/job/London-AnalystAssociate%2C-Real-Estate-Debt/1369516266/) | GIC |  |
 
-### Fund CV (written for India; tweak the header for UK roles): 49
+### Fund CV (written for India; tweak the header for UK roles): 48
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2797,7 +2796,6 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 | 2026-11-09 | [Institutional Equity Division - Associate, Fund Accounting (Bangalore)](https://morganstanley.eightfold.ai/careers?pid=549800758950&domain=morganstanley.com) | Morgan Stanley | Bengaluru, Karnataka, India |
 | 2026-11-09 | [Operations Team Member_Capital Market Operation-Fund Accounting_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/274517) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | — | [Associate, Fund Accounting (Public Credit)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Senior-Associate--Fund-Accounting--Public-Credit-_R8303) | Ares Management | Mumbai, India |
-| — | [Associate, Fund Accounting ( Strategic Partnership)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Fund-Accounting---Strategic-Partnership-_R8560) | Ares Management | Mumbai, India |
 
 ### Other (fits no CV closely, may still be worth a look): 43
 
@@ -2850,10 +2848,13 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>201 roles taken off the list because the firm closed the posting</summary>
+<summary>204 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 19 Dec, 22:41 | Associate, Fund Accounting ( Strategic Partnership) | Ares Management |
+| Sat 19 Dec, 22:41 | Investment Analyst | India's Future Investors - Money Entertainment Reality Show |
+| Sat 19 Dec, 22:40 | Financial Analyst II | Hewlett Packard Enterprise |
 | Sat 19 Dec, 20:42 | Credit Analyst - Noida // GyanDhan | GyanDhan |
 | Sat 19 Dec, 19:00 | FP&A Analyst – Forecasting & Budgeting | Greif |
 | Sat 19 Dec, 18:41 | Project Finance Analyst | Horizon Renewable Power Pvt. Ltd. |

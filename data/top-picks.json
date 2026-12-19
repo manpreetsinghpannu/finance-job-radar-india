@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T21:44:30.173Z",
+ "generated_at": "2026-12-19T22:45:14.799Z",
  "order": [
   "finance",
   "credit",
@@ -89,7 +89,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 58,
+   "matching": 57,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -186,7 +186,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 39,
+   "matching": 38,
    "picks": [
     {
      "title": "Real Estate Portfolio Analyst",
@@ -248,11 +248,6 @@
  ],
  "assign": {
   "https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Senior-Associate--Fund-Accounting--Public-Credit-_R8303": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 12
-  },
-  "https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Fund-Accounting---Strategic-Partnership-_R8560": {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 12
@@ -1311,11 +1306,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 21
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-ii-at-hewlett-packard-enterprise-4492223682": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/financial-planning-analysis-analyst-at-ralph-lauren-4491358883": {
    "id": "finance",
@@ -5796,11 +5786,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/investment-analyst-at-india-s-future-investors-money-entertainment-reality-show-4503370349": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/investment-banking-specialist-4502575971": {
    "id": "investment",
