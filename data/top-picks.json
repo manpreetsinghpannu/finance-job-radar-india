@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T17:10:44.502Z",
+ "generated_at": "2026-12-19T17:46:50.099Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 277,
+   "matching": 278,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 146,
+   "matching": 147,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -1332,11 +1332,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 24
   },
-  "https://www.linkedin.com/jobs/view/credit-management-specialist-at-infosys-bpm-4491389731": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": -2
-  },
   "https://www.linkedin.com/jobs/view/quant-model-risk-analyst-associate-counterparty-credit-risk-at-jpmorganchase-4465924785": {
    "id": "credit",
    "cv": "Credit CV",
@@ -1416,11 +1411,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/am-fund-accounting-at-bnp-paribas-4492415248": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 10
   },
   "https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Bengaluru-India/Associate---Fund-Accounting_R266780": {
    "id": "fund",
@@ -2286,11 +2276,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/officer-financial-reporting-at-alter-domus-4494451054": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/equity-research-associate-at-axis-capital-ltd-4494475567": {
    "id": "equity",
@@ -5871,6 +5856,16 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-at-talent-to-opportunity-4504356909": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/credit-support-specialist-at-jpmorganchase-4504370215": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 2
   }
  }
 }

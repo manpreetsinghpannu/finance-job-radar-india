@@ -2068,5 +2068,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-associate-at-macsen-labs-ltd-4502578766 | Macsen Labs Ltd. | Finance Associate | Udaipur, Rajasthan, India | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-infra-senior-associate-at-pwc-acceleration-center-india-4477314039 | PwC Acceleration Center India | Credit/Infra_Senior Associate | Bengaluru, Karnataka, India | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-at-india-s-future-investors-money-entertainment-reality-show-4503370828 | India's Future Investors - Money Entertainment Reality Show | Investment Banking Analyst | India | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-talent-to-opportunity-4504356909 | Talent to Opportunity | Financial Analyst | India | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-support-specialist-at-jpmorganchase-4504370215 | JPMorganChase | Credit Support Specialist | Bengaluru, Karnataka, India | posted: 2026-12-19 | note: via LinkedIn
 
 ## Processed
