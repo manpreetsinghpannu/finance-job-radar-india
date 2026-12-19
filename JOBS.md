@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 19 Dec, 17:46** (UK time) · **1124 open roles** at 563 firms · the radar checks every board about once an hour.
+Updated **Sat 19 Dec, 18:45** (UK time) · **1123 open roles** at 562 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,25 +10,15 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 19 Dec, 17:38** · hourly scan · checked 100 boards · **2 new roles**
+**Sat 19 Dec, 18:39** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-19 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-talent-to-opportunity-4504356909) | Talent to Opportunity | India |
-
-### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-19 | [Credit Support Specialist](https://www.linkedin.com/jobs/view/credit-support-specialist-at-jpmorganchase-4504370215) | JPMorganChase | Bengaluru, Karnataka, India |
+Nothing new this time. The last scan that found something was **Sat 19 Dec, 17:38** (2: Finance 1 · Credit 1); open it in the scan log below.
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (278 matching)
+**Finance (FP&A) CV** (277 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-johnson-matthey-4502018251) · Johnson Matthey · Bawal, Haryana, India · posted 2026-12-17
 2. [FP&A Analyst – Financial Planning, Reporting & Analysis](https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-financial-planning-reporting-analysis-at-geist-brewing-co-4502035002) · Geist Brewing Co. · Bengaluru, Karnataka, India · posted 2026-12-17
@@ -68,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 19 December
+
+<sub>Nothing new at: 18:39</sub>
 
 <details>
 <summary><b>17:38</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
@@ -446,16 +438,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>08:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-18 | [Project Finance Analyst](https://www.linkedin.com/jobs/view/project-finance-analyst-at-horizon-renewable-power-pvt-ltd-4502089186) | Horizon Renewable Power Pvt. Ltd. | New Delhi, Delhi, India |
-
-</details>
+<sub>Nothing new at: 08:42</sub>
 
 <details>
 <summary><b>07:43</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
@@ -1696,22 +1679,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 23:41, 22:43, 21:42, 20:42, 19:42</sub>
 
-<details>
-<summary><b>18:42</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-12 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-at-ujjivan-small-finance-bank-4499560838) | Ujjivan Small Finance Bank | Habra, West Bengal, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (268)](#credit-cv-268) · [Equity (82)](#equity-cv-82) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (472)](#finance-fpa-cv-472) · [Credit (268)](#credit-cv-268) · [Equity (82)](#equity-cv-82) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
-### Finance (FP&A) CV: 473
+### Finance (FP&A) CV: 472
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1727,7 +1699,6 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-12-18 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-qs-quacquarelli-symonds-4502091781) | QS Quacquarelli Symonds | Mumbai Metropolitan Region |
 | 2026-12-18 | [Business Finance Analyst, Associate](https://www.linkedin.com/jobs/view/business-finance-analyst-associate-at-deutsche-bank-4503988550) | Deutsche Bank | Mumbai, Maharashtra, India |
 | 2026-12-18 | [FP&A Analyst - CPET](https://www.linkedin.com/jobs/view/fp-a-analyst-cpet-at-pt-indorama-petrochemical-4502063301) | PT Indorama Petrochemical | Greater Kolkata Area |
-| 2026-12-18 | [Project Finance Analyst](https://www.linkedin.com/jobs/view/project-finance-analyst-at-horizon-renewable-power-pvt-ltd-4502089186) | Horizon Renewable Power Pvt. Ltd. | New Delhi, Delhi, India |
 | 2026-12-18 | [Financial Planning Analyst II](https://www.linkedin.com/jobs/view/financial-planning-analyst-ii-at-wolters-kluwer-4502907854) | Wolters Kluwer | Pune/Pimpri-Chinchwad Area |
 | 2026-12-18 | [Financial Analyst-India Controllership](https://www.linkedin.com/jobs/view/financial-analyst-india-controllership-at-hp-4503978604) | HP | Bengaluru, Karnataka, India |
 | 2026-12-18 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-qualcomm-4502950789) | Qualcomm | Bengaluru, Karnataka, India |
@@ -2878,10 +2849,11 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>199 roles taken off the list because the firm closed the posting</summary>
+<summary>200 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 19 Dec, 18:41 | Project Finance Analyst | Horizon Renewable Power Pvt. Ltd. |
 | Sat 19 Dec, 17:43 | AM- Fund Accounting | BNP Paribas |
 | Sat 19 Dec, 17:42 | Officer - Financial Reporting | Alter Domus |
 | Sat 19 Dec, 17:39 | Credit Management Specialist | Infosys BPM |
