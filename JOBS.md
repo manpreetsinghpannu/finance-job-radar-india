@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 19 Dec, 19:05** (UK time) · **1122 open roles** at 561 firms · the radar checks every board about once an hour.
+Updated **Sat 19 Dec, 19:46** (UK time) · **1122 open roles** at 561 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 19 Dec, 18:57** · hourly scan · checked 100 boards · **0 new roles**
+**Sat 19 Dec, 19:40** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 19 Dec, 17:38** (2: Finance 1 · Credit 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 19 December
 
-<sub>Nothing new at: 18:57, 18:39</sub>
+<sub>Nothing new at: 19:40, 18:57, 18:39</sub>
 
 <details>
 <summary><b>17:38</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
@@ -1677,7 +1677,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 12 December
 
-<sub>Nothing new at: 23:41, 22:43, 21:42, 20:42, 19:42</sub>
+<sub>Nothing new at: 23:41, 22:43, 21:42, 20:42</sub>
 
 ## All open roles by CV
 
@@ -2848,7 +2848,7 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>201 roles taken off the list because the firm closed the posting</summary>
+<summary>200 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -3052,6 +3052,5 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 | Sat 12 Dec, 23:43 | Operations Finance Analyst | Ingersoll Rand Compressor Systems & Services |
 | Sat 12 Dec, 22:47 | Analyst, Treasury Operations | Ciena |
 | Sat 12 Dec, 22:46 | Corporate Financial Analyst | Ujjivan Small Finance Bank |
-| Sat 12 Dec, 19:44 | Investment Banking Analyst | Wells Fargo |
 
 </details>
