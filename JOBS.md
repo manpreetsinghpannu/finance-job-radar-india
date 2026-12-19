@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 19 Dec, 15:45** (UK time) · **1126 open roles** at 563 firms · the radar checks every board about once an hour.
+Updated **Sat 19 Dec, 16:45** (UK time) · **1126 open roles** at 563 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 19 Dec, 15:39** · hourly scan · checked 100 boards · **1 new role**
+**Sat 19 Dec, 16:38** · hourly scan · checked 100 boards · **0 new roles**
 
-### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-19 | [Credit/Infra_Senior Associate](https://www.linkedin.com/jobs/view/credit-infra-senior-associate-at-pwc-acceleration-center-india-4477314039) | PwC Acceleration Center India | Bengaluru, Karnataka, India |
+Nothing new this time. The last scan that found something was **Sat 19 Dec, 15:39** (1: Credit 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 19 December
+
+<sub>Nothing new at: 16:38</sub>
 
 <details>
 <summary><b>15:39</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -1671,7 +1669,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 17:42, 16:42</sub>
+<sub>Nothing new at: 17:42</sub>
 
 ## All open roles by CV
 
@@ -2846,7 +2844,7 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>197 roles taken off the list because the firm closed the posting</summary>
+<summary>196 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -3046,6 +3044,5 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 | Sat 12 Dec, 19:44 | Investment Banking Analyst | Wells Fargo |
 | Sat 12 Dec, 17:46 | Fund Accountant | SGGG Fund Services Inc. |
 | Sat 12 Dec, 16:47 | Risk Analyst | Vignim Consulting pvt ltd |
-| Sat 12 Dec, 16:45 | Financial Analyst II | Saarthi |
 
 </details>
