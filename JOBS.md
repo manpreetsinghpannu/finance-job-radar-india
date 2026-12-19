@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 19 Dec, 12:06** (UK time) · **1123 open roles** at 558 firms · the radar checks every board about once an hour.
+Updated **Sat 19 Dec, 12:44** (UK time) · **1124 open roles** at 559 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,20 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 19 Dec, 11:59** · hourly scan · checked 100 boards · **3 new roles**
+**Sat 19 Dec, 12:39** · hourly scan · checked 100 boards · **1 new role**
 
-### Equity CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-19 | [Business Research Analyst](https://www.linkedin.com/jobs/view/business-research-analyst-4503342773) | employer | Indore, Madhya Pradesh, India |
-| 2026-12-19 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-india-s-future-investors-money-entertainment-reality-show-4503370349) | India's Future Investors - Money Entertainment Reality Show | India |
-
-### Fund CV (written for India; tweak the header for UK roles): 1
+### Investment (IB / PE) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-19 | [Investment Operations Associate](https://www.linkedin.com/jobs/view/investment-operations-associate-at-womoneysta-4504337474) | Womoneysta | Gurugram, Haryana, India |
+| 2026-12-19 | [Investment Banking Specialist](https://www.linkedin.com/jobs/view/investment-banking-specialist-4502575971) | Volvie Capital Management | Mumbai, Maharashtra, India |
 
 ## Top picks for each CV
 
@@ -44,7 +37,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-india-s-future-investors-money-entertainment-reality-show-4502359334) · India's Future Investors - Money Entertainment Reality Show · India · posted 2026-12-17
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4500722406) · Intellectual Capital HR Consulting Pvt. Ltd. · Mumbai, Maharashtra, India · posted 2026-12-15
 
-**Investment (IB / PE) CV** (85 matching)
+**Investment (IB / PE) CV** (86 matching)
 
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [Investment Banking – Debt Advisory](https://www.linkedin.com/jobs/view/investment-banking-%E2%80%93-debt-advisory-at-misha-capital-4502363833) · Misha Capital · Greater Delhi Area · posted 2026-12-17
@@ -69,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 19 December
+
+<details>
+<summary><b>12:39</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
+
+#### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-19 | [Investment Banking Specialist](https://www.linkedin.com/jobs/view/investment-banking-specialist-4502575971) | Volvie Capital Management | Mumbai, Maharashtra, India |
+
+</details>
 
 <details>
 <summary><b>11:59</b> · hourly scan · <b>3 new</b> → Equity 2 · Fund 1</summary>
@@ -1641,22 +1645,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 13:43</sub>
 
-<details>
-<summary><b>12:40</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-12 | [Associate - Portfolio Monitoring (Private Equity)](https://www.linkedin.com/jobs/view/associate-portfolio-monitoring-private-equity-at-acuity-analytics-4494856578) | Acuity Analytics | Gurugram, Haryana, India |
-
-</details>
-
-<sub>Nothing new at: 12:08</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (472)](#finance-fpa-cv-472) · [Credit (267)](#credit-cv-267) · [Equity (83)](#equity-cv-83) · [Investment (141)](#investment-ib--pe-cv-141) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (472)](#finance-fpa-cv-472) · [Credit (267)](#credit-cv-267) · [Equity (83)](#equity-cv-83) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
 ### Finance (FP&A) CV: 472
 
@@ -2495,10 +2486,11 @@ Everything matched so far, newest first within each CV: [Finance (472)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 141
+### Investment (IB / PE) CV: 142
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-19 | [Investment Banking Specialist](https://www.linkedin.com/jobs/view/investment-banking-specialist-4502575971) | Volvie Capital Management | Mumbai, Maharashtra, India |
 | 2026-12-18 | [Assurance - Financial Markets - Valuation Process Analyst - Associate](https://www.linkedin.com/jobs/view/assurance-financial-markets-valuation-process-analyst-associate-at-pwc-acceleration-center-india-4502537960) | PwC Acceleration Center India | Bengaluru East, Karnataka, India |
 | 2026-12-18 | [Deal Origination – Investment Banking](https://www.linkedin.com/jobs/view/deal-origination-%E2%80%93-investment-banking-mumbai-ahmedabad-at-monarch-networth-capital-ltd-4502082199) | Monarch Networth Capital Ltd | Mumbai & Ahmedabad |
 | 2026-12-18 | [Capital Markets Services Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Analyst_AIOC-S01679529-1) | Accenture | Mumbai |
@@ -2824,7 +2816,7 @@ Everything matched so far, newest first within each CV: [Finance (472)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>197 roles taken off the list because the firm closed the posting</summary>
+<summary>195 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -3023,7 +3015,5 @@ Everything matched so far, newest first within each CV: [Finance (472)](#finance
 | Sat 12 Dec, 16:45 | Financial Analyst II | Saarthi |
 | Sat 12 Dec, 13:45 | Commercial and Investment Bank Credit Risk Control Management - Associate | JPMorganChase |
 | Sat 12 Dec, 12:46 | Walkin-drive- Wealth Accountant (ACCA Qualified or with 10 papers completed) 03 Dec 26 | Eton Solutions LP |
-| Sat 12 Dec, 12:10 | Investment Analyst | ZAP INDIA TECHNOLOGIES |
-| Sat 12 Dec, 12:10 | Investment Analyst | ZAP INDIA TECHNOLOGIES |
 
 </details>
