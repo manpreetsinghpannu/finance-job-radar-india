@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 19 Dec, 09:45** (UK time) · **1124 open roles** at 558 firms · the radar checks every board about once an hour.
+Updated **Sat 19 Dec, 10:46** (UK time) · **1124 open roles** at 560 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,20 +10,30 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 19 Dec, 09:39** · hourly scan · checked 100 boards · **0 new roles**
+**Sat 19 Dec, 10:40** · hourly scan · checked 100 boards · **2 new roles**
 
-Nothing new this time. The last scan that found something was **Sat 19 Dec, 07:40** (5: Finance 2 · Credit 2 · Consulting 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-19 | [Financial Planning And Analysis Professional](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-professional-at-the-hiring-room-4503358678) | The Hiring Room | Gurgaon, Haryana, India |
+
+### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-19 | [Credit Executive – Credit and Risk](https://www.linkedin.com/jobs/view/credit-executive-%E2%80%93-credit-and-risk-at-monedo-financial-services-private-limited-4504340298) | Monedo Financial Services Private Limited | Bengaluru, Karnataka, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (274 matching)
+**Finance (FP&A) CV** (275 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-johnson-matthey-4502018251) · Johnson Matthey · Bawal, Haryana, India · posted 2026-12-17
 2. [FP&A Analyst – Financial Planning, Reporting & Analysis](https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-financial-planning-reporting-analysis-at-geist-brewing-co-4502035002) · Geist Brewing Co. · Bengaluru, Karnataka, India · posted 2026-12-17
 
-**Credit CV** (146 matching)
+**Credit CV** (147 matching)
 
 1. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950) · SMBC Group · Mumbai, Maharashtra, India · posted 2026-12-15
 2. [Credit Analyst_SUPPORT SERVICES_0140__1062713](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281002) · Kotak Mahindra Bank · Mumbai, Maharashtra, India · posted 2026-12-18
@@ -58,6 +68,23 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 19 December
+
+<details>
+<summary><b>10:40</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-19 | [Financial Planning And Analysis Professional](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-professional-at-the-hiring-room-4503358678) | The Hiring Room | Gurgaon, Haryana, India |
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-19 | [Credit Executive – Credit and Risk](https://www.linkedin.com/jobs/view/credit-executive-%E2%80%93-credit-and-risk-at-monedo-financial-services-private-limited-4504340298) | Monedo Financial Services Private Limited | Bengaluru, Karnataka, India |
+
+</details>
 
 <sub>Nothing new at: 09:39, 08:53</sub>
 
@@ -1616,19 +1643,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 12:08, 11:42</sub>
 
-<details>
-<summary><b>10:41</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-11 | [Accountant II](https://www.linkedin.com/jobs/view/accountant-ii-at-russell-investments-4492569617) | Russell Investments | Mumbai Metropolitan Region |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (474)](#finance-fpa-cv-474) · [Credit (269)](#credit-cv-269) · [Equity (81)](#equity-cv-81) · [Investment (141)](#investment-ib--pe-cv-141) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
@@ -1638,6 +1652,7 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-19 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-rishihood-university-4504326121) | Rishihood University | Sonipat, Haryana, India |
+| 2026-12-19 | [Financial Planning And Analysis Professional](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-professional-at-the-hiring-room-4503358678) | The Hiring Room | Gurgaon, Haryana, India |
 | 2026-12-19 | [Banking & Treasury Operations](https://www.linkedin.com/jobs/view/banking-treasury-operations-at-adani-enterprises-limited-4503345243) | Adani Enterprises Limited | Ahmedabad, Gujarat, India |
 | 2026-12-19 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-panache-financial-advisory-pvt-ltd-4503317792) | Panache Financial Advisory Pvt Ltd | New Delhi, Delhi, India |
 | 2026-12-18 | [Associate – Financial Planning & Analysis (FP&A) (Performance Reporting) – Mumbai (Dadar)](https://www.linkedin.com/jobs/view/associate-%E2%80%93-financial-planning-analysis-fp-a-performance-reporting-%E2%80%93-mumbai-dadar-at-bdo-india-4503954140) | BDO India | Mumbai, Maharashtra, India |
@@ -2074,7 +2089,6 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | 2026-11-13 | [MSC Finance Analyst , CBI - APAC](https://www.linkedin.com/jobs/view/msc-finance-analyst-cbi-apac-at-cargill-4472990299) | Cargill | Bengaluru, Karnataka, India |
 | 2026-11-13 | [Operations Finance Analyst](https://www.linkedin.com/jobs/view/operations-finance-analyst-at-ingersoll-rand-4482442851) | Ingersoll Rand | Ahmedabad, Gujarat, India |
 | 2026-11-13 | [Financial Planning & Analysis Representa](https://www.linkedin.com/jobs/view/financial-planning-analysis-representa-at-accenture-in-india-4490736944) | Accenture in India | Chennai, Tamil Nadu, India |
-| 2026-11-13 | [Analyst Macro Product Control](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Pune-Gera-Commerzone-SEZ/Analyst-Macro-Product-Control_JR-0000131221) | Barclays | Pune, Gera Commerzone SEZ · Chennai, DLF IT Park |
 | — | [Consultor/a Asesoramiento Financiero - Corporate Treasury](https://careers.ey.com/ey/job/Barcelona-Consultora-Asesoramiento-Financiero-Corporate-Treasury-08017/1382166733/) | EY |  |
 | 2026-11-13 | [Associate - Treasury](https://www.linkedin.com/jobs/view/associate-treasury-at-tiaa-4472564544) | TIAA | Mumbai Metropolitan Region |
 | 2026-11-13 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-JLN-Marg-STPI-Jaipur/Specialist---F-A---FP-A-4B_JR10034191) | Genpact | 1401-G-India: JLN Marg, STPI, Jaipur |
@@ -2116,6 +2130,7 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-19 | [Credit Executive – Credit and Risk](https://www.linkedin.com/jobs/view/credit-executive-%E2%80%93-credit-and-risk-at-monedo-financial-services-private-limited-4504340298) | Monedo Financial Services Private Limited | Bengaluru, Karnataka, India |
 | 2026-12-19 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-4503320772) | uttkarsh micro finance bank | Basti, Uttar Pradesh, India |
 | 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0140__1062713](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281002) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | 2026-12-18 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-yes-bank-4504178580) | YES BANK | Mumbai Metropolitan Region |
@@ -2323,7 +2338,6 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | — | [Executive / Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Executive-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/61681944/) | Deloitte India | Bengaluru |
 | 2026-11-19 | [Excutive- Credit Vetting Analyst](https://www.linkedin.com/jobs/view/excutive-credit-vetting-analyst-at-vois-4491619860) | VOIS | Ahmedabad, Gujarat, India |
 | 2026-11-19 | [Third-Party Risk Analyst](https://www.linkedin.com/jobs/view/third-party-risk-analyst-at-solventum-4492736078) | Solventum | Bengaluru, Karnataka, India |
-| 2026-11-19 | [Model Risk (ECL)](https://www.linkedin.com/jobs/view/model-risk-ecl-at-idfc-first-bank-4491376189) | IDFC FIRST Bank | Mumbai, Maharashtra, India |
 | 2026-11-19 | [Credit Management Specialist](https://www.linkedin.com/jobs/view/credit-management-specialist-at-infosys-bpm-4491389731) | Infosys BPM | Bengaluru, Karnataka, India |
 | 2026-11-18 | [Wholesale Credit Risk Associate](https://www.linkedin.com/jobs/view/wholesale-credit-risk-associate-at-jpmorganchase-4490836839) | JPMorganChase | Mumbai, Maharashtra, India |
 | 2026-11-18 | [Process Executive - Credit Risk](https://www.linkedin.com/jobs/view/process-executive-credit-risk-at-bunge-4411307645) | Bunge | Sahibzada Ajit Singh Nagar, Punjab, India |
@@ -2800,10 +2814,12 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>194 roles taken off the list because the firm closed the posting</summary>
+<summary>195 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 19 Dec, 10:44 | Model Risk (ECL) | IDFC FIRST Bank |
+| Sat 19 Dec, 10:43 | Analyst Macro Product Control | Barclays |
 | Sat 19 Dec, 09:42 | Chartered Accountant | ProHreach Hiring Solution |
 | Sat 19 Dec, 07:43 | FP&A & Financial Modelling Analyst – Group Finance | HuntingCube |
 | Sat 19 Dec, 07:42 | Energy Portfolio Management | Manikaran Power Limited |
@@ -2997,6 +3013,5 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | Sat 12 Dec, 12:10 | Investment Analyst | ZAP INDIA TECHNOLOGIES |
 | Sat 12 Dec, 11:49 | Article Trainee - Valuations | ASA |
 | Sat 12 Dec, 11:47 | Fund Accountant | CSC |
-| Sat 12 Dec, 10:44 | Quantitative Research Analyst – Indian Equities (Remote) – StockFox | StockFox |
 
 </details>

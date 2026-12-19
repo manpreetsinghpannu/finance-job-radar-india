@@ -2055,5 +2055,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210814703 | JPMorgan Chase | Credit Support Specialist | Bengaluru, Karnataka, India | posted: 2026-12-17
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210817778 | JPMorgan Chase | Credit Documentation Specialist - Analyst/Associate | Mumbai, Maharashtra, India | posted: 2026-12-17
 - [ ] https://www.linkedin.com/jobs/view/chartered-accountant-at-panache-financial-advisory-pvt-ltd-4503317792 | Panache Financial Advisory Pvt Ltd | Chartered Accountant | New Delhi, Delhi, India | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-and-analysis-professional-at-the-hiring-room-4503358678 | The Hiring Room | Financial Planning And Analysis Professional | Gurgaon, Haryana, India | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-executive-%E2%80%93-credit-and-risk-at-monedo-financial-services-private-limited-4504340298 | Monedo Financial Services Private Limited | Credit Executive – Credit and Risk | Bengaluru, Karnataka, India | posted: 2026-12-19 | note: via LinkedIn
 
 ## Processed
