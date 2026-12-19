@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 19 Dec, 18:45** (UK time) · **1123 open roles** at 562 firms · the radar checks every board about once an hour.
+Updated **Sat 19 Dec, 19:05** (UK time) · **1122 open roles** at 561 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 19 Dec, 18:39** · hourly scan · checked 100 boards · **0 new roles**
+**Sat 19 Dec, 18:57** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 19 Dec, 17:38** (2: Finance 1 · Credit 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 19 December
 
-<sub>Nothing new at: 18:39</sub>
+<sub>Nothing new at: 18:57, 18:39</sub>
 
 <details>
 <summary><b>17:38</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
@@ -1681,9 +1681,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (472)](#finance-fpa-cv-472) · [Credit (268)](#credit-cv-268) · [Equity (82)](#equity-cv-82) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (471)](#finance-fpa-cv-471) · [Credit (268)](#credit-cv-268) · [Equity (82)](#equity-cv-82) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
-### Finance (FP&A) CV: 472
+### Finance (FP&A) CV: 471
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2008,7 +2008,6 @@ Everything matched so far, newest first within each CV: [Finance (472)](#finance
 | 2026-11-24 | [Executive - FInancial Planning and Analysis - GO/JC/4934/2026](https://www.linkedin.com/jobs/view/executive-financial-planning-and-analysis-go-jc-4934-2026-at-golden-opportunities-4486030493) | Golden Opportunities | Pune Division, Maharashtra, India |
 | 2026-11-24 | [Financial Analyst - Reinsurance](https://www.linkedin.com/jobs/view/financial-analyst-reinsurance-at-santam-insurance-4493007639) | Santam Insurance | Gujarat, India |
 | 2026-11-24 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-4493023355) | CITY ROYAL ENTERPRISE PVT.LTD | Pune District, Maharashtra, India |
-| 2026-11-24 | [FP&A Analyst – Forecasting & Budgeting](https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-forecasting-budgeting-at-greif-4469925676) | Greif | Greater Chennai Area |
 | 2026-11-24 | [Financial Planning and Analysis, Capital Reporting, Liquidity Reporting, Fin-Reporting](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-capital-reporting-liquidity-reporting-fin-reporting-at-tata-consultancy-services-4494116980) | Tata Consultancy Services | Noida, Uttar Pradesh, India |
 | 2026-11-24 | [Financial Consultant - Financial Planning and Analysis,](https://www.linkedin.com/jobs/view/financial-consultant-financial-planning-and-analysis-at-optum-4493039970) | Optum | Gurgaon, Haryana, India |
 | 2026-11-24 | [Experienced Financial Analyst, IP Valuation & Advisory Services](https://www.linkedin.com/jobs/view/experienced-financial-analyst-ip-valuation-advisory-services-at-houlihan-lokey-4414668392) | Houlihan Lokey | Mumbai Metropolitan Region |
@@ -2849,10 +2848,11 @@ Everything matched so far, newest first within each CV: [Finance (472)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>200 roles taken off the list because the firm closed the posting</summary>
+<summary>201 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 19 Dec, 19:00 | FP&A Analyst – Forecasting & Budgeting | Greif |
 | Sat 19 Dec, 18:41 | Project Finance Analyst | Horizon Renewable Power Pvt. Ltd. |
 | Sat 19 Dec, 17:43 | AM- Fund Accounting | BNP Paribas |
 | Sat 19 Dec, 17:42 | Officer - Financial Reporting | Alter Domus |

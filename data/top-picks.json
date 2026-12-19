@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T18:45:48.401Z",
+ "generated_at": "2026-12-19T19:05:21.926Z",
  "order": [
   "finance",
   "credit",
@@ -2231,11 +2231,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-forecasting-budgeting-at-greif-4469925676": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/credit-specialist-at-zillow-4494164789": {
    "id": "credit",
