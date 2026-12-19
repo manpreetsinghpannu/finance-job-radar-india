@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T12:44:30.191Z",
+ "generated_at": "2026-12-19T13:45:32.649Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 273,
+   "matching": 275,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -5866,6 +5866,16 @@
   "https://www.linkedin.com/jobs/view/investment-banking-specialist-4502575971": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/chartered-accountant-at-trinity-skillworks-private-limited-4503348370": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/personal-accountant-at-openhire-4502994163": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
    "score": 9
   }
  }
