@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 19 Dec, 07:48** (UK time) · **1125 open roles** at 559 firms · the radar checks every board about once an hour.
+Updated **Sat 19 Dec, 08:45** (UK time) · **1125 open roles** at 559 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,27 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 19 Dec, 07:40** · hourly scan · checked 100 boards · **5 new roles**
+**Sat 19 Dec, 08:38** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-18 | [Financial Controller - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210703311) | JPMorgan Chase | Mumbai, Maharashtra, India |
-| 2026-12-19 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-panache-financial-advisory-pvt-ltd-4503317792) | Panache Financial Advisory Pvt Ltd | New Delhi, Delhi, India |
-
-### Credit CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-17 | [Credit Documentation Specialist - Analyst/Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210817778) | JPMorgan Chase | Mumbai, Maharashtra, India |
-| 2026-12-17 | [Credit Support Specialist](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210814703) | JPMorgan Chase | Bengaluru, Karnataka, India |
-
-### Consulting CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| — | [Consultant / Strategic Portfolio Management / Bengaluru / ServiceNow](https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-Strategic-Portfolio-Management-Bengaluru-ServiceNow/62505644/) | Deloitte India | Bengaluru |
+Nothing new this time. The last scan that found something was **Sat 19 Dec, 07:40** (5: Finance 2 · Credit 2 · Consulting 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -76,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 19 December
+
+<sub>Nothing new at: 08:38</sub>
 
 <details>
 <summary><b>07:40</b> · hourly scan · <b>5 new</b> → Finance 2 · Credit 2 · Consulting 1</summary>
@@ -1657,8 +1641,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 08:41, 08:02</sub>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (475)](#finance-fpa-cv-475) · [Credit (269)](#credit-cv-269) · [Equity (81)](#equity-cv-81) · [Investment (141)](#investment-ib--pe-cv-141) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
@@ -2831,7 +2813,7 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>196 roles taken off the list because the firm closed the posting</summary>
+<summary>193 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -3028,8 +3010,5 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 | Sat 12 Dec, 11:49 | Article Trainee - Valuations | ASA |
 | Sat 12 Dec, 11:47 | Fund Accountant | CSC |
 | Sat 12 Dec, 10:44 | Quantitative Research Analyst – Indian Equities (Remote) – StockFox | StockFox |
-| Sat 12 Dec, 08:41 | Credit Monitoring Executive_Comm. Bank HO & Support_0163_1504_1046875 | Kotak Mahindra Bank |
-| Sat 12 Dec, 08:05 | Financial Analyst | JENOPTIK |
-| Sat 12 Dec, 08:03 | Risk Analyst | Resolute Corp |
 
 </details>
