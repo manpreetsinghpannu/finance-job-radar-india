@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 18 Dec, 23:48** (UK time) · **1121 open roles** at 557 firms · the radar checks every board about once an hour.
+Updated **Sat 19 Dec, 00:34** (UK time) · **1122 open roles** at 558 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,44 +10,44 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 18 Dec, 23:41** · hourly scan · checked 100 boards · **1 new role**
+**Sat 19 Dec, 00:26** · hourly scan · checked 100 boards · **1 new role**
 
 ### Credit CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-18 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-yes-bank-4504178580) | YES BANK | Mumbai Metropolitan Region |
+| 2026-12-18 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-elysium-capital-4502089872) | Elysium Capital | Mumbai, Maharashtra, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (287 matching)
+**Finance (FP&A) CV** (272 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-johnson-matthey-4502018251) · Johnson Matthey · Bawal, Haryana, India · posted 2026-12-17
 2. [FP&A Analyst – Financial Planning, Reporting & Analysis](https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-financial-planning-reporting-analysis-at-geist-brewing-co-4502035002) · Geist Brewing Co. · Bengaluru, Karnataka, India · posted 2026-12-17
 
-**Credit CV** (157 matching)
+**Credit CV** (143 matching)
 
 1. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950) · SMBC Group · Mumbai, Maharashtra, India · posted 2026-12-15
 2. [Credit Analyst_SUPPORT SERVICES_0140__1062713](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281002) · Kotak Mahindra Bank · Mumbai, Maharashtra, India · posted 2026-12-18
 
-**Equity CV** (57 matching)
+**Equity CV** (56 matching)
 
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-india-s-future-investors-money-entertainment-reality-show-4502359334) · India's Future Investors - Money Entertainment Reality Show · India · posted 2026-12-17
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4500722406) · Intellectual Capital HR Consulting Pvt. Ltd. · Mumbai, Maharashtra, India · posted 2026-12-15
 
-**Investment (IB / PE) CV** (94 matching)
+**Investment (IB / PE) CV** (85 matching)
 
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [Financial Analyst - Financial and Valuation Advisory (Portfolio Valuation)](https://www.linkedin.com/jobs/view/financial-analyst-financial-and-valuation-advisory-portfolio-valuation-at-houlihan-lokey-4503084601) · Houlihan Lokey · Mumbai Metropolitan Region · posted 2026-12-16
 
-**Consulting CV** (35 matching)
+**Consulting CV** (32 matching)
 
 1. [Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268549) · Kotak Mahindra Bank · Mumbai, Maharashtra, India · posted 2026-12-04
 2. [Cash Management Consultant](https://www.linkedin.com/jobs/view/cash-management-consultant-at-docsys-kalmin-solutions-4502338507) · Docsys Kalmin Solutions · Kolkata, West Bengal, India · posted 2026-12-17
 
-**Real Estate CV** (40 matching)
+**Real Estate CV** (38 matching)
 
 1. [Real Estate Portfolio Analyst](https://www.linkedin.com/jobs/view/real-estate-portfolio-analyst-at-medline-4500392840) · Medline · Pune Division, Maharashtra, India · posted 2026-12-15
 2. [Property Research Analyst](https://www.linkedin.com/jobs/view/property-research-analyst-at-practomind-4498913397) · PractoMind · Bhubaneswar, Odisha, India · posted 2026-12-05
@@ -60,6 +60,19 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 ## Scan log (last 7 days)
 
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
+
+### Saturday 19 December
+
+<details>
+<summary><b>00:26</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-18 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-elysium-capital-4502089872) | Elysium Capital | Mumbai, Maharashtra, India |
+
+</details>
 
 ### Friday 18 December
 
@@ -1604,7 +1617,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (267)](#credit-cv-267) · [Equity (80)](#equity-cv-80) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (43)](#consulting-cv-43) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (268)](#credit-cv-268) · [Equity (80)](#equity-cv-80) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (43)](#consulting-cv-43) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
 ### Finance (FP&A) CV: 473
 
@@ -2084,12 +2097,13 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 267
+### Credit CV: 268
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0140__1062713](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281002) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | 2026-12-18 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-yes-bank-4504178580) | YES BANK | Mumbai Metropolitan Region |
+| 2026-12-18 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-elysium-capital-4502089872) | Elysium Capital | Mumbai, Maharashtra, India |
 | 2026-12-18 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-chinmay-finlease-limited-4502512397) | Chinmay Finlease Limited | Ahmedabad, Gujarat, India |
 | 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0140__1096807](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281400) | Kotak Mahindra Bank | Maharashtra, India |
 | 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0211__1044163](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281411) | Kotak Mahindra Bank | Delhi, India |

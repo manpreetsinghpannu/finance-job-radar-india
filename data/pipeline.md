@@ -2044,5 +2044,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/business-finance-analyst-associate-at-deutsche-bank-4503988550 | Deutsche Bank | Business Finance Analyst, Associate | Mumbai, Maharashtra, India | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-specialist-at-dow-4502572340 | Dow | Treasury Specialist | Navi Mumbai, Maharashtra, India | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-yes-bank-4504178580 | YES BANK | Credit Analyst | Mumbai Metropolitan Region | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-elysium-capital-4502089872 | Elysium Capital | Credit Analyst | Mumbai, Maharashtra, India | posted: 2026-12-18 | note: via LinkedIn
 
 ## Processed
