@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T16:45:52.284Z",
+ "generated_at": "2026-12-19T17:10:44.502Z",
  "order": [
   "finance",
   "credit",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 87,
+   "matching": 88,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -139,15 +139,14 @@
      "sponsor": null
     },
     {
-     "title": "Investment Banking – Debt Advisory",
-     "company": "Misha Capital",
-     "location": "Greater Delhi Area",
-     "posted": "2026-12-17",
-     "url": "https://www.linkedin.com/jobs/view/investment-banking-%E2%80%93-debt-advisory-at-misha-capital-4502363833",
+     "title": "Investment Banking Analyst",
+     "company": "India's Future Investors - Money Entertainment Reality Show",
+     "location": "India",
+     "posted": "2026-12-19",
+     "url": "https://www.linkedin.com/jobs/view/investment-banking-analyst-at-india-s-future-investors-money-entertainment-reality-show-4503370828",
      "score": 18,
      "why": [
-      "Investment Banking",
-      "Debt Advisory"
+      "Investment Banking"
      ],
      "sponsor": null
     }
@@ -1403,20 +1402,10 @@
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/corporate-treasury-operations-ct-settlements-analyst-bengaluru-at-goldman-sachs-4492155195": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/excutive-credit-vetting-analyst-at-vois-4491619860": {
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/treasury-analyst-at-vistra-4491621249": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
   },
   "https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/MUFG-Global-Service-Private-Ltd---Mumbai-NKP/SA--Credit-Analyst--APAC-PF_10080519-WD-2": {
    "id": "credit",
@@ -5877,6 +5866,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-analyst-at-india-s-future-investors-money-entertainment-reality-show-4503370828": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 18
   }
  }
 }
