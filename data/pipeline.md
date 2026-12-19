@@ -2057,5 +2057,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/chartered-accountant-at-panache-financial-advisory-pvt-ltd-4503317792 | Panache Financial Advisory Pvt Ltd | Chartered Accountant | New Delhi, Delhi, India | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-and-analysis-professional-at-the-hiring-room-4503358678 | The Hiring Room | Financial Planning And Analysis Professional | Gurgaon, Haryana, India | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-executive-%E2%80%93-credit-and-risk-at-monedo-financial-services-private-limited-4504340298 | Monedo Financial Services Private Limited | Credit Executive – Credit and Risk | Bengaluru, Karnataka, India | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/business-research-analyst-4503342773 | employer | Business Research Analyst | Indore, Madhya Pradesh, India | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-operations-associate-at-womoneysta-4504337474 | Womoneysta | Investment Operations Associate | Gurugram, Haryana, India | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-at-india-s-future-investors-money-entertainment-reality-show-4503370349 | India's Future Investors - Money Entertainment Reality Show | Investment Analyst | India | posted: 2026-12-19 | note: via LinkedIn
 
 ## Processed
