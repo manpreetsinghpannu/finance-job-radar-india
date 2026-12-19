@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 19 Dec, 00:51** (UK time) · **1122 open roles** at 558 firms · the radar checks every board about once an hour.
+Updated **Sat 19 Dec, 01:48** (UK time) · **1122 open roles** at 558 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 19 Dec, 00:44** · hourly scan · checked 100 boards · **1 new role**
+**Sat 19 Dec, 01:41** · hourly scan · checked 100 boards · **0 new roles**
 
-### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-18 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-elysium-capital-4502089872) | Elysium Capital | Mumbai, Maharashtra, India |
+Nothing new this time. The last scan that found something was **Sat 19 Dec, 00:44** (1: Credit 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 19 December
+
+<sub>Nothing new at: 01:41</sub>
 
 <details>
 <summary><b>00:44</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -1613,7 +1611,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 04:41, 03:42, 02:42, 01:41</sub>
+<sub>Nothing new at: 04:41, 03:42, 02:42</sub>
 
 ## All open roles by CV
 
@@ -2784,7 +2782,7 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>198 roles taken off the list because the firm closed the posting</summary>
+<summary>196 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2984,7 +2982,5 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | Sat 12 Dec, 03:43 | Wells Fargo Investment Banking Analyst (Securities Research Associate) | Wells Fargo |
 | Sat 12 Dec, 02:44 | Quantitative Analytics Specialist | Wells Fargo |
 | Sat 12 Dec, 02:42 | Fund Accounting Analyst | Citi |
-| Sat 12 Dec, 01:43 | Finance Analyst - Point of Care | Siemens Healthineers |
-| Sat 12 Dec, 01:42 | Analyst FP&A | TRYST IIT Bombay |
 
 </details>
