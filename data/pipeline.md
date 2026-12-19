@@ -2050,4 +2050,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/ai-investment-value-creation-research-associate-strategic-research-ai-value-creation-and-finance-and-investment-research-4504320503 | Axience | AI Investment / Value Creation Research Associate Strategic Research, AI Value Creation, and Finance and Investment Research | Mumbai, Maharashtra, India | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/banking-treasury-operations-at-adani-enterprises-limited-4503345243 | Adani Enterprises Limited | Banking & Treasury Operations | Ahmedabad, Gujarat, India | posted: 2026-12-19 | note: via LinkedIn
 
+- [ ] https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-Strategic-Portfolio-Management-Bengaluru-ServiceNow/62505644/ | Deloitte India | Consultant / Strategic Portfolio Management / Bengaluru / ServiceNow | Bengaluru
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210703311 | JPMorgan Chase | Financial Controller - Associate | Mumbai, Maharashtra, India | posted: 2026-12-18
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210814703 | JPMorgan Chase | Credit Support Specialist | Bengaluru, Karnataka, India | posted: 2026-12-17
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210817778 | JPMorgan Chase | Credit Documentation Specialist - Analyst/Associate | Mumbai, Maharashtra, India | posted: 2026-12-17
+- [ ] https://www.linkedin.com/jobs/view/chartered-accountant-at-panache-financial-advisory-pvt-ltd-4503317792 | Panache Financial Advisory Pvt Ltd | Chartered Accountant | New Delhi, Delhi, India | posted: 2026-12-19 | note: via LinkedIn
+
 ## Processed
