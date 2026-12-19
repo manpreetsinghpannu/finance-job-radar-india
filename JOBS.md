@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 19 Dec, 00:34** (UK time) · **1122 open roles** at 558 firms · the radar checks every board about once an hour.
+Updated **Sat 19 Dec, 00:51** (UK time) · **1122 open roles** at 558 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 19 Dec, 00:26** · hourly scan · checked 100 boards · **1 new role**
+**Sat 19 Dec, 00:44** · hourly scan · checked 100 boards · **1 new role**
 
 ### Credit CV: 1
 
@@ -64,7 +64,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Saturday 19 December
 
 <details>
-<summary><b>00:26</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
+<summary><b>00:44</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
 
 #### Credit CV: 1
 
@@ -1613,7 +1613,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 04:41, 03:42, 02:42, 01:41, 00:42</sub>
+<sub>Nothing new at: 04:41, 03:42, 02:42, 01:41</sub>
 
 ## All open roles by CV
 
@@ -2784,7 +2784,7 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>202 roles taken off the list because the firm closed the posting</summary>
+<summary>198 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2986,9 +2986,5 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | Sat 12 Dec, 02:42 | Fund Accounting Analyst | Citi |
 | Sat 12 Dec, 01:43 | Finance Analyst - Point of Care | Siemens Healthineers |
 | Sat 12 Dec, 01:42 | Analyst FP&A | TRYST IIT Bombay |
-| Sat 12 Dec, 00:45 | Strategic Finance & Financial Advisory | DNA Growth |
-| Sat 12 Dec, 00:45 | Associate, Turnaround & Restructuring Services | Portage Point Partners |
-| Sat 12 Dec, 00:44 | Specialist-Credit Vehicle Finance | Ujjivan Small Finance Bank |
-| Sat 12 Dec, 00:44 | IN_Associate_Valuations_Valuations_Advisory_Mumbai | PwC India |
 
 </details>
