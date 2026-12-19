@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 19 Dec, 22:45** (UK time) · **1119 open roles** at 560 firms · the radar checks every board about once an hour.
+Updated **Sat 19 Dec, 23:00** (UK time) · **1121 open roles** at 561 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 19 Dec, 22:37** · hourly scan · checked 100 boards · **0 new roles**
+**Sat 19 Dec, 22:53** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 19 Dec, 20:19** (1: Investment 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 19 December
 
-<sub>Nothing new at: 22:37, 21:38, 20:40</sub>
+<sub>Nothing new at: 22:53, 21:38, 20:40</sub>
 
 <details>
 <summary><b>20:19</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
@@ -1684,7 +1684,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (470)](#finance-fpa-cv-470) · [Credit (267)](#credit-cv-267) · [Equity (81)](#equity-cv-81) · [Investment (143)](#investment-ib--pe-cv-143) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (471)](#finance-fpa-cv-471) · [Credit (267)](#credit-cv-267) · [Equity (81)](#equity-cv-81) · [Investment (143)](#investment-ib--pe-cv-143) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
 ### Finance (FP&A) CV: 470
 
@@ -2848,13 +2848,11 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>204 roles taken off the list because the firm closed the posting</summary>
+<summary>200 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sat 19 Dec, 22:41 | Associate, Fund Accounting ( Strategic Partnership) | Ares Management |
-| Sat 19 Dec, 22:41 | Investment Analyst | India's Future Investors - Money Entertainment Reality Show |
-| Sat 19 Dec, 22:40 | Financial Analyst II | Hewlett Packard Enterprise |
+| Sat 19 Dec, 22:56 | Investment Analyst | India's Future Investors - Money Entertainment Reality Show |
 | Sat 19 Dec, 20:42 | Credit Analyst - Noida // GyanDhan | GyanDhan |
 | Sat 19 Dec, 19:00 | FP&A Analyst – Forecasting & Budgeting | Greif |
 | Sat 19 Dec, 18:41 | Project Finance Analyst | Horizon Renewable Power Pvt. Ltd. |
@@ -3054,7 +3052,5 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 | Sun 13 Dec, 03:44 | Corporate Banking Analyst (Securities Research Associate) | Wells Fargo |
 | Sun 13 Dec, 02:45 | Fixed Income Pricing Analyst | S&P Global |
 | Sat 12 Dec, 23:43 | Operations Finance Analyst | Ingersoll Rand Compressor Systems & Services |
-| Sat 12 Dec, 22:47 | Analyst, Treasury Operations | Ciena |
-| Sat 12 Dec, 22:46 | Corporate Financial Analyst | Ujjivan Small Finance Bank |
 
 </details>
