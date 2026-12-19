@@ -2046,5 +2046,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-yes-bank-4504178580 | YES BANK | Credit Analyst | Mumbai Metropolitan Region | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-elysium-capital-4502089872 | Elysium Capital | Credit Analyst | Mumbai, Maharashtra, India | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-officer-4503320772 | uttkarsh micro finance bank | Credit Officer | Basti, Uttar Pradesh, India | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-rishihood-university-4504326121 | Rishihood University | Financial Analyst | Sonipat, Haryana, India | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/ai-investment-value-creation-research-associate-strategic-research-ai-value-creation-and-finance-and-investment-research-4504320503 | Axience | AI Investment / Value Creation Research Associate Strategic Research, AI Value Creation, and Finance and Investment Research | Mumbai, Maharashtra, India | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/banking-treasury-operations-at-adani-enterprises-limited-4503345243 | Adani Enterprises Limited | Banking & Treasury Operations | Ahmedabad, Gujarat, India | posted: 2026-12-19 | note: via LinkedIn
 
 ## Processed

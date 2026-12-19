@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T04:46:38.065Z",
+ "generated_at": "2026-12-19T05:59:06.663Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 272,
+   "matching": 274,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -89,7 +89,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 56,
+   "matching": 57,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -5855,6 +5855,21 @@
   "https://www.linkedin.com/jobs/view/credit-officer-4503320772": {
    "id": "credit",
    "cv": "Credit CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-at-rishihood-university-4504326121": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/ai-investment-value-creation-research-associate-strategic-research-ai-value-creation-and-finance-and-investment-research-4504320503": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 20
+  },
+  "https://www.linkedin.com/jobs/view/banking-treasury-operations-at-adani-enterprises-limited-4503345243": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
    "score": 8
   }
  }
