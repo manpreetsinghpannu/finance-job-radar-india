@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T10:50:23.820Z",
+ "generated_at": "2026-12-20T11:05:55.130Z",
  "order": [
   "finance",
   "credit",
@@ -1422,11 +1422,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/finance-analyst-at-ncr-atleos-4483042151": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
   "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Operations-Analyst_AIOC-S01675111-1": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -1476,11 +1471,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/credit-risk-analyst-at-kissht-4492915066": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 19
   },
   "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6263975004": {
    "id": "finance",
