@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T07:46:42.187Z",
+ "generated_at": "2026-12-20T08:46:47.598Z",
  "order": [
   "finance",
   "credit",
@@ -1416,11 +1416,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/capital-markets-services-specialist-at-accenture-in-india-4492721967": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": -2
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-4491616877": {
    "id": "finance",
