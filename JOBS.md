@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 20 Dec, 03:47** (UK time) · **1117 open roles** at 560 firms · the radar checks every board about once an hour.
+Updated **Sun 20 Dec, 04:45** (UK time) · **1117 open roles** at 560 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 20 Dec, 03:39** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 20 Dec, 04:38** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 19 Dec, 20:19** (1: Investment 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 20 December
 
-<sub>Nothing new at: 03:39, 02:39, 01:47, 00:40</sub>
+<sub>Nothing new at: 04:38, 03:39, 02:39, 01:47, 00:40</sub>
 
 ### Saturday 19 December
 
@@ -1662,8 +1662,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-12 | [Finance Analyst, Analytics](https://www.linkedin.com/jobs/view/finance-analyst-analytics-at-mondel%C4%93z-international-4492954739) | Mondelēz International | Mumbai Metropolitan Region |
 
 </details>
-
-<sub>Nothing new at: 04:41</sub>
 
 ## All open roles by CV
 
