@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T09:50:11.905Z",
+ "generated_at": "2026-12-20T10:50:23.820Z",
  "order": [
   "finance",
   "credit",
@@ -1477,11 +1477,6 @@
    "cv": "Equity CV",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/australian-smsf-accountant-at-counthq-4492793909": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://www.linkedin.com/jobs/view/credit-risk-analyst-at-kissht-4492915066": {
    "id": "credit",
    "cv": "Credit CV",
@@ -1551,11 +1546,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/product-finance-analyst-at-glean-4492565696": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-cummins-india-4475774905": {
    "id": "finance",
