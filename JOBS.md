@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 20 Dec, 19:00** (UK time) · **1113 open roles** at 562 firms · the radar checks every board about once an hour.
+Updated **Sun 20 Dec, 19:47** (UK time) · **1115 open roles** at 564 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,24 +10,30 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 20 Dec, 18:56** · hourly scan · checked 100 boards · **1 new role**
+**Sun 20 Dec, 19:39** · hourly scan · checked 100 boards · **2 new roles**
 
-### Other (fits no CV closely, may still be worth a look): 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-19 | [Quant Analytics Associate](https://www.linkedin.com/jobs/view/quant-analytics-associate-at-jpmorganchase-4504380471) | JPMorganChase | Bengaluru, Karnataka, India |
+| 2026-12-20 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-minolta-finance-ltd-4502833422) | MINOLTA FINANCE LTD | Mumbai, Maharashtra, India |
+
+### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-20 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-umeed-investments-ltd-4503633025) | UMEED INVESTMENTS LTD. | Gurugram, Haryana, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (275 matching)
+**Finance (FP&A) CV** (276 matching)
 
 1. [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) · S N & Co. · Mumbai, Maharashtra, India · posted 2026-12-14
 2. [Associate – Financial Planning & Analysis (FP&A) (Performance Reporting) – Mumbai (Dadar)](https://www.linkedin.com/jobs/view/associate-%E2%80%93-financial-planning-analysis-fp-a-performance-reporting-%E2%80%93-mumbai-dadar-at-bdo-india-4503954140) · BDO India · Mumbai, Maharashtra, India · posted 2026-12-18
 
-**Credit CV** (138 matching)
+**Credit CV** (139 matching)
 
 1. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950) · SMBC Group · Mumbai, Maharashtra, India · posted 2026-12-15
 2. [Credit Analyst_SUPPORT SERVICES_0140__1062713](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281002) · Kotak Mahindra Bank · Mumbai, Maharashtra, India · posted 2026-12-18
@@ -62,6 +68,23 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 20 December
+
+<details>
+<summary><b>19:39</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-20 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-minolta-finance-ltd-4502833422) | MINOLTA FINANCE LTD | Mumbai, Maharashtra, India |
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-20 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-umeed-investments-ltd-4503633025) | UMEED INVESTMENTS LTD. | Gurugram, Haryana, India |
+
+</details>
 
 <details>
 <summary><b>18:56</b> · hourly scan · <b>1 new</b> → Other 1</summary>
@@ -1676,28 +1699,18 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 22:43, 21:41, 20:51</sub>
 
-<details>
-<summary><b>19:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4499917248) | Star Creations Event Management company | Kolkata metropolitan area, West Bengal, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (469)](#finance-fpa-cv-469) · [Credit (262)](#credit-cv-262) · [Equity (82)](#equity-cv-82) · [Investment (140)](#investment-ib--pe-cv-140) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (470)](#finance-fpa-cv-470) · [Credit (263)](#credit-cv-263) · [Equity (82)](#equity-cv-82) · [Investment (140)](#investment-ib--pe-cv-140) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
-### Finance (FP&A) CV: 469
+### Finance (FP&A) CV: 470
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-20 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-neev-systems-4502811970) | Neev Systems | Hyderabad, Telangana, India |
 | 2026-12-20 | [Executive Accountant](https://www.linkedin.com/jobs/view/executive-accountant-at-pgi-group-4504506540) | PGI GROUP | Jaipur, Rajasthan, India |
 | 2026-12-20 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-sharepal-in-4502821689) | SharePal.in | Bengaluru, Karnataka, India |
+| 2026-12-20 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-minolta-finance-ltd-4502833422) | MINOLTA FINANCE LTD | Mumbai, Maharashtra, India |
 | 2026-12-20 | [Founder's Office cum Financial Controller](https://www.linkedin.com/jobs/view/founder-s-office-cum-financial-controller-at-karo-sambhav-4502823074) | Karo Sambhav | Gurugram, Haryana, India |
 | 2026-12-20 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-4503615274) | Oriostar Project Consultants LLP | Delhi, India |
 | 2026-12-20 | [Accountant - Lease Accounting](https://www.linkedin.com/jobs/view/accountant-lease-accounting-at-iff-4488130791) | IFF | Greater Hyderabad Area |
@@ -2165,10 +2178,11 @@ Everything matched so far, newest first within each CV: [Finance (469)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 262
+### Credit CV: 263
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-20 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-umeed-investments-ltd-4503633025) | UMEED INVESTMENTS LTD. | Gurugram, Haryana, India |
 | 2026-12-20 | [Risk Analyst_SUPPORT SERVICES_0897__1049849](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281754) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | 2026-12-19 | [Credit Executive – Credit and Risk](https://www.linkedin.com/jobs/view/credit-executive-%E2%80%93-credit-and-risk-at-monedo-financial-services-private-limited-4504340298) | Monedo Financial Services Private Limited | Bengaluru, Karnataka, India |
 | 2026-12-19 | [Credit/Infra_Senior Associate](https://www.linkedin.com/jobs/view/credit-infra-senior-associate-at-pwc-acceleration-center-india-4477314039) | PwC Acceleration Center India | Bengaluru, Karnataka, India |
@@ -2847,7 +2861,7 @@ Everything matched so far, newest first within each CV: [Finance (469)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>211 roles taken off the list because the firm closed the posting</summary>
+<summary>210 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -3061,6 +3075,5 @@ Everything matched so far, newest first within each CV: [Finance (469)](#finance
 | Mon 14 Dec, 00:43 | Financial Analyst, Renewable Energy | Enfinity Global |
 | Sun 13 Dec, 23:55 | Asset Management - Lux Product Administration - Alternative Funds Oversight | JPMorganChase |
 | Sun 13 Dec, 21:44 | Executive Risk Analyst | Macquarie Group |
-| Sun 13 Dec, 19:43 | Financial Planning Analyst | Magma Consultancy |
 
 </details>
