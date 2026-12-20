@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T07:21:03.845Z",
+ "generated_at": "2026-12-20T07:46:42.187Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 269,
+   "matching": 270,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -89,7 +89,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 55,
+   "matching": 56,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -2276,11 +2276,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/MUFG-Global-Service-Private-Ltd---Mumbai-NKP/Analyst---Credit---Account-Management--Oceania-_10080705-WD": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
   },
   "https://www.linkedin.com/jobs/view/treasury-at-katalaiser-4494794207": {
    "id": "finance",
@@ -5826,6 +5821,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/founder-s-office-cum-financial-controller-at-karo-sambhav-4502823074": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/equity-research-associate-at-systematix-group-4504506145": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 20
   }
  }
 }

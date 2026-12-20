@@ -2072,5 +2072,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-support-specialist-at-jpmorganchase-4504370215 | JPMorganChase | Credit Support Specialist | Bengaluru, Karnataka, India | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-at-corniche-capital-4502595631 | Corniche Capital | Investment Banking Analyst | Mumbai, Maharashtra, India | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-4503344232 | Gainex R and D Solutions Pvt Ltd | Accountant | Chennai, Tamil Nadu, India | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/founder-s-office-cum-financial-controller-at-karo-sambhav-4502823074 | Karo Sambhav | Founder's Office cum Financial Controller | Gurugram, Haryana, India | posted: 2026-12-20 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-associate-at-systematix-group-4504506145 | Systematix Group | Equity Research Associate | Mumbai, Maharashtra, India | posted: 2026-12-20 | note: via LinkedIn
 
 ## Processed
