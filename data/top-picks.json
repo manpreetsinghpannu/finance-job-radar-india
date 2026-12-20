@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T00:06:05.994Z",
+ "generated_at": "2026-12-20T00:48:08.607Z",
  "order": [
   "finance",
   "credit",
@@ -621,11 +621,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 6
-  },
-  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-wolters-kluwer-4471319952": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/274782": {
    "id": "credit",
