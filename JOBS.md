@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 20 Dec, 14:46** (UK time) · **1113 open roles** at 562 firms · the radar checks every board about once an hour.
+Updated **Sun 20 Dec, 15:48** (UK time) · **1113 open roles** at 561 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 20 Dec, 14:38** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 20 Dec, 15:39** · hourly scan · checked 100 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Sun 20 Dec, 13:56** (2: Finance 2); open it in the scan log below.
+### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-20 | [Risk Analyst_SUPPORT SERVICES_0897__1049849](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281754) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 
 ## Top picks for each CV
 
@@ -23,7 +27,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) · S N & Co. · Mumbai, Maharashtra, India · posted 2026-12-14
 2. [Associate – Financial Planning & Analysis (FP&A) (Performance Reporting) – Mumbai (Dadar)](https://www.linkedin.com/jobs/view/associate-%E2%80%93-financial-planning-analysis-fp-a-performance-reporting-%E2%80%93-mumbai-dadar-at-bdo-india-4503954140) · BDO India · Mumbai, Maharashtra, India · posted 2026-12-18
 
-**Credit CV** (137 matching)
+**Credit CV** (138 matching)
 
 1. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950) · SMBC Group · Mumbai, Maharashtra, India · posted 2026-12-15
 2. [Credit Analyst_SUPPORT SERVICES_0140__1062713](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281002) · Kotak Mahindra Bank · Mumbai, Maharashtra, India · posted 2026-12-18
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 20 December
+
+<details>
+<summary><b>15:39</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-20 | [Risk Analyst_SUPPORT SERVICES_0897__1049849](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281754) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
+
+</details>
 
 <sub>Nothing new at: 14:38</sub>
 
@@ -1662,13 +1677,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 16:42, 15:43</sub>
+<sub>Nothing new at: 16:42</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (471)](#finance-fpa-cv-471) · [Credit (262)](#credit-cv-262) · [Equity (81)](#equity-cv-81) · [Investment (140)](#investment-ib--pe-cv-140) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (470)](#finance-fpa-cv-470) · [Credit (263)](#credit-cv-263) · [Equity (81)](#equity-cv-81) · [Investment (140)](#investment-ib--pe-cv-140) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
-### Finance (FP&A) CV: 471
+### Finance (FP&A) CV: 470
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1982,7 +1997,6 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 | 2026-11-25 | [Financial Analyst, Business Finance](https://www.linkedin.com/jobs/view/financial-analyst-business-finance-at-phonepe-4493426328) | PhonePe | Bengaluru, Karnataka, India |
 | 2026-11-25 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-milestone-technologies-inc-4493440155) | Milestone Technologies, Inc. | Greater Hyderabad Area |
 | 2026-11-25 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-emerson-4494678412) | Emerson | Pune Division, Maharashtra, India |
-| 2026-11-25 | [Consultant, FP&A Supply Chain Corporate APAC](https://www.linkedin.com/jobs/view/consultant-fp-a-supply-chain-corporate-apac-at-the-coca-cola-company-4494931427) | The Coca-Cola Company | Gurugram, Haryana, India |
 | 2026-11-25 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-dassault-syst%C3%A8mes-4487033349) | Dassault Systèmes | Pune/Pimpri-Chinchwad Area |
 | 2026-11-25 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-resultscx-4479090618) | ResultsCX | India |
 | 2026-11-25 | [Associate - Auto Treasury Finance](https://www.linkedin.com/jobs/view/associate-auto-treasury-finance-at-jpmorganchase-4476989056) | JPMorganChase | Bengaluru, Karnataka, India |
@@ -2144,10 +2158,11 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 262
+### Credit CV: 263
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-20 | [Risk Analyst_SUPPORT SERVICES_0897__1049849](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281754) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | 2026-12-19 | [Credit Executive – Credit and Risk](https://www.linkedin.com/jobs/view/credit-executive-%E2%80%93-credit-and-risk-at-monedo-financial-services-private-limited-4504340298) | Monedo Financial Services Private Limited | Bengaluru, Karnataka, India |
 | 2026-12-19 | [Credit/Infra_Senior Associate](https://www.linkedin.com/jobs/view/credit-infra-senior-associate-at-pwc-acceleration-center-india-4477314039) | PwC Acceleration Center India | Bengaluru, Karnataka, India |
 | 2026-12-19 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-4503320772) | uttkarsh micro finance bank | Basti, Uttar Pradesh, India |
@@ -2824,10 +2839,11 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>207 roles taken off the list because the firm closed the posting</summary>
+<summary>208 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 20 Dec, 15:43 | Consultant, FP&A Supply Chain Corporate APAC | The Coca-Cola Company |
 | Sun 20 Dec, 14:04 | OCT Trade Support - Finance Business Partner | A.P. Moller - Maersk |
 | Sun 20 Dec, 12:40 | Corporate Finance Specialist | PInterview- Management Consultant Coaching |
 | Sun 20 Dec, 11:01 | Finance Analyst | NCR Atleos |

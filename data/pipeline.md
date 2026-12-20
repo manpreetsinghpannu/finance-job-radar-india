@@ -2080,4 +2080,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/chartered-accountant-4503615274 | Oriostar Project Consultants LLP | Chartered Accountant | Delhi, India | posted: 2026-12-20 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-lease-accounting-at-iff-4488130791 | IFF | Accountant - Lease Accounting | Greater Hyderabad Area | posted: 2026-12-20 | note: via LinkedIn
 
+- [ ] https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281754 | Kotak Mahindra Bank | Risk Analyst_SUPPORT SERVICES_0897__1049849 | Mumbai, Maharashtra, India | posted: 2026-12-20
+
 ## Processed

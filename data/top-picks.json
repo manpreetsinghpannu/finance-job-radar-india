@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T14:46:19.104Z",
+ "generated_at": "2026-12-20T15:48:05.807Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 137,
+   "matching": 138,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -2337,11 +2337,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 22
-  },
-  "https://www.linkedin.com/jobs/view/consultant-fp-a-supply-chain-corporate-apac-at-the-coca-cola-company-4494931427": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-milestone-technologies-inc-4493440155": {
    "id": "finance",
@@ -5812,6 +5807,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281754": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
   }
  }
 }
