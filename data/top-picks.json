@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T08:46:47.598Z",
+ "generated_at": "2026-12-20T09:50:11.905Z",
  "order": [
   "finance",
   "credit",
@@ -301,11 +301,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
-  },
-  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210799553": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/financial-planning-analysis-fp-a-at-isg-information-services-group-4488742063": {
    "id": "finance",
@@ -1306,11 +1301,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 21
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-ii-at-hewlett-packard-enterprise-4492223682": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/financial-planning-analysis-analyst-at-ralph-lauren-4491358883": {
    "id": "finance",
