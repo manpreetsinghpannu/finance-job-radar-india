@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T11:49:13.799Z",
+ "generated_at": "2026-12-20T12:46:27.374Z",
  "order": [
   "finance",
   "credit",
@@ -24,28 +24,29 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 270,
+   "matching": 272,
    "picks": [
     {
-     "title": "Commercial Finance Analyst",
-     "company": "Johnson Matthey",
-     "location": "Bawal, Haryana, India",
-     "posted": "2026-12-17",
-     "url": "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-johnson-matthey-4502018251",
-     "score": 28,
+     "title": "Chartered Accountant – FP&A / Business Finance / Commercial Finance",
+     "company": "S N & Co.",
+     "location": "Mumbai, Maharashtra, India",
+     "posted": "2026-12-14",
+     "url": "https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398",
+     "score": 27,
      "why": [
-      "Finance Analyst",
-      "Commercial Finance"
+      "FP&A",
+      "Commercial Finance",
+      "Accountant"
      ],
      "sponsor": null
     },
     {
-     "title": "FP&A Analyst – Financial Planning, Reporting & Analysis",
-     "company": "Geist Brewing Co.",
-     "location": "Bengaluru, Karnataka, India",
-     "posted": "2026-12-17",
-     "url": "https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-financial-planning-reporting-analysis-at-geist-brewing-co-4502035002",
-     "score": 28,
+     "title": "Associate – Financial Planning & Analysis (FP&A) (Performance Reporting) – Mumbai (Dadar)",
+     "company": "BDO India",
+     "location": "Mumbai, Maharashtra, India",
+     "posted": "2026-12-18",
+     "url": "https://www.linkedin.com/jobs/view/associate-%E2%80%93-financial-planning-analysis-fp-a-performance-reporting-%E2%80%93-mumbai-dadar-at-bdo-india-4503954140",
+     "score": 26,
      "why": [
       "FP&A",
       "Financial Planning"
@@ -89,8 +90,21 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 56,
+   "matching": 57,
    "picks": [
+    {
+     "title": "Equity Research Analyst",
+     "company": "The Future University",
+     "location": "Chandigarh, Chandigarh, India",
+     "posted": "2026-12-20",
+     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-at-the-future-university-4503609464",
+     "score": 28,
+     "why": [
+      "Equity Research",
+      "Research Analyst"
+     ],
+     "sponsor": null
+    },
     {
      "title": "Equity Research Analyst",
      "company": "Intellectual Capital HR Consulting Pvt. Ltd.",
@@ -103,26 +117,13 @@
       "Research Analyst"
      ],
      "sponsor": null
-    },
-    {
-     "title": "Equity Research Analyst",
-     "company": "Goodluck Capital",
-     "location": "West Bengal, India",
-     "posted": "2026-12-15",
-     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-at-goodluck-capital-4499935767",
-     "score": 26,
-     "why": [
-      "Equity Research",
-      "Research Analyst"
-     ],
-     "sponsor": null
     }
    ]
   },
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 86,
+   "matching": 85,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -170,14 +171,14 @@
      "sponsor": null
     },
     {
-     "title": "Cash Management Consultant",
-     "company": "Docsys Kalmin Solutions",
-     "location": "Kolkata, West Bengal, India",
-     "posted": "2026-12-17",
-     "url": "https://www.linkedin.com/jobs/view/cash-management-consultant-at-docsys-kalmin-solutions-4502338507",
+     "title": "Strategy Analyst in Chennai, Delhi, Kolkata, Mumbai, Bangalore",
+     "company": "HONHR",
+     "location": "Greater Kolkata Area",
+     "posted": "2026-12-07",
+     "url": "https://www.linkedin.com/jobs/view/strategy-analyst-in-chennai-delhi-kolkata-mumbai-bangalore-at-honhr-4499216106",
      "score": 14,
      "why": [
-      "Management Consultant"
+      "Strategy Analyst"
      ],
      "sponsor": null
     }
@@ -225,7 +226,7 @@
      "location": "Bengaluru, Karnataka, India",
      "posted": "2026-12-17",
      "url": "https://www.linkedin.com/jobs/view/executive-national-assurance-faas-fund-accounting-mutual-funds-mumbai-at-ey-4493817226",
-     "score": 18,
+     "score": 16,
      "why": [
       "Fund Accounting"
      ],
@@ -1305,57 +1306,57 @@
   "https://www.linkedin.com/jobs/view/financial-planning-analysis-analyst-at-ralph-lauren-4491358883": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 14
+   "score": 11
   },
   "https://www.linkedin.com/jobs/view/private-markets-11a-at-crisil-4492404252": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "score": 4
+   "score": 1
   },
   "https://www.linkedin.com/jobs/view/fp-a-coe-finance-analyst-at-ebay-4482523913": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 24
+   "score": 21
   },
   "https://www.linkedin.com/jobs/view/quant-model-risk-analyst-associate-counterparty-credit-risk-at-jpmorganchase-4465924785": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 26
+   "score": 23
   },
   "https://www.linkedin.com/jobs/view/associate-%E2%80%93-fund-accounting-at-bnp-paribas-4492408782": {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 11
+   "score": 8
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-fp-a-at-hitachi-energy-4492432172": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 24
+   "score": 21
   },
   "https://www.linkedin.com/jobs/view/treasury-analyst-at-wsp-in-india-4491602430": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 8
+   "score": 5
   },
   "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/276053": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 11
+   "score": 8
   },
   "https://www.linkedin.com/jobs/view/risk-analyst-equity-derivatives-at-millennium-4492162086": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 9
+   "score": 6
   },
   "https://www.linkedin.com/jobs/view/analyst-valuation-services-at-kroll-4491615160": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "score": 14
+   "score": 11
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-qualcomm-4483895462": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 14
+   "score": 11
   },
   "https://southasiacareers.deloitte.com/job/Delhi-T&T-EAID-OIDS-Consultant-Strategy-Consultant-%28oil-and-gas%29-DelhiNCR/59761944/": {
    "id": "consulting",
@@ -1365,12 +1366,12 @@
   "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Gurugram/Financial-Planning---Analysis-Representa_ATCI-5672707-S2068125-1": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 10
+   "score": 7
   },
   "https://www.linkedin.com/jobs/view/investment-banking-rating-advisory-gurgaon-at-acuity-analytics-4474080988": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "score": 10
+   "score": 7
   },
   "https://southasiacareers.deloitte.com/job/Bengaluru-Executive-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/61681944/": {
    "id": "credit",
@@ -1380,47 +1381,47 @@
   "https://www.linkedin.com/jobs/view/associate-fund-accounting-at-acuity-analytics-4484913475": {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 11
+   "score": 8
   },
   "https://www.linkedin.com/jobs/view/excutive-credit-vetting-analyst-at-vois-4491619860": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 8
+   "score": 5
   },
   "https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/MUFG-Global-Service-Private-Ltd---Mumbai-NKP/SA--Credit-Analyst--APAC-PF_10080519-WD-2": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 15
+   "score": 12
   },
   "https://www.linkedin.com/jobs/view/asset-wealth-management-private-credit-asset-finance-analyst-bengaluru-at-goldman-sachs-4492187646": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 12
+   "score": 9
   },
   "https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Bengaluru-India/Associate---Fund-Accounting_R266780": {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 11
+   "score": 8
   },
   "https://www.linkedin.com/jobs/view/third-party-risk-analyst-at-solventum-4492736078": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 8
+   "score": 5
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-4491616877": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 14
+   "score": 11
   },
   "https://www.linkedin.com/jobs/view/commercial-finance-analyst-gtr-europe-at-bacardi-4484939432": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 24
+   "score": 21
   },
   "https://www.linkedin.com/jobs/view/associate-%E2%80%93-deal-advisory-%E2%80%93-deals-tech-data-solutions-dtds-at-pwc-acceleration-center-india-4483044165": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "score": 15
+   "score": 12
   },
   "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Operations-Analyst_AIOC-S01675111-1": {
    "id": "investment",
@@ -1445,7 +1446,7 @@
   "https://www.linkedin.com/jobs/view/model-risk-analyst-at-idfc-first-bank-4466894514": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 13
+   "score": 10
   },
   "https://www.linkedin.com/jobs/view/ralph-lauren-financial-planning-analysis-analyst-at-bof-careers-4492534918": {
    "id": "finance",
@@ -1475,7 +1476,7 @@
   "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6263975004": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 5
+   "score": 2
   },
   "https://www.linkedin.com/jobs/view/liquidity-risk-associate-at-jpmorganchase-4477642960": {
    "id": "credit",
@@ -1535,7 +1536,7 @@
   "https://www.linkedin.com/jobs/view/oct-trade-support-finance-business-partner-at-a-p-moller-maersk-4492496080": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 10
+   "score": 7
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-cummins-india-4475774905": {
    "id": "finance",
@@ -4525,7 +4526,7 @@
   "https://www.linkedin.com/jobs/view/credit-officer-at-iti-finance-limited-4501356274": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 6
+   "score": 4
   },
   "https://www.linkedin.com/jobs/view/quantitative-researcher-at-ideation-street-capital-4500556443": {
    "id": "other",
@@ -4545,7 +4546,7 @@
   "https://www.linkedin.com/jobs/view/associate-portfolio-monitoring-private-equity-at-acuity-analytics-4494856578": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "score": 13
+   "score": 11
   },
   "https://www.linkedin.com/jobs/view/fx-product-controller-at-ubs-4492584163": {
    "id": "other",
@@ -4555,7 +4556,7 @@
   "https://www.linkedin.com/jobs/view/credit-officer-at-ujjivan-small-finance-bank-4499560838": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 6
+   "score": 4
   },
   "https://www.linkedin.com/jobs/view/treasury-systems-associate-at-promaynov-advisory-services-pvt-ltd-4501746540": {
    "id": "finance",
@@ -4565,7 +4566,7 @@
   "https://www.linkedin.com/jobs/view/finance-analyst-analytics-at-mondel%C4%93z-international-4492954739": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 17
+   "score": 15
   },
   "https://www.linkedin.com/jobs/view/investment-banking-founders-office-at-planet-material-labs-4500902854": {
    "id": "investment",
@@ -5140,47 +5141,47 @@
   "https://www.linkedin.com/jobs/view/in-specialist-3-financial-modelling-valuations-advisory-mumbai-at-pwc-india-4501650164": {
    "id": "consulting",
    "cv": "Consulting CV",
-   "score": 3
+   "score": 1
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-inspirigence-advisors-4501646795": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 19
+   "score": 17
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-ad-hoc-reporting-mis-at-proteam-solutions-private-limited-4502359029": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 18
+   "score": 16
   },
   "https://www.linkedin.com/jobs/view/credit-analyst-working-capital-credit-underwriting-at-acura-solutions-ltd-4502358042": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 19
+   "score": 17
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-portfolio-finance-at-quess-corp-limited-4438207032": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 18
+   "score": 16
   },
   "https://www.linkedin.com/jobs/view/risk-analyst-4501650447": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 12
+   "score": 10
   },
   "https://www.linkedin.com/jobs/view/credit-analyst-chartered-accountant-mba-at-acura-solutions-ltd-4502359063": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 19
+   "score": 17
   },
   "https://www.linkedin.com/jobs/view/risk-associate-at-juicyscore-4503447737": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 9
+   "score": 7
   },
   "https://www.linkedin.com/jobs/view/credit-analyst-credit-underwriting-working-capital-large-corporates-at-acura-solutions-ltd-4502350503": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 19
+   "score": 17
   },
   "https://www.linkedin.com/jobs/view/maersk-project-logistics-mpl-finance-business-partner-at-a-p-moller-maersk-4503085136": {
    "id": "finance",
@@ -5190,132 +5191,132 @@
   "https://www.linkedin.com/jobs/view/finance-analyst-at-ubs-4502373375": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 18
+   "score": 16
   },
   "https://www.linkedin.com/jobs/view/specialist-credit-management-otc-at-avient-corporation-4501674618": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 2
+   "score": 0
   },
   "https://www.linkedin.com/jobs/view/cash-management-consultant-at-docsys-kalmin-solutions-4502338507": {
    "id": "consulting",
    "cv": "Consulting CV",
-   "score": 14
+   "score": 12
   },
   "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281180": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 18
+   "score": 16
   },
   "https://www.linkedin.com/jobs/view/underwriter-credit-surety-at-swiss-re-4502369723": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 9
+   "score": 7
   },
   "https://www.linkedin.com/jobs/view/investment-banking-%E2%80%93-debt-advisory-at-misha-capital-4502363833": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "score": 18
+   "score": 16
   },
   "https://www.linkedin.com/jobs/view/fund-services-otc-valuation-specialist-at-the-citco-group-limited-4501695130": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "score": 9
+   "score": 7
   },
   "https://www.linkedin.com/jobs/view/fund-accountant-at-tmf-group-4503486113": {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 14
+   "score": 12
   },
   "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052678": {
    "id": "consulting",
    "cv": "Consulting CV",
-   "score": 14
+   "score": 12
   },
   "https://www.linkedin.com/jobs/view/fp-a-analyst-at-revvity-4495256804": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 18
+   "score": 16
   },
   "https://www.linkedin.com/jobs/view/analyst-fp-a-6-month-contractual-engagement-at-sirion-4502355637": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 18
+   "score": 16
   },
   "https://www.linkedin.com/jobs/view/treasury-specialist-middle-office-operations-at-booking-holdings-nasdaq-bkng-4501687316": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 2
+   "score": 0
   },
   "https://www.linkedin.com/jobs/view/credit-analyst-working-capital-term-loan-at-oxyzo-financial-services-4502416949": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 18
+   "score": 16
   },
   "https://www.linkedin.com/jobs/view/valuation-analyst-at-citrin-cooperman-india-llp-4501692826": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "score": 18
+   "score": 16
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-consolidation-and-reporting-at-weatherford-4503465932": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 18
+   "score": 16
   },
   "https://www.linkedin.com/jobs/view/chartered-accountant-ca-trainee-at-jda-capital-services-4502009094": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 12
+   "score": 10
   },
   "https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/MUFG-Global-Service-Private-Ltd---Bengaluru-BCIT/Credit-Onboarding---Analyst--CST-_10081491-WD": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 12
+   "score": 10
   },
   "https://www.linkedin.com/jobs/view/fp-a-specialist-function-transparency-cp-o-at-hitachi-energy-4479051377": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 8
+   "score": 6
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-thinkwise-consulting-llp-4502005792": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 18
+   "score": 16
   },
   "https://www.linkedin.com/jobs/view/cost-accounting-financial-analyst-at-hp-4503739538": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 18
+   "score": 16
   },
   "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-johnson-matthey-4502018251": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 28
+   "score": 26
   },
   "https://www.linkedin.com/jobs/view/finance-business-partner-at-hitachi-energy-4503736599": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 14
+   "score": 12
   },
   "https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-financial-planning-reporting-analysis-at-geist-brewing-co-4502035002": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 28
+   "score": 26
   },
   "https://www.linkedin.com/jobs/view/executive-national-assurance-faas-fund-accounting-mutual-funds-mumbai-at-ey-4493817226": {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 18
+   "score": 16
   },
   "https://www.linkedin.com/jobs/view/treasury-specialist-transformation-operations-at-booking-holdings-nasdaq-bkng-4502027192": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 2
+   "score": 0
   },
   "https://www.linkedin.com/jobs/view/analyst-central-fp-a-india-at-mondel%C4%93z-international-4503907003": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 19
+   "score": 17
   },
   "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Analyst_AIOC-S01679529-1": {
    "id": "investment",
@@ -5425,7 +5426,7 @@
   "https://www.linkedin.com/jobs/view/treasury-finance-analyst-at-arivupro-4503938748": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 22
+   "score": 20
   },
   "https://www.linkedin.com/jobs/view/deal-origination-%E2%80%93-investment-banking-mumbai-ahmedabad-at-monarch-networth-capital-ltd-4502082199": {
    "id": "investment",
@@ -5695,12 +5696,12 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210814703": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 2
+   "score": 0
   },
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210817778": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 7
+   "score": 5
   },
   "https://www.linkedin.com/jobs/view/chartered-accountant-at-panache-financial-advisory-pvt-ltd-4503317792": {
    "id": "finance",
@@ -5747,11 +5748,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-pinterview-management-consultant-coaching-4502588583": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/finance-associate-at-macsen-labs-ltd-4502578766": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5796,6 +5792,21 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 20
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-at-neev-systems-4502811970": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/equity-research-analyst-at-the-future-university-4503609464": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 28
+  },
+  "https://www.linkedin.com/jobs/view/executive-accountant-at-pgi-group-4504506540": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
   }
  }
 }

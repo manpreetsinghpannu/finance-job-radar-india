@@ -2074,5 +2074,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/accountant-4503344232 | Gainex R and D Solutions Pvt Ltd | Accountant | Chennai, Tamil Nadu, India | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/founder-s-office-cum-financial-controller-at-karo-sambhav-4502823074 | Karo Sambhav | Founder's Office cum Financial Controller | Gurugram, Haryana, India | posted: 2026-12-20 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/equity-research-associate-at-systematix-group-4504506145 | Systematix Group | Equity Research Associate | Mumbai, Maharashtra, India | posted: 2026-12-20 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-neev-systems-4502811970 | Neev Systems | Financial Analyst | Hyderabad, Telangana, India | posted: 2026-12-20 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-at-the-future-university-4503609464 | The Future University | Equity Research Analyst | Chandigarh, Chandigarh, India | posted: 2026-12-20 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/executive-accountant-at-pgi-group-4504506540 | PGI GROUP | Executive Accountant | Jaipur, Rajasthan, India | posted: 2026-12-20 | note: via LinkedIn
 
 ## Processed
