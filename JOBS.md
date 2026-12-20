@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 20 Dec, 12:46** (UK time) · **1112 open roles** at 560 firms · the radar checks every board about once an hour.
+Updated **Sun 20 Dec, 13:47** (UK time) · **1113 open roles** at 562 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,26 +10,20 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 20 Dec, 12:38** · hourly scan · checked 100 boards · **3 new roles**
+**Sun 20 Dec, 13:39** · hourly scan · checked 100 boards · **2 new roles**
 
 ### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-20 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-neev-systems-4502811970) | Neev Systems | Hyderabad, Telangana, India |
-| 2026-12-20 | [Executive Accountant](https://www.linkedin.com/jobs/view/executive-accountant-at-pgi-group-4504506540) | PGI GROUP | Jaipur, Rajasthan, India |
-
-### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-20 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-the-future-university-4503609464) | The Future University | Chandigarh, Chandigarh, India |
+| 2026-12-20 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-4503615274) | Oriostar Project Consultants LLP | Delhi, India |
+| 2026-12-20 | [Accountant - Lease Accounting](https://www.linkedin.com/jobs/view/accountant-lease-accounting-at-iff-4488130791) | IFF | Greater Hyderabad Area |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (272 matching)
+**Finance (FP&A) CV** (274 matching)
 
 1. [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) · S N & Co. · Mumbai, Maharashtra, India · posted 2026-12-14
 2. [Associate – Financial Planning & Analysis (FP&A) (Performance Reporting) – Mumbai (Dadar)](https://www.linkedin.com/jobs/view/associate-%E2%80%93-financial-planning-analysis-fp-a-performance-reporting-%E2%80%93-mumbai-dadar-at-bdo-india-4503954140) · BDO India · Mumbai, Maharashtra, India · posted 2026-12-18
@@ -69,6 +63,18 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 20 December
+
+<details>
+<summary><b>13:39</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-20 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-4503615274) | Oriostar Project Consultants LLP | Delhi, India |
+| 2026-12-20 | [Accountant - Lease Accounting](https://www.linkedin.com/jobs/view/accountant-lease-accounting-at-iff-4488130791) | IFF | Greater Hyderabad Area |
+
+</details>
 
 <details>
 <summary><b>12:38</b> · hourly scan · <b>3 new</b> → Finance 2 · Equity 1</summary>
@@ -1659,19 +1665,21 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 16:42, 15:43, 14:42, 13:41, 13:19</sub>
+<sub>Nothing new at: 16:42, 15:43, 14:42</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (470)](#finance-fpa-cv-470) · [Credit (262)](#credit-cv-262) · [Equity (81)](#equity-cv-81) · [Investment (140)](#investment-ib--pe-cv-140) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (471)](#finance-fpa-cv-471) · [Credit (262)](#credit-cv-262) · [Equity (81)](#equity-cv-81) · [Investment (140)](#investment-ib--pe-cv-140) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
-### Finance (FP&A) CV: 470
+### Finance (FP&A) CV: 471
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-20 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-neev-systems-4502811970) | Neev Systems | Hyderabad, Telangana, India |
 | 2026-12-20 | [Executive Accountant](https://www.linkedin.com/jobs/view/executive-accountant-at-pgi-group-4504506540) | PGI GROUP | Jaipur, Rajasthan, India |
 | 2026-12-20 | [Founder's Office cum Financial Controller](https://www.linkedin.com/jobs/view/founder-s-office-cum-financial-controller-at-karo-sambhav-4502823074) | Karo Sambhav | Gurugram, Haryana, India |
+| 2026-12-20 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-4503615274) | Oriostar Project Consultants LLP | Delhi, India |
+| 2026-12-20 | [Accountant - Lease Accounting](https://www.linkedin.com/jobs/view/accountant-lease-accounting-at-iff-4488130791) | IFF | Greater Hyderabad Area |
 | 2026-12-19 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-rishihood-university-4504326121) | Rishihood University | Sonipat, Haryana, India |
 | 2026-12-19 | [Costing and financial analyst](https://www.linkedin.com/jobs/view/costing-and-financial-analyst-at-fishin-india-pvt-ltd-4502598119) | Fishin' India Pvt Ltd | Hyderabad, Telangana, India |
 | 2026-12-19 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-talent-to-opportunity-4504356909) | Talent to Opportunity | India |
@@ -2065,7 +2073,6 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 | 2026-11-19 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-4491616877) | Bajaj Finserv gold loan | Cuttack, Odisha, India |
 | 2026-11-19 | [Financial Planning & Analysis_SUPPORT SERVICES_0607_1314_1061164](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/276053) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | 2026-11-19 | [Financial Planning & Analysis Representa](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Gurugram/Financial-Planning---Analysis-Representa_ATCI-5672707-S2068125-1) | Accenture | Gurugram |
-| 2026-11-19 | [OCT Trade Support - Finance Business Partner](https://www.linkedin.com/jobs/view/oct-trade-support-finance-business-partner-at-a-p-moller-maersk-4492496080) | A.P. Moller - Maersk | Pune Division, Maharashtra, India |
 | 2026-11-19 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-wsp-in-india-4491602430) | WSP in India | Noida, Uttar Pradesh, India |
 | 2026-11-19 | [Financial Controller - Credit Operating Company - Associate](https://www.kkr.com/careers/career-opportunities/post?gh_jid=6263975004) | KKR | Gurugram |
 | 2026-11-18 | [Financial Analyst, Corporate FP&A](https://www.linkedin.com/jobs/view/financial-analyst-corporate-fp-a-at-veradigm%C2%AE-4476326973) | Veradigm® | Pune Division, Maharashtra, India |
@@ -2820,10 +2827,11 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>206 roles taken off the list because the firm closed the posting</summary>
+<summary>207 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 20 Dec, 13:47 | OCT Trade Support - Finance Business Partner | A.P. Moller - Maersk |
 | Sun 20 Dec, 12:40 | Corporate Finance Specialist | PInterview- Management Consultant Coaching |
 | Sun 20 Dec, 11:01 | Finance Analyst | NCR Atleos |
 | Sun 20 Dec, 11:00 | Credit Risk Analyst | Kissht |
