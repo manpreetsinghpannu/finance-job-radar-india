@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 20 Dec, 13:47** (UK time) · **1113 open roles** at 562 firms · the radar checks every board about once an hour.
+Updated **Sun 20 Dec, 14:04** (UK time) · **1113 open roles** at 562 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 20 Dec, 13:39** · hourly scan · checked 100 boards · **2 new roles**
+**Sun 20 Dec, 13:56** · hourly scan · checked 100 boards · **2 new roles**
 
 ### Finance (FP&A) CV: 2
 
@@ -65,7 +65,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Sunday 20 December
 
 <details>
-<summary><b>13:39</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+<summary><b>13:56</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
 
 #### Finance (FP&A) CV: 2
 
@@ -2831,7 +2831,7 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sun 20 Dec, 13:47 | OCT Trade Support - Finance Business Partner | A.P. Moller - Maersk |
+| Sun 20 Dec, 14:04 | OCT Trade Support - Finance Business Partner | A.P. Moller - Maersk |
 | Sun 20 Dec, 12:40 | Corporate Finance Specialist | PInterview- Management Consultant Coaching |
 | Sun 20 Dec, 11:01 | Finance Analyst | NCR Atleos |
 | Sun 20 Dec, 11:00 | Credit Risk Analyst | Kissht |
