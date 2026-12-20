@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 20 Dec, 18:45** (UK time) · **1113 open roles** at 562 firms · the radar checks every board about once an hour.
+Updated **Sun 20 Dec, 19:00** (UK time) · **1113 open roles** at 562 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 20 Dec, 18:38** · hourly scan · checked 100 boards · **1 new role**
+**Sun 20 Dec, 18:56** · hourly scan · checked 100 boards · **1 new role**
 
-### Equity CV: 1
+### Other (fits no CV closely, may still be worth a look): 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-20 | [Research Analyst](https://spgi.wd5.myworkdayjobs.com/spgi_careers/job/Gurugram-Haryana/Research-Analyst_333316-1) | S&P Global | Gurugram, Haryana |
+| 2026-12-19 | [Quant Analytics Associate](https://www.linkedin.com/jobs/view/quant-analytics-associate-at-jpmorganchase-4504380471) | JPMorganChase | Bengaluru, Karnataka, India |
 
 ## Top picks for each CV
 
@@ -62,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 20 December
+
+<details>
+<summary><b>18:56</b> · hourly scan · <b>1 new</b> → Other 1</summary>
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-19 | [Quant Analytics Associate](https://www.linkedin.com/jobs/view/quant-analytics-associate-at-jpmorganchase-4504380471) | JPMorganChase | Bengaluru, Karnataka, India |
+
+</details>
 
 <details>
 <summary><b>18:38</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
@@ -1678,9 +1689,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (470)](#finance-fpa-cv-470) · [Credit (262)](#credit-cv-262) · [Equity (82)](#equity-cv-82) · [Investment (140)](#investment-ib--pe-cv-140) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (469)](#finance-fpa-cv-469) · [Credit (262)](#credit-cv-262) · [Equity (82)](#equity-cv-82) · [Investment (140)](#investment-ib--pe-cv-140) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
-### Finance (FP&A) CV: 470
+### Finance (FP&A) CV: 469
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2035,7 +2046,6 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 | 2026-11-23 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-cisco-4485986613) | Cisco | Bengaluru, Karnataka, India |
 | 2026-11-23 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-hitachi-energy-4493677554) | Hitachi Energy | Savli, Gujarat, India |
 | 2026-11-23 | [Financial Analyst-Supply Chain](https://www.linkedin.com/jobs/view/financial-analyst-supply-chain-at-hp-4493672919) | HP | Bengaluru, Karnataka, India |
-| 2026-11-23 | [Associate Financial Analyst, Daily Valuation - India](https://www.linkedin.com/jobs/view/associate-financial-analyst-daily-valuation-india-at-ascensus-4493682881) | Ascensus | Greater Hyderabad Area |
 | 2026-11-23 | [FP&A Associate](https://www.linkedin.com/jobs/view/fp-a-associate-at-cushman-wakefield-4493654746) | Cushman & Wakefield | Bengaluru, Karnataka, India |
 | 2026-11-23 | [Commercial Analyst India, Global Travel Retail](https://www.linkedin.com/jobs/view/commercial-analyst-india-global-travel-retail-at-bacardi-4493664165) | Bacardi | Gurgaon, Haryana, India |
 | 2026-11-23 | [Corporate Treasury Strats, Associate, Quantitative Strategists](https://morganstanley.eightfold.ai/careers?pid=549800817698&domain=morganstanley.com) | Morgan Stanley | Mumbai, Maharashtra, India |
@@ -2785,10 +2795,11 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 | — | [Associate, Fund Accounting (Public Credit)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Senior-Associate--Fund-Accounting--Public-Credit-_R8303) | Ares Management | Mumbai, India |
 | — | [Associate, Fund Accounting ( Strategic Partnership)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Fund-Accounting---Strategic-Partnership-_R8560) | Ares Management | Mumbai, India |
 
-### Other (fits no CV closely, may still be worth a look): 43
+### Other (fits no CV closely, may still be worth a look): 44
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-19 | [Quant Analytics Associate](https://www.linkedin.com/jobs/view/quant-analytics-associate-at-jpmorganchase-4504380471) | JPMorganChase | Bengaluru, Karnataka, India |
 | 2026-12-18 | [Hiring for Assistamt Manger - Portfolio Management Formulation](https://www.linkedin.com/jobs/view/hiring-for-assistamt-manger-portfolio-management-formulation-at-hetero-4502512026) | Hetero | Hyderabad, Telangana, India |
 | 2026-12-16 | [Trader-Fixed Income & Derivatives](https://careers.idfcfirst.bank.in/global/en/job/P-238730/Trader-Fixed-Income-Derivatives) | IDFC FIRST Bank | Mumbai, Maharashtra, India |
 | — | [Associate/Senior Associate, ESG Investment Management](https://jobs.temasek.com.sg/job/AssociateSenior-Associate%2C-ESG-Investment-Management-238891/1379834257/) | Temasek |  |
@@ -2836,10 +2847,11 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>210 roles taken off the list because the firm closed the posting</summary>
+<summary>211 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 20 Dec, 18:57 | Associate Financial Analyst, Daily Valuation - India | Ascensus |
 | Sun 20 Dec, 18:45 | Market Risk Analyst | The Citco Group Limited |
 | Sun 20 Dec, 18:41 | Corporate Financial Analyst | ANR Business Consulting |
 | Sun 20 Dec, 18:39 | FP&A Analyst | American Express Global Business Travel |

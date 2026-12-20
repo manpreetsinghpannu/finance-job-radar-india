@@ -2086,5 +2086,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/accountant-4503626014 | Anusha impex | Accountant | Delhi, India | posted: 2026-12-20 | note: via LinkedIn
 
 - [ ] https://spgi.wd5.myworkdayjobs.com/spgi_careers/job/Gurugram-Haryana/Research-Analyst_333316-1 | S&P Global | Research Analyst | Gurugram, Haryana | posted: 2026-12-20
+- [ ] https://www.linkedin.com/jobs/view/quant-analytics-associate-at-jpmorganchase-4504380471 | JPMorganChase | Quant Analytics Associate | Bengaluru, Karnataka, India | posted: 2026-12-19 | note: via LinkedIn
 
 ## Processed

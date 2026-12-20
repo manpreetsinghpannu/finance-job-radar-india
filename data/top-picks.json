@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T18:45:26.737Z",
+ "generated_at": "2026-12-20T19:00:46.332Z",
  "order": [
   "finance",
   "credit",
@@ -1967,11 +1967,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/associate-financial-analyst-daily-valuation-india-at-ascensus-4493682881": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033": {
    "id": "finance",
@@ -5812,6 +5807,11 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/quant-analytics-associate-at-jpmorganchase-4504380471": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
