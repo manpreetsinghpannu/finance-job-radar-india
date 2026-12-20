@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 20 Dec, 15:48** (UK time) · **1113 open roles** at 561 firms · the radar checks every board about once an hour.
+Updated **Sun 20 Dec, 16:19** (UK time) · **1112 open roles** at 560 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,15 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 20 Dec, 15:39** · hourly scan · checked 100 boards · **1 new role**
+**Sun 20 Dec, 16:12** · hourly scan · checked 100 boards · **0 new roles**
 
-### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-20 | [Risk Analyst_SUPPORT SERVICES_0897__1049849](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281754) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
+Nothing new this time. The last scan that found something was **Sun 20 Dec, 15:39** (1: Credit 1); open it in the scan log below.
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (274 matching)
+**Finance (FP&A) CV** (273 matching)
 
 1. [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) · S N & Co. · Mumbai, Maharashtra, India · posted 2026-12-14
 2. [Associate – Financial Planning & Analysis (FP&A) (Performance Reporting) – Mumbai (Dadar)](https://www.linkedin.com/jobs/view/associate-%E2%80%93-financial-planning-analysis-fp-a-performance-reporting-%E2%80%93-mumbai-dadar-at-bdo-india-4503954140) · BDO India · Mumbai, Maharashtra, India · posted 2026-12-18
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 20 December
+
+<sub>Nothing new at: 16:12</sub>
 
 <details>
 <summary><b>15:39</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -158,19 +156,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 <sub>Nothing new at: 19:40, 18:57, 18:39</sub>
 
 <details>
-<summary><b>17:38</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-19 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-talent-to-opportunity-4504356909) | Talent to Opportunity | India |
+<summary><b>17:38</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
 
 #### Credit CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-19 | [Credit Support Specialist](https://www.linkedin.com/jobs/view/credit-support-specialist-at-jpmorganchase-4504370215) | JPMorganChase | Bengaluru, Karnataka, India |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1681,9 +1675,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (470)](#finance-fpa-cv-470) · [Credit (263)](#credit-cv-263) · [Equity (81)](#equity-cv-81) · [Investment (140)](#investment-ib--pe-cv-140) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (469)](#finance-fpa-cv-469) · [Credit (263)](#credit-cv-263) · [Equity (81)](#equity-cv-81) · [Investment (140)](#investment-ib--pe-cv-140) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
-### Finance (FP&A) CV: 470
+### Finance (FP&A) CV: 469
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1694,7 +1688,6 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 | 2026-12-20 | [Accountant - Lease Accounting](https://www.linkedin.com/jobs/view/accountant-lease-accounting-at-iff-4488130791) | IFF | Greater Hyderabad Area |
 | 2026-12-19 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-rishihood-university-4504326121) | Rishihood University | Sonipat, Haryana, India |
 | 2026-12-19 | [Costing and financial analyst](https://www.linkedin.com/jobs/view/costing-and-financial-analyst-at-fishin-india-pvt-ltd-4502598119) | Fishin' India Pvt Ltd | Hyderabad, Telangana, India |
-| 2026-12-19 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-talent-to-opportunity-4504356909) | Talent to Opportunity | India |
 | 2026-12-19 | [Financial Planning And Analysis Professional](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-professional-at-the-hiring-room-4503358678) | The Hiring Room | Gurgaon, Haryana, India |
 | 2026-12-19 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-macsen-labs-ltd-4502578766) | Macsen Labs Ltd. | Udaipur, Rajasthan, India |
 | 2026-12-19 | [Banking & Treasury Operations](https://www.linkedin.com/jobs/view/banking-treasury-operations-at-adani-enterprises-limited-4503345243) | Adani Enterprises Limited | Ahmedabad, Gujarat, India |
@@ -2843,6 +2836,7 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 20 Dec, 16:13 | Financial Analyst | Talent to Opportunity |
 | Sun 20 Dec, 15:43 | Consultant, FP&A Supply Chain Corporate APAC | The Coca-Cola Company |
 | Sun 20 Dec, 14:04 | OCT Trade Support - Finance Business Partner | A.P. Moller - Maersk |
 | Sun 20 Dec, 12:40 | Corporate Finance Specialist | PInterview- Management Consultant Coaching |
@@ -3050,6 +3044,5 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 | Sun 13 Dec, 21:44 | Executive Risk Analyst | Macquarie Group |
 | Sun 13 Dec, 19:43 | Financial Planning Analyst | Magma Consultancy |
 | Sun 13 Dec, 18:44 | Financial Analyst | Mondelēz International |
-| Sun 13 Dec, 15:49 | Financial Analyst, AWS Finance | Amazon |
 
 </details>
