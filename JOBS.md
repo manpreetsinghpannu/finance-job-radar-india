@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 20 Dec, 16:19** (UK time) · **1112 open roles** at 560 firms · the radar checks every board about once an hour.
+Updated **Sun 20 Dec, 16:45** (UK time) · **1112 open roles** at 560 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 20 Dec, 16:12** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 20 Dec, 16:38** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sun 20 Dec, 15:39** (1: Credit 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 20 December
 
-<sub>Nothing new at: 16:12</sub>
+<sub>Nothing new at: 16:38, 16:12</sub>
 
 <details>
 <summary><b>15:39</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -1670,8 +1670,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-13 | [Credit Assessment Officer](https://www.linkedin.com/jobs/view/credit-assessment-officer-at-anz-4501785419) | ANZ | Bengaluru, Karnataka, India |
 
 </details>
-
-<sub>Nothing new at: 16:42</sub>
 
 ## All open roles by CV
 
