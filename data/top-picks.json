@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T05:49:16.873Z",
+ "generated_at": "2026-12-20T06:52:43.523Z",
  "order": [
   "finance",
   "credit",
@@ -89,15 +89,15 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 56,
+   "matching": 55,
    "picks": [
     {
      "title": "Equity Research Analyst",
-     "company": "India's Future Investors - Money Entertainment Reality Show",
-     "location": "India",
-     "posted": "2026-12-17",
-     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-at-india-s-future-investors-money-entertainment-reality-show-4502359334",
-     "score": 28,
+     "company": "Intellectual Capital HR Consulting Pvt. Ltd.",
+     "location": "Mumbai, Maharashtra, India",
+     "posted": "2026-12-15",
+     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4500722406",
+     "score": 27,
      "why": [
       "Equity Research",
       "Research Analyst"
@@ -106,11 +106,11 @@
     },
     {
      "title": "Equity Research Analyst",
-     "company": "Intellectual Capital HR Consulting Pvt. Ltd.",
-     "location": "Mumbai, Maharashtra, India",
+     "company": "Goodluck Capital",
+     "location": "West Bengal, India",
      "posted": "2026-12-15",
-     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4500722406",
-     "score": 27,
+     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-at-goodluck-capital-4499935767",
+     "score": 26,
      "why": [
       "Equity Research",
       "Research Analyst"
@@ -5216,11 +5216,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/equity-research-analyst-at-india-s-future-investors-money-entertainment-reality-show-4502359334": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 28
   },
   "https://www.linkedin.com/jobs/view/credit-analyst-credit-underwriting-working-capital-large-corporates-at-acura-solutions-ltd-4502350503": {
    "id": "credit",
