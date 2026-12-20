@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T19:47:22.810Z",
+ "generated_at": "2026-12-20T20:09:37.543Z",
  "order": [
   "finance",
   "credit",
@@ -249,11 +249,6 @@
  ],
  "assign": {
   "https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Senior-Associate--Fund-Accounting--Public-Credit-_R8303": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 12
-  },
-  "https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Fund-Accounting---Strategic-Partnership-_R8560": {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 12
