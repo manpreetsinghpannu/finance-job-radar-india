@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 20 Dec, 02:47** (UK time) · **1117 open roles** at 560 firms · the radar checks every board about once an hour.
+Updated **Sun 20 Dec, 03:47** (UK time) · **1117 open roles** at 560 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 20 Dec, 02:39** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 20 Dec, 03:39** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 19 Dec, 20:19** (1: Investment 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 20 December
 
-<sub>Nothing new at: 02:39, 01:47, 00:40</sub>
+<sub>Nothing new at: 03:39, 02:39, 01:47, 00:40</sub>
 
 ### Saturday 19 December
 
@@ -1663,7 +1663,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 04:41, 03:43</sub>
+<sub>Nothing new at: 04:41</sub>
 
 ## All open roles by CV
 
@@ -2829,7 +2829,7 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>202 roles taken off the list because the firm closed the posting</summary>
+<summary>201 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -3034,6 +3034,5 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 | Sun 13 Dec, 08:41 | Financial Analyst | AL FAYA Capital |
 | Sun 13 Dec, 07:45 | Financial Planning and Analysis Analyst | ABB |
 | Sun 13 Dec, 07:44 | Investment Analyst | HOS Bharat Services Private Limited |
-| Sun 13 Dec, 03:44 | Corporate Banking Analyst (Securities Research Associate) | Wells Fargo |
 
 </details>
