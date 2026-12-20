@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 20 Dec, 23:36** (UK time) · **1112 open roles** at 562 firms · the radar checks every board about once an hour.
+Updated **Sun 20 Dec, 23:54** (UK time) · **1112 open roles** at 562 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 20 Dec, 23:28** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 20 Dec, 23:45** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sun 20 Dec, 19:39** (2: Finance 1 · Credit 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 20 December
 
-<sub>Nothing new at: 23:28, 22:52, 22:38, 21:38, 20:38, 20:02</sub>
+<sub>Nothing new at: 23:45, 22:52, 22:38, 21:38, 20:38, 20:02</sub>
 
 <details>
 <summary><b>19:39</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
@@ -1676,19 +1676,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <sub>Nothing new at: 02:41, 01:42, 00:41</sub>
-
-### Sunday 13 December
-
-<details>
-<summary><b>23:50</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-13 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4499926075) | One Drive Logistics Pvt. Ltd. | Kolkata, West Bengal, India |
-
-</details>
 
 ## All open roles by CV
 
