@@ -2117,4 +2117,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210816591 | JPMorgan Chase | AWM Credit Risk Associate | Mumbai, Maharashtra, India | posted: 2026-12-21
 - [ ] https://www.linkedin.com/jobs/view/credit-analyst-4503668419 | Mangal Mudra | Credit Analyst | Bengaluru, Karnataka, India | posted: 2026-12-21 | note: via LinkedIn
 
+- [ ] https://morganstanley.eightfold.ai/careers?pid=549802023542&domain=morganstanley.com | Morgan Stanley | Investment Banking Division - Associate/ Senior Associate, Expense Management (Mumbai) | Mumbai, Maharashtra, India | posted: 2026-12-21
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-ce-b-at-johnson-johnson-innovative-medicine-4504578848 | Johnson & Johnson Innovative Medicine | Finance Analyst CE&B | Bengaluru, Karnataka, India | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-corteva-agriscience-4502870679 | Corteva Agriscience | Credit Analyst | Hyderabad, Telangana, India | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/securities-research-analyst-corporate-banking-underwriting-at-wells-fargo-4504593287 | Wells Fargo | Securities Research Analyst - Corporate Banking/Underwriting | Greater Hyderabad Area | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-reporting-analyst-at-drip-capital-4504593165 | Drip Capital | Financial Reporting Analyst | Mumbai, Maharashtra, India | posted: 2026-12-21 | note: via LinkedIn
+
 ## Processed
