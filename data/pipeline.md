@@ -2137,4 +2137,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/valuation-analyst-at-jobaaj-com-4504013882 | Jobaaj.com | Valuation Analyst | Pune City, Maharashtra, India | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-jobaaj-com-4504035057 | Jobaaj.com | Financial Analyst | Pune City, Maharashtra, India | posted: 2026-12-21 | note: via LinkedIn
 
+- [ ] https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Bengaluru-India/Fund-Accounting--Aladdin-Data--Associate_R267483 | BlackRock | Fund Accounting, Aladdin Data, Associate | Bengaluru, India | posted: 2026-12-21
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-cushman-wakefield-4504035633 | Cushman & Wakefield | Financial Analyst | Gurugram, Haryana, India | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-ca-freshers-immediate-joiners-at-oxyzo-financial-services-4504045011 | Oxyzo Financial Services | Credit Analyst: CA Freshers - Immediate Joiners | Bengaluru, Karnataka, India | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/ca-trainee-credit-risk-lod1-at-ayvens-4503113128 | Ayvens | CA Trainee (Credit Risk- LOD1) | Mumbai, Maharashtra, India | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-voice-non-voice-at-kriya-digital-studio-4502891130 | Kriya Digital Studio | Financial Analyst - Voice & Non-Voice | Gurugram, Haryana, India | posted: 2026-12-21 | note: via LinkedIn
+
 ## Processed

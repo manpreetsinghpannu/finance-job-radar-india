@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T15:50:51.339Z",
+ "generated_at": "2026-12-21T16:49:02.444Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 274,
+   "matching": 275,
    "picks": [
     {
      "title": "Chartered Accountant – FP&A / Business Finance / Commercial Finance",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 147,
+   "matching": 148,
    "picks": [
     {
      "title": "Credit Risk Analyst I - C09 - MUMBAI",
@@ -188,7 +188,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 40,
+   "matching": 39,
    "picks": [
     {
      "title": "Consultant - Personal property valuation",
@@ -220,7 +220,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 44,
+   "matching": 45,
    "picks": [
     {
      "title": "Executive-National-Assurance - FAAS -Fund Accounting- Mutual Funds- Mumbai",
@@ -3345,11 +3345,6 @@
    "cv": "Credit CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/management-trainee-credit-housing-at-ujjivan-small-finance-bank-4497133228": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/fund-accounting-operations-at-greenland-investment-management-4498130280": {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
@@ -5390,11 +5385,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/finance-analyst-at-qs-quacquarelli-symonds-4502091781": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
-  },
   "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281400": {
    "id": "credit",
    "cv": "Credit CV",
@@ -5926,6 +5916,31 @@
    "score": 18
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-jobaaj-com-4504035057": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Bengaluru-India/Fund-Accounting--Aladdin-Data--Associate_R267483": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-at-cushman-wakefield-4504035633": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/credit-analyst-ca-freshers-immediate-joiners-at-oxyzo-financial-services-4504045011": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/ca-trainee-credit-risk-lod1-at-ayvens-4503113128": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-voice-non-voice-at-kriya-digital-studio-4502891130": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
