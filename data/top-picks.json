@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T08:48:44.238Z",
+ "generated_at": "2026-12-21T09:48:16.766Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 270,
+   "matching": 269,
    "picks": [
     {
      "title": "Chartered Accountant – FP&A / Business Finance / Commercial Finance",
@@ -5688,11 +5688,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/chartered-accountant-at-trinity-skillworks-private-limited-4503348370": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/costing-and-financial-analyst-at-fishin-india-pvt-ltd-4502598119": {
    "id": "finance",

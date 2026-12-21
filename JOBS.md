@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 21 Dec, 08:48** (UK time) · **1126 open roles** at 570 firms · the radar checks every board about once an hour.
+Updated **Mon 21 Dec, 09:48** (UK time) · **1125 open roles** at 569 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,26 +10,15 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 21 Dec, 08:41** · hourly scan · checked 100 boards · **3 new roles**
+**Mon 21 Dec, 09:39** · hourly scan · checked 100 boards · **0 new roles**
 
-### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-21 | [Equity Research, Analyst – Technology services sector, Research, Mumbai](https://morganstanley.eightfold.ai/careers?pid=549801632554&domain=morganstanley.com) | Morgan Stanley | Mumbai, Maharashtra, India |
-
-### Other (fits no CV closely, may still be worth a look): 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-21 | [Quant Analytics Associate - Cards](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210773697) | JPMorgan Chase | Bengaluru, Karnataka, India |
-| 2026-12-21 | [Finance Management Trainee](https://www.linkedin.com/jobs/view/finance-management-trainee-at-nazztec-4503646888) | NAZZTEC | Delhi, India |
+Nothing new this time. The last scan that found something was **Mon 21 Dec, 08:41** (3: Equity 1 · Other 2); open it in the scan log below.
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (270 matching)
+**Finance (FP&A) CV** (269 matching)
 
 1. [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) · S N & Co. · Mumbai, Maharashtra, India · posted 2026-12-14
 2. [Associate – Financial Planning & Analysis (FP&A) (Performance Reporting) – Mumbai (Dadar)](https://www.linkedin.com/jobs/view/associate-%E2%80%93-financial-planning-analysis-fp-a-performance-reporting-%E2%80%93-mumbai-dadar-at-bdo-india-4503954140) · BDO India · Mumbai, Maharashtra, India · posted 2026-12-18
@@ -69,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 21 December
+
+<sub>Nothing new at: 09:39</sub>
 
 <details>
 <summary><b>08:41</b> · hourly scan · <b>3 new</b> → Equity 1 · Other 2</summary>
@@ -371,18 +362,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>13:39</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-19 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-trinity-skillworks-private-limited-4503348370) | Trinity SkillWorks Private Limited | Kochi, Kerala, India |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
+<sub>Nothing new at: 13:39</sub>
 
 <details>
 <summary><b>12:39</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
@@ -1695,26 +1675,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 09:42</sub>
-
-<details>
-<summary><b>09:20</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-14 | [Assistant Accountant-Australian Accounting-Surat](https://www.linkedin.com/jobs/view/assistant-accountant-australian-accounting-surat-at-auzin-advisory-private-limited-4500967465) | Auzin Advisory Private Limited | Surat, Gujarat, India |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (470)](#finance-fpa-cv-470) · [Credit (267)](#credit-cv-267) · [Equity (84)](#equity-cv-84) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (45)](#consulting-cv-45) · [Real Estate (23)](#real-estate-cv-23) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (47)](#other-fits-no-cv-closely-may-still-be-worth-a-look-47)
+Everything matched so far, newest first within each CV: [Finance (469)](#finance-fpa-cv-469) · [Credit (267)](#credit-cv-267) · [Equity (84)](#equity-cv-84) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (45)](#consulting-cv-45) · [Real Estate (23)](#real-estate-cv-23) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (47)](#other-fits-no-cv-closely-may-still-be-worth-a-look-47)
 
-### Finance (FP&A) CV: 470
+### Finance (FP&A) CV: 469
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1735,7 +1700,6 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 | 2026-12-19 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-macsen-labs-ltd-4502578766) | Macsen Labs Ltd. | Udaipur, Rajasthan, India |
 | 2026-12-19 | [Banking & Treasury Operations](https://www.linkedin.com/jobs/view/banking-treasury-operations-at-adani-enterprises-limited-4503345243) | Adani Enterprises Limited | Ahmedabad, Gujarat, India |
 | 2026-12-19 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-panache-financial-advisory-pvt-ltd-4503317792) | Panache Financial Advisory Pvt Ltd | New Delhi, Delhi, India |
-| 2026-12-19 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-trinity-skillworks-private-limited-4503348370) | Trinity SkillWorks Private Limited | Kochi, Kerala, India |
 | 2026-12-19 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4503344232) | Gainex R and D Solutions Pvt Ltd | Chennai, Tamil Nadu, India |
 | 2026-12-18 | [Associate – Financial Planning & Analysis (FP&A) (Performance Reporting) – Mumbai (Dadar)](https://www.linkedin.com/jobs/view/associate-%E2%80%93-financial-planning-analysis-fp-a-performance-reporting-%E2%80%93-mumbai-dadar-at-bdo-india-4503954140) | BDO India | Mumbai, Maharashtra, India |
 | 2026-12-18 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-qs-quacquarelli-symonds-4502091781) | QS Quacquarelli Symonds | Mumbai Metropolitan Region |
@@ -2887,6 +2851,7 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 21 Dec, 09:42 | Chartered Accountant | Trinity SkillWorks Private Limited |
 | Mon 21 Dec, 06:42 | Founder's Office cum Financial Controller | Karo Sambhav |
 | Mon 21 Dec, 01:40 | Corp FP&A - Financial Analyst | Bottomline |
 | Mon 21 Dec, 00:50 | FP&A Operations Analyst | GE Vernova |
@@ -3097,6 +3062,5 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 | Mon 14 Dec, 12:44 | Financial Analyst - Real Estate Underwriter | RHC India |
 | Mon 14 Dec, 12:44 | Associate Strategy Analyst [T500-31313] | Officeworks GCC India |
 | Mon 14 Dec, 09:51 | IN_Senior Associate_Investment banking_CFIB_Advisory_Mumbai | PwC India |
-| Mon 14 Dec, 09:44 | Treasury Deposits Application Analyst | Barclays |
 
 </details>
