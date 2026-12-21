@@ -2131,4 +2131,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/treasury-executive-at-confidential-4502889458 | Confidential | Treasury Executive | Bengaluru, Karnataka, India | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-executive-at-rassense-private-limited-4502884634 | Rassense Private Limited | Treasury Executive | Bengaluru, Karnataka, India | posted: 2026-12-21 | note: via LinkedIn
 
+- [ ] https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30047368 | KPMG India | Consultant - Personal property valuation | Gurgaon, Haryana, India | posted: 2026-12-21
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-and-analysis-executive-at-jobaaj-com-4504010850 | Jobaaj.com | Financial Planning and Analysis Executive | Hyderabad, Telangana, India | posted: 2026-12-21 | note: via LinkedIn
+
 ## Processed
