@@ -2124,5 +2124,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-reporting-analyst-at-drip-capital-4504593165 | Drip Capital | Financial Reporting Analyst | Mumbai, Maharashtra, India | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-rrayze-business-solutions-4504593483 | Rrayze Business Solutions | Financial Analyst | Gurugram, Haryana, India | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-johnson-matthey-4483451025 | Johnson Matthey | Management Accountant | Bawal, Haryana, India | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-credit-risk-modeler-at-onemagnify-4502893103 | OneMagnify | Financial Credit Risk Modeler | Greater Chennai Area | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-research-analyst-at-algo-one-ai-4503644992 | Algo One AI | Investment Research Analyst | India | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/index-data-research-associate-at-iss-stoxx-4504579579 | ISS STOXX | Index Data Research Associate | Gurgaon, Haryana, India | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/research-analyst-at-ideatown-investments-4502886395 | IdeaTown Investments | Research Analyst | Ahmedabad, Gujarat, India | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-executive-at-confidential-4502889458 | Confidential | Treasury Executive | Bengaluru, Karnataka, India | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-executive-at-rassense-private-limited-4502884634 | Rassense Private Limited | Treasury Executive | Bengaluru, Karnataka, India | posted: 2026-12-21 | note: via LinkedIn
 
 ## Processed
