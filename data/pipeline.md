@@ -2099,4 +2099,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-arise-techglobal-4502837957 | Arise TechGlobal | Financial Analyst | Delhi, India | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-chitravanshm-society-4502837814 | Chitravanshm Society | Accountant | Allahabad, Uttar Pradesh, India | posted: 2026-12-21 | note: via LinkedIn
 
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer---MUMBAI_261017833 | Citi | Credit Officer - MUMBAI | Mumbai Maharashtra India | posted: 2026-12-21
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Risk-Analyst-I---C09---MUMBAI_261012979 | Citi | Credit Risk Analyst I - C09 - MUMBAI | Mumbai Maharashtra India | posted: 2026-12-21
+- [ ] https://www.linkedin.com/jobs/view/portfolio-management-securitisation-expert-mumbai-at-capgemini-4504573133 | Capgemini | Portfolio Management & Securitisation Expert | Mumbai | Mumbai, Maharashtra, India | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/murex-mlc-credit-risk-consultant-at-luxoft-india-4430946321 | Luxoft India | Murex MLC/Credit Risk Consultant | Bengaluru, Karnataka, India | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/murex-market-risk-consultant-at-luxoft-india-4430949032 | Luxoft India | Murex Market Risk Consultant | Bengaluru, Karnataka, India | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/research-analyst-at-consultupindia-cispl-conzultupindia-services-private-limited-4502845772 | ConsultupIndia (CISPL Conzultupindia Services Private Limited) | Research Analyst | Ahmedabad, Gujarat, India | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/general-accountant-at-great-values-sourcing-hub-4503629857 | Great Values Sourcing Hub | General Accountant | Pudukkottai, Tamil Nadu, India | posted: 2026-12-21 | note: via LinkedIn
+
 ## Processed

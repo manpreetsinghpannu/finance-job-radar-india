@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T05:49:36.005Z",
+ "generated_at": "2026-12-21T06:49:59.746Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 138,
+   "matching": 142,
    "picks": [
     {
      "title": "Credit Risk Analyst I - C09 - MUMBAI",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 59,
+   "matching": 60,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -157,7 +157,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 33,
+   "matching": 35,
    "picks": [
     {
      "title": "Credit Strategy Associate - Card Portfolio Risk Strategy",
@@ -5729,11 +5729,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/founder-s-office-cum-financial-controller-at-karo-sambhav-4502823074": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/equity-research-associate-at-systematix-group-4504506145": {
    "id": "equity",
    "cv": "Equity CV",
@@ -5830,6 +5825,41 @@
    "score": 18
   },
   "https://www.linkedin.com/jobs/view/accountant-at-chitravanshm-society-4502837814": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer---MUMBAI_261017833": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 9
+  },
+  "https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Risk-Analyst-I---C09---MUMBAI_261012979": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 23
+  },
+  "https://www.linkedin.com/jobs/view/portfolio-management-securitisation-expert-mumbai-at-capgemini-4504573133": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/murex-mlc-credit-risk-consultant-at-luxoft-india-4430946321": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/murex-market-risk-consultant-at-luxoft-india-4430949032": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/research-analyst-at-consultupindia-cispl-conzultupindia-services-private-limited-4502845772": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/general-accountant-at-great-values-sourcing-hub-4503629857": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
