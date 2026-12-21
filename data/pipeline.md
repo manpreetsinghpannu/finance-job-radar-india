@@ -2149,5 +2149,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-michael-page-4504048168 | Michael Page | FP&A Analyst | Navi Mumbai, Maharashtra, India | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-strategy-associate-card-portfolio-risk-strategy-at-jpmorganchase-4504833300 | JPMorganChase | Credit Strategy Associate - Card Portfolio Risk Strategy | Mumbai, Maharashtra, India | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/retail-investment-research-analyst-at-wells-fargo-4504846097 | Wells Fargo | Retail Investment Research Analyst | Bengaluru, Karnataka, India | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-sun-pharma-4503108811 | SUN PHARMA | FP&A - Analyst | Mumbai Metropolitan Region | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/expert-credit-risk-ges-q2c-credit-mgmt-at-dsm-firmenich-4503118313 | dsm-firmenich | Expert - Credit & Risk GES Q2C Credit Mgmt | Hyderabad, Telangana, India | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investor-relations-private-equity-group-at-jpmorganchase-4504831447 | JPMorganChase | Investor Relations- Private Equity Group | Mumbai, Maharashtra, India | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accounting-or-reporting-analyst-as-at-deutsche-bank-4504866310 | Deutsche Bank | Fund Accounting &/or Reporting Analyst, AS | Mumbai, Maharashtra, India | posted: 2026-12-21 | note: via LinkedIn
 
 ## Processed

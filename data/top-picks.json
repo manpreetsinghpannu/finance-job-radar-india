@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T17:49:38.325Z",
+ "generated_at": "2026-12-21T18:50:23.329Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 277,
+   "matching": 278,
    "picks": [
     {
      "title": "Chartered Accountant – FP&A / Business Finance / Commercial Finance",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 150,
+   "matching": 151,
    "picks": [
     {
      "title": "Credit Risk Analyst I - C09 - MUMBAI",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 68,
+   "matching": 69,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 91,
+   "matching": 92,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -220,8 +220,21 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 45,
+   "matching": 46,
    "picks": [
+    {
+     "title": "Fund Accounting &/or Reporting Analyst, AS",
+     "company": "Deutsche Bank",
+     "location": "Mumbai, Maharashtra, India",
+     "posted": "2026-12-21",
+     "url": "https://www.linkedin.com/jobs/view/fund-accounting-or-reporting-analyst-as-at-deutsche-bank-4504866310",
+     "score": 23,
+     "why": [
+      "Fund Accounting",
+      "Reporting Analyst"
+     ],
+     "sponsor": null
+    },
     {
      "title": "Executive-National-Assurance - FAAS -Fund Accounting- Mutual Funds- Mumbai",
      "company": "EY",
@@ -231,18 +244,6 @@
      "score": 16,
      "why": [
       "Fund Accounting"
-     ],
-     "sponsor": null
-    },
-    {
-     "title": "Fund Analyst",
-     "company": "Planify Capital Limited",
-     "location": "Gurugram, Haryana, India",
-     "posted": "2026-12-15",
-     "url": "https://www.linkedin.com/jobs/view/fund-analyst-at-planify-capital-limited-4501466698",
-     "score": 16,
-     "why": [
-      "Fund Analyst"
      ],
      "sponsor": null
     }
@@ -1411,11 +1412,6 @@
    "score": 12
   },
   "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Operations-Analyst_AIOC-S01675111-1": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 5
-  },
-  "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Operations-Analyst_AIOC-S01675112-1": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 5
@@ -5969,6 +5965,26 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 28
+  },
+  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-sun-pharma-4503108811": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/expert-credit-risk-ges-q2c-credit-mgmt-at-dsm-firmenich-4503118313": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 2
+  },
+  "https://www.linkedin.com/jobs/view/investor-relations-private-equity-group-at-jpmorganchase-4504831447": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/fund-accounting-or-reporting-analyst-as-at-deutsche-bank-4504866310": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 23
   }
  }
 }
