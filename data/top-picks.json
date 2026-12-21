@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T16:59:39.559Z",
+ "generated_at": "2026-12-21T17:49:38.325Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 275,
+   "matching": 277,
    "picks": [
     {
      "title": "Chartered Accountant – FP&A / Business Finance / Commercial Finance",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 149,
+   "matching": 150,
    "picks": [
     {
      "title": "Credit Risk Analyst I - C09 - MUMBAI",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 67,
+   "matching": 68,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -157,7 +157,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 36,
+   "matching": 37,
    "picks": [
     {
      "title": "Credit Strategy Associate - Card Portfolio Risk Strategy",
@@ -172,14 +172,14 @@
      "sponsor": null
     },
     {
-     "title": "Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739",
-     "company": "Kotak Mahindra Bank",
+     "title": "Credit Strategy Associate - Card Portfolio Risk Strategy",
+     "company": "JPMorganChase",
      "location": "Mumbai, Maharashtra, India",
-     "posted": "2026-12-04",
-     "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268549",
-     "score": 15,
+     "posted": "2026-12-21",
+     "url": "https://www.linkedin.com/jobs/view/credit-strategy-associate-card-portfolio-risk-strategy-at-jpmorganchase-4504833300",
+     "score": 16,
      "why": [
-      "Strategy Analyst"
+      "Strategy Associate"
      ],
      "sponsor": null
     }
@@ -5949,6 +5949,26 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 12
+  },
+  "https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/Bangalore-India/Specialist---Financial-Reporting_JR1133627": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 2
+  },
+  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-michael-page-4504048168": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/credit-strategy-associate-card-portfolio-risk-strategy-at-jpmorganchase-4504833300": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/retail-investment-research-analyst-at-wells-fargo-4504846097": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 28
   }
  }
 }

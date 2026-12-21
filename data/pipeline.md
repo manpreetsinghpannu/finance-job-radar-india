@@ -2145,4 +2145,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://shell.wd3.myworkdayjobs.com/shellcareers/job/Bangalore-RMZ-ECO-WORLD/Digital-Forensics---Insider-Risk-Analyst_R212326 | Shell | Digital Forensics & Insider Risk Analyst | Bangalore RMZ-ECO WORLD | posted: 2026-12-21
 
+- [ ] https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/Bangalore-India/Specialist---Financial-Reporting_JR1133627 | Diageo | Specialist - Financial Reporting | Bangalore, India | posted: 2026-12-21
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-michael-page-4504048168 | Michael Page | FP&A Analyst | Navi Mumbai, Maharashtra, India | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-strategy-associate-card-portfolio-risk-strategy-at-jpmorganchase-4504833300 | JPMorganChase | Credit Strategy Associate - Card Portfolio Risk Strategy | Mumbai, Maharashtra, India | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/retail-investment-research-analyst-at-wells-fargo-4504846097 | Wells Fargo | Retail Investment Research Analyst | Bengaluru, Karnataka, India | posted: 2026-12-21 | note: via LinkedIn
+
 ## Processed
