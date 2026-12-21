@@ -2092,4 +2092,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-4502835631 | AUTUS Wealth Pvt. Ltd. | Equity Research Analyst | Pune Division, Maharashtra, India | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-4502827636 | Lalit developers | Accountant | Mira Bhayandar, Maharashtra, India | posted: 2026-12-20 | note: via LinkedIn
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210818235 | JPMorgan Chase | Investor Relations- Private Equity Group | Mumbai, Maharashtra, India | posted: 2026-12-21
+- [ ] https://www.linkedin.com/jobs/view/capital-markets-services-associate-at-accenture-in-india-4504542886 | Accenture in India | Capital Markets Services Associate | Chennai, Tamil Nadu, India | posted: 2026-12-21 | note: via LinkedIn
+
 ## Processed

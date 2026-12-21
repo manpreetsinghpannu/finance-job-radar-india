@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T03:46:57.058Z",
+ "generated_at": "2026-12-21T04:46:56.646Z",
  "order": [
   "finance",
   "credit",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 58,
+   "matching": 59,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 84,
+   "matching": 86,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -5807,6 +5807,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210818235": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/capital-markets-services-associate-at-accenture-in-india-4504542886": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 9
   }
  }
 }
