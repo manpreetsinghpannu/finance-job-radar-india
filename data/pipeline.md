@@ -2122,5 +2122,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-corteva-agriscience-4502870679 | Corteva Agriscience | Credit Analyst | Hyderabad, Telangana, India | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/securities-research-analyst-corporate-banking-underwriting-at-wells-fargo-4504593287 | Wells Fargo | Securities Research Analyst - Corporate Banking/Underwriting | Greater Hyderabad Area | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-reporting-analyst-at-drip-capital-4504593165 | Drip Capital | Financial Reporting Analyst | Mumbai, Maharashtra, India | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-rrayze-business-solutions-4504593483 | Rrayze Business Solutions | Financial Analyst | Gurugram, Haryana, India | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-johnson-matthey-4483451025 | Johnson Matthey | Management Accountant | Bawal, Haryana, India | posted: 2026-12-21 | note: via LinkedIn
 
 ## Processed
