@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 21 Dec, 15:15** (UK time) · **1136 open roles** at 571 firms · the radar checks every board about once an hour.
+Updated **Mon 21 Dec, 15:50** (UK time) · **1136 open roles** at 571 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,25 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 21 Dec, 15:06** · hourly scan · checked 100 boards · **3 new roles**
+**Mon 21 Dec, 15:43** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-21 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-jobaaj-com-4504035057) | Jobaaj.com | Pune City, Maharashtra, India |
-
-### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-21 | [Equity Research / Valuation Analyst (Fresher)](https://www.linkedin.com/jobs/view/equity-research-valuation-analyst-fresher-at-jobaaj-com-4504023447) | Jobaaj.com | Pune City, Maharashtra, India |
-
-### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-21 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-jobaaj-com-4504013882) | Jobaaj.com | Pune City, Maharashtra, India |
+Nothing new this time. The last scan that found something was **Mon 21 Dec, 15:06** (3: Finance 1 · Equity 1 · Investment 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -74,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 21 December
+
+<sub>Nothing new at: 15:43</sub>
 
 <details>
 <summary><b>15:06</b> · hourly scan · <b>3 new</b> → Finance 1 · Equity 1 · Investment 1</summary>
@@ -1718,8 +1704,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-14 | [IT Risk Analyst](https://www.linkedin.com/jobs/view/it-risk-analyst-at-bnp-paribas-4501985705) | BNP Paribas | Tamil Nadu, India |
 
 </details>
-
-<sub>Nothing new at: 15:43</sub>
 
 ## All open roles by CV
 
