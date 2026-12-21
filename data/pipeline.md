@@ -2143,4 +2143,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/ca-trainee-credit-risk-lod1-at-ayvens-4503113128 | Ayvens | CA Trainee (Credit Risk- LOD1) | Mumbai, Maharashtra, India | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-voice-non-voice-at-kriya-digital-studio-4502891130 | Kriya Digital Studio | Financial Analyst - Voice & Non-Voice | Gurugram, Haryana, India | posted: 2026-12-21 | note: via LinkedIn
 
+- [ ] https://shell.wd3.myworkdayjobs.com/shellcareers/job/Bangalore-RMZ-ECO-WORLD/Digital-Forensics---Insider-Risk-Analyst_R212326 | Shell | Digital Forensics & Insider Risk Analyst | Bangalore RMZ-ECO WORLD | posted: 2026-12-21
+
 ## Processed

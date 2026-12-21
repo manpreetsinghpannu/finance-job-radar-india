@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T16:49:02.444Z",
+ "generated_at": "2026-12-21T16:59:39.559Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 148,
+   "matching": 149,
    "picks": [
     {
      "title": "Credit Risk Analyst I - C09 - MUMBAI",
@@ -5944,6 +5944,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://shell.wd3.myworkdayjobs.com/shellcareers/job/Bangalore-RMZ-ECO-WORLD/Digital-Forensics---Insider-Risk-Analyst_R212326": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
   }
  }
 }
