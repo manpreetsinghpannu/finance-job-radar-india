@@ -2155,5 +2155,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/fund-accounting-or-reporting-analyst-as-at-deutsche-bank-4504866310 | Deutsche Bank | Fund Accounting &/or Reporting Analyst, AS | Mumbai, Maharashtra, India | posted: 2026-12-21 | note: via LinkedIn
 
 - [ ] https://mmc.wd1.myworkdayjobs.com/mmc/job/Gurugram---Horizon/Research-Analyst---Competitive-Intelligence_R_376687-1 | Marsh McLennan | Research Analyst - Competitive Intelligence | Gurugram - Horizon | posted: 2026-12-21
+- [ ] https://www.linkedin.com/jobs/view/associate-treasury-specialist-at-dow-4503128555 | Dow | Associate Treasury Specialist | Navi Mumbai, Maharashtra, India | posted: 2026-12-21 | note: via LinkedIn
 
 ## Processed
