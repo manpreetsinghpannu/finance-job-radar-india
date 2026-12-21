@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T09:48:16.766Z",
+ "generated_at": "2026-12-21T10:05:10.171Z",
  "order": [
   "finance",
   "credit",
@@ -91,15 +91,15 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 61,
+   "matching": 62,
    "picks": [
     {
      "title": "Equity Research Analyst",
-     "company": "AUTUS Wealth Pvt. Ltd.",
-     "location": "Pune Division, Maharashtra, India",
+     "company": "Stockinvesta",
+     "location": "Mumbai, Maharashtra, India",
      "posted": "2026-12-21",
-     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-4502835631",
-     "score": 28,
+     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-at-stockinvesta-4502860761",
+     "score": 29,
      "why": [
       "Equity Research",
       "Research Analyst"
@@ -108,10 +108,10 @@
     },
     {
      "title": "Equity Research Analyst",
-     "company": "The Future University",
-     "location": "Chandigarh, Chandigarh, India",
-     "posted": "2026-12-20",
-     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-at-the-future-university-4503609464",
+     "company": "AUTUS Wealth Pvt. Ltd.",
+     "location": "Pune Division, Maharashtra, India",
+     "posted": "2026-12-21",
+     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-4502835631",
      "score": 28,
      "why": [
       "Equity Research",
@@ -5873,6 +5873,16 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPLAssotech-Business-CresterraPlot-22Sec-135-Noida/Specialist---F-A---FP-A-4B_JR10042165": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/equity-research-analyst-at-stockinvesta-4502860761": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 29
   }
  }
 }

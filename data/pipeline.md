@@ -2111,4 +2111,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://morganstanley.eightfold.ai/careers?pid=549801632554&domain=morganstanley.com | Morgan Stanley | Equity Research, Analyst – Technology services sector, Research, Mumbai | Mumbai, Maharashtra, India | posted: 2026-12-21
 - [ ] https://www.linkedin.com/jobs/view/finance-management-trainee-at-nazztec-4503646888 | NAZZTEC | Finance Management Trainee | Delhi, India | posted: 2026-12-21 | note: via LinkedIn
 
+- [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPLAssotech-Business-CresterraPlot-22Sec-135-Noida/Specialist---F-A---FP-A-4B_JR10042165 | Genpact | Specialist - F&A - FP&A 4B | 1401-GIPL:Assotech Business Cresterra,Plot 22,Sec 135 Noida | posted: 2026-12-21
+- [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-at-stockinvesta-4502860761 | Stockinvesta | Equity Research Analyst | Mumbai, Maharashtra, India | posted: 2026-12-21 | note: via LinkedIn
+
 ## Processed
