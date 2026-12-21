@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:48:02.396Z",
+ "generated_at": "2026-12-21T20:13:59.100Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 151,
+   "matching": 150,
    "picks": [
     {
      "title": "Credit Risk Analyst I - C09 - MUMBAI",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 69,
+   "matching": 68,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -5141,11 +5141,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/credit-analyst-working-capital-term-loan-at-oxyzo-financial-services-4502416949": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 16
-  },
   "https://www.linkedin.com/jobs/view/valuation-analyst-at-citrin-cooperman-india-llp-4501692826": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -5770,11 +5765,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/research-analyst-at-consultupindia-cispl-conzultupindia-services-private-limited-4502845772": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 18
   },
   "https://www.linkedin.com/jobs/view/general-accountant-at-great-values-sourcing-hub-4503629857": {
    "id": "finance",
