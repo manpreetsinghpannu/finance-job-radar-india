@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T04:46:56.646Z",
+ "generated_at": "2026-12-21T05:30:32.174Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 268,
+   "matching": 271,
    "picks": [
     {
      "title": "Chartered Accountant – FP&A / Business Finance / Commercial Finance",
@@ -58,8 +58,21 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 137,
+   "matching": 139,
    "picks": [
+    {
+     "title": "Credit Risk Analyst I - C09 - MUMBAI",
+     "company": "Citi",
+     "location": "Mumbai Maharashtra India",
+     "posted": "2026-12-21",
+     "url": "https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Risk-Analyst-I---C09---MUMBAI_261012979",
+     "score": 23,
+     "why": [
+      "Credit Risk",
+      "Risk Analyst"
+     ],
+     "sponsor": null
+    },
     {
      "title": "Credit Risk Analyst",
      "company": "SMBC Group",
@@ -70,18 +83,6 @@
      "why": [
       "Credit Risk",
       "Risk Analyst"
-     ],
-     "sponsor": null
-    },
-    {
-     "title": "Credit Analyst_SUPPORT SERVICES_0140__1062713",
-     "company": "Kotak Mahindra Bank",
-     "location": "Mumbai, Maharashtra, India",
-     "posted": "2026-12-18",
-     "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281002",
-     "score": 19,
-     "why": [
-      "Credit Analyst"
      ],
      "sponsor": null
     }
@@ -5817,6 +5818,31 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 9
+  },
+  "https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer---MUMBAI_261017833": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 9
+  },
+  "https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Risk-Analyst-I---C09---MUMBAI_261012979": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 23
+  },
+  "https://www.linkedin.com/jobs/view/general-accountant-at-great-values-sourcing-hub-4503629857": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-at-arise-techglobal-4502837957": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/accountant-at-chitravanshm-society-4502837814": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }

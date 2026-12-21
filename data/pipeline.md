@@ -2095,4 +2095,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210818235 | JPMorgan Chase | Investor Relations- Private Equity Group | Mumbai, Maharashtra, India | posted: 2026-12-21
 - [ ] https://www.linkedin.com/jobs/view/capital-markets-services-associate-at-accenture-in-india-4504542886 | Accenture in India | Capital Markets Services Associate | Chennai, Tamil Nadu, India | posted: 2026-12-21 | note: via LinkedIn
 
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer---MUMBAI_261017833 | Citi | Credit Officer - MUMBAI | Mumbai Maharashtra India | posted: 2026-12-21
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Risk-Analyst-I---C09---MUMBAI_261012979 | Citi | Credit Risk Analyst I - C09 - MUMBAI | Mumbai Maharashtra India | posted: 2026-12-21
+- [ ] https://www.linkedin.com/jobs/view/general-accountant-at-great-values-sourcing-hub-4503629857 | Great Values Sourcing Hub | General Accountant | Pudukkottai, Tamil Nadu, India | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-arise-techglobal-4502837957 | Arise TechGlobal | Financial Analyst | Delhi, India | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-chitravanshm-society-4502837814 | Chitravanshm Society | Accountant | Allahabad, Uttar Pradesh, India | posted: 2026-12-21 | note: via LinkedIn
+
 ## Processed
