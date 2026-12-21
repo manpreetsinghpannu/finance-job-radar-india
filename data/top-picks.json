@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:54:24.483Z",
+ "generated_at": "2026-12-21T00:52:55.991Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 275,
+   "matching": 268,
    "picks": [
     {
      "title": "Chartered Accountant – FP&A / Business Finance / Commercial Finance",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 139,
+   "matching": 137,
    "picks": [
     {
      "title": "Credit Risk Analyst",
@@ -90,8 +90,21 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 57,
+   "matching": 58,
    "picks": [
+    {
+     "title": "Equity Research Analyst",
+     "company": "AUTUS Wealth Pvt. Ltd.",
+     "location": "Pune Division, Maharashtra, India",
+     "posted": "2026-12-21",
+     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-4502835631",
+     "score": 28,
+     "why": [
+      "Equity Research",
+      "Research Analyst"
+     ],
+     "sponsor": null
+    },
     {
      "title": "Equity Research Analyst",
      "company": "The Future University",
@@ -104,26 +117,13 @@
       "Research Analyst"
      ],
      "sponsor": null
-    },
-    {
-     "title": "Equity Research Analyst",
-     "company": "Intellectual Capital HR Consulting Pvt. Ltd.",
-     "location": "Mumbai, Maharashtra, India",
-     "posted": "2026-12-15",
-     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-at-intellectual-capital-hr-consulting-pvt-ltd-4500722406",
-     "score": 27,
-     "why": [
-      "Equity Research",
-      "Research Analyst"
-     ],
-     "sponsor": null
     }
    ]
   },
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 85,
+   "matching": 84,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -218,7 +218,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 44,
+   "matching": 43,
    "picks": [
     {
      "title": "Executive-National-Assurance - FAAS -Fund Accounting- Mutual Funds- Mumbai",
@@ -1582,11 +1582,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/fp-a-operations-analyst-at-ge-vernova-4492852484": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://southasiacareers.deloitte.com/job/Bengaluru-T&T-HC-OT-M&A-Consultant-MumbaiDelhi/58902344/": {
    "id": "investment",
@@ -5807,6 +5802,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/equity-research-analyst-4502835631": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 28
+  },
+  "https://www.linkedin.com/jobs/view/accountant-4502827636": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }

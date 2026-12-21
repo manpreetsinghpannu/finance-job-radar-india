@@ -2089,5 +2089,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/quant-analytics-associate-at-jpmorganchase-4504380471 | JPMorganChase | Quant Analytics Associate | Bengaluru, Karnataka, India | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-umeed-investments-ltd-4503633025 | UMEED INVESTMENTS LTD. | Credit Analyst | Gurugram, Haryana, India | posted: 2026-12-20 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-minolta-finance-ltd-4502833422 | MINOLTA FINANCE LTD | Accountant | Mumbai, Maharashtra, India | posted: 2026-12-20 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-4502835631 | AUTUS Wealth Pvt. Ltd. | Equity Research Analyst | Pune Division, Maharashtra, India | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-4502827636 | Lalit developers | Accountant | Mira Bhayandar, Maharashtra, India | posted: 2026-12-20 | note: via LinkedIn
 
 ## Processed
