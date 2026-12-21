@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 21 Dec, 00:52** (UK time) · **1113 open roles** at 564 firms · the radar checks every board about once an hour.
+Updated **Mon 21 Dec, 01:48** (UK time) · **1112 open roles** at 564 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 21 Dec, 00:47** · hourly scan · checked 100 boards · **2 new roles**
+**Mon 21 Dec, 01:40** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-20 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4502827636) | Lalit developers | Mira Bhayandar, Maharashtra, India |
-
-### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-21 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4502835631) | AUTUS Wealth Pvt. Ltd. | Pune Division, Maharashtra, India |
+Nothing new this time. The last scan that found something was **Mon 21 Dec, 00:47** (2: Finance 1 · Equity 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -68,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 21 December
+
+<sub>Nothing new at: 01:40</sub>
 
 <details>
 <summary><b>00:47</b> · hourly scan · <b>2 new</b> → Finance 1 · Equity 1</summary>
@@ -1704,13 +1696,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 02:41, 01:42</sub>
+<sub>Nothing new at: 02:41</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (469)](#finance-fpa-cv-469) · [Credit (263)](#credit-cv-263) · [Equity (82)](#equity-cv-82) · [Investment (140)](#investment-ib--pe-cv-140) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (468)](#finance-fpa-cv-468) · [Credit (263)](#credit-cv-263) · [Equity (82)](#equity-cv-82) · [Investment (140)](#investment-ib--pe-cv-140) · [Consulting (44)](#consulting-cv-44) · [Real Estate (23)](#real-estate-cv-23) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
-### Finance (FP&A) CV: 469
+### Finance (FP&A) CV: 468
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2161,7 +2153,6 @@ Everything matched so far, newest first within each CV: [Finance (469)](#finance
 | 2026-11-12 | [Associate - Treasury Operations, Investments](https://www.linkedin.com/jobs/view/associate-treasury-operations-investments-at-axa-xl-4490359931) | AXA XL | Gurugram, Haryana, India |
 | 2026-11-12 | [Specialist, Financial Planning and Analysis-Hyderabad](https://www.linkedin.com/jobs/view/specialist-financial-planning-and-analysis-hyderabad-at-deloitte-4452754536) | Deloitte | Hyderabad, Telangana, India |
 | 2026-11-12 | [Specialist - Treasury](https://www.linkedin.com/jobs/view/specialist-treasury-at-stonex-group-inc-4466913370) | StoneX Group Inc. | Bengaluru, Karnataka, India |
-| 2026-11-11 | [Corp FP&A - Financial Analyst](https://www.linkedin.com/jobs/view/corp-fp-a-financial-analyst-at-bottomline-4473742637) | Bottomline | Bengaluru, Karnataka, India |
 | 2026-11-11 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-gallagher-mohan-4482054940) | Gallagher & Mohan | Delhi, India |
 | 2026-11-11 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-puma-energy-4471399584) | Puma Energy | Mumbai Metropolitan Region |
 | 2026-11-11 | [Financial Reporting Analyst](https://www.linkedin.com/jobs/view/financial-reporting-analyst-at-ups-4248971796) | UPS | Chennai, Tamil Nadu, India |
@@ -2870,6 +2861,7 @@ Everything matched so far, newest first within each CV: [Finance (469)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 21 Dec, 01:40 | Corp FP&A - Financial Analyst | Bottomline |
 | Mon 21 Dec, 00:50 | FP&A Operations Analyst | GE Vernova |
 | Sun 20 Dec, 21:41 | Personal Accountant | OpenHire |
 | Sun 20 Dec, 21:38 | Quant Research Analyst | Neo Wealth and Asset Management |
@@ -3080,6 +3072,5 @@ Everything matched so far, newest first within each CV: [Finance (469)](#finance
 | Mon 14 Dec, 09:51 | IN_Senior Associate_Investment banking_CFIB_Advisory_Mumbai | PwC India |
 | Mon 14 Dec, 09:44 | Treasury Deposits Application Analyst | Barclays |
 | Mon 14 Dec, 04:45 | Financial Analyst, DCF and Debt Structuring (AI Training, Contract) | Pixelstwo |
-| Mon 14 Dec, 01:44 | Executive - FP&A | Macquarie Group |
 
 </details>
