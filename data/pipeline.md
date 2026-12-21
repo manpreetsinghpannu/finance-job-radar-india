@@ -2133,5 +2133,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30047368 | KPMG India | Consultant - Personal property valuation | Gurgaon, Haryana, India | posted: 2026-12-21
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-and-analysis-executive-at-jobaaj-com-4504010850 | Jobaaj.com | Financial Planning and Analysis Executive | Hyderabad, Telangana, India | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-valuation-analyst-fresher-at-jobaaj-com-4504023447 | Jobaaj.com | Equity Research / Valuation Analyst (Fresher) | Pune City, Maharashtra, India | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/valuation-analyst-at-jobaaj-com-4504013882 | Jobaaj.com | Valuation Analyst | Pune City, Maharashtra, India | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-jobaaj-com-4504035057 | Jobaaj.com | Financial Analyst | Pune City, Maharashtra, India | posted: 2026-12-21 | note: via LinkedIn
 
 ## Processed
