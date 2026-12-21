@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T20:45:56.573Z",
+ "generated_at": "2026-12-21T21:51:10.353Z",
  "order": [
   "finance",
   "credit",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 68,
+   "matching": 69,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -1870,11 +1870,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 6
-  },
-  "https://invesco.wd1.myworkdayjobs.com/ivz/job/Hyderabad-Telangana/Quantitative-Analyst_R-15490": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/Noida-Uttar-Pradesh-India/Analyst-Financial-Advisory-Support_R26_3400": {
    "id": "investment",
@@ -5965,6 +5960,11 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 23
+  },
+  "https://mmc.wd1.myworkdayjobs.com/mmc/job/Gurugram---Horizon/Research-Analyst---Competitive-Intelligence_R_376687-1": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 18
   }
  }
 }

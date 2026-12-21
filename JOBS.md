@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 21 Dec, 20:45** (UK time) · **1143 open roles** at 573 firms · the radar checks every board about once an hour.
+Updated **Mon 21 Dec, 21:51** (UK time) · **1143 open roles** at 574 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 21 Dec, 20:40** · hourly scan · checked 100 boards · **0 new roles**
+**Mon 21 Dec, 21:42** · hourly scan · checked 100 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Mon 21 Dec, 18:42** (4: Finance 1 · Credit 1 · Investment 1 · Fund 1); open it in the scan log below.
+### Equity CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-21 | [Research Analyst - Competitive Intelligence](https://mmc.wd1.myworkdayjobs.com/mmc/job/Gurugram---Horizon/Research-Analyst---Competitive-Intelligence_R_376687-1) | Marsh McLennan | Gurugram - Horizon |
 
 ## Top picks for each CV
 
@@ -28,7 +32,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Credit Risk Analyst I - C09 - MUMBAI](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Risk-Analyst-I---C09---MUMBAI_261012979) · Citi · Mumbai Maharashtra India · posted 2026-12-21
 2. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950) · SMBC Group · Mumbai, Maharashtra, India · posted 2026-12-15
 
-**Equity CV** (68 matching)
+**Equity CV** (69 matching)
 
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-stockinvesta-4502860761) · Stockinvesta · Mumbai, Maharashtra, India · posted 2026-12-21
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4502835631) · AUTUS Wealth Pvt. Ltd. · Pune Division, Maharashtra, India · posted 2026-12-21
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 21 December
+
+<details>
+<summary><b>21:42</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
+
+#### Equity CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-21 | [Research Analyst - Competitive Intelligence](https://mmc.wd1.myworkdayjobs.com/mmc/job/Gurugram---Horizon/Research-Analyst---Competitive-Intelligence_R_376687-1) | Marsh McLennan | Gurugram - Horizon |
+
+</details>
 
 <sub>Nothing new at: 20:40, 20:06, 19:41</sub>
 
@@ -1704,11 +1719,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 21:43</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (474)](#finance-fpa-cv-474) · [Credit (271)](#credit-cv-271) · [Equity (89)](#equity-cv-89) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (46)](#consulting-cv-46) · [Real Estate (24)](#real-estate-cv-24) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (474)](#finance-fpa-cv-474) · [Credit (271)](#credit-cv-271) · [Equity (90)](#equity-cv-90) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (46)](#consulting-cv-46) · [Real Estate (24)](#real-estate-cv-24) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
 
 ### Finance (FP&A) CV: 474
 
@@ -2465,7 +2478,7 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 89
+### Equity CV: 90
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2477,6 +2490,7 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | 2026-12-21 | [Securities Research Analyst - Corporate Banking/Underwriting](https://www.linkedin.com/jobs/view/securities-research-analyst-corporate-banking-underwriting-at-wells-fargo-4504593287) | Wells Fargo | Greater Hyderabad Area |
 | 2026-12-21 | [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-ideatown-investments-4502886395) | IdeaTown Investments | Ahmedabad, Gujarat, India |
 | 2026-12-21 | [Equity Research / Valuation Analyst (Fresher)](https://www.linkedin.com/jobs/view/equity-research-valuation-analyst-fresher-at-jobaaj-com-4504023447) | Jobaaj.com | Pune City, Maharashtra, India |
+| 2026-12-21 | [Research Analyst - Competitive Intelligence](https://mmc.wd1.myworkdayjobs.com/mmc/job/Gurugram---Horizon/Research-Analyst---Competitive-Intelligence_R_376687-1) | Marsh McLennan | Gurugram - Horizon |
 | 2026-12-21 | [Index Data Research Associate](https://www.linkedin.com/jobs/view/index-data-research-associate-at-iss-stoxx-4504579579) | ISS STOXX | Gurgaon, Haryana, India |
 | 2026-12-20 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-the-future-university-4503609464) | The Future University | Chandigarh, Chandigarh, India |
 | 2026-12-20 | [Equity Research Associate](https://www.linkedin.com/jobs/view/equity-research-associate-at-systematix-group-4504506145) | Systematix Group | Mumbai, Maharashtra, India |
@@ -2842,7 +2856,7 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | 2026-11-09 | [Operations Team Member_Capital Market Operation-Fund Accounting_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/274517) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | — | [Associate, Fund Accounting (Public Credit)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Senior-Associate--Fund-Accounting--Public-Credit-_R8303) | Ares Management | Mumbai, India |
 
-### Other (fits no CV closely, may still be worth a look): 46
+### Other (fits no CV closely, may still be worth a look): 45
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2881,7 +2895,6 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | 2026-11-26 | [AO/Quantitative Researcher](https://www.linkedin.com/jobs/view/ao-quantitative-researcher-at-alliancebernstein-4479543214) | AllianceBernstein | Pune Division, Maharashtra, India |
 | 2026-11-26 | [Quantitative Researcher (Model Portfolio Solutions), Multi-Asset Solutions (MASS), Associate](https://www.linkedin.com/jobs/view/quantitative-researcher-model-portfolio-solutions-multi-asset-solutions-mass-associate-at-blackrock-4487743036) | BlackRock | Gurgaon, Haryana, India |
 | — | [Trader](https://careers.nomura.com/Nomura/job/Mumbai-Trader-400076/1452873700/) | Nomura | Mumbai |
-| 2026-11-23 | [Quantitative Analyst](https://invesco.wd1.myworkdayjobs.com/ivz/job/Hyderabad-Telangana/Quantitative-Analyst_R-15490) | Invesco | Hyderabad, Telangana |
 | 2026-11-21 | [Analyst - Pricing Credits - 2271](https://www.linkedin.com/jobs/view/analyst-pricing-credits-2271-at-medline-4418728208) | Medline | Pune Division, Maharashtra, India |
 | 2026-11-20 | [GB/G Portfolio Management Analyst - Indirect Procurement](https://www.linkedin.com/jobs/view/gb-g-portfolio-management-analyst-indirect-procurement-at-basf-4491967270) | BASF | Hyderabad, Telangana, India |
 | 2026-11-16 | [Associate - Product Controller, Investments](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210808758) | JPMorgan Chase | Mumbai, Maharashtra, India |
@@ -2896,10 +2909,11 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>215 roles taken off the list because the firm closed the posting</summary>
+<summary>214 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 21 Dec, 21:42 | Quantitative Analyst | Invesco |
 | Mon 21 Dec, 20:12 | Research Analyst | ConsultupIndia |
 | Mon 21 Dec, 20:10 | Credit Analyst: Working Capital/Term Loan | Oxyzo Financial Services |
 | Mon 21 Dec, 19:44 | Financial Analyst | Innefu Labs |
@@ -3113,7 +3127,5 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | Tue 15 Dec, 01:42 | Risk Analyst | WeCredit |
 | Mon 14 Dec, 23:44 | Investment Banking Analyst | Intellectual Capital HR Consulting Pvt. Ltd. |
 | Mon 14 Dec, 21:51 | D2C Finance Associate (CA/CMA) | GLOBELANCE |
-| Mon 14 Dec, 21:45 | Services Support Associate II-Treasury-Hyderabad | Deloitte |
-| Mon 14 Dec, 20:46 | Investment Banking -Execution | MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED |
 
 </details>
