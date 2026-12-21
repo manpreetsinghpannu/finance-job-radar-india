@@ -2107,4 +2107,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/research-analyst-at-consultupindia-cispl-conzultupindia-services-private-limited-4502845772 | ConsultupIndia (CISPL Conzultupindia Services Private Limited) | Research Analyst | Ahmedabad, Gujarat, India | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/general-accountant-at-great-values-sourcing-hub-4503629857 | Great Values Sourcing Hub | General Accountant | Pudukkottai, Tamil Nadu, India | posted: 2026-12-21 | note: via LinkedIn
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210773697 | JPMorgan Chase | Quant Analytics Associate - Cards | Bengaluru, Karnataka, India | posted: 2026-12-21
+- [ ] https://morganstanley.eightfold.ai/careers?pid=549801632554&domain=morganstanley.com | Morgan Stanley | Equity Research, Analyst – Technology services sector, Research, Mumbai | Mumbai, Maharashtra, India | posted: 2026-12-21
+- [ ] https://www.linkedin.com/jobs/view/finance-management-trainee-at-nazztec-4503646888 | NAZZTEC | Finance Management Trainee | Delhi, India | posted: 2026-12-21 | note: via LinkedIn
+
 ## Processed
