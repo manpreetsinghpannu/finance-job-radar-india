@@ -2114,4 +2114,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPLAssotech-Business-CresterraPlot-22Sec-135-Noida/Specialist---F-A---FP-A-4B_JR10042165 | Genpact | Specialist - F&A - FP&A 4B | 1401-GIPL:Assotech Business Cresterra,Plot 22,Sec 135 Noida | posted: 2026-12-21
 - [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-at-stockinvesta-4502860761 | Stockinvesta | Equity Research Analyst | Mumbai, Maharashtra, India | posted: 2026-12-21 | note: via LinkedIn
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210816591 | JPMorgan Chase | AWM Credit Risk Associate | Mumbai, Maharashtra, India | posted: 2026-12-21
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-4503668419 | Mangal Mudra | Credit Analyst | Bengaluru, Karnataka, India | posted: 2026-12-21 | note: via LinkedIn
+
 ## Processed

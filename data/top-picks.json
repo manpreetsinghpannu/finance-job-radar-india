@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T10:05:10.171Z",
+ "generated_at": "2026-12-21T10:49:43.181Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 142,
+   "matching": 144,
    "picks": [
     {
      "title": "Credit Risk Analyst I - C09 - MUMBAI",
@@ -2198,11 +2198,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 16
-  },
-  "https://www.linkedin.com/jobs/view/private-credit-investment-specialist-at-jpmorganchase-4494480620": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 3
   },
   "https://www.linkedin.com/jobs/view/financial-planning-and-analysis-specialist-at-consolidated-analytics-4484931845": {
    "id": "finance",
@@ -5099,11 +5094,6 @@
    "cv": "Consulting CV",
    "score": 1
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-inspirigence-advisors-4501646795": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
-  },
   "https://www.linkedin.com/jobs/view/financial-analyst-ad-hoc-reporting-mis-at-proteam-solutions-private-limited-4502359029": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5883,6 +5873,16 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 29
+  },
+  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210816591": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 20
+  },
+  "https://www.linkedin.com/jobs/view/credit-analyst-4503668419": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 18
   }
  }
 }
