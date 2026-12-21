@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 21 Dec, 22:45** (UK time) · **1144 open roles** at 574 firms · the radar checks every board about once an hour.
+Updated **Mon 21 Dec, 23:02** (UK time) · **1143 open roles** at 574 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 21 Dec, 22:38** · hourly scan · checked 100 boards · **1 new role**
+**Mon 21 Dec, 22:55** · hourly scan · checked 100 boards · **1 new role**
 
 ### Finance (FP&A) CV: 1
 
@@ -64,7 +64,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Monday 21 December
 
 <details>
-<summary><b>22:38</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+<summary><b>22:55</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
 
 #### Finance (FP&A) CV: 1
 
@@ -1719,20 +1719,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 23:42</sub>
 
-<details>
-<summary><b>22:47</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-14 | [Equity Portfolio Analyst - Equity Research](https://www.linkedin.com/jobs/view/equity-portfolio-analyst-equity-research-at-fidelity-investments-4502245318) | Fidelity Investments | Bengaluru East, Karnataka, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (475)](#finance-fpa-cv-475) · [Credit (271)](#credit-cv-271) · [Equity (90)](#equity-cv-90) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (46)](#consulting-cv-46) · [Real Estate (24)](#real-estate-cv-24) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
+Everything matched so far, newest first within each CV: [Finance (475)](#finance-fpa-cv-475) · [Credit (270)](#credit-cv-270) · [Equity (90)](#equity-cv-90) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (46)](#consulting-cv-46) · [Real Estate (24)](#real-estate-cv-24) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
 
 ### Finance (FP&A) CV: 475
 
@@ -2214,7 +2203,7 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 271
+### Credit CV: 270
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2413,7 +2402,6 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 | 2026-11-22 | [Wholesale Credit Risk EMEA Associate - Technology, Media & Telecoms](https://www.linkedin.com/jobs/view/wholesale-credit-risk-emea-associate-technology-media-telecoms-at-jpmorganchase-4449914663) | JPMorganChase | Mumbai, Maharashtra, India |
 | 2026-11-22 | [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-deloitte-4492331937) | Deloitte | Greater Bengaluru Area |
 | 2026-11-22 | [Operational Risk Analyst](https://www.linkedin.com/jobs/view/operational-risk-analyst-at-idfc-first-bank-4450911046) | IDFC FIRST Bank | Mumbai, Maharashtra, India |
-| 2026-11-22 | [Credit Underwriter - Credit Analysis, Home Loans](https://www.linkedin.com/jobs/view/credit-underwriter-credit-analysis-home-loans-at-acura-solutions-ltd-4493174532) | ACURA SOLUTIONS LTD | Bengaluru, Karnataka, India |
 | 2026-11-21 | [Quality Executive - Retail MFB - Credit - Guduru - Hindur Road - J Grades](https://eofh.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/57627) | Tata Capital | India |
 | 2026-11-21 | [Vendor Risk Analyst](https://www.linkedin.com/jobs/view/vendor-risk-analyst-at-kaufman-rossin-4403196386) | Kaufman Rossin | Bengaluru, Karnataka, India |
 | 2026-11-21 | [Associate - Risk Controls - Market Risk](https://www.linkedin.com/jobs/view/associate-risk-controls-market-risk-at-bnp-paribas-4485372370) | BNP Paribas | Bengaluru, Karnataka, India |
@@ -2925,6 +2913,7 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 21 Dec, 22:56 | Credit Underwriter - Credit Analysis, Home Loans | ACURA SOLUTIONS LTD |
 | Mon 21 Dec, 21:42 | Quantitative Analyst | Invesco |
 | Mon 21 Dec, 20:12 | Research Analyst | ConsultupIndia |
 | Mon 21 Dec, 20:10 | Credit Analyst: Working Capital/Term Loan | Oxyzo Financial Services |

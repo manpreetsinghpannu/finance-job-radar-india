@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:45:44.165Z",
+ "generated_at": "2026-12-21T23:02:48.133Z",
  "order": [
   "finance",
   "credit",
@@ -1695,11 +1695,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/credit-underwriter-credit-analysis-home-loans-at-acura-solutions-ltd-4493174532": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-practicing-talent-business-services-ptbs-4492334982": {
    "id": "finance",
