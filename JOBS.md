@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 21 Dec, 20:13** (UK time) · **1143 open roles** at 573 firms · the radar checks every board about once an hour.
+Updated **Mon 21 Dec, 20:45** (UK time) · **1143 open roles** at 573 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 21 Dec, 20:06** · hourly scan · checked 100 boards · **0 new roles**
+**Mon 21 Dec, 20:40** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Mon 21 Dec, 18:42** (4: Finance 1 · Credit 1 · Investment 1 · Fund 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Monday 21 December
 
-<sub>Nothing new at: 20:06, 19:41</sub>
+<sub>Nothing new at: 20:40, 20:06, 19:41</sub>
 
 <details>
 <summary><b>18:42</b> · hourly scan · <b>4 new</b> → Finance 1 · Credit 1 · Investment 1 · Fund 1</summary>
@@ -1706,17 +1706,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 21:43</sub>
 
-<details>
-<summary><b>20:43</b> · hourly scan · <b>1 new</b> → Consulting 1</summary>
-
-#### Consulting CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| — | [Consultant / Oracle EPM: All / Across Locations / Finance Transformation / Business Finance](https://southasiacareers.deloitte.com/job/Ahmedabad-Consultant-Oracle-EPM-All-Across-Locations-Finance-Transformation-Business-Finance/62342744/) | Deloitte India | Ahmedabad |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (474)](#finance-fpa-cv-474) · [Credit (271)](#credit-cv-271) · [Equity (89)](#equity-cv-89) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (46)](#consulting-cv-46) · [Real Estate (24)](#real-estate-cv-24) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
@@ -2907,7 +2896,7 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>216 roles taken off the list because the firm closed the posting</summary>
+<summary>215 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -3126,6 +3115,5 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | Mon 14 Dec, 21:51 | D2C Finance Associate (CA/CMA) | GLOBELANCE |
 | Mon 14 Dec, 21:45 | Services Support Associate II-Treasury-Hyderabad | Deloitte |
 | Mon 14 Dec, 20:46 | Investment Banking -Execution | MONEYLICIOUS INVESTMENTS AND CONSULTING SERVICES PRIVATE LIMITED |
-| Mon 14 Dec, 20:45 | Corporate & Investment Bank Credit Risk Analyst | JPMorganChase |
 
 </details>
