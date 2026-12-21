@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 21 Dec, 23:02** (UK time) · **1143 open roles** at 574 firms · the radar checks every board about once an hour.
+Updated **Mon 21 Dec, 23:51** (UK time) · **1144 open roles** at 574 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 21 Dec, 22:55** · hourly scan · checked 100 boards · **1 new role**
+**Mon 21 Dec, 23:41** · hourly scan · checked 100 boards · **1 new role**
 
-### Finance (FP&A) CV: 1
+### Credit CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-21 | [Associate Treasury Specialist](https://www.linkedin.com/jobs/view/associate-treasury-specialist-at-dow-4503128555) | Dow | Navi Mumbai, Maharashtra, India |
+| 2026-12-21 | [Credit Portfolio Analytics - Existing Customer Management - Analyst II](https://www.linkedin.com/jobs/view/credit-portfolio-analytics-existing-customer-management-analyst-ii-at-citi-4504077676) | Citi | Bengaluru, Karnataka, India |
 
 ## Top picks for each CV
 
@@ -27,12 +27,12 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) · S N & Co. · Mumbai, Maharashtra, India · posted 2026-12-14
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-johnson-matthey-4502018251) · Johnson Matthey · Bawal, Haryana, India · posted 2026-12-17
 
-**Credit CV** (150 matching)
+**Credit CV** (151 matching)
 
 1. [Credit Risk Analyst I - C09 - MUMBAI](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Risk-Analyst-I---C09---MUMBAI_261012979) · Citi · Mumbai Maharashtra India · posted 2026-12-21
 2. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950) · SMBC Group · Mumbai, Maharashtra, India · posted 2026-12-15
 
-**Equity CV** (69 matching)
+**Equity CV** (70 matching)
 
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-stockinvesta-4502860761) · Stockinvesta · Mumbai, Maharashtra, India · posted 2026-12-21
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4502835631) · AUTUS Wealth Pvt. Ltd. · Pune Division, Maharashtra, India · posted 2026-12-21
@@ -52,7 +52,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Consultant - Personal property valuation](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30047368) · KPMG India · Gurgaon, Haryana, India · posted 2026-12-21
 2. [Real Estate Portfolio Analyst](https://www.linkedin.com/jobs/view/real-estate-portfolio-analyst-at-medline-4500392840) · Medline · Pune Division, Maharashtra, India · posted 2026-12-15
 
-**Fund CV (written for India; tweak the header for UK roles)** (45 matching)
+**Fund CV (written for India; tweak the header for UK roles)** (46 matching)
 
 1. [Fund Accounting &/or Reporting Analyst, AS](https://www.linkedin.com/jobs/view/fund-accounting-or-reporting-analyst-as-at-deutsche-bank-4504866310) · Deutsche Bank · Mumbai, Maharashtra, India · posted 2026-12-21
 2. [Executive-National-Assurance - FAAS -Fund Accounting- Mutual Funds- Mumbai](https://www.linkedin.com/jobs/view/executive-national-assurance-faas-fund-accounting-mutual-funds-mumbai-at-ey-4493817226) · EY · Bengaluru, Karnataka, India · posted 2026-12-17
@@ -62,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 21 December
+
+<details>
+<summary><b>23:41</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-21 | [Credit Portfolio Analytics - Existing Customer Management - Analyst II](https://www.linkedin.com/jobs/view/credit-portfolio-analytics-existing-customer-management-analyst-ii-at-citi-4504077676) | Citi | Bengaluru, Karnataka, India |
+
+</details>
 
 <details>
 <summary><b>22:55</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1715,13 +1726,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 00:43</sub>
 
-### Monday 14 December
-
-<sub>Nothing new at: 23:42</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (475)](#finance-fpa-cv-475) · [Credit (270)](#credit-cv-270) · [Equity (90)](#equity-cv-90) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (46)](#consulting-cv-46) · [Real Estate (24)](#real-estate-cv-24) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
+Everything matched so far, newest first within each CV: [Finance (475)](#finance-fpa-cv-475) · [Credit (271)](#credit-cv-271) · [Equity (90)](#equity-cv-90) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (46)](#consulting-cv-46) · [Real Estate (24)](#real-estate-cv-24) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
 
 ### Finance (FP&A) CV: 475
 
@@ -2203,7 +2210,7 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 270
+### Credit CV: 271
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2213,6 +2220,7 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 | 2026-12-21 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-4503668419) | Mangal Mudra | Bengaluru, Karnataka, India |
 | 2026-12-21 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-corteva-agriscience-4502870679) | Corteva Agriscience | Hyderabad, Telangana, India |
 | 2026-12-21 | [Credit Analyst: CA Freshers - Immediate Joiners](https://www.linkedin.com/jobs/view/credit-analyst-ca-freshers-immediate-joiners-at-oxyzo-financial-services-4504045011) | Oxyzo Financial Services | Bengaluru, Karnataka, India |
+| 2026-12-21 | [Credit Portfolio Analytics - Existing Customer Management - Analyst II](https://www.linkedin.com/jobs/view/credit-portfolio-analytics-existing-customer-management-analyst-ii-at-citi-4504077676) | Citi | Bengaluru, Karnataka, India |
 | 2026-12-21 | [Murex MLC/Credit Risk Consultant](https://www.linkedin.com/jobs/view/murex-mlc-credit-risk-consultant-at-luxoft-india-4430946321) | Luxoft India | Bengaluru, Karnataka, India |
 | 2026-12-21 | [Financial Credit Risk Modeler](https://www.linkedin.com/jobs/view/financial-credit-risk-modeler-at-onemagnify-4502893103) | OneMagnify | Greater Chennai Area |
 | 2026-12-21 | [Digital Forensics & Insider Risk Analyst](https://shell.wd3.myworkdayjobs.com/shellcareers/job/Bangalore-RMZ-ECO-WORLD/Digital-Forensics---Insider-Risk-Analyst_R212326) | Shell | Bangalore RMZ-ECO WORLD |
@@ -3126,6 +3134,5 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 | Tue 15 Dec, 02:43 | Pricing Analyst-4 | Target India |
 | Tue 15 Dec, 01:45 | Risk Analyst | Whipl |
 | Tue 15 Dec, 01:42 | Risk Analyst | WeCredit |
-| Mon 14 Dec, 23:44 | Investment Banking Analyst | Intellectual Capital HR Consulting Pvt. Ltd. |
 
 </details>

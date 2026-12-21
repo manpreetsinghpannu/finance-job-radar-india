@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T23:02:48.133Z",
+ "generated_at": "2026-12-21T23:51:38.469Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 150,
+   "matching": 151,
    "picks": [
     {
      "title": "Credit Risk Analyst I - C09 - MUMBAI",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 69,
+   "matching": 70,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -220,7 +220,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 45,
+   "matching": 46,
    "picks": [
     {
      "title": "Fund Accounting &/or Reporting Analyst, AS",
@@ -5965,6 +5965,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
+  },
+  "https://www.linkedin.com/jobs/view/credit-portfolio-analytics-existing-customer-management-analyst-ii-at-citi-4504077676": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 18
   }
  }
 }
