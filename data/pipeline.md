@@ -2167,5 +2167,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-analyst-unity-venture-studio-at-favcy-venture-builders-4504427376 | Favcy Venture Builders | Investment Analyst - Unity Venture Studio | Delhi, India | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-at-24-ventures-4488685069 | 24 Ventures | Equity Research Analyst | Greater Bengaluru Area | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-%E2%80%93-fundraising-at-discovr-ai-4503174205 | Discovr AI | Investment Banking Associate – Fundraising | Mumbai, Maharashtra, India | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-ii-investments-t500-31698-at-ansr-4505168562 | ANSR | Financial Analyst II-Investments [T500-31698] | Bengaluru, Karnataka, India | posted: 2026-12-22 | note: via LinkedIn
 
 ## Processed

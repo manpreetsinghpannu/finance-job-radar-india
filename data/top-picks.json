@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T09:48:24.109Z",
+ "generated_at": "2026-12-22T10:05:58.225Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 270,
+   "matching": 271,
    "picks": [
     {
      "title": "Financial Planning Analyst (FP&A)",
@@ -5965,6 +5965,11 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-ii-investments-t500-31698-at-ansr-4505168562": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }
