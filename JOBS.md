@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 22 Dec, 10:05** (UK time) · **1144 open roles** at 577 firms · the radar checks every board about once an hour.
+Updated **Tue 22 Dec, 10:46** (UK time) · **1143 open roles** at 577 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 22 Dec, 09:58** · hourly scan · checked 100 boards · **1 new role**
+**Tue 22 Dec, 10:38** · hourly scan · checked 100 boards · **1 new role**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-22 | [Financial Analyst II-Investments [T500-31698]](https://www.linkedin.com/jobs/view/financial-analyst-ii-investments-t500-31698-at-ansr-4505168562) | ANSR | Bengaluru, Karnataka, India |
+| 2026-12-22 | [Treasury Solutions Specialist [T500-31697]](https://www.linkedin.com/jobs/view/treasury-solutions-specialist-t500-31697-at-adm-4505168548) | ADM | Bengaluru, Karnataka, India |
 
 ## Top picks for each CV
 
@@ -63,7 +63,16 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Tuesday 22 December
 
-<sub>Nothing new at: 09:40</sub>
+<details>
+<summary><b>10:38</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-22 | [Treasury Solutions Specialist [T500-31697]](https://www.linkedin.com/jobs/view/treasury-solutions-specialist-t500-31697-at-adm-4505168548) | ADM | Bengaluru, Karnataka, India |
+
+</details>
 
 <details>
 <summary><b>09:58</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -428,7 +437,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>08:41</b> · hourly scan · <b>3 new</b> → Equity 1 · Other 2</summary>
+<summary><b>08:41</b> · hourly scan · <b>2 new</b> → Equity 1 · Other 1</summary>
 
 #### Equity CV: 1
 
@@ -436,12 +445,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|
 | 2026-12-21 | [Equity Research, Analyst – Technology services sector, Research, Mumbai](https://morganstanley.eightfold.ai/careers?pid=549801632554&domain=morganstanley.com) | Morgan Stanley | Mumbai, Maharashtra, India |
 
-#### Other (fits no CV closely, may still be worth a look): 2
+#### Other (fits no CV closely, may still be worth a look): 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-21 | [Quant Analytics Associate - Cards](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210773697) | JPMorgan Chase | Bengaluru, Karnataka, India |
-| 2026-12-21 | [Finance Management Trainee](https://www.linkedin.com/jobs/view/finance-management-trainee-at-nazztec-4503646888) | NAZZTEC | Delhi, India |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1698,11 +1708,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 10:42</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (478)](#finance-fpa-cv-478) · [Credit (265)](#credit-cv-265) · [Equity (94)](#equity-cv-94) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
+Everything matched so far, newest first within each CV: [Finance (478)](#finance-fpa-cv-478) · [Credit (265)](#credit-cv-265) · [Equity (94)](#equity-cv-94) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
 ### Finance (FP&A) CV: 478
 
@@ -1713,6 +1721,7 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | 2026-12-22 | [Financial Analyst II-Investments [T500-31698]](https://www.linkedin.com/jobs/view/financial-analyst-ii-investments-t500-31698-at-ansr-4505168562) | ANSR | Bengaluru, Karnataka, India |
 | 2026-12-22 | [Treasury Executive – Banking & Cash Operations](https://www.linkedin.com/jobs/view/treasury-executive-%E2%80%93-banking-cash-operations-at-p3s-ventures-pvt-ltd-4504414580) | P3S Ventures Pvt. Ltd. | Gurugram, Haryana, India |
 | 2026-12-22 | [SME- ERP Treasury/R2R](https://www.linkedin.com/jobs/view/sme-erp-treasury-r2r-at-elanco-4503152711) | Elanco | Bengaluru, Karnataka, India |
+| 2026-12-22 | [Treasury Solutions Specialist [T500-31697]](https://www.linkedin.com/jobs/view/treasury-solutions-specialist-t500-31697-at-adm-4505168548) | ADM | Bengaluru, Karnataka, India |
 | 2026-12-21 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-michael-page-4504048168) | Michael Page | Navi Mumbai, Maharashtra, India |
 | 2026-12-21 | [FP&A - Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-sun-pharma-4503108811) | SUN PHARMA | Mumbai Metropolitan Region |
 | 2026-12-21 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-arise-techglobal-4502837957) | Arise TechGlobal | Delhi, India |
@@ -1862,7 +1871,6 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | 2026-12-09 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-pickyourtrail-4499314608) | Pickyourtrail | Chennai, Tamil Nadu, India |
 | 2026-12-09 | [Analyst II, Plant Finance, EPDM Global SCF FP&A](https://www.linkedin.com/jobs/view/analyst-ii-plant-finance-epdm-global-scf-fp-a-at-kraft-heinz-4499334810) | Kraft Heinz | Bengaluru East, Karnataka, India |
 | 2026-12-09 | [Analyst II, FP&A](https://www.linkedin.com/jobs/view/analyst-ii-fp-a-at-invesco-4500276184) | Invesco | Hyderabad, Telangana, India |
-| 2026-12-09 | [Financial Analyst II-Investments [T500-31414]](https://www.linkedin.com/jobs/view/financial-analyst-ii-investments-t500-31414-at-ansr-4500269707) | ANSR | Bengaluru, Karnataka, India |
 | 2026-12-09 | [Manufacturing Finance Analyst](https://www.linkedin.com/jobs/view/manufacturing-finance-analyst-at-ge-vernova-4499342524) | GE Vernova | Greater Vadodara Area |
 | 2026-12-09 | [Project Financial Analyst 1](https://www.linkedin.com/jobs/view/project-financial-analyst-1-at-iqvia-4499380892) | IQVIA | Kochi, Kerala, India |
 | 2026-12-09 | [Executive - Treasury](https://www.linkedin.com/jobs/view/executive-treasury-at-larsen-toubro-4500246796) | Larsen & Toubro | Chennai, Tamil Nadu, India |
@@ -2838,13 +2846,12 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | 2026-11-09 | [Operations Team Member_Capital Market Operation-Fund Accounting_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/274517) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | — | [Associate, Fund Accounting (Public Credit)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Senior-Associate--Fund-Accounting--Public-Credit-_R8303) | Ares Management | Mumbai, India |
 
-### Other (fits no CV closely, may still be worth a look): 45
+### Other (fits no CV closely, may still be worth a look): 44
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-21 | [Portfolio Management & Securitisation Expert](https://www.linkedin.com/jobs/view/portfolio-management-securitisation-expert-mumbai-at-capgemini-4504573133) | Capgemini | Mumbai |
 | 2026-12-21 | [Quant Analytics Associate - Cards](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210773697) | JPMorgan Chase | Bengaluru, Karnataka, India |
-| 2026-12-21 | [Finance Management Trainee](https://www.linkedin.com/jobs/view/finance-management-trainee-at-nazztec-4503646888) | NAZZTEC | Delhi, India |
 | 2026-12-19 | [Quant Analytics Associate](https://www.linkedin.com/jobs/view/quant-analytics-associate-at-jpmorganchase-4504380471) | JPMorganChase | Bengaluru, Karnataka, India |
 | 2026-12-18 | [Hiring for Assistamt Manger - Portfolio Management Formulation](https://www.linkedin.com/jobs/view/hiring-for-assistamt-manger-portfolio-management-formulation-at-hetero-4502512026) | Hetero | Hyderabad, Telangana, India |
 | 2026-12-16 | [Trader-Fixed Income & Derivatives](https://careers.idfcfirst.bank.in/global/en/job/P-238730/Trader-Fixed-Income-Derivatives) | IDFC FIRST Bank | Mumbai, Maharashtra, India |
@@ -2891,10 +2898,12 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>217 roles taken off the list because the firm closed the posting</summary>
+<summary>219 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 22 Dec, 10:44 | Finance Management Trainee | NAZZTEC |
+| Tue 22 Dec, 10:39 | Financial Analyst II-Investments [T500-31414] | ANSR |
 | Tue 22 Dec, 08:43 | Valuation Analyst | Citrin Cooperman India LLP |
 | Tue 22 Dec, 08:42 | Credit Analyst-MM_SUPPORT SERVICES_0140_2618_1066872 | Kotak Mahindra Bank |
 | Tue 22 Dec, 08:41 | Plant Accountant | Exide Industries Limited |

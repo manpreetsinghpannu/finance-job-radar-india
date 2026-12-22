@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T10:05:58.225Z",
+ "generated_at": "2026-12-22T10:46:35.932Z",
  "order": [
   "finance",
   "credit",
@@ -4076,11 +4076,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-ii-investments-t500-31414-at-ansr-4500269707": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/manufacturing-finance-analyst-at-ge-vernova-4499342524": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5716,11 +5711,6 @@
    "cv": "Equity CV",
    "score": 19
   },
-  "https://www.linkedin.com/jobs/view/finance-management-trainee-at-nazztec-4503646888": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPLAssotech-Business-CresterraPlot-22Sec-135-Noida/Specialist---F-A---FP-A-4B_JR10042165": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5970,6 +5960,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/treasury-solutions-specialist-t500-31697-at-adm-4505168548": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 2
   }
  }
 }
