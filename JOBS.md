@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 22 Dec, 14:46** (UK time) · **1148 open roles** at 576 firms · the radar checks every board about once an hour.
+Updated **Tue 22 Dec, 15:45** (UK time) · **1148 open roles** at 576 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 22 Dec, 14:40** · hourly scan · checked 100 boards · **1 new role**
+**Tue 22 Dec, 15:40** · hourly scan · checked 100 boards · **0 new roles**
 
-### Real Estate CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-22 | [Asset Management - Request for Proposal - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210815101) | JPMorgan Chase | Mumbai, Maharashtra, India |
+Nothing new this time. The last scan that found something was **Tue 22 Dec, 14:40** (1: Real Estate 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 22 December
+
+<sub>Nothing new at: 15:40</sub>
 
 <details>
 <summary><b>14:40</b> · hourly scan · <b>1 new</b> → Real Estate 1</summary>
@@ -1643,8 +1641,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 15:41</sub>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (478)](#finance-fpa-cv-478) · [Credit (268)](#credit-cv-268) · [Equity (95)](#equity-cv-95) · [Investment (143)](#investment-ib--pe-cv-143) · [Consulting (45)](#consulting-cv-45) · [Real Estate (25)](#real-estate-cv-25) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
@@ -2840,7 +2836,7 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>220 roles taken off the list because the firm closed the posting</summary>
+<summary>219 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -3063,6 +3059,5 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | Tue 15 Dec, 17:43 | Sector Analyst, India Equity Research [Industrials, Metals and Energy] | Third Bridge Group |
 | Tue 15 Dec, 17:08 | Analyst - Wholesale Credit Sanctioning - LevFin | Barclays |
 | Tue 15 Dec, 15:49 | Equity Research Analyst | DARKHORSESTOCKS |
-| Tue 15 Dec, 14:47 | FP&A Analyst | Alstom |
 
 </details>
