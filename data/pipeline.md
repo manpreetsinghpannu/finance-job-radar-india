@@ -2184,5 +2184,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-specialist-at-xometry-4504462952 | Xometry | Credit Specialist | Bengaluru, Karnataka, India | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/strategic-finance-associate-at-refold-ai-4505426263 | Refold AI | Strategic Finance Associate | Bengaluru, Karnataka, India | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-rtx-4505436179 | RTX | Financial Analyst | Bengaluru, Karnataka, India | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-%E2%80%93-investment-operations-fixed-income-equity-4503500190 | Gland Family Office | Junior – Investment Operations (Fixed Income & Equity) | Hyderabad, Telangana, India | posted: 2026-12-22 | note: via LinkedIn
 
 ## Processed
