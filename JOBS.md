@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 22 Dec, 05:49** (UK time) · **1143 open roles** at 575 firms · the radar checks every board about once an hour.
+Updated **Tue 22 Dec, 06:46** (UK time) · **1146 open roles** at 577 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,28 +10,24 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 22 Dec, 05:41** · hourly scan · checked 100 boards · **2 new roles**
+**Tue 22 Dec, 06:39** · hourly scan · checked 100 boards · **3 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-22 | [Treasury Executive – Banking & Cash Operations](https://www.linkedin.com/jobs/view/treasury-executive-%E2%80%93-banking-cash-operations-at-p3s-ventures-pvt-ltd-4504414580) | P3S Ventures Pvt. Ltd. | Gurugram, Haryana, India |
-
-### Equity CV: 1
+### Finance (FP&A) CV: 3
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-22 | [Investment Research Associate](https://www.linkedin.com/jobs/view/investment-research-associate-at-assetz-premier-wealth-advisory-pvt-ltd-4504419419) | AssetZ Premier Wealth Advisory Pvt Ltd | Chennai, Tamil Nadu, India |
+| 2026-12-22 | [Financial Planning Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696) | EduRun Group | Noida, Uttar Pradesh, India |
+| 2026-12-22 | [Associate Financial Analyst - fCOE](https://www.linkedin.com/jobs/view/associate-financial-analyst-fcoe-at-flex-4504425417) | Flex | Chennai, Tamil Nadu, India |
+| 2026-12-22 | [SME- ERP Treasury/R2R](https://www.linkedin.com/jobs/view/sme-erp-treasury-r2r-at-elanco-4503152711) | Elanco | Bengaluru, Karnataka, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (267 matching)
+**Finance (FP&A) CV** (270 matching)
 
-1. [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) · S N & Co. · Mumbai, Maharashtra, India · posted 2026-12-14
-2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-johnson-matthey-4502018251) · Johnson Matthey · Bawal, Haryana, India · posted 2026-12-17
+1. [Financial Planning Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696) · EduRun Group · Noida, Uttar Pradesh, India · posted 2026-12-22
+2. [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) · S N & Co. · Mumbai, Maharashtra, India · posted 2026-12-14
 
 **Credit CV** (147 matching)
 
@@ -68,6 +64,19 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 22 December
+
+<details>
+<summary><b>06:39</b> · hourly scan · <b>3 new</b> → Finance 3</summary>
+
+#### Finance (FP&A) CV: 3
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-22 | [Financial Planning Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696) | EduRun Group | Noida, Uttar Pradesh, India |
+| 2026-12-22 | [Associate Financial Analyst - fCOE](https://www.linkedin.com/jobs/view/associate-financial-analyst-fcoe-at-flex-4504425417) | Flex | Chennai, Tamil Nadu, India |
+| 2026-12-22 | [SME- ERP Treasury/R2R](https://www.linkedin.com/jobs/view/sme-erp-treasury-r2r-at-elanco-4503152711) | Elanco | Bengaluru, Karnataka, India |
+
+</details>
 
 <details>
 <summary><b>05:41</b> · hourly scan · <b>2 new</b> → Finance 1 · Equity 1</summary>
@@ -1720,41 +1729,18 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>06:43</b> · hourly scan · <b>4 new</b> → Finance 2 · Credit 1 · Investment 1</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-15 | [Financial Analyst 4](https://www.linkedin.com/jobs/view/financial-analyst-4-at-oracle-4500379327) | Oracle | Bengaluru, Karnataka, India |
-| 2026-12-15 | [Treasury Services End-to-End Implementation Specialist](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210816622) | JPMorgan Chase | Bengaluru, Karnataka, India |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-15 | [Private Credit Fund Services](https://www.linkedin.com/jobs/view/private-credit-fund-services-at-macquarie-group-4500377382) | Macquarie Group | Gurugram, Haryana, India |
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-15 | [Corporate Finance Specialist](https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-altkred-4500361919) | AltKred | Kolkata, West Bengal, India |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (475)](#finance-fpa-cv-475) · [Credit (269)](#credit-cv-269) · [Equity (92)](#equity-cv-92) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
+Everything matched so far, newest first within each CV: [Finance (478)](#finance-fpa-cv-478) · [Credit (269)](#credit-cv-269) · [Equity (92)](#equity-cv-92) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
 
-### Finance (FP&A) CV: 475
+### Finance (FP&A) CV: 478
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-22 | [Financial Planning Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696) | EduRun Group | Noida, Uttar Pradesh, India |
+| 2026-12-22 | [Associate Financial Analyst - fCOE](https://www.linkedin.com/jobs/view/associate-financial-analyst-fcoe-at-flex-4504425417) | Flex | Chennai, Tamil Nadu, India |
 | 2026-12-22 | [Treasury Executive – Banking & Cash Operations](https://www.linkedin.com/jobs/view/treasury-executive-%E2%80%93-banking-cash-operations-at-p3s-ventures-pvt-ltd-4504414580) | P3S Ventures Pvt. Ltd. | Gurugram, Haryana, India |
+| 2026-12-22 | [SME- ERP Treasury/R2R](https://www.linkedin.com/jobs/view/sme-erp-treasury-r2r-at-elanco-4503152711) | Elanco | Bengaluru, Karnataka, India |
 | 2026-12-21 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-michael-page-4504048168) | Michael Page | Navi Mumbai, Maharashtra, India |
 | 2026-12-21 | [FP&A - Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-sun-pharma-4503108811) | SUN PHARMA | Mumbai Metropolitan Region |
 | 2026-12-21 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-arise-techglobal-4502837957) | Arise TechGlobal | Delhi, India |

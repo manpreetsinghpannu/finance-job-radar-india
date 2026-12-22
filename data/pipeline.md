@@ -2161,5 +2161,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/research-analyst-broker-price-opinion-at-instant-bpo-4504416196 | INSTANT BPO | Research analyst broker price opinion | Kanyakumari, Tamil Nadu, India | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-research-associate-at-assetz-premier-wealth-advisory-pvt-ltd-4504419419 | AssetZ Premier Wealth Advisory Pvt Ltd | Investment Research Associate | Chennai, Tamil Nadu, India | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-executive-%E2%80%93-banking-cash-operations-at-p3s-ventures-pvt-ltd-4504414580 | P3S Ventures Pvt. Ltd. | Treasury Executive – Banking & Cash Operations | Gurugram, Haryana, India | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696 | EduRun Group | Financial Planning Analyst (FP&A) | Noida, Uttar Pradesh, India | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-financial-analyst-fcoe-at-flex-4504425417 | Flex | Associate Financial Analyst - fCOE | Chennai, Tamil Nadu, India | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/sme-erp-treasury-r2r-at-elanco-4503152711 | Elanco | SME- ERP Treasury/R2R | Bengaluru, Karnataka, India | posted: 2026-12-22 | note: via LinkedIn
 
 ## Processed
