@@ -2185,5 +2185,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/strategic-finance-associate-at-refold-ai-4505426263 | Refold AI | Strategic Finance Associate | Bengaluru, Karnataka, India | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-rtx-4505436179 | RTX | Financial Analyst | Bengaluru, Karnataka, India | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/junior-%E2%80%93-investment-operations-fixed-income-equity-4503500190 | Gland Family Office | Junior – Investment Operations (Fixed Income & Equity) | Hyderabad, Telangana, India | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/research-analyst-mba-finance-1-3-yrs-at-brose-group-4503549353 | Brose Group | Research Analyst (MBA Finance, 1-3 Yrs) | Pune Division, Maharashtra, India | posted: 2026-12-22 | note: via LinkedIn
 
 ## Processed

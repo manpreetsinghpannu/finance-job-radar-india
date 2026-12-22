@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T21:50:31.955Z",
+ "generated_at": "2026-12-22T22:43:09.053Z",
  "order": [
   "finance",
   "credit",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 72,
+   "matching": 73,
    "picks": [
     {
      "title": "Equity Research Analyst (Fresher)",
@@ -1750,11 +1750,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/accountant-4493197614": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://careers.ey.com/ey/job/Mumbai-Industrial-Trainee-SaT-National-SaT-TCF-Valuation-Mumbai-MH-400028/1420901233/": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -2154,11 +2149,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/fp-a-junior-analyst-at-hempel-a-s-4485065055": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/credit-risk-underwriter-at-fiserv-4494913103": {
    "id": "credit",
@@ -5958,6 +5948,11 @@
   "https://www.linkedin.com/jobs/view/junior-%E2%80%93-investment-operations-fixed-income-equity-4503500190": {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/research-analyst-mba-finance-1-3-yrs-at-brose-group-4503549353": {
+   "id": "equity",
+   "cv": "Equity CV",
    "score": 18
   }
  }
