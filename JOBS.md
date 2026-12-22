@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 22 Dec, 17:48** (UK time) · **1149 open roles** at 578 firms · the radar checks every board about once an hour.
+Updated **Tue 22 Dec, 18:49** (UK time) · **1146 open roles** at 575 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,24 +10,20 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 22 Dec, 17:40** · hourly scan · checked 100 boards · **1 new role**
+**Tue 22 Dec, 18:41** · hourly scan · checked 100 boards · **0 new roles**
 
-### Fund CV (written for India; tweak the header for UK roles): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-22 | [Junior – Investment Operations (Fixed Income & Equity)](https://www.linkedin.com/jobs/view/junior-%E2%80%93-investment-operations-fixed-income-equity-4503500190) | Gland Family Office | Hyderabad, Telangana, India |
+Nothing new this time. The last scan that found something was **Tue 22 Dec, 17:40** (1: Fund 1); open it in the scan log below.
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (273 matching)
+**Finance (FP&A) CV** (272 matching)
 
 1. [Financial Planning Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696) · EduRun Group · Noida, Uttar Pradesh, India · posted 2026-12-22
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-johnson-matthey-4502018251) · Johnson Matthey · Bawal, Haryana, India · posted 2026-12-17
 
-**Credit CV** (148 matching)
+**Credit CV** (147 matching)
 
 1. [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) · Risk Resources · Hyderabad, Telangana, India · posted 2026-12-22
 2. [Credit Risk Analyst I - C09 - MUMBAI](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Risk-Analyst-I---C09---MUMBAI_261012979) · Citi · Mumbai Maharashtra India · posted 2026-12-21
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 22 December
+
+<sub>Nothing new at: 18:41</sub>
 
 <details>
 <summary><b>17:40</b> · hourly scan · <b>1 new</b> → Fund 1</summary>
@@ -380,14 +378,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>16:41</b> · hourly scan · <b>5 new</b> → Finance 2 · Credit 2 · Fund 1</summary>
+<summary><b>16:41</b> · hourly scan · <b>4 new</b> → Finance 1 · Credit 2 · Fund 1</summary>
 
-#### Finance (FP&A) CV: 2
+#### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-21 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-cushman-wakefield-4504035633) | Cushman & Wakefield | Gurugram, Haryana, India |
-| 2026-12-21 | [Financial Analyst - Voice & Non-Voice](https://www.linkedin.com/jobs/view/financial-analyst-voice-non-voice-at-kriya-digital-studio-4502891130) | Kriya Digital Studio | Gurugram, Haryana, India |
 
 #### Credit CV: 2
 
@@ -401,6 +398,8 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-21 | [Fund Accounting, Aladdin Data, Associate](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Bengaluru-India/Fund-Accounting--Aladdin-Data--Associate_R267483) | BlackRock | Bengaluru, India |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1636,22 +1635,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 21:38, 20:44, 19:40</sub>
 
-<details>
-<summary><b>18:41</b> · hourly scan · <b>1 new</b> → Fund 1</summary>
-
-#### Fund CV (written for India; tweak the header for UK roles): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| — | [Associate/ Analyst, Fund Accounting](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Analyst--Fund-Accounting_R8846) | Ares Management | Mumbai, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (479)](#finance-fpa-cv-479) · [Credit (268)](#credit-cv-268) · [Equity (95)](#equity-cv-95) · [Investment (143)](#investment-ib--pe-cv-143) · [Consulting (45)](#consulting-cv-45) · [Real Estate (25)](#real-estate-cv-25) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (478)](#finance-fpa-cv-478) · [Credit (267)](#credit-cv-267) · [Equity (94)](#equity-cv-94) · [Investment (143)](#investment-ib--pe-cv-143) · [Consulting (45)](#consulting-cv-45) · [Real Estate (25)](#real-estate-cv-25) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
-### Finance (FP&A) CV: 479
+### Finance (FP&A) CV: 478
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1673,7 +1661,6 @@ Everything matched so far, newest first within each CV: [Finance (479)](#finance
 | 2026-12-21 | [Financial Planning and Analysis Executive](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-executive-at-jobaaj-com-4504010850) | Jobaaj.com | Hyderabad, Telangana, India |
 | 2026-12-21 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-jobaaj-com-4504035057) | Jobaaj.com | Pune City, Maharashtra, India |
 | 2026-12-21 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-cushman-wakefield-4504035633) | Cushman & Wakefield | Gurugram, Haryana, India |
-| 2026-12-21 | [Financial Analyst - Voice & Non-Voice](https://www.linkedin.com/jobs/view/financial-analyst-voice-non-voice-at-kriya-digital-studio-4502891130) | Kriya Digital Studio | Gurugram, Haryana, India |
 | 2026-12-21 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-johnson-matthey-4483451025) | Johnson Matthey | Bawal, Haryana, India |
 | 2026-12-21 | [Financial Reporting Analyst](https://www.linkedin.com/jobs/view/financial-reporting-analyst-at-drip-capital-4504593165) | Drip Capital | Mumbai, Maharashtra, India |
 | 2026-12-21 | [Treasury Executive](https://www.linkedin.com/jobs/view/treasury-executive-at-confidential-4502889458) | Confidential | Bengaluru, Karnataka, India |
@@ -2135,7 +2122,7 @@ Everything matched so far, newest first within each CV: [Finance (479)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 268
+### Credit CV: 267
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2249,7 +2236,6 @@ Everything matched so far, newest first within each CV: [Finance (479)](#finance
 | 2026-12-07 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-wtw-4499271960) | WTW | Mumbai Metropolitan Region |
 | 2026-12-07 | [Analyst - Credit Underwriting](https://www.linkedin.com/jobs/view/analyst-credit-underwriting-at-blucognition-4499219580) | bluCognition | Pune City, Maharashtra, India |
 | 2026-12-07 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-axa-xl-4499240647) | AXA XL | Gurugram, Haryana, India |
-| 2026-12-07 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-people-at-turno-4496476171) | People at Turno | Bengaluru, Karnataka, India |
 | 2026-12-07 | [Credit & Collections Analyst 1-Fin](https://www.linkedin.com/jobs/view/credit-collections-analyst-1-fin-at-oracle-4496805125) | Oracle | Bengaluru, Karnataka, India |
 | 2026-12-07 | [Securities Research Associate - Corporate Banking - Shift timings 4 PM to 2 AM](https://www.linkedin.com/jobs/view/securities-research-associate-corporate-banking-shift-timings-4-pm-to-2-am-at-wells-fargo-4499253107) | Wells Fargo | Greater Hyderabad Area |
 | 2026-12-07 | [Specialist, Credit](https://www.linkedin.com/jobs/view/specialist-credit-at-first-abu-dhabi-bank-fab-4496465091) | First Abu Dhabi Bank | Mumbai Metropolitan Region |
@@ -2408,7 +2394,7 @@ Everything matched so far, newest first within each CV: [Finance (479)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 95
+### Equity CV: 94
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2487,7 +2473,6 @@ Everything matched so far, newest first within each CV: [Finance (479)](#finance
 | 2026-11-24 | [Equity Index Quant Research Specialist](https://www.linkedin.com/jobs/view/equity-index-quant-research-specialist-at-msci-inc-4476021681) | MSCI Inc. | Mumbai Metropolitan Region |
 | 2026-11-23 | [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-cokaco-4492622264) | CoKaCo | Mumbai, Maharashtra, India |
 | 2026-11-23 | [Equity Research (Banking & Insurance Sector)](https://www.linkedin.com/jobs/view/equity-research-banking-insurance-sector-at-acuity-analytics-4492613641) | Acuity Analytics | Bengaluru, Karnataka, India |
-| 2026-11-22 | [Equity Research Analyst — Energy Transition Focus](https://www.linkedin.com/jobs/view/equity-research-analyst-%E2%80%94-energy-transition-focus-at-kanou-capital-llp-4493183781) | Kanou Capital LLP | Greater Delhi Area |
 | 2026-11-22 | [Medical Tourism Research Analyst](https://www.linkedin.com/jobs/view/medical-tourism-research-analyst-4493151712) | Ash s med | Jaipur, Rajasthan, India |
 | 2026-11-22 | [Research Analyst - Remote](https://www.linkedin.com/jobs/view/research-analyst-remote-at-mcfadyen-digital-4493190599) | McFadyen Digital | Thiruvananthapuram, Kerala, India |
 | 2026-11-21 | [Analyst - Investment Research](https://www.linkedin.com/jobs/view/analyst-investment-research-at-linedata-4476853339) | Linedata | Mumbai Metropolitan Region |
@@ -2847,6 +2832,9 @@ Everything matched so far, newest first within each CV: [Finance (479)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 22 Dec, 18:45 | Risk Analyst | People at Turno |
+| Tue 22 Dec, 18:43 | Equity Research Analyst — Energy Transition Focus | Kanou Capital LLP |
+| Tue 22 Dec, 18:42 | Financial Analyst - Voice & Non-Voice | Kriya Digital Studio |
 | Tue 22 Dec, 17:22 | Treasury Operations Specialist | The Global Institute for Health and Human Rights |
 | Tue 22 Dec, 17:21 | Associate/Senior Associate-Credit Review | Acuity Analytics |
 | Tue 22 Dec, 16:42 | Fund Accounting Supervisor (Immediate Joiner) | Fundtec |
@@ -3063,8 +3051,5 @@ Everything matched so far, newest first within each CV: [Finance (479)](#finance
 | Tue 15 Dec, 19:48 | Fund Accounting Associate | OpEff Technologies |
 | Tue 15 Dec, 19:41 | Financial Analyst - Indian Accounting - Mohali | ONE BCG - ONE Business Consulting Group |
 | Tue 15 Dec, 19:40 | Credit Analyst_SUPPORT SERVICES_0211_0132_1095810 | Kotak Mahindra Bank |
-| Tue 15 Dec, 18:42 | Financial Analyst 1 | HP |
-| Tue 15 Dec, 17:51 | US Valuation Reporting (Advisory) | 4AT CONSULTING |
-| Tue 15 Dec, 17:49 | Financial Planning Analyst | ConsultBae |
 
 </details>
