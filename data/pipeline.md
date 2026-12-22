@@ -2176,5 +2176,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580 | HDFC SKY | Equity Research Analyst (Fresher) | Mumbai, Maharashtra, India | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/research-associate-food-retail-at-ubs-4504438928 | UBS | Research Associate - Food Retail | Hyderabad, Telangana, India | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/equity-research-associate-institutional-at-hdfc-sky-4505172838 | HDFC SKY | Equity Research Associate (Institutional) | Mumbai, Maharashtra, India | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-iqgeo-4505401123 | IQGeo | FP&A Analyst | Bengaluru, Karnataka, India | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/analyst-credit-at-axiom-4504457519 | Axiom | Analyst - Credit | Chennai, Tamil Nadu, India | posted: 2026-12-22 | note: via LinkedIn
 
 ## Processed
