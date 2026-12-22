@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 22 Dec, 11:34** (UK time) · **1148 open roles** at 576 firms · the radar checks every board about once an hour.
+Updated **Tue 22 Dec, 11:50** (UK time) · **1148 open roles** at 576 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 22 Dec, 11:26** · hourly scan · checked 100 boards · **8 new roles**
+**Tue 22 Dec, 11:42** · hourly scan · checked 100 boards · **7 new roles**
 
 ### Finance (FP&A) CV: 1
 
@@ -34,12 +34,6 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 | 2026-12-22 | [Equity Research Associate (Institutional)](https://www.linkedin.com/jobs/view/equity-research-associate-institutional-at-hdfc-sky-4505172838) | HDFC SKY | Mumbai, Maharashtra, India |
 | 2026-12-22 | [Research Associate - Food Retail](https://www.linkedin.com/jobs/view/research-associate-food-retail-at-ubs-4504438928) | UBS | Hyderabad, Telangana, India |
 
-### Fund CV (written for India; tweak the header for UK roles): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-22 | [AIF Fund Accounting & Operations Executive](https://www.linkedin.com/jobs/view/aif-fund-accounting-operations-executive-at-corpzo-4504446435) | CorpZo | Greater Delhi Area |
-
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
@@ -59,7 +53,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Equity Research Analyst (Fresher)](https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580) · HDFC SKY · Mumbai, Maharashtra, India · posted 2026-12-22
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-stockinvesta-4502860761) · Stockinvesta · Mumbai, Maharashtra, India · posted 2026-12-21
 
-**Investment (IB / PE) CV** (87 matching)
+**Investment (IB / PE) CV** (88 matching)
 
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [Investment Banking Analyst](https://www.linkedin.com/jobs/view/investment-banking-analyst-at-corniche-capital-4502595631) · Corniche Capital · Mumbai, Maharashtra, India · posted 2026-12-19
@@ -86,7 +80,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Tuesday 22 December
 
 <details>
-<summary><b>11:26</b> · hourly scan · <b>8 new</b> → Finance 1 · Credit 3 · Equity 3 · Fund 1</summary>
+<summary><b>11:42</b> · hourly scan · <b>7 new</b> → Finance 1 · Credit 3 · Equity 3</summary>
 
 #### Finance (FP&A) CV: 1
 
@@ -109,12 +103,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-22 | [Equity Research Analyst (Fresher)](https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580) | HDFC SKY | Mumbai, Maharashtra, India |
 | 2026-12-22 | [Equity Research Associate (Institutional)](https://www.linkedin.com/jobs/view/equity-research-associate-institutional-at-hdfc-sky-4505172838) | HDFC SKY | Mumbai, Maharashtra, India |
 | 2026-12-22 | [Research Associate - Food Retail](https://www.linkedin.com/jobs/view/research-associate-food-retail-at-ubs-4504438928) | UBS | Hyderabad, Telangana, India |
-
-#### Fund CV (written for India; tweak the header for UK roles): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-22 | [AIF Fund Accounting & Operations Executive](https://www.linkedin.com/jobs/view/aif-fund-accounting-operations-executive-at-corpzo-4504446435) | CorpZo | Greater Delhi Area |
 
 </details>
 
@@ -1715,46 +1703,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>11:41</b> · hourly scan · <b>7 new</b> → Finance 2 · Credit 2 · Equity 1 · Investment 1 · Fund 1</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-15 | [Analyst II - FP&A](https://www.linkedin.com/jobs/view/analyst-ii-fp-a-at-novo-nordisk-4500705331) | Novo Nordisk | Bengaluru East, Karnataka, India |
-| 2026-12-15 | [Associate MIS/FP&A](https://careers.hcltech.com/job/Associate-MISFP-A/191646-en_US) | HCLTech |  |
-
-#### Credit CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-15 | [Risk Analyst_SUPPORT SERVICES_0755_1288_1096053](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280595) | Kotak Mahindra Bank | Maharashtra, India |
-| 2026-12-15 | [CTC Risk Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210816606) | JPMorgan Chase | Mumbai, Maharashtra, India |
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-15 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-goodluck-capital-4499935767) | Goodluck Capital | West Bengal, India |
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-15 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-vinz-civilz-4501427845) | VINZ CIVILZ | Coimbatore, Tamil Nadu, India |
-
-#### Fund CV (written for India; tweak the header for UK roles): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-15 | [Fund Analyst](https://www.linkedin.com/jobs/view/fund-analyst-at-planify-capital-limited-4501466698) | Planify Capital Limited | Gurugram, Haryana, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (478)](#finance-fpa-cv-478) · [Credit (268)](#credit-cv-268) · [Equity (97)](#equity-cv-97) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (478)](#finance-fpa-cv-478) · [Credit (268)](#credit-cv-268) · [Equity (97)](#equity-cv-97) · [Investment (143)](#investment-ib--pe-cv-143) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
 ### Finance (FP&A) CV: 478
 
@@ -2614,7 +2565,7 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 142
+### Investment (IB / PE) CV: 143
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2947,13 +2898,12 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>222 roles taken off the list because the firm closed the posting</summary>
+<summary>220 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Tue 22 Dec, 11:30 | Valuation Analyst | Sthapatya Evaluators & Actuaries |
-| Tue 22 Dec, 11:29 | Investment Banking Analyst | India's Future Investors - Money Entertainment Reality Show |
-| Tue 22 Dec, 11:28 | Financial Analyst | WOLF OF DALAL STREET |
+| Tue 22 Dec, 11:46 | Investment Banking Analyst | India's Future Investors - Money Entertainment Reality Show |
+| Tue 22 Dec, 11:44 | Financial Analyst | WOLF OF DALAL STREET |
 | Tue 22 Dec, 10:44 | Finance Management Trainee | NAZZTEC |
 | Tue 22 Dec, 10:39 | Financial Analyst II-Investments [T500-31414] | ANSR |
 | Tue 22 Dec, 08:43 | Valuation Analyst | Citrin Cooperman India LLP |
@@ -3172,6 +3122,5 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | Tue 15 Dec, 13:48 | Credit Analyst | A R A J & Associates LLP |
 | Tue 15 Dec, 13:45 | Financial Analyst | Condé Nast India |
 | Tue 15 Dec, 12:46 | Fund Accounting | Artech |
-| Tue 15 Dec, 11:42 | Credit Analyst_SUPPORT SERVICES_0140_1314_1062713 | Kotak Mahindra Bank |
 
 </details>

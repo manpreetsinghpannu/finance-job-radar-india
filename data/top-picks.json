@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T11:34:16.986Z",
+ "generated_at": "2026-12-22T11:50:45.425Z",
  "order": [
   "finance",
   "credit",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 87,
+   "matching": 88,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -5971,25 +5971,20 @@
    "cv": "Credit CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/research-associate-food-retail-at-ubs-4504438928": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580": {
    "id": "equity",
    "cv": "Equity CV",
    "score": 29
   },
+  "https://www.linkedin.com/jobs/view/research-associate-food-retail-at-ubs-4504438928": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 9
+  },
   "https://www.linkedin.com/jobs/view/equity-research-associate-institutional-at-hdfc-sky-4505172838": {
    "id": "equity",
    "cv": "Equity CV",
    "score": 20
-  },
-  "https://www.linkedin.com/jobs/view/aif-fund-accounting-operations-executive-at-corpzo-4504446435": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 18
   }
  }
 }
