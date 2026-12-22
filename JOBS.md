@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 22 Dec, 04:03** (UK time) · **1142 open roles** at 573 firms · the radar checks every board about once an hour.
+Updated **Tue 22 Dec, 04:50** (UK time) · **1142 open roles** at 573 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 22 Dec, 03:55** · hourly scan · checked 100 boards · **1 new role**
+**Tue 22 Dec, 04:43** · hourly scan · checked 100 boards · **0 new roles**
 
-### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-22 | [Research analyst broker price opinion](https://www.linkedin.com/jobs/view/research-analyst-broker-price-opinion-at-instant-bpo-4504416196) | INSTANT BPO | Kanyakumari, Tamil Nadu, India |
+Nothing new this time. The last scan that found something was **Tue 22 Dec, 03:55** (1: Equity 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 22 December
+
+<sub>Nothing new at: 04:43</sub>
 
 <details>
 <summary><b>03:55</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
@@ -1725,7 +1723,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 05:41, 04:40</sub>
+<sub>Nothing new at: 05:41</sub>
 
 ## All open roles by CV
 
