@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T19:48:26.704Z",
+ "generated_at": "2026-12-22T20:52:25.930Z",
  "order": [
   "finance",
   "credit",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 73,
+   "matching": 72,
    "picks": [
     {
      "title": "Equity Research Analyst (Fresher)",
@@ -187,7 +187,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 40,
+   "matching": 39,
    "picks": [
     {
      "title": "Consultant - Personal property valuation",
@@ -5864,11 +5864,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/investment-analyst-unity-venture-studio-at-favcy-venture-builders-4504427376": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/equity-research-analyst-at-24-ventures-4488685069": {
    "id": "equity",
