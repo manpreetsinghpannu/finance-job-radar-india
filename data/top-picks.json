@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T19:24:21.502Z",
+ "generated_at": "2026-12-22T19:48:26.704Z",
  "order": [
   "finance",
   "credit",
@@ -644,11 +644,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/consultant-business-valuation-at-kpmg-india-4462995406": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 7
   },
   "https://www.linkedin.com/jobs/view/analyst-credit-analysis-at-first-citizens-india-4489949406": {
    "id": "credit",
