@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T07:46:48.234Z",
+ "generated_at": "2026-12-22T08:46:42.799Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 146,
+   "matching": 145,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 70,
+   "matching": 71,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -108,10 +108,10 @@
     },
     {
      "title": "Equity Research Analyst",
-     "company": "AUTUS Wealth Pvt. Ltd.",
-     "location": "Pune Division, Maharashtra, India",
-     "posted": "2026-12-21",
-     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-4502835631",
+     "company": "24 Ventures",
+     "location": "Greater Bengaluru Area",
+     "posted": "2026-12-22",
+     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-at-24-ventures-4488685069",
      "score": 28,
      "why": [
       "Equity Research",
@@ -188,7 +188,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 40,
+   "matching": 39,
    "picks": [
     {
      "title": "Consultant - Personal property valuation",
@@ -2091,11 +2091,6 @@
    "cv": "Finance (FP&A) CV",
    "score": -2
   },
-  "https://www.linkedin.com/jobs/view/erm-risk-analyst-at-deel-4467633504": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/equity-index-quant-research-specialist-at-msci-inc-4476021681": {
    "id": "equity",
    "cv": "Equity CV",
@@ -2841,11 +2836,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/plant-accountant-at-exide-industries-limited-4495906756": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://www.linkedin.com/jobs/view/finance-executive-r2r-treasury-at-coats-4495913491": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3295,11 +3285,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 18
-  },
-  "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268608": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/controllership-financial-analyst-at-hp-4498110412": {
    "id": "finance",
@@ -5111,11 +5096,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/valuation-analyst-at-citrin-cooperman-india-llp-4501692826": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 16
-  },
   "https://www.linkedin.com/jobs/view/financial-analyst-consolidation-and-reporting-at-weatherford-4503465932": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5975,6 +5955,16 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/equity-research-analyst-at-24-ventures-4488685069": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 28
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-associate-%E2%80%93-fundraising-at-discovr-ai-4503174205": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 16
   }
  }
 }

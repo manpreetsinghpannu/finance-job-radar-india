@@ -2165,5 +2165,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/associate-financial-analyst-fcoe-at-flex-4504425417 | Flex | Associate Financial Analyst - fCOE | Chennai, Tamil Nadu, India | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/sme-erp-treasury-r2r-at-elanco-4503152711 | Elanco | SME- ERP Treasury/R2R | Bengaluru, Karnataka, India | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-analyst-unity-venture-studio-at-favcy-venture-builders-4504427376 | Favcy Venture Builders | Investment Analyst - Unity Venture Studio | Delhi, India | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-at-24-ventures-4488685069 | 24 Ventures | Equity Research Analyst | Greater Bengaluru Area | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-%E2%80%93-fundraising-at-discovr-ai-4503174205 | Discovr AI | Investment Banking Associate – Fundraising | Mumbai, Maharashtra, India | posted: 2026-12-22 | note: via LinkedIn
 
 ## Processed
