@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T01:51:36.964Z",
+ "generated_at": "2026-12-22T02:37:00.023Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 149,
+   "matching": 147,
    "picks": [
     {
      "title": "Credit Risk Analyst I - C09 - MUMBAI",
@@ -4181,11 +4181,6 @@
    "cv": "Credit CV",
    "score": 14
   },
-  "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279825": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-gartner-4491446178": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5330,11 +5325,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 24
-  },
-  "https://www.linkedin.com/jobs/view/credit-analyst-at-chinmay-finlease-limited-4502512397": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 16
   },
   "https://www.linkedin.com/jobs/view/credit-management-analyst-at-sbm-offshore-n-v-4503956638": {
    "id": "credit",
