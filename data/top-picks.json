@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T16:48:36.993Z",
+ "generated_at": "2026-12-22T17:26:14.265Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 149,
+   "matching": 148,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -4545,11 +4545,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/associate-senior-associate-credit-review-at-acuity-analytics-4501216324": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 5
-  },
   "https://www.linkedin.com/jobs/view/credit-balance-review-at-harris-computer-4501968316": {
    "id": "credit",
    "cv": "Credit CV",
@@ -4609,11 +4604,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-the-global-institute-for-health-and-human-rights-4502600150": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 0
   },
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210816622": {
    "id": "finance",
@@ -5994,6 +5984,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-at-rtx-4505436179": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }
