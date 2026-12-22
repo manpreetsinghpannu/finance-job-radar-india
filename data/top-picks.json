@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T02:37:00.023Z",
+ "generated_at": "2026-12-22T02:50:14.903Z",
  "order": [
   "finance",
   "credit",
@@ -58,8 +58,21 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 147,
+   "matching": 148,
    "picks": [
+    {
+     "title": "Global Credit Research Role",
+     "company": "Risk Resources",
+     "location": "Hyderabad, Telangana, India",
+     "posted": "2026-12-22",
+     "url": "https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087",
+     "score": 24,
+     "why": [
+      "Credit Research",
+      "Global Credit"
+     ],
+     "sponsor": null
+    },
     {
      "title": "Credit Risk Analyst I - C09 - MUMBAI",
      "company": "Citi",
@@ -67,19 +80,6 @@
      "posted": "2026-12-21",
      "url": "https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Risk-Analyst-I---C09---MUMBAI_261012979",
      "score": 23,
-     "why": [
-      "Credit Risk",
-      "Risk Analyst"
-     ],
-     "sponsor": null
-    },
-    {
-     "title": "Credit Risk Analyst",
-     "company": "SMBC Group",
-     "location": "Mumbai, Maharashtra, India",
-     "posted": "2026-12-15",
-     "url": "https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950",
-     "score": 21,
      "why": [
       "Credit Risk",
       "Risk Analyst"
@@ -5960,6 +5960,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 24
   }
  }
 }

@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 22 Dec, 02:37** (UK time) · **1142 open roles** at 573 firms · the radar checks every board about once an hour.
+Updated **Tue 22 Dec, 02:50** (UK time) · **1143 open roles** at 574 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 22 Dec, 02:31** · hourly scan · checked 100 boards · **0 new roles**
+**Tue 22 Dec, 02:44** · hourly scan · checked 100 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Mon 21 Dec, 23:41** (1: Credit 1); open it in the scan log below.
+### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-22 | [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) | Risk Resources | Hyderabad, Telangana, India |
 
 ## Top picks for each CV
 
@@ -23,10 +27,10 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) · S N & Co. · Mumbai, Maharashtra, India · posted 2026-12-14
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-johnson-matthey-4502018251) · Johnson Matthey · Bawal, Haryana, India · posted 2026-12-17
 
-**Credit CV** (147 matching)
+**Credit CV** (148 matching)
 
-1. [Credit Risk Analyst I - C09 - MUMBAI](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Risk-Analyst-I---C09---MUMBAI_261012979) · Citi · Mumbai Maharashtra India · posted 2026-12-21
-2. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950) · SMBC Group · Mumbai, Maharashtra, India · posted 2026-12-15
+1. [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) · Risk Resources · Hyderabad, Telangana, India · posted 2026-12-22
+2. [Credit Risk Analyst I - C09 - MUMBAI](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Risk-Analyst-I---C09---MUMBAI_261012979) · Citi · Mumbai Maharashtra India · posted 2026-12-21
 
 **Equity CV** (67 matching)
 
@@ -59,7 +63,18 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Tuesday 22 December
 
-<sub>Nothing new at: 02:31, 01:41, 00:40</sub>
+<details>
+<summary><b>02:44</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-22 | [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) | Risk Resources | Hyderabad, Telangana, India |
+
+</details>
+
+<sub>Nothing new at: 01:41, 00:40</sub>
 
 ### Monday 21 December
 
@@ -1699,20 +1714,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 05:41, 04:40, 04:00</sub>
 
-<details>
-<summary><b>02:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-15 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-the-global-institute-for-health-and-human-rights-4502600150) | The Global Institute for Health and Human Rights | Yachuli, Arunachal Pradesh, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (475)](#finance-fpa-cv-475) · [Credit (269)](#credit-cv-269) · [Equity (90)](#equity-cv-90) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (46)](#consulting-cv-46) · [Real Estate (24)](#real-estate-cv-24) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
+Everything matched so far, newest first within each CV: [Finance (475)](#finance-fpa-cv-475) · [Credit (270)](#credit-cv-270) · [Equity (90)](#equity-cv-90) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (46)](#consulting-cv-46) · [Real Estate (24)](#real-estate-cv-24) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
 
 ### Finance (FP&A) CV: 475
 
@@ -2194,10 +2198,11 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 269
+### Credit CV: 270
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-22 | [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) | Risk Resources | Hyderabad, Telangana, India |
 | 2026-12-21 | [Credit Risk Analyst I - C09 - MUMBAI](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Risk-Analyst-I---C09---MUMBAI_261012979) | Citi | Mumbai Maharashtra India |
 | 2026-12-21 | [AWM Credit Risk Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210816591) | JPMorgan Chase | Mumbai, Maharashtra, India |
 | 2026-12-21 | [CA Trainee (Credit Risk- LOD1)](https://www.linkedin.com/jobs/view/ca-trainee-credit-risk-lod1-at-ayvens-4503113128) | Ayvens | Mumbai, Maharashtra, India |
@@ -2903,8 +2908,8 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Tue 22 Dec, 02:32 | Credit Analyst | Chinmay Finlease Limited |
-| Tue 22 Dec, 02:32 | Credit Monitoring Executive_Comm. Bank HO & Support_0163_1288_1044292 | Kotak Mahindra Bank |
+| Tue 22 Dec, 02:45 | Credit Analyst | Chinmay Finlease Limited |
+| Tue 22 Dec, 02:45 | Credit Monitoring Executive_Comm. Bank HO & Support_0163_1288_1044292 | Kotak Mahindra Bank |
 | Mon 21 Dec, 22:56 | Credit Underwriter - Credit Analysis, Home Loans | ACURA SOLUTIONS LTD |
 | Mon 21 Dec, 21:42 | Quantitative Analyst | Invesco |
 | Mon 21 Dec, 20:12 | Research Analyst | ConsultupIndia |
@@ -3114,7 +3119,5 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 | Tue 15 Dec, 08:43 | Financial Analyst U.S Operations | Alviras Solutions Pvt Ltd |
 | Tue 15 Dec, 07:16 | (Indore) Investment And Valuation Assosiate | Hiteshi Infotech Pvt. Ltd. |
 | Tue 15 Dec, 05:43 | Financial Analyst – Research & Reporting | BCforward |
-| Tue 15 Dec, 02:44 | Finance Associate (UK/US Accounting) | Intent |
-| Tue 15 Dec, 02:43 | Pricing Analyst-4 | Target India |
 
 </details>
