@@ -2158,5 +2158,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/associate-treasury-specialist-at-dow-4503128555 | Dow | Associate Treasury Specialist | Navi Mumbai, Maharashtra, India | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-portfolio-analytics-existing-customer-management-analyst-ii-at-citi-4504077676 | Citi | Credit Portfolio Analytics - Existing Customer Management - Analyst II | Bengaluru, Karnataka, India | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087 | Risk Resources | Global Credit Research Role | Hyderabad, Telangana, India | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/research-analyst-broker-price-opinion-at-instant-bpo-4504416196 | INSTANT BPO | Research analyst broker price opinion | Kanyakumari, Tamil Nadu, India | posted: 2026-12-22 | note: via LinkedIn
 
 ## Processed

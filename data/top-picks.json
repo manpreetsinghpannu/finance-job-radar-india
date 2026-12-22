@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T03:46:16.982Z",
+ "generated_at": "2026-12-22T04:03:27.934Z",
  "order": [
   "finance",
   "credit",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 67,
+   "matching": 68,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -2310,11 +2310,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/intermediate-smsf-accountant-%E2%80%93-pune-india-at-stake-4495268276": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811561": {
    "id": "other",
@@ -5960,6 +5955,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 24
+  },
+  "https://www.linkedin.com/jobs/view/research-analyst-broker-price-opinion-at-instant-bpo-4504416196": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 18
   }
  }
 }
