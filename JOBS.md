@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 22 Dec, 18:49** (UK time) · **1146 open roles** at 575 firms · the radar checks every board about once an hour.
+Updated **Tue 22 Dec, 19:24** (UK time) · **1144 open roles** at 574 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 22 Dec, 18:41** · hourly scan · checked 100 boards · **0 new roles**
+**Tue 22 Dec, 19:18** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Tue 22 Dec, 17:40** (1: Fund 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Tuesday 22 December
 
-<sub>Nothing new at: 18:41</sub>
+<sub>Nothing new at: 19:18, 18:41</sub>
 
 <details>
 <summary><b>17:40</b> · hourly scan · <b>1 new</b> → Fund 1</summary>
@@ -1637,9 +1637,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (478)](#finance-fpa-cv-478) · [Credit (267)](#credit-cv-267) · [Equity (94)](#equity-cv-94) · [Investment (143)](#investment-ib--pe-cv-143) · [Consulting (45)](#consulting-cv-45) · [Real Estate (25)](#real-estate-cv-25) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (477)](#finance-fpa-cv-477) · [Credit (267)](#credit-cv-267) · [Equity (94)](#equity-cv-94) · [Investment (143)](#investment-ib--pe-cv-143) · [Consulting (45)](#consulting-cv-45) · [Real Estate (25)](#real-estate-cv-25) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
-### Finance (FP&A) CV: 478
+### Finance (FP&A) CV: 477
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2023,7 +2023,6 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | 2026-11-22 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4493100202) | ind Corpus | Jaipur, Rajasthan, India |
 | 2026-11-22 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4493514243) | Client of Shree Vardhaman Services | Lucknow, Uttar Pradesh, India |
 | 2026-11-22 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-pune-technical-trading-company-4492368037) | Pune Technical Trading Company | Pune City, Maharashtra, India |
-| 2026-11-22 | [Accountant (Invoice To Cash)](https://www.linkedin.com/jobs/view/accountant-invoice-to-cash-at-caterpillar-inc-4482441835) | Caterpillar Inc. | Bengaluru East, Karnataka, India |
 | 2026-11-22 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4493197614) | Rajesh Suresh Jain & Associates, Chartered Accountants | Delhi, India |
 | 2026-11-21 | [Financial Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-at-signify-4485325843) | Signify | Pune Division, Maharashtra, India |
 | 2026-11-21 | [FP&A Analyst - A&D,MCS&UFMR&D](https://www.linkedin.com/jobs/view/fp-a-analyst-a-d-mcs-ufmr-d-at-cytiva-4475223621) | Cytiva | Bengaluru East, Karnataka, India |
@@ -2776,7 +2775,7 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | 2026-11-09 | [Operations Team Member_Capital Market Operation-Fund Accounting_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/274517) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | — | [Associate, Fund Accounting (Public Credit)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Senior-Associate--Fund-Accounting--Public-Credit-_R8303) | Ares Management | Mumbai, India |
 
-### Other (fits no CV closely, may still be worth a look): 44
+### Other (fits no CV closely, may still be worth a look): 43
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2802,7 +2801,6 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | 2026-12-02 | [Quantitative Researcher](https://www.linkedin.com/jobs/view/quantitative-researcher-at-groww-4496913931) | Groww | Bengaluru, Karnataka, India |
 | 2026-12-02 | [Quantitative Researcher - Early Career (INDIA)](https://www.linkedin.com/jobs/view/quantitative-researcher-early-career-india-at-trexquant-investment-lp-4317149828) | Trexquant Investment LP | Gurugram, Haryana, India |
 | 2026-12-01 | [Fixed Income Division - Associate/Senior Associate, Rates Trading Assistant (Mumbai)](https://morganstanley.eightfold.ai/careers?pid=549801634533&domain=morganstanley.com) | Morgan Stanley | Mumbai, Maharashtra, India |
-| 2026-12-01 | [Associate- Qual/Quant](https://www.linkedin.com/jobs/view/associate-qual-quant-at-acuity-analytics-4496290305) | Acuity Analytics | Gurugram, Haryana, India |
 | 2026-11-30 | [Analyst - Fixed Income Product controller](https://www.linkedin.com/jobs/view/analyst-fixed-income-product-controller-at-jefferies-4495929467) | Jefferies | Mumbai, Maharashtra, India |
 | 2026-11-30 | [Associate - Fixed Income Product controller](https://www.linkedin.com/jobs/view/associate-fixed-income-product-controller-at-jefferies-4495937118) | Jefferies | Mumbai, Maharashtra, India |
 | 2026-11-28 | [Monitoring and Evaluation Officer, South Asia Hub – Health Systems (Learning and Impact)](https://www.linkedin.com/jobs/view/monitoring-and-evaluation-officer-south-asia-hub-%E2%80%93-health-systems-learning-and-impact-at-path-4483333221) | PATH | Greater Delhi Area |
@@ -2828,10 +2826,12 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>219 roles taken off the list because the firm closed the posting</summary>
+<summary>221 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 22 Dec, 19:19 | Associate- Qual/Quant | Acuity Analytics |
+| Tue 22 Dec, 19:19 | Accountant (Invoice To Cash) | Caterpillar Inc. |
 | Tue 22 Dec, 18:45 | Risk Analyst | People at Turno |
 | Tue 22 Dec, 18:43 | Equity Research Analyst — Energy Transition Focus | Kanou Capital LLP |
 | Tue 22 Dec, 18:42 | Financial Analyst - Voice & Non-Voice | Kriya Digital Studio |

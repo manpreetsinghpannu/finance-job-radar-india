@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T18:49:39.074Z",
+ "generated_at": "2026-12-22T19:24:21.502Z",
  "order": [
   "finance",
   "credit",
@@ -1755,11 +1755,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/accountant-invoice-to-cash-at-caterpillar-inc-4482441835": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://www.linkedin.com/jobs/view/accountant-4493197614": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2959,11 +2954,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/associate-qual-quant-at-acuity-analytics-4496290305": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Mumbai-India/Valuation-Governance--Tech---Ops--Associate_R267301": {
    "id": "investment",
