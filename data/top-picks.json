@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T06:46:13.815Z",
+ "generated_at": "2026-12-22T07:46:48.234Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 147,
+   "matching": 146,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 69,
+   "matching": 70,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -188,7 +188,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 39,
+   "matching": 40,
    "picks": [
     {
      "title": "Consultant - Personal property valuation",
@@ -1680,11 +1680,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/credit-risk-analyst-at-deloitte-4492331937": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 18
   },
   "https://www.linkedin.com/jobs/view/medical-tourism-research-analyst-4493151712": {
    "id": "equity",
@@ -5476,11 +5471,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 16
   },
-  "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Bangalore-India/Analyst--Credit-Analysis---Bangalore_R165523": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/assistant-officer-%E2%80%93-financial-reporting-at-confidential-4503906909": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5980,6 +5970,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/investment-analyst-unity-venture-studio-at-favcy-venture-builders-4504427376": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 12
   }
  }
 }
