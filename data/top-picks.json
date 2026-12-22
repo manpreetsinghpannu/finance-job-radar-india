@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T10:46:35.932Z",
+ "generated_at": "2026-12-22T11:34:16.986Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 271,
+   "matching": 272,
    "picks": [
     {
      "title": "Financial Planning Analyst (FP&A)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 145,
+   "matching": 148,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -91,8 +91,21 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 71,
+   "matching": 74,
    "picks": [
+    {
+     "title": "Equity Research Analyst (Fresher)",
+     "company": "HDFC SKY",
+     "location": "Mumbai, Maharashtra, India",
+     "posted": "2026-12-22",
+     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580",
+     "score": 29,
+     "why": [
+      "Equity Research",
+      "Research Analyst"
+     ],
+     "sponsor": null
+    },
     {
      "title": "Equity Research Analyst",
      "company": "Stockinvesta",
@@ -105,26 +118,13 @@
       "Research Analyst"
      ],
      "sponsor": null
-    },
-    {
-     "title": "Equity Research Analyst",
-     "company": "24 Ventures",
-     "location": "Greater Bengaluru Area",
-     "posted": "2026-12-22",
-     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-at-24-ventures-4488685069",
-     "score": 28,
-     "why": [
-      "Equity Research",
-      "Research Analyst"
-     ],
-     "sponsor": null
     }
    ]
   },
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 89,
+   "matching": 87,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -188,7 +188,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 39,
+   "matching": 38,
    "picks": [
     {
      "title": "Consultant - Personal property valuation",
@@ -220,7 +220,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 45,
+   "matching": 46,
    "picks": [
     {
      "title": "Fund Accounting &/or Reporting Analyst, AS",
@@ -236,12 +236,12 @@
      "sponsor": null
     },
     {
-     "title": "Executive-National-Assurance - FAAS -Fund Accounting- Mutual Funds- Mumbai",
-     "company": "EY",
-     "location": "Bengaluru, Karnataka, India",
-     "posted": "2026-12-17",
-     "url": "https://www.linkedin.com/jobs/view/executive-national-assurance-faas-fund-accounting-mutual-funds-mumbai-at-ey-4493817226",
-     "score": 16,
+     "title": "AIF Fund Accounting & Operations Executive",
+     "company": "CorpZo",
+     "location": "Greater Delhi Area",
+     "posted": "2026-12-22",
+     "url": "https://www.linkedin.com/jobs/view/aif-fund-accounting-operations-executive-at-corpzo-4504446435",
+     "score": 18,
      "why": [
       "Fund Accounting"
      ],
@@ -1710,11 +1710,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 24
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-wolf-of-dalal-street-4492359138": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/program-finance-analyst-at-opmobility-4466695792": {
    "id": "finance",
@@ -3504,11 +3499,6 @@
   "https://www.linkedin.com/jobs/view/research-analyst-at-fairminds-4497717392": {
    "id": "equity",
    "cv": "Equity CV",
-   "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/valuation-analyst-at-sthapatya-evaluators-actuaries-4497725642": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
    "score": 14
   },
   "https://www.linkedin.com/jobs/view/fp-a-analyst-at-servicenow-4498886724": {
@@ -5561,11 +5551,6 @@
    "cv": "Credit CV",
    "score": 9
   },
-  "https://www.linkedin.com/jobs/view/investment-banking-analyst-at-india-s-future-investors-money-entertainment-reality-show-4503370828": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/credit-support-specialist-at-jpmorganchase-4504370215": {
    "id": "credit",
    "cv": "Credit CV",
@@ -5965,6 +5950,46 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 2
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-ii-investments-t500-31711-at-ansr-4505176573": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/walk-in-drive-for-credit-analyst-on-24th-december-at-bangalore-at-infosys-bpm-4504453056": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/awm-credit-risk-associate-at-jpmorganchase-4505185195": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 20
+  },
+  "https://www.linkedin.com/jobs/view/walk-in-drive-for-credit-risk-underwriter-on-24th-december-bangalore-at-infosys-bpm-4504455012": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/research-associate-food-retail-at-ubs-4504438928": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 29
+  },
+  "https://www.linkedin.com/jobs/view/equity-research-associate-institutional-at-hdfc-sky-4505172838": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 20
+  },
+  "https://www.linkedin.com/jobs/view/aif-fund-accounting-operations-executive-at-corpzo-4504446435": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 18
   }
  }
 }

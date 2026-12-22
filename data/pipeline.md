@@ -2169,5 +2169,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-%E2%80%93-fundraising-at-discovr-ai-4503174205 | Discovr AI | Investment Banking Associate – Fundraising | Mumbai, Maharashtra, India | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-ii-investments-t500-31698-at-ansr-4505168562 | ANSR | Financial Analyst II-Investments [T500-31698] | Bengaluru, Karnataka, India | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-solutions-specialist-t500-31697-at-adm-4505168548 | ADM | Treasury Solutions Specialist [T500-31697] | Bengaluru, Karnataka, India | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-ii-investments-t500-31711-at-ansr-4505176573 | ANSR | Financial Analyst II-Investments [T500-31711] | Bengaluru, Karnataka, India | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/walk-in-drive-for-credit-analyst-on-24th-december-at-bangalore-at-infosys-bpm-4504453056 | Infosys BPM | Walk in Drive For Credit Analyst on 24th December at Bangalore | Bengaluru, Karnataka, India | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/awm-credit-risk-associate-at-jpmorganchase-4505185195 | JPMorganChase | AWM Credit Risk Associate | Mumbai, Maharashtra, India | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/walk-in-drive-for-credit-risk-underwriter-on-24th-december-bangalore-at-infosys-bpm-4504455012 | Infosys BPM | Walk in Drive For Credit Risk Underwriter on 24th December- Bangalore | Bengaluru, Karnataka, India | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/research-associate-food-retail-at-ubs-4504438928 | UBS | Research Associate - Food Retail | Hyderabad, Telangana, India | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580 | HDFC SKY | Equity Research Analyst (Fresher) | Mumbai, Maharashtra, India | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-associate-institutional-at-hdfc-sky-4505172838 | HDFC SKY | Equity Research Associate (Institutional) | Mumbai, Maharashtra, India | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/aif-fund-accounting-operations-executive-at-corpzo-4504446435 | CorpZo | AIF Fund Accounting & Operations Executive | Greater Delhi Area | posted: 2026-12-22 | note: via LinkedIn
 
 ## Processed
