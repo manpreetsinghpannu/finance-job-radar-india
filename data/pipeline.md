@@ -2178,5 +2178,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/equity-research-associate-institutional-at-hdfc-sky-4505172838 | HDFC SKY | Equity Research Associate (Institutional) | Mumbai, Maharashtra, India | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-iqgeo-4505401123 | IQGeo | FP&A Analyst | Bengaluru, Karnataka, India | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/analyst-credit-at-axiom-4504457519 | Axiom | Analyst - Credit | Chennai, Tamil Nadu, India | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/aif-fund-accounting-operations-executive-at-corpzo-4504446435 | CorpZo | AIF Fund Accounting & Operations Executive | Greater Delhi Area | posted: 2026-12-22 | note: via LinkedIn
 
 ## Processed

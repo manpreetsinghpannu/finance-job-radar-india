@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T12:47:25.975Z",
+ "generated_at": "2026-12-22T13:47:58.131Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 273,
+   "matching": 272,
    "picks": [
     {
      "title": "Financial Planning Analyst (FP&A)",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 73,
+   "matching": 72,
    "picks": [
     {
      "title": "Equity Research Analyst (Fresher)",
@@ -219,7 +219,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 45,
+   "matching": 46,
    "picks": [
     {
      "title": "Fund Accounting &/or Reporting Analyst, AS",
@@ -235,12 +235,12 @@
      "sponsor": null
     },
     {
-     "title": "Executive-National-Assurance - FAAS -Fund Accounting- Mutual Funds- Mumbai",
-     "company": "EY",
-     "location": "Bengaluru, Karnataka, India",
-     "posted": "2026-12-17",
-     "url": "https://www.linkedin.com/jobs/view/executive-national-assurance-faas-fund-accounting-mutual-funds-mumbai-at-ey-4493817226",
-     "score": 16,
+     "title": "AIF Fund Accounting & Operations Executive",
+     "company": "CorpZo",
+     "location": "Greater Delhi Area",
+     "posted": "2026-12-22",
+     "url": "https://www.linkedin.com/jobs/view/aif-fund-accounting-operations-executive-at-corpzo-4504446435",
+     "score": 18,
      "why": [
       "Fund Accounting"
      ],
@@ -4985,11 +4985,6 @@
    "cv": "Credit CV",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-portfolio-finance-at-quess-corp-limited-4438207032": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 16
-  },
   "https://www.linkedin.com/jobs/view/risk-analyst-4501650447": {
    "id": "credit",
    "cv": "Credit CV",
@@ -5249,11 +5244,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 13
-  },
-  "https://www.linkedin.com/jobs/view/financial-research-analyst-at-seternity-solutions-4502095754": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 16
   },
   "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281002": {
    "id": "credit",
@@ -5989,6 +5979,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/aif-fund-accounting-operations-executive-at-corpzo-4504446435": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 18
   }
  }
 }
