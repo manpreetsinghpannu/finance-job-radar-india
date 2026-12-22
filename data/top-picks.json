@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T22:43:09.053Z",
+ "generated_at": "2026-12-22T22:55:36.465Z",
  "order": [
   "finance",
   "credit",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 88,
+   "matching": 87,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -187,7 +187,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 39,
+   "matching": 38,
    "picks": [
     {
      "title": "Consultant - Personal property valuation",
@@ -3468,11 +3468,6 @@
   "https://www.linkedin.com/jobs/view/research-analyst-at-fairminds-4497717392": {
    "id": "equity",
    "cv": "Equity CV",
-   "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/valuation-analyst-at-sthapatya-evaluators-actuaries-4497725642": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
    "score": 14
   },
   "https://www.linkedin.com/jobs/view/fp-a-analyst-at-servicenow-4498886724": {

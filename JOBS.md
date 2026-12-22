@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 22 Dec, 22:43** (UK time) · **1141 open roles** at 572 firms · the radar checks every board about once an hour.
+Updated **Tue 22 Dec, 22:55** (UK time) · **1140 open roles** at 571 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 22 Dec, 22:35** · hourly scan · checked 100 boards · **1 new role**
+**Tue 22 Dec, 22:49** · hourly scan · checked 100 boards · **1 new role**
 
 ### Equity CV: 1
 
@@ -37,7 +37,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Equity Research Analyst (Fresher)](https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580) · HDFC SKY · Mumbai, Maharashtra, India · posted 2026-12-22
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-stockinvesta-4502860761) · Stockinvesta · Mumbai, Maharashtra, India · posted 2026-12-21
 
-**Investment (IB / PE) CV** (88 matching)
+**Investment (IB / PE) CV** (87 matching)
 
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [Equity Research / Valuation Analyst (Fresher)](https://www.linkedin.com/jobs/view/equity-research-valuation-analyst-fresher-at-jobaaj-com-4504023447) · Jobaaj.com · Pune City, Maharashtra, India · posted 2026-12-21
@@ -47,7 +47,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Credit Strategy Associate - Card Portfolio Risk Strategy](https://www.linkedin.com/jobs/view/credit-strategy-associate-card-portfolio-risk-strategy-at-jpmorganchase-4504833300) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-12-21
 2. [Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268549) · Kotak Mahindra Bank · Mumbai, Maharashtra, India · posted 2026-12-04
 
-**Real Estate CV** (39 matching)
+**Real Estate CV** (38 matching)
 
 1. [Consultant - Personal property valuation](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30047368) · KPMG India · Gurgaon, Haryana, India · posted 2026-12-21
 2. [Real Estate Portfolio Analyst](https://www.linkedin.com/jobs/view/real-estate-portfolio-analyst-at-medline-4500392840) · Medline · Pune Division, Maharashtra, India · posted 2026-12-15
@@ -64,7 +64,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Tuesday 22 December
 
 <details>
-<summary><b>22:35</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
+<summary><b>22:49</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
 
 #### Equity CV: 1
 
@@ -1630,7 +1630,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (475)](#finance-fpa-cv-475) · [Credit (267)](#credit-cv-267) · [Equity (94)](#equity-cv-94) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (45)](#consulting-cv-45) · [Real Estate (25)](#real-estate-cv-25) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (475)](#finance-fpa-cv-475) · [Credit (267)](#credit-cv-267) · [Equity (94)](#equity-cv-94) · [Investment (141)](#investment-ib--pe-cv-141) · [Consulting (45)](#consulting-cv-45) · [Real Estate (25)](#real-estate-cv-25) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
 ### Finance (FP&A) CV: 475
 
@@ -2483,7 +2483,7 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 142
+### Investment (IB / PE) CV: 141
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2548,7 +2548,6 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 | 2026-12-07 | [Alternatives Fund Accountant (Hedge Funds/ Private Equity)](https://www.linkedin.com/jobs/view/alternatives-fund-accountant-hedge-funds-private-equity-at-ss-c-technologies-4499244366) | SS&C Technologies | Gurgaon, Haryana, India |
 | 2026-12-07 | [Investment Associate/Analyst](https://www.linkedin.com/jobs/view/investment-associate-analyst-at-satguru-builders-4496443391) | SATGURU BUILDERS | Bandra, Maharashtra, India |
 | 2026-12-07 | [Analyst Financial Advisory Support](https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/11073-Ameriprise-India---Noida---Embassy-Oxygen-Business-Park/Analyst-Financial-Advisory-Support_R26_3404) | Ameriprise Financial | 11073 Ameriprise India - Noida - Embassy Oxygen Bu |
-| 2026-12-05 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-sthapatya-evaluators-actuaries-4497725642) | Sthapatya Evaluators & Actuaries | Delhi, India |
 | 2026-12-05 | [Investment Banking AI Research Contributor](https://www.linkedin.com/jobs/view/investment-banking-ai-research-contributor-at-aptura-4472336627) | Aptura | India |
 | 2026-12-05 | [Private Equity AI Research Contributor](https://www.linkedin.com/jobs/view/private-equity-ai-research-contributor-at-aptura-4472334578) | Aptura | India |
 | 2026-12-04 | [M&A- Integration and Separation](https://www.linkedin.com/jobs/view/m-a-integration-and-separation-mumbai-chennai-bangalore-at-kpmg-india-4498517333) | KPMG India | Mumbai |
@@ -2816,12 +2815,13 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>217 roles taken off the list because the firm closed the posting</summary>
+<summary>218 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Tue 22 Dec, 22:42 | FP&A Junior Analyst | Hempel A/S |
-| Tue 22 Dec, 22:38 | Accountant | Rajesh Suresh Jain & Associates, Chartered Accountants |
+| Tue 22 Dec, 22:55 | FP&A Junior Analyst | Hempel A/S |
+| Tue 22 Dec, 22:53 | Valuation Analyst | Sthapatya Evaluators & Actuaries |
+| Tue 22 Dec, 22:53 | Accountant | Rajesh Suresh Jain & Associates, Chartered Accountants |
 | Tue 22 Dec, 20:48 | Investment Analyst - Unity Venture Studio | Favcy Venture Builders |
 | Tue 22 Dec, 19:42 | Consultant - Business Valuation | KPMG India |
 | Tue 22 Dec, 19:19 | Associate- Qual/Quant | Acuity Analytics |
