@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T22:55:36.465Z",
+ "generated_at": "2026-12-22T23:45:00.454Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 272,
+   "matching": 273,
    "picks": [
     {
      "title": "Financial Planning Analyst (FP&A)",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 73,
+   "matching": 72,
    "picks": [
     {
      "title": "Equity Research Analyst (Fresher)",
@@ -187,7 +187,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 38,
+   "matching": 37,
    "picks": [
     {
      "title": "Consultant - Personal property valuation",
@@ -1294,11 +1294,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 1
-  },
-  "https://www.linkedin.com/jobs/view/fp-a-coe-finance-analyst-at-ebay-4482523913": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 21
   },
   "https://www.linkedin.com/jobs/view/quant-model-risk-analyst-associate-counterparty-credit-risk-at-jpmorganchase-4465924785": {
    "id": "credit",
@@ -3795,11 +3790,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/investment-analyst-at-holland-advisors-4499816586": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 8
-  },
   "https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Analyst--Portfolio-Management---US-Direct-Lending_R8811": {
    "id": "credit",
    "cv": "Credit CV",
@@ -5949,6 +5939,11 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-treasury-operation-at-michael-page-4504613481": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 22
   }
  }
 }
