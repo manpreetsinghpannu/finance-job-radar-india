@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T18:48:27.856Z",
+ "generated_at": "2026-12-23T19:47:10.015Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 137,
+   "matching": 138,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -5983,6 +5983,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/credit-risk-operations-associate-at-stripe-4505993537": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 15
   }
  }
 }

@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 23 Dec, 18:48** (UK time) · **1147 open roles** at 576 firms · the radar checks every board about once an hour.
+Updated **Wed 23 Dec, 19:47** (UK time) · **1148 open roles** at 577 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 23 Dec, 18:39** · hourly scan · checked 100 boards · **0 new roles**
+**Wed 23 Dec, 19:40** · hourly scan · checked 100 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Wed 23 Dec, 17:47** (4: Finance 2 · Equity 1 · Other 1); open it in the scan log below.
+### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-23 | [Credit Risk Operations Associate](https://www.linkedin.com/jobs/view/credit-risk-operations-associate-at-stripe-4505993537) | Stripe | Bengaluru, Karnataka, India |
 
 ## Top picks for each CV
 
@@ -23,7 +27,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Financial Planning Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696) · EduRun Group · Noida, Uttar Pradesh, India · posted 2026-12-22
 
-**Credit CV** (137 matching)
+**Credit CV** (138 matching)
 
 1. [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) · Risk Resources · Hyderabad, Telangana, India · posted 2026-12-22
 2. [Credit Risk Analyst I - C09 - MUMBAI](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Risk-Analyst-I---C09---MUMBAI_261012979) · Citi · Mumbai Maharashtra India · posted 2026-12-21
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 23 December
+
+<details>
+<summary><b>19:40</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-23 | [Credit Risk Operations Associate](https://www.linkedin.com/jobs/view/credit-risk-operations-associate-at-stripe-4505993537) | Stripe | Bengaluru, Karnataka, India |
+
+</details>
 
 <sub>Nothing new at: 18:39, 18:17</sub>
 
@@ -1586,11 +1601,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 21:41, 20:42, 19:42, 19:05</sub>
+<sub>Nothing new at: 21:41, 20:42</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (478)](#finance-fpa-cv-478) · [Credit (264)](#credit-cv-264) · [Equity (96)](#equity-cv-96) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (478)](#finance-fpa-cv-478) · [Credit (265)](#credit-cv-265) · [Equity (96)](#equity-cv-96) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
 ### Finance (FP&A) CV: 478
 
@@ -2075,11 +2090,12 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 264
+### Credit CV: 265
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-23 | [Commercial Lending Management Credit Underwriting - SVP](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Commercial-Lending-Management-Credit-Underwriting---SVP_261015664) | Citi | Mumbai Maharashtra India |
+| 2026-12-23 | [Credit Risk Operations Associate](https://www.linkedin.com/jobs/view/credit-risk-operations-associate-at-stripe-4505993537) | Stripe | Bengaluru, Karnataka, India |
 | 2026-12-23 | [Associate / Sr. Associate - Market Risk](https://www.linkedin.com/jobs/view/associate-sr-associate-market-risk-at-teli-labs-4504658556) | Teli Labs | Bengaluru, Karnataka, India |
 | 2026-12-22 | [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) | Risk Resources | Hyderabad, Telangana, India |
 | 2026-12-22 | [AWM Credit Risk Associate](https://www.linkedin.com/jobs/view/awm-credit-risk-associate-at-jpmorganchase-4505185195) | JPMorganChase | Mumbai, Maharashtra, India |
@@ -2782,7 +2798,7 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>226 roles taken off the list because the firm closed the posting</summary>
+<summary>222 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -3008,9 +3024,5 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | Wed 16 Dec, 21:43 | Financial Analyst | Enago |
 | Wed 16 Dec, 20:46 | Chartered Accountant | Indiabulls Group |
 | Wed 16 Dec, 20:44 | Credit Risk Analyst - FIG | Deloitte |
-| Wed 16 Dec, 19:15 | Credit Underwriter – Vehicle Finance | SVCL |
-| Wed 16 Dec, 19:12 | Private Debts Fund Accounting & Reporting | Deutsche Bank |
-| Wed 16 Dec, 19:07 | ISC PC FP&A Analyst | AkzoNobel |
-| Wed 16 Dec, 19:06 | Specialist - F&A - FP&A 4A | Genpact |
 
 </details>
