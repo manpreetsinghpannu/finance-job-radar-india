@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T00:51:35.729Z",
+ "generated_at": "2026-12-23T01:47:59.666Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 267,
+   "matching": 268,
    "picks": [
     {
      "title": "Financial Planning Analyst (FP&A)",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 84,
+   "matching": 83,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -156,7 +156,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 36,
+   "matching": 35,
    "picks": [
     {
      "title": "Credit Strategy Associate - Card Portfolio Risk Strategy",
@@ -187,21 +187,8 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 34,
+   "matching": 33,
    "picks": [
-    {
-     "title": "Consultant - Personal property valuation",
-     "company": "KPMG India",
-     "location": "Gurgaon, Haryana, India",
-     "posted": "2026-12-21",
-     "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30047368",
-     "score": 18,
-     "why": [
-      "Property",
-      "Valuation"
-     ],
-     "sponsor": null
-    },
     {
      "title": "Real Estate Portfolio Analyst",
      "company": "Medline",
@@ -213,13 +200,25 @@
       "Real Estate"
      ],
      "sponsor": null
+    },
+    {
+     "title": "Property Research Analyst",
+     "company": "PractoMind",
+     "location": "Bhubaneswar, Odisha, India",
+     "posted": "2026-12-05",
+     "url": "https://www.linkedin.com/jobs/view/property-research-analyst-at-practomind-4498913397",
+     "score": 14,
+     "why": [
+      "Property"
+     ],
+     "sponsor": null
     }
    ]
   },
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 46,
+   "matching": 47,
    "picks": [
     {
      "title": "Fund Accounting &/or Reporting Analyst, AS",
@@ -5695,11 +5694,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 12
   },
-  "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30047368": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/financial-planning-and-analysis-executive-at-jobaaj-com-4504010850": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5939,6 +5933,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/fund-accountant-ca-fresher-bangalore-at-csc-4503543896": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 15
   }
  }
 }
