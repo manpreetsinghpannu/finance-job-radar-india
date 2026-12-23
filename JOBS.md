@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 23 Dec, 15:01** (UK time) · **1149 open roles** at 577 firms · the radar checks every board about once an hour.
+Updated **Wed 23 Dec, 15:48** (UK time) · **1148 open roles** at 576 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,15 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 23 Dec, 14:55** · hourly scan · checked 100 boards · **1 new role**
+**Wed 23 Dec, 15:39** · hourly scan · checked 100 boards · **0 new roles**
 
-### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-23 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-4503820470) | Intensity Capital Advisors LLP | Mumbai, Maharashtra, India |
+Nothing new this time. The last scan that found something was **Wed 23 Dec, 14:55** (1: Investment 1); open it in the scan log below.
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (280 matching)
+**Finance (FP&A) CV** (279 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Financial Planning Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696) · EduRun Group · Noida, Uttar Pradesh, India · posted 2026-12-22
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 23 December
+
+<sub>Nothing new at: 15:39</sub>
 
 <details>
 <summary><b>14:55</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
@@ -1582,42 +1580,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 16:41</sub>
 
-<details>
-<summary><b>15:43</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-16 | [Banking - Corporate Banking, Full Time Analyst, India – APAC, 2027](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Banking---Corporate-Banking--Full-Time-Analyst--India---APAC--2027_261002954) | Citi | Mumbai Maharashtra India |
-
-<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
-<details>
-<summary><b>15:07</b> · hourly scan · <b>3 new</b> → Credit 1 · Equity 2</summary>
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-16 | [Business Clients Credit Advisor, AS](https://www.linkedin.com/jobs/view/business-clients-credit-advisor-as-at-deutsche-bank-4488153523) | Deutsche Bank | Ahmedabad, Gujarat, India |
-
-#### Equity CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-16 | [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-ubs-4486361833) | UBS | Hyderabad, Telangana, India |
-| 2026-12-16 | [Quantitative Investment Solutions (QIS) Trading, AS](https://www.linkedin.com/jobs/view/quantitative-investment-solutions-qis-trading-as-at-deutsche-bank-4497808782) | Deutsche Bank | Mumbai, Maharashtra, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (479)](#finance-fpa-cv-479) · [Credit (267)](#credit-cv-267) · [Equity (95)](#equity-cv-95) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (478)](#finance-fpa-cv-478) · [Credit (267)](#credit-cv-267) · [Equity (95)](#equity-cv-95) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
-### Finance (FP&A) CV: 479
+### Finance (FP&A) CV: 478
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1716,7 +1683,6 @@ Everything matched so far, newest first within each CV: [Finance (479)](#finance
 | 2026-12-16 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-thoughtfocus-4502104560) | ThoughtFocus | Bengaluru, Karnataka, India |
 | 2026-12-16 | [Accountant - Delhi](https://www.linkedin.com/jobs/view/accountant-delhi-at-zeqon-luxury-in-land-4501891424) | Zeqon Luxury In Land | Delhi, India |
 | 2026-12-16 | [Specialist - F&A - Treasury 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Specialist---F-A---Treasury-4A_JR10041297) | Genpact | 1401-G-India: GF, 2-4 , 22B, STPI, Gurgaon |
-| 2026-12-15 | [Financial Planning & Analysis Executive (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analysis-executive-fp-a-at-hireflexperts-4502670343) | HireFlexperts | Pune/Pimpri-Chinchwad Area |
 | 2026-12-15 | [Finance Business Partner - Business Controlling, Budgeting, Financial Planning](https://www.linkedin.com/jobs/view/finance-business-partner-business-controlling-budgeting-financial-planning-at-proteam-solutions-private-limited-4501450191) | ProTEAM Solutions Private Limited | Chennai, Tamil Nadu, India |
 | 2026-12-15 | [Financial Analyst - Charted Accountant, Financial Modelling, Fp and](https://www.linkedin.com/jobs/view/financial-analyst-charted-accountant-financial-modelling-fp-and-at-acura-solutions-ltd-4501452381) | ACURA SOLUTIONS LTD | Navi Mumbai, Maharashtra, India |
 | 2026-12-15 | [Financial Planning Analyst - Chartered Accountant, FPA, Fpna](https://www.linkedin.com/jobs/view/financial-planning-analyst-chartered-accountant-fpa-fpna-at-auditics-private-limited-4501457284) | Auditics Private Limited | Chennai, Tamil Nadu, India |
@@ -2809,10 +2775,11 @@ Everything matched so far, newest first within each CV: [Finance (479)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>222 roles taken off the list because the firm closed the posting</summary>
+<summary>221 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 23 Dec, 15:42 | Financial Planning & Analysis Executive (FP&A) | HireFlexperts |
 | Wed 23 Dec, 14:59 | Credit Transaction Management (Credit Operations) - Associate | BNP Paribas |
 | Wed 23 Dec, 13:43 | Research Analyst | S&P Global |
 | Wed 23 Dec, 12:42 | FP&A Analyst – Financial Planning, Reporting & Analysis | Geist Brewing Co. |
@@ -3033,7 +3000,5 @@ Everything matched so far, newest first within each CV: [Finance (479)](#finance
 | Wed 16 Dec, 19:12 | Private Debts Fund Accounting & Reporting | Deutsche Bank |
 | Wed 16 Dec, 19:07 | ISC PC FP&A Analyst | AkzoNobel |
 | Wed 16 Dec, 19:06 | Specialist - F&A - FP&A 4A | Genpact |
-| Wed 16 Dec, 15:11 | Real Estate Fund Accounting & Reporting | Deutsche Bank |
-| Wed 16 Dec, 15:08 | Specialist - F&A - FP&A 4A | Genpact |
 
 </details>
