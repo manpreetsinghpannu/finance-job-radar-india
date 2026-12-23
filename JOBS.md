@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 23 Dec, 03:08** (UK time) · **1137 open roles** at 568 firms · the radar checks every board about once an hour.
+Updated **Wed 23 Dec, 03:49** (UK time) · **1137 open roles** at 568 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 23 Dec, 03:00** · hourly scan · checked 100 boards · **0 new roles**
+**Wed 23 Dec, 03:42** · hourly scan · checked 100 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Wed 23 Dec, 01:40** (1: Fund 1); open it in the scan log below.
+### Equity CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-23 | [Equity Research Analyst, MENA Focused](https://mlp.eightfold.ai/careers/job/755960573779) | Millennium | Bangalore, Karnataka, India |
 
 ## Top picks for each CV
 
@@ -28,7 +32,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) · Risk Resources · Hyderabad, Telangana, India · posted 2026-12-22
 2. [Credit Risk Analyst I - C09 - MUMBAI](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Risk-Analyst-I---C09---MUMBAI_261012979) · Citi · Mumbai Maharashtra India · posted 2026-12-21
 
-**Equity CV** (67 matching)
+**Equity CV** (68 matching)
 
 1. [Equity Research Analyst (Fresher)](https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580) · HDFC SKY · Mumbai, Maharashtra, India · posted 2026-12-22
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-stockinvesta-4502860761) · Stockinvesta · Mumbai, Maharashtra, India · posted 2026-12-21
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 23 December
+
+<details>
+<summary><b>03:42</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
+
+#### Equity CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-23 | [Equity Research Analyst, MENA Focused](https://mlp.eightfold.ai/careers/job/755960573779) | Millennium | Bangalore, Karnataka, India |
+
+</details>
 
 <sub>Nothing new at: 03:00, 02:40</sub>
 
@@ -1609,19 +1624,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 04:41</sub>
 
-<details>
-<summary><b>03:46</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-16 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-jobgether-4501874355) | Jobgether | India |
-
-<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (474)](#finance-fpa-cv-474) · [Credit (266)](#credit-cv-266) · [Equity (93)](#equity-cv-93) · [Investment (141)](#investment-ib--pe-cv-141) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
@@ -2380,6 +2382,7 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-23 | [Equity Research Analyst, MENA Focused](https://mlp.eightfold.ai/careers/job/755960573779) | Millennium | Bangalore, Karnataka, India |
 | 2026-12-22 | [Equity Research Analyst (Fresher)](https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580) | HDFC SKY | Mumbai, Maharashtra, India |
 | 2026-12-22 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-24-ventures-4488685069) | 24 Ventures | Greater Bengaluru Area |
 | 2026-12-22 | [Equity Research Associate (Institutional)](https://www.linkedin.com/jobs/view/equity-research-associate-institutional-at-hdfc-sky-4505172838) | HDFC SKY | Mumbai, Maharashtra, India |
@@ -2453,7 +2456,6 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | 2026-11-24 | [Research Associate - Auto](https://www.linkedin.com/jobs/view/research-associate-auto-at-emkay-global-financial-services-ltd-4484655897) | Emkay Global Financial Services Ltd | Mumbai Metropolitan Region |
 | 2026-11-24 | [Equity Index Quant Research Specialist](https://www.linkedin.com/jobs/view/equity-index-quant-research-specialist-at-msci-inc-4476021681) | MSCI Inc. | Mumbai Metropolitan Region |
 | 2026-11-23 | [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-cokaco-4492622264) | CoKaCo | Mumbai, Maharashtra, India |
-| 2026-11-23 | [Equity Research (Banking & Insurance Sector)](https://www.linkedin.com/jobs/view/equity-research-banking-insurance-sector-at-acuity-analytics-4492613641) | Acuity Analytics | Bengaluru, Karnataka, India |
 | 2026-11-22 | [Medical Tourism Research Analyst](https://www.linkedin.com/jobs/view/medical-tourism-research-analyst-4493151712) | Ash s med | Jaipur, Rajasthan, India |
 | 2026-11-22 | [Research Analyst - Remote](https://www.linkedin.com/jobs/view/research-analyst-remote-at-mcfadyen-digital-4493190599) | McFadyen Digital | Thiruvananthapuram, Kerala, India |
 | 2026-11-21 | [Analyst - Investment Research](https://www.linkedin.com/jobs/view/analyst-investment-research-at-linedata-4476853339) | Linedata | Mumbai Metropolitan Region |
@@ -2806,10 +2808,11 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>219 roles taken off the list because the firm closed the posting</summary>
+<summary>220 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 23 Dec, 03:44 | Equity Research (Banking & Insurance Sector) | Acuity Analytics |
 | Wed 23 Dec, 03:03 | Procurement Risk Analyst | Cummins India |
 | Wed 23 Dec, 01:41 | Consultant - Personal property valuation | KPMG India |
 | Wed 23 Dec, 00:44 | Accountant | Pune Technical Trading Company |

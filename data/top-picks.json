@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T03:08:45.731Z",
+ "generated_at": "2026-12-23T03:49:30.780Z",
  "order": [
   "finance",
   "credit",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 67,
+   "matching": 68,
    "picks": [
     {
      "title": "Equity Research Analyst (Fresher)",
@@ -1838,11 +1838,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/equity-research-banking-insurance-sector-at-acuity-analytics-4492613641": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/commercial-analyst-india-global-travel-retail-at-bacardi-4493664165": {
    "id": "finance",
@@ -5933,6 +5928,11 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 15
+  },
+  "https://mlp.eightfold.ai/careers/job/755960573779": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 28
   }
  }
 }

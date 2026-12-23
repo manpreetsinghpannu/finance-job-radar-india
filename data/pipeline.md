@@ -2189,4 +2189,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-treasury-operation-at-michael-page-4504613481 | Michael Page | Financial Analyst (Treasury Operation) | Chennai, Tamil Nadu, India | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/fund-accountant-ca-fresher-bangalore-at-csc-4503543896 | CSC | Fund Accountant - CA Fresher Bangalore | Mumbai, Maharashtra, India | posted: 2026-12-22 | note: via LinkedIn
 
+- [ ] https://mlp.eightfold.ai/careers/job/755960573779 | Millennium | Equity Research Analyst, MENA Focused | Bangalore, Karnataka, India | posted: 2026-12-23
+
 ## Processed
