@@ -2216,5 +2216,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/associate-finance-analyst-otc-at-dhl-4505940614 | DHL | Associate Finance Analyst - OTC | Chennai, Tamil Nadu, India | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/fund-accountant-private-equity-at-thoughtfocus-4504681688 | ThoughtFocus | Fund Accountant - Private Equity | Bengaluru, Karnataka, India | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/private-equity-fund-accountant-at-thoughtfocus-4504688376 | ThoughtFocus | Private Equity Fund Accountant | Greater Bengaluru Area | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/valuation-analyst-4503820470 | Intensity Capital Advisors LLP | Valuation Analyst | Mumbai, Maharashtra, India | posted: 2026-12-23 | note: via LinkedIn
 
 ## Processed

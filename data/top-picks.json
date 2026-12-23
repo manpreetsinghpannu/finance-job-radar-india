@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T13:47:13.831Z",
+ "generated_at": "2026-12-23T14:45:51.372Z",
  "order": [
   "finance",
   "credit",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 87,
+   "matching": 88,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -140,14 +140,14 @@
      "sponsor": null
     },
     {
-     "title": "Investment Banking Analyst – Equity (Front-end: Origination to Closure)",
-     "company": "Dealplexus",
-     "location": "Gurgaon, Haryana, India",
+     "title": "Valuation Analyst",
+     "company": "Intensity Capital Advisors LLP",
+     "location": "Mumbai, Maharashtra, India",
      "posted": "2026-12-23",
-     "url": "https://www.linkedin.com/jobs/view/investment-banking-analyst-%E2%80%93-equity-front-end-origination-to-closure-at-dealplexus-4504668155",
-     "score": 18,
+     "url": "https://www.linkedin.com/jobs/view/valuation-analyst-4503820470",
+     "score": 19,
      "why": [
-      "Investment Banking"
+      "Valuation"
      ],
      "sponsor": null
     }
@@ -187,7 +187,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 34,
+   "matching": 35,
    "picks": [
     {
      "title": "Real Estate Portfolio Analyst",
@@ -2448,11 +2448,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/credit-transaction-management-credit-operations-associate-at-bnp-paribas-4479838632": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 6
   },
   "https://www.linkedin.com/jobs/view/financial-modelling-analyst-%E2%80%93-private-equity-credit-remote-at-bullpen-talent-4488111669": {
    "id": "investment",
@@ -5993,6 +5988,11 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/valuation-analyst-4503820470": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 19
   }
  }
 }
