@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 23 Dec, 02:47** (UK time) · **1138 open roles** at 568 firms · the radar checks every board about once an hour.
+Updated **Wed 23 Dec, 03:08** (UK time) · **1137 open roles** at 568 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 23 Dec, 02:40** · hourly scan · checked 100 boards · **0 new roles**
+**Wed 23 Dec, 03:00** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Wed 23 Dec, 01:40** (1: Fund 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Wednesday 23 December
 
-<sub>Nothing new at: 02:40</sub>
+<sub>Nothing new at: 03:00, 02:40</sub>
 
 <details>
 <summary><b>01:40</b> · hourly scan · <b>1 new</b> → Fund 1</summary>
@@ -1624,7 +1624,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (474)](#finance-fpa-cv-474) · [Credit (267)](#credit-cv-267) · [Equity (93)](#equity-cv-93) · [Investment (141)](#investment-ib--pe-cv-141) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (474)](#finance-fpa-cv-474) · [Credit (266)](#credit-cv-266) · [Equity (93)](#equity-cv-93) · [Investment (141)](#investment-ib--pe-cv-141) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
 ### Finance (FP&A) CV: 474
 
@@ -2105,7 +2105,7 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 267
+### Credit CV: 266
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2262,7 +2262,6 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | 2026-11-28 | [Carbon Credit Management Expert](https://www.linkedin.com/jobs/view/carbon-credit-management-expert-at-ag-horizon-pvt-ltd-4495365606) | AG Horizon Pvt. Ltd. | Gurugram, Haryana, India |
 | 2026-11-27 | [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-fiserv-4495311804) | Fiserv | Thane, Maharashtra, India |
 | 2026-11-27 | [Credit and Collection Executive](https://www.linkedin.com/jobs/view/credit-and-collection-executive-at-salarype-ai-4495080688) | Salarype Ai | Ahmedabad, Gujarat, India |
-| 2026-11-27 | [Procurement Risk Analyst](https://www.linkedin.com/jobs/view/procurement-risk-analyst-at-cummins-india-4433246482) | Cummins India | Pune Division, Maharashtra, India |
 | 2026-11-27 | [Analyst/ assistant RM - Japanese Corporate Banking Department](https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/India---New-Delhi-Branch/Analyst-Administrator_10080679-WD) | MUFG | India - New Delhi Branch |
 | 2026-11-27 | [Analyst/ assistant RM - Japanese Corporate Banking Department](https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/India---New-Delhi-Branch/Analyst-Administrator_10080678-WD) | MUFG | India - New Delhi Branch |
 | 2026-11-27 | [Wealth - Model Risk Management Analyst II](https://citi.wd5.myworkdayjobs.com/2/job/Gurugram-Haryana-India/Wealth---Model-Risk-Management-Analyst-II_261013045) | Citi | Gurugram Haryana India |
@@ -2807,10 +2806,11 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>218 roles taken off the list because the firm closed the posting</summary>
+<summary>219 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 23 Dec, 03:03 | Procurement Risk Analyst | Cummins India |
 | Wed 23 Dec, 01:41 | Consultant - Personal property valuation | KPMG India |
 | Wed 23 Dec, 00:44 | Accountant | Pune Technical Trading Company |
 | Tue 22 Dec, 23:41 | Investment Analyst | Holland Advisors |

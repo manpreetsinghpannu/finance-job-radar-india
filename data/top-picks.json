@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T02:47:47.412Z",
+ "generated_at": "2026-12-23T03:08:45.731Z",
  "order": [
   "finance",
   "credit",
@@ -2483,11 +2483,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 6
-  },
-  "https://www.linkedin.com/jobs/view/procurement-risk-analyst-at-cummins-india-4433246482": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/financial-modelling-analyst-%E2%80%93-private-equity-credit-remote-at-bullpen-talent-4488111669": {
    "id": "investment",
