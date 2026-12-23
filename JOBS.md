@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 23 Dec, 15:48** (UK time) · **1148 open roles** at 576 firms · the radar checks every board about once an hour.
+Updated **Wed 23 Dec, 16:48** (UK time) · **1147 open roles** at 575 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 23 Dec, 15:39** · hourly scan · checked 100 boards · **0 new roles**
+**Wed 23 Dec, 16:41** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Wed 23 Dec, 14:55** (1: Investment 1); open it in the scan log below.
 
@@ -18,7 +18,7 @@ Nothing new this time. The last scan that found something was **Wed 23 Dec, 14:5
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (279 matching)
+**Finance (FP&A) CV** (278 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Financial Planning Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696) · EduRun Group · Noida, Uttar Pradesh, India · posted 2026-12-22
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Wednesday 23 December
 
-<sub>Nothing new at: 15:39</sub>
+<sub>Nothing new at: 16:41, 15:39</sub>
 
 <details>
 <summary><b>14:55</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
@@ -1578,13 +1578,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 16:41</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (478)](#finance-fpa-cv-478) · [Credit (267)](#credit-cv-267) · [Equity (95)](#equity-cv-95) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (477)](#finance-fpa-cv-477) · [Credit (267)](#credit-cv-267) · [Equity (95)](#equity-cv-95) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
-### Finance (FP&A) CV: 478
+### Finance (FP&A) CV: 477
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1679,7 +1677,6 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | 2026-12-16 | [Financial Analyst - Information Memorandum, Teasers, Pitch Books](https://www.linkedin.com/jobs/view/financial-analyst-information-memorandum-teasers-pitch-books-at-prp-professional-edge-associates-pvt-ltd-4501887844) | PRP Professional Edge Associates Pvt Ltd | Vasai, Maharashtra, India |
 | 2026-12-16 | [Finance Analyst (Accounts Receivable, Billing, Cash Application, Pricing) (3-5 years)](https://visa.wd5.myworkdayjobs.com/visa/job/IN---Bengaluru-India/Finance-Analyst--Accounts-Receivable--Billing--Cash-Application--Pricing---3-5-years-_REF091527W) | Visa | IN - Bengaluru, India |
 | 2026-12-16 | [Maersk Project Logistics (MPL) - Finance Business Partner](https://www.linkedin.com/jobs/view/maersk-project-logistics-mpl-finance-business-partner-at-a-p-moller-maersk-4503085136) | A.P. Moller - Maersk | Pune Division, Maharashtra, India |
-| 2026-12-16 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-the-global-institute-for-health-and-human-rights-4503018291) | The Global Institute for Health and Human Rights | Yachuli, Arunachal Pradesh, India |
 | 2026-12-16 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-thoughtfocus-4502104560) | ThoughtFocus | Bengaluru, Karnataka, India |
 | 2026-12-16 | [Accountant - Delhi](https://www.linkedin.com/jobs/view/accountant-delhi-at-zeqon-luxury-in-land-4501891424) | Zeqon Luxury In Land | Delhi, India |
 | 2026-12-16 | [Specialist - F&A - Treasury 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Specialist---F-A---Treasury-4A_JR10041297) | Genpact | 1401-G-India: GF, 2-4 , 22B, STPI, Gurgaon |
@@ -2775,10 +2772,11 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>221 roles taken off the list because the firm closed the posting</summary>
+<summary>222 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 23 Dec, 16:43 | Treasury Analyst | The Global Institute for Health and Human Rights |
 | Wed 23 Dec, 15:42 | Financial Planning & Analysis Executive (FP&A) | HireFlexperts |
 | Wed 23 Dec, 14:59 | Credit Transaction Management (Credit Operations) - Associate | BNP Paribas |
 | Wed 23 Dec, 13:43 | Research Analyst | S&P Global |
