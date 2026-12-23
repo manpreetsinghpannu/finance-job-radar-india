@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 23 Dec, 01:47** (UK time) · **1138 open roles** at 568 firms · the radar checks every board about once an hour.
+Updated **Wed 23 Dec, 02:47** (UK time) · **1138 open roles** at 568 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 23 Dec, 01:40** · hourly scan · checked 100 boards · **1 new role**
+**Wed 23 Dec, 02:40** · hourly scan · checked 100 boards · **0 new roles**
 
-### Fund CV (written for India; tweak the header for UK roles): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-22 | [Fund Accountant - CA Fresher Bangalore](https://www.linkedin.com/jobs/view/fund-accountant-ca-fresher-bangalore-at-csc-4503543896) | CSC | Mumbai, Maharashtra, India |
+Nothing new this time. The last scan that found something was **Wed 23 Dec, 01:40** (1: Fund 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 23 December
+
+<sub>Nothing new at: 02:40</sub>
 
 <details>
 <summary><b>01:40</b> · hourly scan · <b>1 new</b> → Fund 1</summary>
@@ -1624,17 +1622,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>02:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-16 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-the-global-institute-for-health-and-human-rights-4503018291) | The Global Institute for Health and Human Rights | Yachuli, Arunachal Pradesh, India |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (474)](#finance-fpa-cv-474) · [Credit (267)](#credit-cv-267) · [Equity (93)](#equity-cv-93) · [Investment (141)](#investment-ib--pe-cv-141) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
@@ -2820,7 +2807,7 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>219 roles taken off the list because the firm closed the posting</summary>
+<summary>218 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -3042,6 +3029,5 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | Wed 16 Dec, 05:44 | Corporate Banking Analyst -Securities Research Associate | Wells Fargo |
 | Wed 16 Dec, 03:56 | Financial Analyst | Zacks Research Pvt. Ltd |
 | Wed 16 Dec, 03:49 | Associate - Quantitative and Qualitative analyst | Oaktree |
-| Wed 16 Dec, 02:45 | Financial Planning & Analyst (FP&A) | Signode |
 
 </details>
