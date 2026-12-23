@@ -2217,5 +2217,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/fund-accountant-private-equity-at-thoughtfocus-4504681688 | ThoughtFocus | Fund Accountant - Private Equity | Bengaluru, Karnataka, India | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/private-equity-fund-accountant-at-thoughtfocus-4504688376 | ThoughtFocus | Private Equity Fund Accountant | Greater Bengaluru Area | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/valuation-analyst-4503820470 | Intensity Capital Advisors LLP | Valuation Analyst | Mumbai, Maharashtra, India | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-corporate-it-systems-vois-at-vois-4503816910 | VOIS | Finance Business Partner - Corporate IT Systems - VOIS | Pune Division, Maharashtra, India | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-sr-associate-portfolio-management-group-lfm-afternoon-evening-night-shift-at-oxane-partners-4505961980 | Oxane Partners | Associate/ Sr. Associate- Portfolio Management Group (LFM)-Afternoon/Evening/Night Shift | Gurgaon, Haryana, India | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-research-analyst-at-keiretsu-forum-4503821790 | Keiretsu Forum | Investment Research Analyst | Mumbai, Maharashtra, India | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-at-ubs-4504671659 | UBS | Financial Controller | Pune Division, Maharashtra, India | posted: 2026-12-23 | note: via LinkedIn
 
 ## Processed

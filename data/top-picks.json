@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:48:27.329Z",
+ "generated_at": "2026-12-23T17:53:16.709Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 278,
+   "matching": 279,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 138,
+   "matching": 137,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 73,
+   "matching": 74,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -106,15 +106,15 @@
      "sponsor": null
     },
     {
-     "title": "Equity Research Analyst (Fresher)",
-     "company": "HDFC SKY",
+     "title": "Investment Research Analyst",
+     "company": "Keiretsu Forum",
      "location": "Mumbai, Maharashtra, India",
-     "posted": "2026-12-22",
-     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580",
+     "posted": "2026-12-23",
+     "url": "https://www.linkedin.com/jobs/view/investment-research-analyst-at-keiretsu-forum-4503821790",
      "score": 29,
      "why": [
-      "Equity Research",
-      "Research Analyst"
+      "Research Analyst",
+      "Investment Research"
      ],
      "sponsor": null
     }
@@ -4649,11 +4649,6 @@
    "cv": "Equity CV",
    "score": 16
   },
-  "https://www.linkedin.com/jobs/view/credit-risk-analyst-at-smbc-group-4501471950": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 19
-  },
   "https://jobs.temasek.com.sg/job/AssociateSenior-Associate%2C-ESG-Investment-Management-238891/1379834257/": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -5093,11 +5088,6 @@
    "id": "consulting",
    "cv": "Consulting CV",
    "score": 4
-  },
-  "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Specialist---F-A---Treasury-4B_JR10041774": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/fp-a-analyst-cpet-at-pt-indorama-petrochemical-4502063301": {
    "id": "finance",
@@ -5983,6 +5973,26 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-corporate-it-systems-vois-at-vois-4503816910": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/associate-sr-associate-portfolio-management-group-lfm-afternoon-evening-night-shift-at-oxane-partners-4505961980": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/investment-research-analyst-at-keiretsu-forum-4503821790": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 29
+  },
+  "https://www.linkedin.com/jobs/view/financial-controller-at-ubs-4504671659": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
