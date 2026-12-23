@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 23 Dec, 09:43** (UK time) · **1138 open roles** at 569 firms · the radar checks every board about once an hour.
+Updated **Wed 23 Dec, 10:46** (UK time) · **1146 open roles** at 576 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,37 +10,54 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 23 Dec, 09:38** · hourly scan · checked 100 boards · **1 new role**
+**Wed 23 Dec, 10:39** · hourly scan · checked 100 boards · **8 new roles**
 
-### Finance (FP&A) CV: 1
+### Finance (FP&A) CV: 5
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-23 | [COST ACCOUNTANT / FP&A – PLANT FINANCE](https://www.linkedin.com/jobs/view/cost-accountant-fp-a-%E2%80%93-plant-finance-at-rsaj-co-4504668017) | RSAJ & Co. | Indore, Madhya Pradesh, India |
+| 2026-12-23 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-brandtech-plus-4504652927) | Brandtech Plus | Mumbai, Maharashtra, India |
+| 2026-12-23 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-ayvens-4503585764) | Ayvens | Mumbai, Maharashtra, India |
+| 2026-12-23 | [Transfer pricing analyst](https://www.linkedin.com/jobs/view/transfer-pricing-analyst-at-buchprufer-consultants-llp-4504664556) | Buchprufer Consultants LLP | Kozhikode, Kerala, India |
+| 2026-12-23 | [Treasury Executive](https://www.linkedin.com/jobs/view/treasury-executive-at-nibav-home-lifts-4505908985) | Nibav Home Lifts | Chennai, Tamil Nadu, India |
+| 2026-12-23 | [Treasury Operations Associate](https://www.linkedin.com/jobs/view/treasury-operations-associate-at-vensure-employer-solutions-4503581905) | Vensure Employer Solutions | Thiruvananthapuram, Kerala, India |
+
+### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-23 | [Associate / Sr. Associate - Market Risk](https://www.linkedin.com/jobs/view/associate-sr-associate-market-risk-at-teli-labs-4504658556) | Teli Labs | Bengaluru, Karnataka, India |
+
+### Investment (IB / PE) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-23 | [Investment Banking Analyst – Equity (Front-end: Origination to Closure)](https://www.linkedin.com/jobs/view/investment-banking-analyst-%E2%80%93-equity-front-end-origination-to-closure-at-dealplexus-4504668155) | Dealplexus | Gurgaon, Haryana, India |
+| 2026-12-23 | [Cross-border M&A Origination & Coverage - India](https://www.linkedin.com/jobs/view/cross-border-m-a-origination-coverage-india-at-garyo-finance-4502315190) | GARYO FINANCE | India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (272 matching)
+**Finance (FP&A) CV** (277 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Financial Planning Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696) · EduRun Group · Noida, Uttar Pradesh, India · posted 2026-12-22
 
-**Credit CV** (136 matching)
+**Credit CV** (137 matching)
 
 1. [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) · Risk Resources · Hyderabad, Telangana, India · posted 2026-12-22
 2. [Credit Risk Analyst I - C09 - MUMBAI](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Risk-Analyst-I---C09---MUMBAI_261012979) · Citi · Mumbai Maharashtra India · posted 2026-12-21
 
-**Equity CV** (71 matching)
+**Equity CV** (72 matching)
 
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-aptita-4505627073) · Aptita · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Equity Research Analyst (Fresher)](https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580) · HDFC SKY · Mumbai, Maharashtra, India · posted 2026-12-22
 
-**Investment (IB / PE) CV** (83 matching)
+**Investment (IB / PE) CV** (85 matching)
 
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
-2. [Equity Research / Valuation Analyst (Fresher)](https://www.linkedin.com/jobs/view/equity-research-valuation-analyst-fresher-at-jobaaj-com-4504023447) · Jobaaj.com · Pune City, Maharashtra, India · posted 2026-12-21
+2. [Investment Banking Analyst – Equity (Front-end: Origination to Closure)](https://www.linkedin.com/jobs/view/investment-banking-analyst-%E2%80%93-equity-front-end-origination-to-closure-at-dealplexus-4504668155) · Dealplexus · Gurgaon, Haryana, India · posted 2026-12-23
 
 **Consulting CV** (36 matching)
 
@@ -62,6 +79,34 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 23 December
+
+<details>
+<summary><b>10:39</b> · hourly scan · <b>8 new</b> → Finance 5 · Credit 1 · Investment 2</summary>
+
+#### Finance (FP&A) CV: 5
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-23 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-brandtech-plus-4504652927) | Brandtech Plus | Mumbai, Maharashtra, India |
+| 2026-12-23 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-ayvens-4503585764) | Ayvens | Mumbai, Maharashtra, India |
+| 2026-12-23 | [Transfer pricing analyst](https://www.linkedin.com/jobs/view/transfer-pricing-analyst-at-buchprufer-consultants-llp-4504664556) | Buchprufer Consultants LLP | Kozhikode, Kerala, India |
+| 2026-12-23 | [Treasury Executive](https://www.linkedin.com/jobs/view/treasury-executive-at-nibav-home-lifts-4505908985) | Nibav Home Lifts | Chennai, Tamil Nadu, India |
+| 2026-12-23 | [Treasury Operations Associate](https://www.linkedin.com/jobs/view/treasury-operations-associate-at-vensure-employer-solutions-4503581905) | Vensure Employer Solutions | Thiruvananthapuram, Kerala, India |
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-23 | [Associate / Sr. Associate - Market Risk](https://www.linkedin.com/jobs/view/associate-sr-associate-market-risk-at-teli-labs-4504658556) | Teli Labs | Bengaluru, Karnataka, India |
+
+#### Investment (IB / PE) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-23 | [Investment Banking Analyst – Equity (Front-end: Origination to Closure)](https://www.linkedin.com/jobs/view/investment-banking-analyst-%E2%80%93-equity-front-end-origination-to-closure-at-dealplexus-4504668155) | Dealplexus | Gurgaon, Haryana, India |
+| 2026-12-23 | [Cross-border M&A Origination & Coverage - India](https://www.linkedin.com/jobs/view/cross-border-m-a-origination-coverage-india-at-garyo-finance-4502315190) | GARYO FINANCE | India |
+
+</details>
 
 <details>
 <summary><b>09:38</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1598,29 +1643,23 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>10:40</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-16 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-thoughtfocus-4502104560) | ThoughtFocus | Bengaluru, Karnataka, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (266)](#credit-cv-266) · [Equity (97)](#equity-cv-97) · [Investment (141)](#investment-ib--pe-cv-141) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (42)](#other-fits-no-cv-closely-may-still-be-worth-a-look-42)
+Everything matched so far, newest first within each CV: [Finance (478)](#finance-fpa-cv-478) · [Credit (267)](#credit-cv-267) · [Equity (97)](#equity-cv-97) · [Investment (143)](#investment-ib--pe-cv-143) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (42)](#other-fits-no-cv-closely-may-still-be-worth-a-look-42)
 
-### Finance (FP&A) CV: 473
+### Finance (FP&A) CV: 478
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-23 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) | HH Global | Mumbai, Maharashtra, India |
+| 2026-12-23 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-brandtech-plus-4504652927) | Brandtech Plus | Mumbai, Maharashtra, India |
 | 2026-12-23 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-lavender-laboratories-private-limited-4503573630) | LAVENDER LABORATORIES PRIVATE LIMITED | Sangli, Maharashtra, India |
 | 2026-12-23 | [COST ACCOUNTANT / FP&A – PLANT FINANCE](https://www.linkedin.com/jobs/view/cost-accountant-fp-a-%E2%80%93-plant-finance-at-rsaj-co-4504668017) | RSAJ & Co. | Indore, Madhya Pradesh, India |
 | 2026-12-23 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-allcargo-global-4505910182) | Allcargo Global | Mumbai, Maharashtra, India |
+| 2026-12-23 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-ayvens-4503585764) | Ayvens | Mumbai, Maharashtra, India |
+| 2026-12-23 | [Transfer pricing analyst](https://www.linkedin.com/jobs/view/transfer-pricing-analyst-at-buchprufer-consultants-llp-4504664556) | Buchprufer Consultants LLP | Kozhikode, Kerala, India |
+| 2026-12-23 | [Treasury Executive](https://www.linkedin.com/jobs/view/treasury-executive-at-nibav-home-lifts-4505908985) | Nibav Home Lifts | Chennai, Tamil Nadu, India |
+| 2026-12-23 | [Treasury Operations Associate](https://www.linkedin.com/jobs/view/treasury-operations-associate-at-vensure-employer-solutions-4503581905) | Vensure Employer Solutions | Thiruvananthapuram, Kerala, India |
 | — | [Associate / Accounts Payable / Bengaluru Eco space / Finance Transformation / Finance Operate](https://southasiacareers.deloitte.com/job/Bengaluru-Eco-space-Associate-Accounts-Payable-Bengaluru-Eco-space-Finance-Transformation-Finance-Operate/62613744/) | Deloitte India | Bengaluru Eco Space |
 | 2026-12-22 | [Financial Planning Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696) | EduRun Group | Noida, Uttar Pradesh, India |
 | 2026-12-22 | [Financial Analyst (Treasury Operation)](https://www.linkedin.com/jobs/view/financial-analyst-treasury-operation-at-michael-page-4504613481) | Michael Page | Chennai, Tamil Nadu, India |
@@ -2091,10 +2130,11 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 266
+### Credit CV: 267
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-23 | [Associate / Sr. Associate - Market Risk](https://www.linkedin.com/jobs/view/associate-sr-associate-market-risk-at-teli-labs-4504658556) | Teli Labs | Bengaluru, Karnataka, India |
 | 2026-12-22 | [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) | Risk Resources | Hyderabad, Telangana, India |
 | 2026-12-22 | [AWM Credit Risk Associate](https://www.linkedin.com/jobs/view/awm-credit-risk-associate-at-jpmorganchase-4505185195) | JPMorganChase | Mumbai, Maharashtra, India |
 | 2026-12-22 | [Walk in Drive For Credit Analyst on 24th December at Bangalore](https://www.linkedin.com/jobs/view/walk-in-drive-for-credit-analyst-on-24th-december-at-bangalore-at-infosys-bpm-4504453056) | Infosys BPM | Bengaluru, Karnataka, India |
@@ -2464,10 +2504,12 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 141
+### Investment (IB / PE) CV: 143
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-23 | [Investment Banking Analyst – Equity (Front-end: Origination to Closure)](https://www.linkedin.com/jobs/view/investment-banking-analyst-%E2%80%93-equity-front-end-origination-to-closure-at-dealplexus-4504668155) | Dealplexus | Gurgaon, Haryana, India |
+| 2026-12-23 | [Cross-border M&A Origination & Coverage - India](https://www.linkedin.com/jobs/view/cross-border-m-a-origination-coverage-india-at-garyo-finance-4502315190) | GARYO FINANCE | India |
 | 2026-12-22 | [Investment Banking Associate – Fundraising](https://www.linkedin.com/jobs/view/investment-banking-associate-%E2%80%93-fundraising-at-discovr-ai-4503174205) | Discovr AI | Mumbai, Maharashtra, India |
 | 2026-12-21 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-jobaaj-com-4504013882) | Jobaaj.com | Pune City, Maharashtra, India |
 | 2026-12-21 | [Investment Banking Division - Associate/ Senior Associate, Expense Management (Mumbai)](https://morganstanley.eightfold.ai/careers?pid=549802023542&domain=morganstanley.com) | Morgan Stanley | Mumbai, Maharashtra, India |
@@ -2794,7 +2836,7 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>222 roles taken off the list because the firm closed the posting</summary>
+<summary>221 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -3019,6 +3061,5 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | Wed 16 Dec, 12:44 | Associate- Treasury Analyst | Baker Tilly US |
 | Wed 16 Dec, 11:46 | Credit Rating Analyst | ACER Credit Rating Pvt. Ltd. |
 | Wed 16 Dec, 11:44 | FP&A Associate | Baker Tilly US |
-| Wed 16 Dec, 09:44 | Credit Analyst | Pahal Financial Services Pvt. Ltd. |
 
 </details>

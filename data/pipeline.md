@@ -2201,5 +2201,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659 | HH Global | Commercial Finance Analyst | Mumbai, Maharashtra, India | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-allcargo-global-4505910182 | Allcargo Global | Treasury Analyst | Mumbai, Maharashtra, India | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/cost-accountant-fp-a-%E2%80%93-plant-finance-at-rsaj-co-4504668017 | RSAJ & Co. | COST ACCOUNTANT / FP&A – PLANT FINANCE | Indore, Madhya Pradesh, India | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-brandtech-plus-4504652927 | Brandtech Plus | Finance Analyst | Mumbai, Maharashtra, India | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-sr-associate-market-risk-at-teli-labs-4504658556 | Teli Labs | Associate / Sr. Associate - Market Risk | Bengaluru, Karnataka, India | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-%E2%80%93-equity-front-end-origination-to-closure-at-dealplexus-4504668155 | Dealplexus | Investment Banking Analyst – Equity (Front-end: Origination to Closure) | Gurgaon, Haryana, India | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/cross-border-m-a-origination-coverage-india-at-garyo-finance-4502315190 | GARYO FINANCE | Cross-border M&A Origination & Coverage - India | India | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/transfer-pricing-analyst-at-buchprufer-consultants-llp-4504664556 | Buchprufer Consultants LLP | Transfer pricing analyst | Kozhikode, Kerala, India | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-ayvens-4503585764 | Ayvens | Treasury Analyst | Mumbai, Maharashtra, India | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-executive-at-nibav-home-lifts-4505908985 | Nibav Home Lifts | Treasury Executive | Chennai, Tamil Nadu, India | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-operations-associate-at-vensure-employer-solutions-4503581905 | Vensure Employer Solutions | Treasury Operations Associate | Thiruvananthapuram, Kerala, India | posted: 2026-12-23 | note: via LinkedIn
 
 ## Processed

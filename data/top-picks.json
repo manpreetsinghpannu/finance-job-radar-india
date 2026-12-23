@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:43:56.731Z",
+ "generated_at": "2026-12-23T10:46:55.319Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 272,
+   "matching": 277,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 136,
+   "matching": 137,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 71,
+   "matching": 72,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 83,
+   "matching": 85,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -140,14 +140,14 @@
      "sponsor": null
     },
     {
-     "title": "Equity Research / Valuation Analyst (Fresher)",
-     "company": "Jobaaj.com",
-     "location": "Pune City, Maharashtra, India",
-     "posted": "2026-12-21",
-     "url": "https://www.linkedin.com/jobs/view/equity-research-valuation-analyst-fresher-at-jobaaj-com-4504023447",
+     "title": "Investment Banking Analyst – Equity (Front-end: Origination to Closure)",
+     "company": "Dealplexus",
+     "location": "Gurgaon, Haryana, India",
+     "posted": "2026-12-23",
+     "url": "https://www.linkedin.com/jobs/view/investment-banking-analyst-%E2%80%93-equity-front-end-origination-to-closure-at-dealplexus-4504668155",
      "score": 18,
      "why": [
-      "Valuation"
+      "Investment Banking"
      ],
      "sponsor": null
     }
@@ -5938,6 +5938,46 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-at-brandtech-plus-4504652927": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/associate-sr-associate-market-risk-at-teli-labs-4504658556": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-analyst-%E2%80%93-equity-front-end-origination-to-closure-at-dealplexus-4504668155": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/cross-border-m-a-origination-coverage-india-at-garyo-finance-4502315190": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/transfer-pricing-analyst-at-buchprufer-consultants-llp-4504664556": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/treasury-analyst-at-ayvens-4503585764": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/treasury-executive-at-nibav-home-lifts-4505908985": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/treasury-operations-associate-at-vensure-employer-solutions-4503581905": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
   }
  }
 }
