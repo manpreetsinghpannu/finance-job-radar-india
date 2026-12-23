@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 23 Dec, 21:06** (UK time) · **1146 open roles** at 576 firms · the radar checks every board about once an hour.
+Updated **Wed 23 Dec, 21:47** (UK time) · **1146 open roles** at 576 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 23 Dec, 20:57** · hourly scan · checked 100 boards · **0 new roles**
+**Wed 23 Dec, 21:37** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Wed 23 Dec, 19:40** (1: Credit 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Wednesday 23 December
 
-<sub>Nothing new at: 20:57</sub>
+<sub>Nothing new at: 21:37, 20:57</sub>
 
 <details>
 <summary><b>19:40</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -1599,8 +1599,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 21:41</sub>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (476)](#finance-fpa-cv-476) · [Credit (265)](#credit-cv-265) · [Equity (96)](#equity-cv-96) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
@@ -2794,7 +2792,7 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>222 roles taken off the list because the firm closed the posting</summary>
+<summary>220 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -3018,7 +3016,5 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 | Thu 17 Dec, 01:43 | Mergers and Acquisitions Associate | Elchemy |
 | Thu 17 Dec, 01:42 | Systematic Equity Active, Research Analyst, Officer | State Street |
 | Wed 16 Dec, 23:09 | Finance Analyst II-6 | Caterpillar Inc. |
-| Wed 16 Dec, 21:45 | Investment Banking Analyst | Firstshot Financial Partners |
-| Wed 16 Dec, 21:43 | Financial Analyst | Enago |
 
 </details>
