@@ -2211,4 +2211,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/treasury-operations-associate-at-vensure-employer-solutions-4503581905 | Vensure Employer Solutions | Treasury Operations Associate | Thiruvananthapuram, Kerala, India | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/rates-fx-valuations-control-at-ubs-4504683146 | UBS | Rates/FX Valuations Control | Mumbai, Maharashtra, India | posted: 2026-12-23 | note: via LinkedIn
 
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Commercial-Lending-Management-Credit-Underwriting---SVP_261015664 | Citi | Commercial Lending Management Credit Underwriting - SVP | Mumbai Maharashtra India | posted: 2026-12-23
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-viega-india-4503821210 | Viega India | Financial Planning Analyst | Ahmedabad, Gujarat, India | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-finance-analyst-otc-at-dhl-4505940614 | DHL | Associate Finance Analyst - OTC | Chennai, Tamil Nadu, India | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accountant-private-equity-at-thoughtfocus-4504681688 | ThoughtFocus | Fund Accountant - Private Equity | Bengaluru, Karnataka, India | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/private-equity-fund-accountant-at-thoughtfocus-4504688376 | ThoughtFocus | Private Equity Fund Accountant | Greater Bengaluru Area | posted: 2026-12-23 | note: via LinkedIn
+
 ## Processed

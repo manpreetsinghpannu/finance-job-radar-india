@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T12:45:45.544Z",
+ "generated_at": "2026-12-23T13:47:13.831Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 276,
+   "matching": 280,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 137,
+   "matching": 138,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 72,
+   "matching": 73,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 85,
+   "matching": 87,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -187,7 +187,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 33,
+   "matching": 34,
    "picks": [
     {
      "title": "Real Estate Portfolio Analyst",
@@ -218,7 +218,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 47,
+   "matching": 49,
    "picks": [
     {
      "title": "Fund Accounting &/or Reporting Analyst, AS",
@@ -5474,11 +5474,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 6
   },
-  "https://spgi.wd5.myworkdayjobs.com/spgi_careers/job/Gurugram-Haryana/Research-Analyst_333316-1": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 16
-  },
   "https://www.linkedin.com/jobs/view/quant-analytics-associate-at-jpmorganchase-4504380471": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -5973,6 +5968,31 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Commercial-Lending-Management-Credit-Underwriting---SVP_261015664": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-viega-india-4503821210": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/associate-finance-analyst-otc-at-dhl-4505940614": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/fund-accountant-private-equity-at-thoughtfocus-4504681688": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/private-equity-fund-accountant-at-thoughtfocus-4504688376": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 14
   }
  }
 }
