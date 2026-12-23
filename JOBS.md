@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 23 Dec, 22:49** (UK time) · **1146 open roles** at 576 firms · the radar checks every board about once an hour.
+Updated **Wed 23 Dec, 23:48** (UK time) · **1146 open roles** at 577 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 23 Dec, 22:41** · hourly scan · checked 100 boards · **0 new roles**
+**Wed 23 Dec, 23:39** · hourly scan · checked 100 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Wed 23 Dec, 19:40** (1: Credit 1); open it in the scan log below.
+### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-23 | [Credit Specialist](https://www.linkedin.com/jobs/view/credit-specialist-at-johnson-controls-4503867230) | Johnson Controls | Gurgaon, Haryana, India |
 
 ## Top picks for each CV
 
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 23 December
+
+<details>
+<summary><b>23:39</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-23 | [Credit Specialist](https://www.linkedin.com/jobs/view/credit-specialist-at-johnson-controls-4503867230) | Johnson Controls | Gurgaon, Haryana, India |
+
+</details>
 
 <sub>Nothing new at: 22:41, 21:37, 20:57</sub>
 
@@ -1584,21 +1599,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 04:09, 02:42, 01:42, 01:02</sub>
 
-### Wednesday 16 December
-
-<sub>Nothing new at: 23:43</sub>
-
-<details>
-<summary><b>23:05</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-16 | [Accountant - Delhi](https://www.linkedin.com/jobs/view/accountant-delhi-at-zeqon-luxury-in-land-4501891424) | Zeqon Luxury In Land | Delhi, India |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (476)](#finance-fpa-cv-476) · [Credit (265)](#credit-cv-265) · [Equity (96)](#equity-cv-96) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
@@ -2091,6 +2091,7 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 | 2026-12-23 | [Commercial Lending Management Credit Underwriting - SVP](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Commercial-Lending-Management-Credit-Underwriting---SVP_261015664) | Citi | Mumbai Maharashtra India |
 | 2026-12-23 | [Credit Risk Operations Associate](https://www.linkedin.com/jobs/view/credit-risk-operations-associate-at-stripe-4505993537) | Stripe | Bengaluru, Karnataka, India |
 | 2026-12-23 | [Associate / Sr. Associate - Market Risk](https://www.linkedin.com/jobs/view/associate-sr-associate-market-risk-at-teli-labs-4504658556) | Teli Labs | Bengaluru, Karnataka, India |
+| 2026-12-23 | [Credit Specialist](https://www.linkedin.com/jobs/view/credit-specialist-at-johnson-controls-4503867230) | Johnson Controls | Gurgaon, Haryana, India |
 | 2026-12-22 | [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) | Risk Resources | Hyderabad, Telangana, India |
 | 2026-12-22 | [AWM Credit Risk Associate](https://www.linkedin.com/jobs/view/awm-credit-risk-associate-at-jpmorganchase-4505185195) | JPMorganChase | Mumbai, Maharashtra, India |
 | 2026-12-22 | [Walk in Drive For Credit Analyst on 24th December at Bangalore](https://www.linkedin.com/jobs/view/walk-in-drive-for-credit-analyst-on-24th-december-at-bangalore-at-infosys-bpm-4504453056) | Infosys BPM | Bengaluru, Karnataka, India |
@@ -2178,7 +2179,6 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 | 2026-12-11 | [An'yst, Credit Initiation](https://www.linkedin.com/jobs/view/an-yst-credit-initiation-at-standard-chartered-india-4500114208) | Standard Chartered India | Hyderabad, Telangana, India |
 | 2026-12-11 | [Investment Professional, Credit](https://mlp.eightfold.ai/careers/job/755960293155) | Millennium |  |
 | 2026-12-11 | [Credit Specialist](https://www.linkedin.com/jobs/view/credit-specialist-at-signify-4501352324) | Signify | Gurgaon, Haryana, India |
-| 2026-12-10 | [Analyst, Credit Portfolio Management, Risk Management Group](https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Chennai-DBIL/Associate--Credit-Portfolio-Management--Risk-Management-Group_WD90933) | DBS Bank | Chennai-DBIL |
 | 2026-12-10 | [Securitization & Private Credit Modeler](https://www.linkedin.com/jobs/view/securitization-private-credit-modeler-remote-hybrid-bengaluru-at-uplers-4500800717) | Uplers | Remote / Hybrid- Bengaluru |
 | 2026-12-09 | [Credit Risk Modeler](https://www.linkedin.com/jobs/view/credit-risk-modeler-at-tata-consultancy-services-4499332983) | Tata Consultancy Services | Bengaluru, Karnataka, India |
 | 2026-12-09 | [Fraud & Risk Analyst (US Market Hours)](https://www.linkedin.com/jobs/view/fraud-risk-analyst-us-market-hours-at-vested-finance-4499089983) | Vested Finance | Gandhinagar, Gujarat, India |
@@ -2796,6 +2796,7 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 23 Dec, 23:41 | Analyst, Credit Portfolio Management, Risk Management Group | DBS Bank |
 | Wed 23 Dec, 20:59 | FP&A Associate | Cushman & Wakefield |
 | Wed 23 Dec, 20:59 | Financial Analyst - Information Memorandum, Teasers, Pitch Books | PRP Professional Edge Associates Pvt Ltd |
 | Wed 23 Dec, 18:19 | Officer, Specialist, Loan Operations, Corporate Banking, Technology and Operations | DBS Bank |
@@ -3015,6 +3016,5 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 | Thu 17 Dec, 01:45 | Financial Analyst-Business Finance | HP |
 | Thu 17 Dec, 01:43 | Mergers and Acquisitions Associate | Elchemy |
 | Thu 17 Dec, 01:42 | Systematic Equity Active, Research Analyst, Officer | State Street |
-| Wed 16 Dec, 23:09 | Finance Analyst II-6 | Caterpillar Inc. |
 
 </details>

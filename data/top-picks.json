@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T22:49:29.556Z",
+ "generated_at": "2026-12-23T23:48:14.361Z",
  "order": [
   "finance",
   "credit",
@@ -4014,11 +4014,6 @@
    "cv": "Credit CV",
    "score": 8
   },
-  "https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Chennai-DBIL/Associate--Credit-Portfolio-Management--Risk-Management-Group_WD90933": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-gartner-4491446178": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5978,6 +5973,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/credit-specialist-at-johnson-controls-4503867230": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 2
   }
  }
 }

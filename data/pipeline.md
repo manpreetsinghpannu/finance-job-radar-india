@@ -2222,5 +2222,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-research-analyst-at-keiretsu-forum-4503821790 | Keiretsu Forum | Investment Research Analyst | Mumbai, Maharashtra, India | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-controller-at-ubs-4504671659 | UBS | Financial Controller | Pune Division, Maharashtra, India | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-risk-operations-associate-at-stripe-4505993537 | Stripe | Credit Risk Operations Associate | Bengaluru, Karnataka, India | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-specialist-at-johnson-controls-4503867230 | Johnson Controls | Credit Specialist | Gurgaon, Haryana, India | posted: 2026-12-23 | note: via LinkedIn
 
 ## Processed
