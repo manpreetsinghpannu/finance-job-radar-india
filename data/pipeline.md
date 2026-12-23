@@ -2209,5 +2209,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-ayvens-4503585764 | Ayvens | Treasury Analyst | Mumbai, Maharashtra, India | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-executive-at-nibav-home-lifts-4505908985 | Nibav Home Lifts | Treasury Executive | Chennai, Tamil Nadu, India | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-operations-associate-at-vensure-employer-solutions-4503581905 | Vensure Employer Solutions | Treasury Operations Associate | Thiruvananthapuram, Kerala, India | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/rates-fx-valuations-control-at-ubs-4504683146 | UBS | Rates/FX Valuations Control | Mumbai, Maharashtra, India | posted: 2026-12-23 | note: via LinkedIn
 
 ## Processed
