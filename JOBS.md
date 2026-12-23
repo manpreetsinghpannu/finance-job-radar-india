@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 23 Dec, 19:47** (UK time) · **1148 open roles** at 577 firms · the radar checks every board about once an hour.
+Updated **Wed 23 Dec, 20:49** (UK time) · **1146 open roles** at 576 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,15 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 23 Dec, 19:40** · hourly scan · checked 100 boards · **1 new role**
+**Wed 23 Dec, 20:41** · hourly scan · checked 100 boards · **0 new roles**
 
-### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-23 | [Credit Risk Operations Associate](https://www.linkedin.com/jobs/view/credit-risk-operations-associate-at-stripe-4505993537) | Stripe | Bengaluru, Karnataka, India |
+Nothing new this time. The last scan that found something was **Wed 23 Dec, 19:40** (1: Credit 1); open it in the scan log below.
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (279 matching)
+**Finance (FP&A) CV** (278 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Financial Planning Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696) · EduRun Group · Noida, Uttar Pradesh, India · posted 2026-12-22
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 23 December
+
+<sub>Nothing new at: 20:41</sub>
 
 <details>
 <summary><b>19:40</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -1601,13 +1599,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 21:41, 20:42</sub>
+<sub>Nothing new at: 21:41</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (478)](#finance-fpa-cv-478) · [Credit (265)](#credit-cv-265) · [Equity (96)](#equity-cv-96) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (476)](#finance-fpa-cv-476) · [Credit (265)](#credit-cv-265) · [Equity (96)](#equity-cv-96) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
-### Finance (FP&A) CV: 478
+### Finance (FP&A) CV: 476
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1700,7 +1698,6 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | 2026-12-16 | [Financial Analyst - Financial and Valuation Advisory (Portfolio Valuation)](https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Financial-Analyst---Financial-and-Valuation-Advisory--Portfolio-Valuation-_R3852) | Houlihan Lokey | Mumbai, India |
 | 2026-12-16 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-jobgether-4501874355) | Jobgether | India |
 | 2026-12-16 | [Business Finance Analyst - CA/MBA](https://www.linkedin.com/jobs/view/business-finance-analyst-ca-mba-at-corenza-4503046812) | Corenza | Bengaluru, Karnataka, India |
-| 2026-12-16 | [Financial Analyst - Information Memorandum, Teasers, Pitch Books](https://www.linkedin.com/jobs/view/financial-analyst-information-memorandum-teasers-pitch-books-at-prp-professional-edge-associates-pvt-ltd-4501887844) | PRP Professional Edge Associates Pvt Ltd | Vasai, Maharashtra, India |
 | 2026-12-16 | [Finance Analyst (Accounts Receivable, Billing, Cash Application, Pricing) (3-5 years)](https://visa.wd5.myworkdayjobs.com/visa/job/IN---Bengaluru-India/Finance-Analyst--Accounts-Receivable--Billing--Cash-Application--Pricing---3-5-years-_REF091527W) | Visa | IN - Bengaluru, India |
 | 2026-12-16 | [Maersk Project Logistics (MPL) - Finance Business Partner](https://www.linkedin.com/jobs/view/maersk-project-logistics-mpl-finance-business-partner-at-a-p-moller-maersk-4503085136) | A.P. Moller - Maersk | Pune Division, Maharashtra, India |
 | 2026-12-16 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-thoughtfocus-4502104560) | ThoughtFocus | Bengaluru, Karnataka, India |
@@ -1983,7 +1980,6 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | 2026-11-23 | [Financial Analyst - Corporate Development](https://www.linkedin.com/jobs/view/financial-analyst-corporate-development-at-highradius-4492624357) | HighRadius | Hyderabad, Telangana, India |
 | 2026-11-23 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-cisco-4485986613) | Cisco | Bengaluru, Karnataka, India |
 | 2026-11-23 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-hitachi-energy-4493677554) | Hitachi Energy | Savli, Gujarat, India |
-| 2026-11-23 | [FP&A Associate](https://www.linkedin.com/jobs/view/fp-a-associate-at-cushman-wakefield-4493654746) | Cushman & Wakefield | Bengaluru, Karnataka, India |
 | 2026-11-23 | [Commercial Analyst India, Global Travel Retail](https://www.linkedin.com/jobs/view/commercial-analyst-india-global-travel-retail-at-bacardi-4493664165) | Bacardi | Gurgaon, Haryana, India |
 | 2026-11-23 | [Corporate Treasury Strats, Associate, Quantitative Strategists](https://morganstanley.eightfold.ai/careers?pid=549800817698&domain=morganstanley.com) | Morgan Stanley | Mumbai, Maharashtra, India |
 | 2026-11-23 | [Associate- Accounting & Financial Reporting Team](https://www.linkedin.com/jobs/view/associate-accounting-financial-reporting-team-at-houlihan-lokey-4383320762) | Houlihan Lokey | Gurugram, Haryana, India |
@@ -2802,6 +2798,8 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 23 Dec, 20:43 | FP&A Associate | Cushman & Wakefield |
+| Wed 23 Dec, 20:43 | Financial Analyst - Information Memorandum, Teasers, Pitch Books | PRP Professional Edge Associates Pvt Ltd |
 | Wed 23 Dec, 18:19 | Officer, Specialist, Loan Operations, Corporate Banking, Technology and Operations | DBS Bank |
 | Wed 23 Dec, 18:19 | Team Member - Credit Monitoring_SUPPORT SERVICES_0212_1288_1046371 | Kotak Mahindra Bank |
 | Wed 23 Dec, 17:50 | Credit Risk Analyst | SMBC Group |
@@ -3022,7 +3020,5 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | Wed 16 Dec, 23:09 | Finance Analyst II-6 | Caterpillar Inc. |
 | Wed 16 Dec, 21:45 | Investment Banking Analyst | Firstshot Financial Partners |
 | Wed 16 Dec, 21:43 | Financial Analyst | Enago |
-| Wed 16 Dec, 20:46 | Chartered Accountant | Indiabulls Group |
-| Wed 16 Dec, 20:44 | Credit Risk Analyst - FIG | Deloitte |
 
 </details>
