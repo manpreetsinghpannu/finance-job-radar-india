@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T17:53:16.709Z",
+ "generated_at": "2026-12-23T18:23:46.240Z",
  "order": [
   "finance",
   "credit",
@@ -1759,11 +1759,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/276574": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 5
-  },
   "https://www.linkedin.com/jobs/view/credit-analyst-at-ayvens-4492379993": {
    "id": "credit",
    "cv": "Credit CV",
@@ -2063,11 +2058,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 24
-  },
-  "https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Mumbai/Officer--Specialist--Loan-Operations--Corporate-Banking--Technology-and-Operations_WD90397": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": -1
   },
   "https://www.linkedin.com/jobs/view/financial-consultant-financial-planning-and-analysis-at-optum-4493039970": {
    "id": "finance",
