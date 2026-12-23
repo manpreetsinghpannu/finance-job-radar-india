@@ -2194,4 +2194,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-at-aptita-4505627073 | Aptita | Equity Research Analyst | Mumbai, Maharashtra, India | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/research-analyst-%E2%80%93-investment-professional-at-antal-international-4503573713 | Antal International | Research Analyst – Investment Professional | Mumbai, Maharashtra, India | posted: 2026-12-23 | note: via LinkedIn
 
+- [ ] https://southasiacareers.deloitte.com/job/Bengaluru-Eco-space-Associate-Accounts-Payable-Bengaluru-Eco-space-Finance-Transformation-Finance-Operate/62613744/ | Deloitte India | Associate / Accounts Payable / Bengaluru Eco space / Finance Transformation / Finance Operate | Bengaluru Eco Space
+- [ ] https://www.linkedin.com/jobs/view/research-analyst-nse-bse-mcx-fno-trading-calls-buy-sell-hold-research-report-nism-certification-mba-4503581339 | Cerebrum Integrated Solution Private Limited | Research Analyst nse bse mcx fno trading calls buy sell hold research report nism certification mba | Pune Division, Maharashtra, India | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/mutual-fund-research-analyst-at-nj-indiainvest-private-limited-4503579660 | NJ IndiaInvest Private Limited | Mutual Fund Research Analyst | Surat, Gujarat, India | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-lavender-laboratories-private-limited-4503573630 | LAVENDER LABORATORIES PRIVATE LIMITED | Financial Analyst | Sangli, Maharashtra, India | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659 | HH Global | Commercial Finance Analyst | Mumbai, Maharashtra, India | posted: 2026-12-23 | note: via LinkedIn
+
 ## Processed

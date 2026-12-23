@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T06:50:11.269Z",
+ "generated_at": "2026-12-23T07:22:16.152Z",
  "order": [
   "finance",
   "credit",
@@ -24,8 +24,21 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 268,
+   "matching": 270,
    "picks": [
+    {
+     "title": "Commercial Finance Analyst",
+     "company": "HH Global",
+     "location": "Mumbai, Maharashtra, India",
+     "posted": "2026-12-23",
+     "url": "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659",
+     "score": 29,
+     "why": [
+      "Finance Analyst",
+      "Commercial Finance"
+     ],
+     "sponsor": null
+    },
     {
      "title": "Financial Planning Analyst (FP&A)",
      "company": "EduRun Group",
@@ -36,19 +49,6 @@
      "why": [
       "FP&A",
       "Financial Planning"
-     ],
-     "sponsor": null
-    },
-    {
-     "title": "Commercial Finance Analyst",
-     "company": "Johnson Matthey",
-     "location": "Bawal, Haryana, India",
-     "posted": "2026-12-17",
-     "url": "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-johnson-matthey-4502018251",
-     "score": 26,
-     "why": [
-      "Finance Analyst",
-      "Commercial Finance"
      ],
      "sponsor": null
     }
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 69,
+   "matching": 71,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -156,7 +156,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 35,
+   "matching": 36,
    "picks": [
     {
      "title": "Credit Strategy Associate - Card Portfolio Risk Strategy",
@@ -218,7 +218,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 46,
+   "matching": 47,
    "picks": [
     {
      "title": "Fund Accounting &/or Reporting Analyst, AS",
@@ -5789,11 +5789,6 @@
    "cv": "Equity CV",
    "score": 19
   },
-  "https://www.linkedin.com/jobs/view/treasury-executive-%E2%80%93-banking-cash-operations-at-p3s-ventures-pvt-ltd-4504414580": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
-  },
   "https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5928,6 +5923,31 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 19
+  },
+  "https://southasiacareers.deloitte.com/job/Bengaluru-Eco-space-Associate-Accounts-Payable-Bengaluru-Eco-space-Finance-Transformation-Finance-Operate/62613744/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 5
+  },
+  "https://www.linkedin.com/jobs/view/research-analyst-nse-bse-mcx-fno-trading-calls-buy-sell-hold-research-report-nism-certification-mba-4503581339": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/mutual-fund-research-analyst-at-nj-indiainvest-private-limited-4503579660": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-at-lavender-laboratories-private-limited-4503573630": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 29
   }
  }
 }
