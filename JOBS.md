@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 23 Dec, 11:05** (UK time) · **1145 open roles** at 576 firms · the radar checks every board about once an hour.
+Updated **Wed 23 Dec, 11:48** (UK time) · **1145 open roles** at 576 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 23 Dec, 10:57** · hourly scan · checked 100 boards · **0 new roles**
+**Wed 23 Dec, 11:39** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Wed 23 Dec, 10:39** (8: Finance 5 · Credit 1 · Investment 2); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Wednesday 23 December
 
-<sub>Nothing new at: 10:57</sub>
+<sub>Nothing new at: 11:39, 10:57</sub>
 
 <details>
 <summary><b>10:39</b> · hourly scan · <b>8 new</b> → Finance 5 · Credit 1 · Investment 2</summary>
@@ -1598,32 +1598,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>11:42</b> · hourly scan · <b>4 new</b> → Finance 2 · Fund 1 · Other 1</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-16 | [Finance Analyst (Accounts Receivable, Billing, Cash Application, Pricing) (3-5 years)](https://visa.wd5.myworkdayjobs.com/visa/job/IN---Bengaluru-India/Finance-Analyst--Accounts-Receivable--Billing--Cash-Application--Pricing---3-5-years-_REF091527W) | Visa | IN - Bengaluru, India |
-| 2026-12-16 | [Specialist - F&A - Treasury 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Specialist---F-A---Treasury-4A_JR10041297) | Genpact | 1401-G-India: GF, 2-4 , 22B, STPI, Gurgaon |
-
-#### Fund CV (written for India; tweak the header for UK roles): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-16 | [Fund Accountant](https://www.linkedin.com/jobs/view/fund-accountant-at-brevan-howard-4503083160) | Brevan Howard | Bengaluru East, Karnataka, India |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-16 | [Trader-Fixed Income & Derivatives](https://careers.idfcfirst.bank.in/global/en/job/P-238730/Trader-Fixed-Income-Derivatives) | IDFC FIRST Bank | Mumbai, Maharashtra, India |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (478)](#finance-fpa-cv-478) · [Credit (267)](#credit-cv-267) · [Equity (96)](#equity-cv-96) · [Investment (143)](#investment-ib--pe-cv-143) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (42)](#other-fits-no-cv-closely-may-still-be-worth-a-look-42)
@@ -2816,7 +2790,7 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>222 roles taken off the list because the firm closed the posting</summary>
+<summary>220 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -3040,7 +3014,5 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | Wed 16 Dec, 15:11 | Real Estate Fund Accounting & Reporting | Deutsche Bank |
 | Wed 16 Dec, 15:08 | Specialist - F&A - FP&A 4A | Genpact |
 | Wed 16 Dec, 12:44 | Associate- Treasury Analyst | Baker Tilly US |
-| Wed 16 Dec, 11:46 | Credit Rating Analyst | ACER Credit Rating Pvt. Ltd. |
-| Wed 16 Dec, 11:44 | FP&A Associate | Baker Tilly US |
 
 </details>
