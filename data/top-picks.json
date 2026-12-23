@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T23:45:00.454Z",
+ "generated_at": "2026-12-23T00:34:44.756Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 273,
+   "matching": 267,
    "picks": [
     {
      "title": "Financial Planning Analyst (FP&A)",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 147,
+   "matching": 136,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 72,
+   "matching": 67,
    "picks": [
     {
      "title": "Equity Research Analyst (Fresher)",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 87,
+   "matching": 84,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -187,7 +187,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 37,
+   "matching": 34,
    "picks": [
     {
      "title": "Consultant - Personal property valuation",
@@ -1739,11 +1739,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/accountant-at-pune-technical-trading-company-4492368037": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://careers.ey.com/ey/job/Mumbai-Industrial-Trainee-SaT-National-SaT-TCF-Valuation-Mumbai-MH-400028/1420901233/": {
    "id": "investment",
