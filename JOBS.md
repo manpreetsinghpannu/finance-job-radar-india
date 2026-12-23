@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 23 Dec, 10:46** (UK time) · **1146 open roles** at 576 firms · the radar checks every board about once an hour.
+Updated **Wed 23 Dec, 11:05** (UK time) · **1145 open roles** at 576 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,30 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 23 Dec, 10:39** · hourly scan · checked 100 boards · **8 new roles**
+**Wed 23 Dec, 10:57** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 5
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-23 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-brandtech-plus-4504652927) | Brandtech Plus | Mumbai, Maharashtra, India |
-| 2026-12-23 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-ayvens-4503585764) | Ayvens | Mumbai, Maharashtra, India |
-| 2026-12-23 | [Transfer pricing analyst](https://www.linkedin.com/jobs/view/transfer-pricing-analyst-at-buchprufer-consultants-llp-4504664556) | Buchprufer Consultants LLP | Kozhikode, Kerala, India |
-| 2026-12-23 | [Treasury Executive](https://www.linkedin.com/jobs/view/treasury-executive-at-nibav-home-lifts-4505908985) | Nibav Home Lifts | Chennai, Tamil Nadu, India |
-| 2026-12-23 | [Treasury Operations Associate](https://www.linkedin.com/jobs/view/treasury-operations-associate-at-vensure-employer-solutions-4503581905) | Vensure Employer Solutions | Thiruvananthapuram, Kerala, India |
-
-### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-23 | [Associate / Sr. Associate - Market Risk](https://www.linkedin.com/jobs/view/associate-sr-associate-market-risk-at-teli-labs-4504658556) | Teli Labs | Bengaluru, Karnataka, India |
-
-### Investment (IB / PE) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-23 | [Investment Banking Analyst – Equity (Front-end: Origination to Closure)](https://www.linkedin.com/jobs/view/investment-banking-analyst-%E2%80%93-equity-front-end-origination-to-closure-at-dealplexus-4504668155) | Dealplexus | Gurgaon, Haryana, India |
-| 2026-12-23 | [Cross-border M&A Origination & Coverage - India](https://www.linkedin.com/jobs/view/cross-border-m-a-origination-coverage-india-at-garyo-finance-4502315190) | GARYO FINANCE | India |
+Nothing new this time. The last scan that found something was **Wed 23 Dec, 10:39** (8: Finance 5 · Credit 1 · Investment 2); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -79,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 23 December
+
+<sub>Nothing new at: 10:57</sub>
 
 <details>
 <summary><b>10:39</b> · hourly scan · <b>8 new</b> → Finance 5 · Credit 1 · Investment 2</summary>
@@ -1645,7 +1626,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (478)](#finance-fpa-cv-478) · [Credit (267)](#credit-cv-267) · [Equity (97)](#equity-cv-97) · [Investment (143)](#investment-ib--pe-cv-143) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (42)](#other-fits-no-cv-closely-may-still-be-worth-a-look-42)
+Everything matched so far, newest first within each CV: [Finance (478)](#finance-fpa-cv-478) · [Credit (267)](#credit-cv-267) · [Equity (96)](#equity-cv-96) · [Investment (143)](#investment-ib--pe-cv-143) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (42)](#other-fits-no-cv-closely-may-still-be-worth-a-look-42)
 
 ### Finance (FP&A) CV: 478
 
@@ -2402,7 +2383,7 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 97
+### Equity CV: 96
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2494,7 +2475,6 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | 2026-11-20 | [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-anand-rathi-share-and-stock-brokers-ltd-4491689904) | Anand Rathi Share and Stock Brokers Ltd | Mumbai, Maharashtra, India |
 | 2026-11-20 | [Research Analyst, Healthcare](https://www.linkedin.com/jobs/view/research-analyst-healthcare-at-millennium-4210404138) | Millennium | Mumbai, Maharashtra, India |
 | 2026-11-18 | [AO/European Loan Portfolio Analyst](https://www.linkedin.com/jobs/view/ao-european-loan-portfolio-analyst-at-alliancebernstein-4476309410) | AllianceBernstein | Pune Division, Maharashtra, India |
-| 2026-11-16 | [Research Associate - Chemicals](https://www.linkedin.com/jobs/view/research-associate-chemicals-at-emkay-global-financial-services-ltd-4478275207) | Emkay Global Financial Services Ltd | Mumbai Metropolitan Region |
 | 2026-11-13 | [head broking research analyst](https://www.linkedin.com/jobs/view/head-broking-research-analyst-at-aikyam-capital-private-limited-4488910583) | Aikyam Capital Private Limited | Mumbai, Maharashtra, India |
 | 2026-11-10 | [Junior Research Associate](https://www.linkedin.com/jobs/view/junior-research-associate-at-franklin-templeton-4489487943) | Franklin Templeton | Mumbai Metropolitan Region |
 | 2026-11-10 | [Research Associate (India)](https://www.linkedin.com/jobs/view/research-associate-india-at-alliancebernstein-4480258651) | AllianceBernstein | Mumbai Metropolitan Region |
@@ -2836,10 +2816,11 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>221 roles taken off the list because the firm closed the posting</summary>
+<summary>222 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 23 Dec, 11:00 | Research Associate - Chemicals | Emkay Global Financial Services Ltd |
 | Wed 23 Dec, 08:43 | Portfolio Management & Securitisation Expert | Capgemini |
 | Wed 23 Dec, 08:42 | Financial Controller | Cloudstaff |
 | Wed 23 Dec, 08:41 | Financial Analyst-Supply Chain | HP |

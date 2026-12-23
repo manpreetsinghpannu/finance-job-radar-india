@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T10:46:55.319Z",
+ "generated_at": "2026-12-23T11:05:08.981Z",
  "order": [
   "finance",
   "credit",
@@ -1068,11 +1068,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/research-associate-chemicals-at-emkay-global-financial-services-ltd-4478275207": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 3
   },
   "https://www.linkedin.com/jobs/view/transaction-specialist-it-mergers-acquisitions-finance-at-solventum-4475518143": {
    "id": "investment",
