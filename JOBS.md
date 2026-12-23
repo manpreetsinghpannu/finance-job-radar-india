@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 23 Dec, 14:45** (UK time) · **1149 open roles** at 577 firms · the radar checks every board about once an hour.
+Updated **Wed 23 Dec, 15:01** (UK time) · **1149 open roles** at 577 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 23 Dec, 14:39** · hourly scan · checked 100 boards · **1 new role**
+**Wed 23 Dec, 14:55** · hourly scan · checked 100 boards · **1 new role**
 
 ### Investment (IB / PE) CV: 1
 
@@ -64,7 +64,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Wednesday 23 December
 
 <details>
-<summary><b>14:39</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
+<summary><b>14:55</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
 
 #### Investment (IB / PE) CV: 1
 
@@ -2813,7 +2813,7 @@ Everything matched so far, newest first within each CV: [Finance (479)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Wed 23 Dec, 14:43 | Credit Transaction Management (Credit Operations) - Associate | BNP Paribas |
+| Wed 23 Dec, 14:59 | Credit Transaction Management (Credit Operations) - Associate | BNP Paribas |
 | Wed 23 Dec, 13:43 | Research Analyst | S&P Global |
 | Wed 23 Dec, 12:42 | FP&A Analyst – Financial Planning, Reporting & Analysis | Geist Brewing Co. |
 | Wed 23 Dec, 11:00 | Research Associate - Chemicals | Emkay Global Financial Services Ltd |
