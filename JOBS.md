@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 23 Dec, 00:34** (UK time) · **1138 open roles** at 568 firms · the radar checks every board about once an hour.
+Updated **Wed 23 Dec, 00:51** (UK time) · **1138 open roles** at 568 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 23 Dec, 00:27** · hourly scan · checked 100 boards · **0 new roles**
+**Wed 23 Dec, 00:42** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Tue 22 Dec, 23:38** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Wednesday 23 December
 
-<sub>Nothing new at: 00:27</sub>
+<sub>Nothing new at: 00:42</sub>
 
 ### Tuesday 22 December
 
@@ -1624,7 +1624,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 01:40, 00:40</sub>
+<sub>Nothing new at: 01:40</sub>
 
 ## All open roles by CV
 
@@ -2811,11 +2811,11 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>220 roles taken off the list because the firm closed the posting</summary>
+<summary>218 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Wed 23 Dec, 00:28 | Accountant | Pune Technical Trading Company |
+| Wed 23 Dec, 00:44 | Accountant | Pune Technical Trading Company |
 | Tue 22 Dec, 23:41 | Investment Analyst | Holland Advisors |
 | Tue 22 Dec, 23:39 | FP&A COE Finance Analyst | eBay |
 | Tue 22 Dec, 22:55 | FP&A Junior Analyst | Hempel A/S |
@@ -3033,7 +3033,5 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | Wed 16 Dec, 03:56 | Financial Analyst | Zacks Research Pvt. Ltd |
 | Wed 16 Dec, 03:49 | Associate - Quantitative and Qualitative analyst | Oaktree |
 | Wed 16 Dec, 02:45 | Financial Planning & Analyst (FP&A) | Signode |
-| Wed 16 Dec, 00:41 | Financial Analyst | Whipl |
-| Wed 16 Dec, 00:41 | Financial Analyst | Momentive Software |
 
 </details>
