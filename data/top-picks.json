@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T04:48:08.139Z",
+ "generated_at": "2026-12-23T05:48:44.929Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 269,
+   "matching": 268,
    "picks": [
     {
      "title": "Financial Planning Analyst (FP&A)",
@@ -93,11 +93,11 @@
    "matching": 68,
    "picks": [
     {
-     "title": "Equity Research Analyst (Fresher)",
-     "company": "HDFC SKY",
+     "title": "Equity Research Analyst",
+     "company": "Aptita",
      "location": "Mumbai, Maharashtra, India",
-     "posted": "2026-12-22",
-     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580",
+     "posted": "2026-12-23",
+     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-at-aptita-4505627073",
      "score": 29,
      "why": [
       "Equity Research",
@@ -106,11 +106,11 @@
      "sponsor": null
     },
     {
-     "title": "Equity Research Analyst",
-     "company": "Stockinvesta",
+     "title": "Equity Research Analyst (Fresher)",
+     "company": "HDFC SKY",
      "location": "Mumbai, Maharashtra, India",
-     "posted": "2026-12-21",
-     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-at-stockinvesta-4502860761",
+     "posted": "2026-12-22",
+     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580",
      "score": 29,
      "why": [
       "Equity Research",
@@ -218,7 +218,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 47,
+   "matching": 46,
    "picks": [
     {
      "title": "Fund Accounting &/or Reporting Analyst, AS",
@@ -5899,11 +5899,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/junior-%E2%80%93-investment-operations-fixed-income-equity-4503500190": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/research-analyst-mba-finance-1-3-yrs-at-brose-group-4503549353": {
    "id": "equity",
    "cv": "Equity CV",
@@ -5924,10 +5919,10 @@
    "cv": "Equity CV",
    "score": 28
   },
-  "https://www.linkedin.com/jobs/view/e-e-finance-business-partner-at-british-council-4503540870": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
+  "https://www.linkedin.com/jobs/view/equity-research-analyst-at-aptita-4505627073": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 29
   }
  }
 }
