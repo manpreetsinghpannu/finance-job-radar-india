@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 23 Dec, 03:49** (UK time) · **1137 open roles** at 568 firms · the radar checks every board about once an hour.
+Updated **Wed 23 Dec, 04:48** (UK time) · **1136 open roles** at 567 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 23 Dec, 03:42** · hourly scan · checked 100 boards · **1 new role**
+**Wed 23 Dec, 04:40** · hourly scan · checked 100 boards · **1 new role**
 
-### Equity CV: 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-23 | [Equity Research Analyst, MENA Focused](https://mlp.eightfold.ai/careers/job/755960573779) | Millennium | Bangalore, Karnataka, India |
+| 2026-12-22 | [E&E Finance Business Partner](https://www.linkedin.com/jobs/view/e-e-finance-business-partner-at-british-council-4503540870) | British Council | Noida, Uttar Pradesh, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (268 matching)
+**Finance (FP&A) CV** (269 matching)
 
 1. [Financial Planning Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696) · EduRun Group · Noida, Uttar Pradesh, India · posted 2026-12-22
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-johnson-matthey-4502018251) · Johnson Matthey · Bawal, Haryana, India · posted 2026-12-17
@@ -62,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 23 December
+
+<details>
+<summary><b>04:40</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-22 | [E&E Finance Business Partner](https://www.linkedin.com/jobs/view/e-e-finance-business-partner-at-british-council-4503540870) | British Council | Noida, Uttar Pradesh, India |
+
+</details>
 
 <details>
 <summary><b>03:42</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
@@ -1622,13 +1633,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 04:41</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (474)](#finance-fpa-cv-474) · [Credit (266)](#credit-cv-266) · [Equity (93)](#equity-cv-93) · [Investment (141)](#investment-ib--pe-cv-141) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (266)](#credit-cv-266) · [Equity (93)](#equity-cv-93) · [Investment (141)](#investment-ib--pe-cv-141) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
-### Finance (FP&A) CV: 474
+### Finance (FP&A) CV: 473
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1639,6 +1648,7 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | 2026-12-22 | [Financial Analyst II-Investments [T500-31711]](https://www.linkedin.com/jobs/view/financial-analyst-ii-investments-t500-31711-at-ansr-4505176573) | ANSR | Bengaluru, Karnataka, India |
 | 2026-12-22 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-iqgeo-4505401123) | IQGeo | Bengaluru, Karnataka, India |
 | 2026-12-22 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-rtx-4505436179) | RTX | Bengaluru, Karnataka, India |
+| 2026-12-22 | [E&E Finance Business Partner](https://www.linkedin.com/jobs/view/e-e-finance-business-partner-at-british-council-4503540870) | British Council | Noida, Uttar Pradesh, India |
 | 2026-12-22 | [Treasury Executive – Banking & Cash Operations](https://www.linkedin.com/jobs/view/treasury-executive-%E2%80%93-banking-cash-operations-at-p3s-ventures-pvt-ltd-4504414580) | P3S Ventures Pvt. Ltd. | Gurugram, Haryana, India |
 | 2026-12-22 | [Strategic Finance Associate](https://www.linkedin.com/jobs/view/strategic-finance-associate-at-refold-ai-4505426263) | Refold AI | Bengaluru, Karnataka, India |
 | 2026-12-22 | [SME- ERP Treasury/R2R](https://www.linkedin.com/jobs/view/sme-erp-treasury-r2r-at-elanco-4503152711) | Elanco | Bengaluru, Karnataka, India |
@@ -2004,13 +2014,11 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | 2026-11-23 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-cloudstaff-4493398728) | Cloudstaff | Bangalore Urban, Karnataka, India |
 | 2026-11-23 | [Accountant , Ahmedabad GUJ](https://www.linkedin.com/jobs/view/accountant-ahmedabad-guj-at-trelleborg-sealing-solutions-4429681745) | Trelleborg Sealing Solutions | Greater Ahmedabad Area |
 | 2026-11-22 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-4493154504) | shree insurance consultant | Jalgaon, Maharashtra, India |
-| 2026-11-22 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-practicing-talent-business-services-ptbs-4492334982) | Practicing Talent Business Services | Nashik, Maharashtra, India |
 | 2026-11-22 | [Program Finance Analyst](https://www.linkedin.com/jobs/view/program-finance-analyst-at-opmobility-4466695792) | OPmobility | Mulshi, Maharashtra, India |
 | 2026-11-22 | [Finance Analyst II, APAC ITX team](https://www.linkedin.com/jobs/view/finance-analyst-ii-apac-itx-team-at-amazon-4469206605) | Amazon | Hyderabad, Telangana, India |
 | 2026-11-22 | [Supply Chain Product FP&A Analyst](https://www.linkedin.com/jobs/view/supply-chain-product-fp-a-analyst-at-cisco-4485973592) | Cisco | Bengaluru, Karnataka, India |
 | 2026-11-22 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4493371306) | IVaunt | Mumbai, Maharashtra, India |
 | 2026-11-22 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4493100202) | ind Corpus | Jaipur, Rajasthan, India |
-| 2026-11-22 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4493514243) | Client of Shree Vardhaman Services | Lucknow, Uttar Pradesh, India |
 | 2026-11-21 | [Financial Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-at-signify-4485325843) | Signify | Pune Division, Maharashtra, India |
 | 2026-11-21 | [FP&A Analyst - A&D,MCS&UFMR&D](https://www.linkedin.com/jobs/view/fp-a-analyst-a-d-mcs-ufmr-d-at-cytiva-4475223621) | Cytiva | Bengaluru East, Karnataka, India |
 | 2026-11-21 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-rieke-4493107034) | Rieke | Baddi, Himachal Pradesh, India |
@@ -2812,6 +2820,8 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 23 Dec, 04:42 | Financial Analyst | Practicing Talent Business Services |
+| Wed 23 Dec, 04:41 | Accountant | Client of Shree Vardhaman Services |
 | Wed 23 Dec, 03:44 | Equity Research (Banking & Insurance Sector) | Acuity Analytics |
 | Wed 23 Dec, 03:03 | Procurement Risk Analyst | Cummins India |
 | Wed 23 Dec, 01:41 | Consultant - Personal property valuation | KPMG India |
@@ -3030,7 +3040,5 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | Wed 16 Dec, 06:46 | Finance Analyst | Mott MacDonald |
 | Wed 16 Dec, 05:50 | Private Equity Fund Accounting - Associate II | Fundtec |
 | Wed 16 Dec, 05:44 | Corporate Banking Analyst -Securities Research Associate | Wells Fargo |
-| Wed 16 Dec, 03:56 | Financial Analyst | Zacks Research Pvt. Ltd |
-| Wed 16 Dec, 03:49 | Associate - Quantitative and Qualitative analyst | Oaktree |
 
 </details>

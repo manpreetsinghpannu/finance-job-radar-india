@@ -2190,5 +2190,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/fund-accountant-ca-fresher-bangalore-at-csc-4503543896 | CSC | Fund Accountant - CA Fresher Bangalore | Mumbai, Maharashtra, India | posted: 2026-12-22 | note: via LinkedIn
 
 - [ ] https://mlp.eightfold.ai/careers/job/755960573779 | Millennium | Equity Research Analyst, MENA Focused | Bangalore, Karnataka, India | posted: 2026-12-23
+- [ ] https://www.linkedin.com/jobs/view/e-e-finance-business-partner-at-british-council-4503540870 | British Council | E&E Finance Business Partner | Noida, Uttar Pradesh, India | posted: 2026-12-22 | note: via LinkedIn
 
 ## Processed

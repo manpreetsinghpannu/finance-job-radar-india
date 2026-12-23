@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T03:49:30.780Z",
+ "generated_at": "2026-12-23T04:48:08.139Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 268,
+   "matching": 269,
    "picks": [
     {
      "title": "Financial Planning Analyst (FP&A)",
@@ -1674,11 +1674,6 @@
    "cv": "Equity CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-practicing-talent-business-services-ptbs-4492334982": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/accountant-4493100202": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -1728,11 +1723,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/accountant-4493514243": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/research-analyst-remote-at-mcfadyen-digital-4493190599": {
    "id": "equity",
@@ -5933,6 +5923,11 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 28
+  },
+  "https://www.linkedin.com/jobs/view/e-e-finance-business-partner-at-british-council-4503540870": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }
