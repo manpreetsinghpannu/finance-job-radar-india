@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 23 Dec, 07:22** (UK time) · **1140 open roles** at 569 firms · the radar checks every board about once an hour.
+Updated **Wed 23 Dec, 07:52** (UK time) · **1140 open roles** at 570 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,28 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 23 Dec, 07:14** · hourly scan · checked 100 boards · **5 new roles**
+**Wed 23 Dec, 07:45** · hourly scan · checked 100 boards · **1 new role**
 
-### Finance (FP&A) CV: 3
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-23 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) | HH Global | Mumbai, Maharashtra, India |
-| 2026-12-23 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-lavender-laboratories-private-limited-4503573630) | LAVENDER LABORATORIES PRIVATE LIMITED | Sangli, Maharashtra, India |
-| — | [Associate / Accounts Payable / Bengaluru Eco space / Finance Transformation / Finance Operate](https://southasiacareers.deloitte.com/job/Bengaluru-Eco-space-Associate-Accounts-Payable-Bengaluru-Eco-space-Finance-Transformation-Finance-Operate/62613744/) | Deloitte India | Bengaluru Eco Space |
-
-### Equity CV: 2
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-23 | [Research Analyst nse bse mcx fno trading calls buy sell hold research report nism certification mba](https://www.linkedin.com/jobs/view/research-analyst-nse-bse-mcx-fno-trading-calls-buy-sell-hold-research-report-nism-certification-mba-4503581339) | Cerebrum Integrated Solution Private Limited | Pune Division, Maharashtra, India |
-| 2026-12-23 | [Mutual Fund Research Analyst](https://www.linkedin.com/jobs/view/mutual-fund-research-analyst-at-nj-indiainvest-private-limited-4503579660) | NJ IndiaInvest Private Limited | Surat, Gujarat, India |
+| 2026-12-23 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-allcargo-global-4505910182) | Allcargo Global | Mumbai, Maharashtra, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (270 matching)
+**Finance (FP&A) CV** (271 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Financial Planning Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696) · EduRun Group · Noida, Uttar Pradesh, India · posted 2026-12-22
@@ -71,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 23 December
+
+<details>
+<summary><b>07:45</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-23 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-allcargo-global-4505910182) | Allcargo Global | Mumbai, Maharashtra, India |
+
+</details>
 
 <details>
 <summary><b>07:14</b> · hourly scan · <b>5 new</b> → Finance 3 · Equity 2</summary>
@@ -1621,19 +1623,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>07:42</b> · hourly scan · <b>1 new</b> → Real Estate 1</summary>
-
-#### Real Estate CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| — | [Associate, Ares Asia - Asset Management](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Associate--Asset-Management_R8900-1) | Ares Management | Mumbai, India |
-
-<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (474)](#finance-fpa-cv-474) · [Credit (266)](#credit-cv-266) · [Equity (97)](#equity-cv-97) · [Investment (141)](#investment-ib--pe-cv-141) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
@@ -1644,6 +1633,7 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 |---|---|---|---|
 | 2026-12-23 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) | HH Global | Mumbai, Maharashtra, India |
 | 2026-12-23 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-lavender-laboratories-private-limited-4503573630) | LAVENDER LABORATORIES PRIVATE LIMITED | Sangli, Maharashtra, India |
+| 2026-12-23 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-allcargo-global-4505910182) | Allcargo Global | Mumbai, Maharashtra, India |
 | — | [Associate / Accounts Payable / Bengaluru Eco space / Finance Transformation / Finance Operate](https://southasiacareers.deloitte.com/job/Bengaluru-Eco-space-Associate-Accounts-Payable-Bengaluru-Eco-space-Finance-Transformation-Finance-Operate/62613744/) | Deloitte India | Bengaluru Eco Space |
 | 2026-12-22 | [Financial Planning Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696) | EduRun Group | Noida, Uttar Pradesh, India |
 | 2026-12-22 | [Financial Analyst (Treasury Operation)](https://www.linkedin.com/jobs/view/financial-analyst-treasury-operation-at-michael-page-4504613481) | Michael Page | Chennai, Tamil Nadu, India |
@@ -1931,7 +1921,6 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | 2026-11-28 | [Officer, Specialist, Operations, Trns Svcs-Treasury/Cash Mgmt, Corporate Banking (BL0158)](https://www.linkedin.com/jobs/view/officer-specialist-operations-trns-svcs-treasury-cash-mgmt-corporate-banking-bl0158-at-dbs-bank-4443365576) | DBS Bank | Chennai, Tamil Nadu, India |
 | 2026-11-27 | [Finance Analyst II, Finance And Business Services (FABS)](https://www.linkedin.com/jobs/view/finance-analyst-ii-finance-and-business-services-fabs-at-amazon-4495801788) | Amazon | Bengaluru, Karnataka, India |
 | 2026-11-27 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-american-express-4495093687) | American Express | Gurugram, Haryana, India |
-| 2026-11-27 | [Plant Finance Analyst](https://www.linkedin.com/jobs/view/plant-finance-analyst-at-mondel%C4%93z-international-4480348368) | Mondelēz International | Gwalior, Madhya Pradesh, India |
 | 2026-11-27 | [Data / Financial Analyst (Microsoft Dynamics GP) - Remote](https://www.linkedin.com/jobs/view/data-financial-analyst-microsoft-dynamics-gp-remote-at-kake-4493898437) | Kake | Hyderabad, Telangana, India |
 | 2026-11-27 | [FP&A](https://www.linkedin.com/jobs/view/fp-a-at-done-4495072620) | &Done | Gurugram, Haryana, India |
 | 2026-11-27 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-cushman-wakefield-4495595415) | Cushman & Wakefield | Gurgaon, Haryana, India |
@@ -2825,6 +2814,7 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 23 Dec, 07:47 | Plant Finance Analyst | Mondelēz International |
 | Wed 23 Dec, 07:19 | Treasury Executive – Banking & Cash Operations | P3S Ventures Pvt. Ltd. |
 | Wed 23 Dec, 05:44 | E&E Finance Business Partner | British Council |
 | Wed 23 Dec, 05:44 | Junior – Investment Operations (Fixed Income & Equity) | Gland Family Office |
@@ -3044,6 +3034,5 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | Wed 16 Dec, 11:44 | FP&A Associate | Baker Tilly US |
 | Wed 16 Dec, 09:44 | Credit Analyst | Pahal Financial Services Pvt. Ltd. |
 | Wed 16 Dec, 08:44 | Quant Analytics Analyst | JPMorgan Chase |
-| Wed 16 Dec, 07:46 | Analyst - Treasury | WPP |
 
 </details>

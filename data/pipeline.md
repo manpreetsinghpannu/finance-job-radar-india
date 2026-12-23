@@ -2199,5 +2199,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/mutual-fund-research-analyst-at-nj-indiainvest-private-limited-4503579660 | NJ IndiaInvest Private Limited | Mutual Fund Research Analyst | Surat, Gujarat, India | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-lavender-laboratories-private-limited-4503573630 | LAVENDER LABORATORIES PRIVATE LIMITED | Financial Analyst | Sangli, Maharashtra, India | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659 | HH Global | Commercial Finance Analyst | Mumbai, Maharashtra, India | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-allcargo-global-4505910182 | Allcargo Global | Treasury Analyst | Mumbai, Maharashtra, India | posted: 2026-12-23 | note: via LinkedIn
 
 ## Processed
