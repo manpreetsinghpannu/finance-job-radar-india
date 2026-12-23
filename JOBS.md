@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 23 Dec, 20:49** (UK time) · **1146 open roles** at 576 firms · the radar checks every board about once an hour.
+Updated **Wed 23 Dec, 21:06** (UK time) · **1146 open roles** at 576 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 23 Dec, 20:41** · hourly scan · checked 100 boards · **0 new roles**
+**Wed 23 Dec, 20:57** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Wed 23 Dec, 19:40** (1: Credit 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Wednesday 23 December
 
-<sub>Nothing new at: 20:41</sub>
+<sub>Nothing new at: 20:57</sub>
 
 <details>
 <summary><b>19:40</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -2798,8 +2798,8 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Wed 23 Dec, 20:43 | FP&A Associate | Cushman & Wakefield |
-| Wed 23 Dec, 20:43 | Financial Analyst - Information Memorandum, Teasers, Pitch Books | PRP Professional Edge Associates Pvt Ltd |
+| Wed 23 Dec, 20:59 | FP&A Associate | Cushman & Wakefield |
+| Wed 23 Dec, 20:59 | Financial Analyst - Information Memorandum, Teasers, Pitch Books | PRP Professional Edge Associates Pvt Ltd |
 | Wed 23 Dec, 18:19 | Officer, Specialist, Loan Operations, Corporate Banking, Technology and Operations | DBS Bank |
 | Wed 23 Dec, 18:19 | Team Member - Credit Monitoring_SUPPORT SERVICES_0212_1288_1046371 | Kotak Mahindra Bank |
 | Wed 23 Dec, 17:50 | Credit Risk Analyst | SMBC Group |
