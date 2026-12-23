@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 23 Dec, 05:48** (UK time) · **1135 open roles** at 566 firms · the radar checks every board about once an hour.
+Updated **Wed 23 Dec, 06:50** (UK time) · **1136 open roles** at 567 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 23 Dec, 05:40** · hourly scan · checked 100 boards · **1 new role**
+**Wed 23 Dec, 06:42** · hourly scan · checked 100 boards · **1 new role**
 
 ### Equity CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-23 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-aptita-4505627073) | Aptita | Mumbai, Maharashtra, India |
+| 2026-12-23 | [Research Analyst – Investment Professional](https://www.linkedin.com/jobs/view/research-analyst-%E2%80%93-investment-professional-at-antal-international-4503573713) | Antal International | Mumbai, Maharashtra, India |
 
 ## Top picks for each CV
 
@@ -32,7 +32,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) · Risk Resources · Hyderabad, Telangana, India · posted 2026-12-22
 2. [Credit Risk Analyst I - C09 - MUMBAI](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Risk-Analyst-I---C09---MUMBAI_261012979) · Citi · Mumbai Maharashtra India · posted 2026-12-21
 
-**Equity CV** (68 matching)
+**Equity CV** (69 matching)
 
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-aptita-4505627073) · Aptita · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Equity Research Analyst (Fresher)](https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580) · HDFC SKY · Mumbai, Maharashtra, India · posted 2026-12-22
@@ -62,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 23 December
+
+<details>
+<summary><b>06:42</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
+
+#### Equity CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-23 | [Research Analyst – Investment Professional](https://www.linkedin.com/jobs/view/research-analyst-%E2%80%93-investment-professional-at-antal-international-4503573713) | Antal International | Mumbai, Maharashtra, India |
+
+</details>
 
 <details>
 <summary><b>05:40</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
@@ -1598,22 +1609,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>06:43</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-15 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-4500399063) | Trikaya Wealth Advisors | Raipur, Chhattisgarh, India |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (472)](#finance-fpa-cv-472) · [Credit (266)](#credit-cv-266) · [Equity (94)](#equity-cv-94) · [Investment (141)](#investment-ib--pe-cv-141) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (472)](#finance-fpa-cv-472) · [Credit (266)](#credit-cv-266) · [Equity (95)](#equity-cv-95) · [Investment (141)](#investment-ib--pe-cv-141) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
 ### Finance (FP&A) CV: 472
 
@@ -2363,12 +2361,13 @@ Everything matched so far, newest first within each CV: [Finance (472)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 94
+### Equity CV: 95
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-23 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-aptita-4505627073) | Aptita | Mumbai, Maharashtra, India |
 | 2026-12-23 | [Equity Research Analyst, MENA Focused](https://mlp.eightfold.ai/careers/job/755960573779) | Millennium | Bangalore, Karnataka, India |
+| 2026-12-23 | [Research Analyst – Investment Professional](https://www.linkedin.com/jobs/view/research-analyst-%E2%80%93-investment-professional-at-antal-international-4503573713) | Antal International | Mumbai, Maharashtra, India |
 | 2026-12-22 | [Equity Research Analyst (Fresher)](https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580) | HDFC SKY | Mumbai, Maharashtra, India |
 | 2026-12-22 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-24-ventures-4488685069) | 24 Ventures | Greater Bengaluru Area |
 | 2026-12-22 | [Equity Research Associate (Institutional)](https://www.linkedin.com/jobs/view/equity-research-associate-institutional-at-hdfc-sky-4505172838) | HDFC SKY | Mumbai, Maharashtra, India |
@@ -2793,7 +2792,7 @@ Everything matched so far, newest first within each CV: [Finance (472)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>221 roles taken off the list because the firm closed the posting</summary>
+<summary>219 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -3016,7 +3015,5 @@ Everything matched so far, newest first within each CV: [Finance (472)](#finance
 | Wed 16 Dec, 09:44 | Credit Analyst | Pahal Financial Services Pvt. Ltd. |
 | Wed 16 Dec, 08:44 | Quant Analytics Analyst | JPMorgan Chase |
 | Wed 16 Dec, 07:46 | Analyst - Treasury | WPP |
-| Wed 16 Dec, 06:46 | Finance Analyst | Mott MacDonald |
-| Wed 16 Dec, 05:50 | Private Equity Fund Accounting - Associate II | Fundtec |
 
 </details>

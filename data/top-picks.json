@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T05:48:44.929Z",
+ "generated_at": "2026-12-23T06:50:11.269Z",
  "order": [
   "finance",
   "credit",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 68,
+   "matching": 69,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -5923,6 +5923,11 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 29
+  },
+  "https://www.linkedin.com/jobs/view/research-analyst-%E2%80%93-investment-professional-at-antal-international-4503573713": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 19
   }
  }
 }
