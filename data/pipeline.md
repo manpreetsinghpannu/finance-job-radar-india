@@ -2223,5 +2223,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-controller-at-ubs-4504671659 | UBS | Financial Controller | Pune Division, Maharashtra, India | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-risk-operations-associate-at-stripe-4505993537 | Stripe | Credit Risk Operations Associate | Bengaluru, Karnataka, India | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-specialist-at-johnson-controls-4503867230 | Johnson Controls | Credit Specialist | Gurgaon, Haryana, India | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analysis-consultant-at-futurebridge-4506140187 | FutureBridge | Financial Planning & Analysis Consultant | Mumbai, Maharashtra, India | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-middle-office-at-adani-enterprises-limited-4504958801 | Adani Enterprises Limited | Treasury Middle Office | Ahmedabad, Gujarat, India | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-accounts-and-finance-from-logistics-industry-tms-knowledge-fx-experience-4503878834 | Client of Talent Leads HR Solutions Pvt Ltd | Treasury- Accounts and Finance from Logistics industry (TMS knowledge FX experience) | Mumbai, Maharashtra, India | posted: 2026-12-24 | note: via LinkedIn
 
 ## Processed

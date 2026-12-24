@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T05:50:42.194Z",
+ "generated_at": "2026-12-24T06:44:47.511Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 262,
+   "matching": 265,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 72,
+   "matching": 71,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -106,15 +106,15 @@
      "sponsor": null
     },
     {
-     "title": "Investment Research Analyst",
-     "company": "Keiretsu Forum",
+     "title": "Equity Research Analyst (Fresher)",
+     "company": "HDFC SKY",
      "location": "Mumbai, Maharashtra, India",
-     "posted": "2026-12-23",
-     "url": "https://www.linkedin.com/jobs/view/investment-research-analyst-at-keiretsu-forum-4503821790",
+     "posted": "2026-12-22",
+     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580",
      "score": 29,
      "why": [
-      "Research Analyst",
-      "Investment Research"
+      "Equity Research",
+      "Research Analyst"
      ],
      "sponsor": null
     }
@@ -156,7 +156,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 34,
+   "matching": 35,
    "picks": [
     {
      "title": "Credit Strategy Associate - Card Portfolio Risk Strategy",
@@ -218,7 +218,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 43,
+   "matching": 44,
    "picks": [
     {
      "title": "Fund Accounting &/or Reporting Analyst, AS",
@@ -5904,11 +5904,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/investment-research-analyst-at-keiretsu-forum-4503821790": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 29
-  },
   "https://www.linkedin.com/jobs/view/financial-controller-at-ubs-4504671659": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5923,6 +5918,21 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 2
+  },
+  "https://www.linkedin.com/jobs/view/financial-planning-analysis-consultant-at-futurebridge-4506140187": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/treasury-middle-office-at-adani-enterprises-limited-4504958801": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/treasury-accounts-and-finance-from-logistics-industry-tms-knowledge-fx-experience-4503878834": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
   }
  }
 }
