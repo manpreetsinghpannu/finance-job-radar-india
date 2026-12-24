@@ -2227,4 +2227,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/treasury-middle-office-at-adani-enterprises-limited-4504958801 | Adani Enterprises Limited | Treasury Middle Office | Ahmedabad, Gujarat, India | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-accounts-and-finance-from-logistics-industry-tms-knowledge-fx-experience-4503878834 | Client of Talent Leads HR Solutions Pvt Ltd | Treasury- Accounts and Finance from Logistics industry (TMS knowledge FX experience) | Mumbai, Maharashtra, India | posted: 2026-12-24 | note: via LinkedIn
 
+- [ ] https://morganstanley.eightfold.ai/careers?pid=549801588448&domain=morganstanley.com | Morgan Stanley | Investment Banking Division - Associate, Investment Banking (Mumbai) | Mumbai, Maharashtra, India | posted: 2026-12-24
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-codegotrendz-4504962793 | CodeGoTrendz | Financial Planning Analyst | Noida, Uttar Pradesh, India | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-hummingbird-talent-an-echai-company-4503898102 | Hummingbird Talent ( An eChai Company ) | Financial Analyst | Ahmedabad, Gujarat, India | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-expert-%24100-hour-at-codefeast-4504968629 | Codefeast | Investment Banking Expert | $100/hour | India | posted: 2026-12-24 | note: via LinkedIn
+
 ## Processed
