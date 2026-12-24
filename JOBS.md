@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 24 Dec, 00:06** (UK time) · **1146 open roles** at 577 firms · the radar checks every board about once an hour.
+Updated **Thu 24 Dec, 00:43** (UK time) · **1144 open roles** at 577 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 23 Dec, 23:57** · hourly scan · checked 100 boards · **1 new role**
+**Thu 24 Dec, 00:37** · hourly scan · checked 100 boards · **0 new roles**
 
-### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-23 | [Credit Specialist](https://www.linkedin.com/jobs/view/credit-specialist-at-johnson-controls-4503867230) | Johnson Controls | Gurgaon, Haryana, India |
+Nothing new this time. The last scan that found something was **Wed 23 Dec, 23:57** (1: Credit 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -60,6 +56,10 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 ## Scan log (last 7 days)
 
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
+
+### Thursday 24 December
+
+<sub>Nothing new at: 00:37</sub>
 
 ### Wednesday 23 December
 
@@ -1601,9 +1601,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (475)](#finance-fpa-cv-475) · [Credit (266)](#credit-cv-266) · [Equity (96)](#equity-cv-96) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (474)](#finance-fpa-cv-474) · [Credit (266)](#credit-cv-266) · [Equity (96)](#equity-cv-96) · [Investment (145)](#investment-ib--pe-cv-145) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
-### Finance (FP&A) CV: 475
+### Finance (FP&A) CV: 474
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1915,7 +1915,6 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 | 2026-11-27 | [Assurance – Risk Modelling Services - Treasury Consulting Specialist – Associate](https://www.linkedin.com/jobs/view/assurance-%E2%80%93-risk-modelling-services-treasury-consulting-specialist-%E2%80%93-associate-at-pwc-acceleration-center-india-4477069571) | PwC Acceleration Center India | Bengaluru East, Karnataka, India |
 | 2026-11-26 | [Junior Financial Analyst](https://www.linkedin.com/jobs/view/junior-financial-analyst-at-asia-pacific-inc-4493458973) | Asia Pacific Inc. | Hyderabad, Telangana, India |
 | 2026-11-26 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-solenis-4493819036) | Solenis | Hyderabad, Telangana, India |
-| 2026-11-26 | [Analyst II FP&A](https://www.linkedin.com/jobs/view/analyst-ii-fp-a-at-revantage-a-blackstone-portfolio-company-4470931225) | Revantage, A Blackstone Portfolio Company | Bengaluru, Karnataka, India |
 | 2026-11-26 | [Financial Planning and Analyst](https://www.linkedin.com/jobs/view/financial-planning-and-analyst-at-johnson-matthey-4483451025) | Johnson Matthey | Bawal, Haryana, India |
 | 2026-11-26 | [Financial Analyst, 529 Back Office - India](https://www.linkedin.com/jobs/view/financial-analyst-529-back-office-india-at-ascensus-4487703727) | Ascensus | Greater Hyderabad Area |
 | 2026-11-26 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-magna-international-4479521033) | Magna International | Bengaluru, Karnataka, India |
@@ -2178,6 +2177,7 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 | 2026-12-11 | [An'yst, Credit Initiation](https://www.linkedin.com/jobs/view/an-yst-credit-initiation-at-standard-chartered-india-4500114208) | Standard Chartered India | Hyderabad, Telangana, India |
 | 2026-12-11 | [Investment Professional, Credit](https://mlp.eightfold.ai/careers/job/755960293155) | Millennium |  |
 | 2026-12-11 | [Credit Specialist](https://www.linkedin.com/jobs/view/credit-specialist-at-signify-4501352324) | Signify | Gurgaon, Haryana, India |
+| 2026-12-10 | [Analyst, Credit Portfolio Management, Risk Management Group](https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Chennai-DBIL/Associate--Credit-Portfolio-Management--Risk-Management-Group_WD90933) | DBS Bank | Chennai-DBIL |
 | 2026-12-10 | [Securitization & Private Credit Modeler](https://www.linkedin.com/jobs/view/securitization-private-credit-modeler-remote-hybrid-bengaluru-at-uplers-4500800717) | Uplers | Remote / Hybrid- Bengaluru |
 | 2026-12-09 | [Credit Risk Modeler](https://www.linkedin.com/jobs/view/credit-risk-modeler-at-tata-consultancy-services-4499332983) | Tata Consultancy Services | Bengaluru, Karnataka, India |
 | 2026-12-09 | [Fraud & Risk Analyst (US Market Hours)](https://www.linkedin.com/jobs/view/fraud-risk-analyst-us-market-hours-at-vested-finance-4499089983) | Vested Finance | Gandhinagar, Gujarat, India |
@@ -2454,7 +2454,7 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 146
+### Investment (IB / PE) CV: 145
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2571,7 +2571,6 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 | 2026-11-20 | [Consultant, Fund Solutions -Restructuring India](https://www.linkedin.com/jobs/view/consultant-fund-solutions-restructuring-india-at-kroll-4474856494) | Kroll | New Delhi, Delhi, India |
 | 2026-11-19 | [Associate – Deal Advisory – Deals Tech & Data Solutions (DTDS)](https://www.linkedin.com/jobs/view/associate-%E2%80%93-deal-advisory-%E2%80%93-deals-tech-data-solutions-dtds-at-pwc-acceleration-center-india-4483044165) | PwC Acceleration Center India | Bengaluru East, Karnataka, India |
 | 2026-11-19 | [Analyst, Valuation Services](https://www.linkedin.com/jobs/view/analyst-valuation-services-at-kroll-4491615160) | Kroll | New Delhi, Delhi, India |
-| 2026-11-19 | [Investment Banking_ Rating Advisory, Gurgaon](https://www.linkedin.com/jobs/view/investment-banking-rating-advisory-gurgaon-at-acuity-analytics-4474080988) | Acuity Analytics | Gurugram, Haryana, India |
 | 2026-11-19 | [Private markets 11A](https://www.linkedin.com/jobs/view/private-markets-11a-at-crisil-4492404252) | Crisil | Bengaluru, Karnataka, India |
 | 2026-11-18 | [Associate - Deals - Private Equity Value Creation (PEVC)](https://www.linkedin.com/jobs/view/associate-deals-private-equity-value-creation-pevc-at-pwc-acceleration-center-india-4490890206) | PwC Acceleration Center India | Bengaluru East, Karnataka, India |
 | 2026-11-18 | [Capital Markets Operations Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Navi-Mumbai/Capital-Markets-Operations-Analyst_AIOC-S01675294-1) | Accenture | Navi Mumbai |
@@ -2791,10 +2790,12 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>220 roles taken off the list because the firm closed the posting</summary>
+<summary>222 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 24 Dec, 00:40 | Investment Banking_ Rating Advisory, Gurgaon | Acuity Analytics |
+| Thu 24 Dec, 00:40 | Analyst II FP&A | Revantage, A Blackstone Portfolio Company |
 | Thu 24 Dec, 00:01 | Finance Analyst, Processor | Qualcomm |
 | Wed 23 Dec, 20:59 | FP&A Associate | Cushman & Wakefield |
 | Wed 23 Dec, 20:59 | Financial Analyst - Information Memorandum, Teasers, Pitch Books | PRP Professional Edge Associates Pvt Ltd |

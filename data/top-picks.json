@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T00:06:25.010Z",
+ "generated_at": "2026-12-24T00:43:58.705Z",
  "order": [
   "finance",
   "credit",
@@ -1339,11 +1339,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 7
   },
-  "https://www.linkedin.com/jobs/view/investment-banking-rating-advisory-gurgaon-at-acuity-analytics-4474080988": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 7
-  },
   "https://southasiacareers.deloitte.com/job/Bengaluru-Executive-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/61681944/": {
    "id": "credit",
    "cv": "Credit CV",
@@ -2258,11 +2253,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/analyst-ii-fp-a-at-revantage-a-blackstone-portfolio-company-4470931225": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/associate-equity-research-avendus-spark-at-avendus-4495289495": {
    "id": "equity",
@@ -4008,6 +3998,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
+  },
+  "https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Chennai-DBIL/Associate--Credit-Portfolio-Management--Risk-Management-Group_WD90933": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 14
   },
   "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-gartner-4491446178": {
    "id": "finance",
