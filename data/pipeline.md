@@ -2254,4 +2254,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-ubs-4479134287 | UBS | Financial Accountant | Pune Division, Maharashtra, India | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-risk-at-three-across-4500835463 | Three Across | Treasury Risk | Gurgaon, Haryana, India | posted: 2026-12-24 | note: via LinkedIn
 
+- [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4B_JR10043073 | Genpact | Specialist - F&A - FP&A 4B | 1401-G-India: Stellar, STPI, Noida | posted: 2026-12-24
+- [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4B_JR10043072 | Genpact | Specialist - F&A - FP&A 4B | 1401-G-India: Stellar, STPI, Noida | posted: 2026-12-24
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-at-weekday-ai-yc-w21-4506185436 | Weekday AI (YC W21) | Investment Associate | Mumbai Metropolitan Region | posted: 2026-12-24 | note: via LinkedIn
+
 ## Processed
