@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 24 Dec, 21:53** (UK time) · **1135 open roles** at 569 firms · the radar checks every board about once an hour.
+Updated **Thu 24 Dec, 22:09** (UK time) · **1135 open roles** at 569 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 24 Dec, 21:45** · hourly scan · checked 100 boards · **1 new role**
+**Thu 24 Dec, 22:03** · hourly scan · checked 100 boards · **0 new roles**
 
-### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-24 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-world-business-lenders-llc-4506310390) | World Business Lenders, LLC | New Delhi, Delhi, India |
+Nothing new this time. The last scan that found something was **Thu 24 Dec, 21:45** (1: Investment 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 24 December
+
+<sub>Nothing new at: 22:03</sub>
 
 <details>
 <summary><b>21:45</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
@@ -1596,17 +1594,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 22:43</sub>
 
-<details>
-<summary><b>22:01</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-17 | [Treasury Specialist - Transformation & Operations](https://www.linkedin.com/jobs/view/treasury-specialist-transformation-operations-at-booking-holdings-nasdaq-bkng-4502027192) | Booking Holdings | Bengaluru, Karnataka, India |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (263)](#credit-cv-263) · [Equity (90)](#equity-cv-90) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
@@ -2789,7 +2776,7 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>222 roles taken off the list because the firm closed the posting</summary>
+<summary>220 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -3013,7 +3000,5 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | Fri 18 Dec, 00:11 | Financial Analyst II | ICON plc |
 | Thu 17 Dec, 22:52 | Credit Analyst | CredFlow |
 | Thu 17 Dec, 22:44 | Venture Capital & Investment Banking Analyst (Remote) | Crewlia |
-| Thu 17 Dec, 22:05 | Securities Research Associate | Wells Fargo |
-| Thu 17 Dec, 22:04 | Treasury Analyst - FX Risk | Puma Energy |
 
 </details>
