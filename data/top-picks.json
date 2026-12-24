@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T07:44:56.748Z",
+ "generated_at": "2026-12-24T08:42:25.713Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 267,
+   "matching": 269,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 71,
+   "matching": 70,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 78,
+   "matching": 79,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -5239,11 +5239,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 16
   },
-  "https://www.linkedin.com/jobs/view/ai-investment-value-creation-research-associate-strategic-research-ai-value-creation-and-finance-and-investment-research-4504320503": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/banking-treasury-operations-at-adani-enterprises-limited-4503345243": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5943,6 +5938,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-international-t500-31764-at-inspire-4506158225": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/cost-accountant-at-tvat-ai-lab-private-limited-4503893369": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/startup-investment-associate-at-keiretsu-forum-4503893360": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 10
   }
  }
 }

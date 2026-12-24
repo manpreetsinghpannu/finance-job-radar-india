@@ -2231,5 +2231,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-codegotrendz-4504962793 | CodeGoTrendz | Financial Planning Analyst | Noida, Uttar Pradesh, India | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-hummingbird-talent-an-echai-company-4503898102 | Hummingbird Talent ( An eChai Company ) | Financial Analyst | Ahmedabad, Gujarat, India | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-expert-%24100-hour-at-codefeast-4504968629 | Codefeast | Investment Banking Expert | $100/hour | India | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-international-t500-31764-at-inspire-4506158225 | Inspire | Financial Analyst, International [T500-31764] | Hyderabad, Telangana, India | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/cost-accountant-at-tvat-ai-lab-private-limited-4503893369 | Tvat AI Lab Private Limited | Cost Accountant | Indore, Madhya Pradesh, India | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/startup-investment-associate-at-keiretsu-forum-4503893360 | Keiretsu Forum | Startup Investment Associate | Mumbai, Maharashtra, India | posted: 2026-12-24 | note: via LinkedIn
 
 ## Processed
