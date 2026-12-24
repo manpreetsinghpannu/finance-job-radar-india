@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T04:02:12.308Z",
+ "generated_at": "2026-12-24T04:46:44.578Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 263,
+   "matching": 262,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 130,
+   "matching": 129,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -73,15 +73,15 @@
      "sponsor": null
     },
     {
-     "title": "Credit Risk Analyst I - C09 - MUMBAI",
-     "company": "Citi",
-     "location": "Mumbai Maharashtra India",
-     "posted": "2026-12-21",
-     "url": "https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Risk-Analyst-I---C09---MUMBAI_261012979",
-     "score": 23,
+     "title": "AWM Credit Risk Associate",
+     "company": "JPMorganChase",
+     "location": "Mumbai, Maharashtra, India",
+     "posted": "2026-12-22",
+     "url": "https://www.linkedin.com/jobs/view/awm-credit-risk-associate-at-jpmorganchase-4505185195",
+     "score": 20,
      "why": [
       "Credit Risk",
-      "Risk Analyst"
+      "Risk Associate"
      ],
      "sponsor": null
     }
@@ -1493,11 +1493,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/credit-research-corporate-sector-at-acuity-analytics-4474468481": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 7
   },
   "https://www.linkedin.com/jobs/view/business-valuation-associate-at-eide-bailly-4475215930": {
    "id": "investment",
@@ -4639,11 +4634,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 20
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-jobgether-4501874355": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 16
-  },
   "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Analyst_AIOC-S01678953": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -5438,11 +5428,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 9
-  },
-  "https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Risk-Analyst-I---C09---MUMBAI_261012979": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 23
   },
   "https://www.linkedin.com/jobs/view/murex-mlc-credit-risk-consultant-at-luxoft-india-4430946321": {
    "id": "credit",
