@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 24 Dec, 08:42** (UK time) · **1141 open roles** at 578 firms · the radar checks every board about once an hour.
+Updated **Thu 24 Dec, 09:02** (UK time) · **1141 open roles** at 578 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 24 Dec, 08:36** · hourly scan · checked 100 boards · **3 new roles**
+**Thu 24 Dec, 08:52** · hourly scan · checked 100 boards · **3 new roles**
 
 ### Finance (FP&A) CV: 2
 
@@ -71,7 +71,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Thursday 24 December
 
 <details>
-<summary><b>08:36</b> · hourly scan · <b>3 new</b> → Finance 2 · Investment 1</summary>
+<summary><b>08:52</b> · hourly scan · <b>3 new</b> → Finance 2 · Investment 1</summary>
 
 #### Finance (FP&A) CV: 2
 
@@ -2808,7 +2808,7 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Thu 24 Dec, 08:39 | AI Investment / Value Creation Research Associate Strategic Research, AI Value Creation, and Finance and Investment Research | Axience |
+| Thu 24 Dec, 08:55 | AI Investment / Value Creation Research Associate Strategic Research, AI Value Creation, and Finance and Investment Research | Axience |
 | Thu 24 Dec, 07:39 | Associate – GMO Back Office Treasury | Natixis Services in India |
 | Thu 24 Dec, 06:41 | Investment Research Analyst | Keiretsu Forum |
 | Thu 24 Dec, 05:46 | Qualitative & Quantitative Research-Investment Banking & Private Markets (Empowering Talent: Job Opportunities for Persons with Disabilities) | Acuity Analytics |
@@ -3030,6 +3030,5 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | Thu 17 Dec, 09:45 | Associate of R&D Strategic Finance (FP&A) | Toast |
 | Thu 17 Dec, 09:45 | Financial Analyst-Projects | Jubilant Pharmova Limited |
 | Thu 17 Dec, 09:44 | Equity Trader | Finesse Stock Broking Services Private Limited |
-| Thu 17 Dec, 08:43 | Private Equity Associate | Kotak Alternate Asset Managers Limited |
 
 </details>
