@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T09:48:58.638Z",
+ "generated_at": "2026-12-24T10:45:48.805Z",
  "order": [
   "finance",
   "credit",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 80,
+   "matching": 81,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -1819,11 +1819,6 @@
    "cv": "Credit CV",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-navsan-4494304596": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210780411": {
    "id": "credit",
    "cv": "Credit CV",
@@ -1858,11 +1853,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-koel-fluid-dynamics-4494315793": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/financial-control-accountant-at-fnz-4484646120": {
    "id": "finance",
@@ -1963,11 +1953,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/research-associate-auto-at-emkay-global-financial-services-ltd-4484655897": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 6
   },
   "https://www.linkedin.com/jobs/view/treasury-specialist-at-sulzer-4433442780": {
    "id": "finance",
@@ -5963,6 +5948,16 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/quantitative-researcher-at-worldquant-4506123408": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/capital-markets-services-representative-at-accenture-in-india-4506150892": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 8
   }
  }
 }

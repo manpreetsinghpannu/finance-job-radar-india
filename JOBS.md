@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 24 Dec, 09:48** (UK time) · **1143 open roles** at 579 firms · the radar checks every board about once an hour.
+Updated **Thu 24 Dec, 10:45** (UK time) · **1142 open roles** at 578 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 24 Dec, 09:40** · hourly scan · checked 100 boards · **2 new roles**
-
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-24 | [Associate Finance Analyst](https://visa.wd5.myworkdayjobs.com/visa/job/IN---Bengaluru-India/Associate-Finance-Analyst_REF092125W) | Visa | IN - Bengaluru, India |
+**Thu 24 Dec, 10:38** · hourly scan · checked 100 boards · **2 new roles**
 
 ### Investment (IB / PE) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-24 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-4503895575) | Multi Mulyankan Inc. | Ahmedabad, Gujarat, India |
+| 2026-12-24 | [Capital Markets Services Representative](https://www.linkedin.com/jobs/view/capital-markets-services-representative-at-accenture-in-india-4506150892) | Accenture in India | Bengaluru, Karnataka, India |
+
+### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-24 | [Quantitative Researcher](https://www.linkedin.com/jobs/view/quantitative-researcher-at-worldquant-4506123408) | WorldQuant | Mumbai, Maharashtra, India |
 
 ## Top picks for each CV
 
@@ -43,7 +43,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-aptita-4505627073) · Aptita · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Equity Research Analyst (Fresher)](https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580) · HDFC SKY · Mumbai, Maharashtra, India · posted 2026-12-22
 
-**Investment (IB / PE) CV** (80 matching)
+**Investment (IB / PE) CV** (81 matching)
 
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-4503820470) · Intensity Capital Advisors LLP · Mumbai, Maharashtra, India · posted 2026-12-23
@@ -68,6 +68,23 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 24 December
+
+<details>
+<summary><b>10:38</b> · hourly scan · <b>2 new</b> → Investment 1 · Other 1</summary>
+
+#### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-24 | [Capital Markets Services Representative](https://www.linkedin.com/jobs/view/capital-markets-services-representative-at-accenture-in-india-4506150892) | Accenture in India | Bengaluru, Karnataka, India |
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-24 | [Quantitative Researcher](https://www.linkedin.com/jobs/view/quantitative-researcher-at-worldquant-4506123408) | WorldQuant | Mumbai, Maharashtra, India |
+
+</details>
 
 <details>
 <summary><b>09:40</b> · hourly scan · <b>2 new</b> → Finance 1 · Investment 1</summary>
@@ -1621,9 +1638,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (478)](#finance-fpa-cv-478) · [Credit (263)](#credit-cv-263) · [Equity (93)](#equity-cv-93) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (476)](#finance-fpa-cv-476) · [Credit (263)](#credit-cv-263) · [Equity (92)](#equity-cv-92) · [Investment (147)](#investment-ib--pe-cv-147) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
 
-### Finance (FP&A) CV: 478
+### Finance (FP&A) CV: 476
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1975,8 +1992,6 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | 2026-11-25 | [Treasury Operations](https://mlp.eightfold.ai/careers/job/755959996243) | Millennium | Bangalore, Karnataka, India |
 | 2026-11-24 | [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) | Amazon | Hyderabad, Telangana, India |
 | 2026-11-24 | [Analyst, Financial Planning & Analysis](https://www.linkedin.com/jobs/view/analyst-financial-planning-analysis-at-cactus-communications-4485778270) | Cactus Communications | Mumbai, Maharashtra, India |
-| 2026-11-24 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-navsan-4494304596) | Navsan | Hyderabad, Telangana, India |
-| 2026-11-24 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-koel-fluid-dynamics-4494315793) | KOEL Fluid Dynamics | Ahmedabad, Gujarat, India |
 | 2026-11-24 | [Executive - FInancial Planning and Analysis - GO/JC/4934/2026](https://www.linkedin.com/jobs/view/executive-financial-planning-and-analysis-go-jc-4934-2026-at-golden-opportunities-4486030493) | Golden Opportunities | Pune Division, Maharashtra, India |
 | 2026-11-24 | [Financial Analyst - Reinsurance](https://www.linkedin.com/jobs/view/financial-analyst-reinsurance-at-santam-insurance-4493007639) | Santam Insurance | Gujarat, India |
 | 2026-11-24 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-4493023355) | CITY ROYAL ENTERPRISE PVT.LTD | Pune District, Maharashtra, India |
@@ -2374,7 +2389,7 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 93
+### Equity CV: 92
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2451,7 +2466,6 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | 2026-11-24 | [Equity Research Analyst (Buy Side)](https://www.linkedin.com/jobs/view/equity-research-analyst-buy-side-at-roan-analytics-4494730226) | Roan Analytics | India |
 | 2026-11-24 | [Research Analyst (Equities)](https://www.linkedin.com/jobs/view/research-analyst-equities-at-imc-trading-4423926245) | IMC Trading | Mumbai Metropolitan Region |
 | 2026-11-24 | [Associate Analyst Equity Research (Sell Side)](https://www.linkedin.com/jobs/view/associate-analyst-equity-research-sell-side-at-roots-recruitment-services-4492686594) | Roots Recruitment Services | Mumbai, Maharashtra, India |
-| 2026-11-24 | [Research Associate - Auto](https://www.linkedin.com/jobs/view/research-associate-auto-at-emkay-global-financial-services-ltd-4484655897) | Emkay Global Financial Services Ltd | Mumbai Metropolitan Region |
 | 2026-11-24 | [Equity Index Quant Research Specialist](https://www.linkedin.com/jobs/view/equity-index-quant-research-specialist-at-msci-inc-4476021681) | MSCI Inc. | Mumbai Metropolitan Region |
 | 2026-11-22 | [Medical Tourism Research Analyst](https://www.linkedin.com/jobs/view/medical-tourism-research-analyst-4493151712) | Ash s med | Jaipur, Rajasthan, India |
 | 2026-11-22 | [Research Analyst - Remote](https://www.linkedin.com/jobs/view/research-analyst-remote-at-mcfadyen-digital-4493190599) | McFadyen Digital | Thiruvananthapuram, Kerala, India |
@@ -2472,13 +2486,14 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 146
+### Investment (IB / PE) CV: 147
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-24 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-4503895575) | Multi Mulyankan Inc. | Ahmedabad, Gujarat, India |
 | 2026-12-24 | [Investment Banking Division - Associate, Investment Banking (Mumbai)](https://morganstanley.eightfold.ai/careers?pid=549801588448&domain=morganstanley.com) | Morgan Stanley | Mumbai, Maharashtra, India |
 | 2026-12-24 | [Startup Investment Associate](https://www.linkedin.com/jobs/view/startup-investment-associate-at-keiretsu-forum-4503893360) | Keiretsu Forum | Mumbai, Maharashtra, India |
+| 2026-12-24 | [Capital Markets Services Representative](https://www.linkedin.com/jobs/view/capital-markets-services-representative-at-accenture-in-india-4506150892) | Accenture in India | Bengaluru, Karnataka, India |
 | 2026-12-23 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-4503820470) | Intensity Capital Advisors LLP | Mumbai, Maharashtra, India |
 | 2026-12-23 | [Investment Banking Analyst – Equity (Front-end: Origination to Closure)](https://www.linkedin.com/jobs/view/investment-banking-analyst-%E2%80%93-equity-front-end-origination-to-closure-at-dealplexus-4504668155) | Dealplexus | Gurgaon, Haryana, India |
 | 2026-12-23 | [Cross-border M&A Origination & Coverage - India](https://www.linkedin.com/jobs/view/cross-border-m-a-origination-coverage-india-at-garyo-finance-4502315190) | GARYO FINANCE | India |
@@ -2757,10 +2772,11 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | 2026-11-09 | [Operations Team Member_Capital Market Operation-Fund Accounting_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/274517) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | — | [Associate, Fund Accounting (Public Credit)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Senior-Associate--Fund-Accounting--Public-Credit-_R8303) | Ares Management | Mumbai, India |
 
-### Other (fits no CV closely, may still be worth a look): 44
+### Other (fits no CV closely, may still be worth a look): 45
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-24 | [Quantitative Researcher](https://www.linkedin.com/jobs/view/quantitative-researcher-at-worldquant-4506123408) | WorldQuant | Mumbai, Maharashtra, India |
 | 2026-12-23 | [Rates/FX Valuations Control](https://www.linkedin.com/jobs/view/rates-fx-valuations-control-at-ubs-4504683146) | UBS | Mumbai, Maharashtra, India |
 | 2026-12-23 | [Associate/ Sr. Associate- Portfolio Management Group (LFM)-Afternoon/Evening/Night Shift](https://www.linkedin.com/jobs/view/associate-sr-associate-portfolio-management-group-lfm-afternoon-evening-night-shift-at-oxane-partners-4505961980) | Oxane Partners | Gurgaon, Haryana, India |
 | 2026-12-21 | [Quant Analytics Associate - Cards](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210773697) | JPMorgan Chase | Bengaluru, Karnataka, India |
@@ -2809,10 +2825,13 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>219 roles taken off the list because the firm closed the posting</summary>
+<summary>222 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 24 Dec, 10:41 | Financial Analyst | Navsan |
+| Thu 24 Dec, 10:41 | Financial Analyst | KOEL Fluid Dynamics |
+| Thu 24 Dec, 10:40 | Research Associate - Auto | Emkay Global Financial Services Ltd |
 | Thu 24 Dec, 08:55 | AI Investment / Value Creation Research Associate Strategic Research, AI Value Creation, and Finance and Investment Research | Axience |
 | Thu 24 Dec, 07:39 | Associate – GMO Back Office Treasury | Natixis Services in India |
 | Thu 24 Dec, 06:41 | Investment Research Analyst | Keiretsu Forum |

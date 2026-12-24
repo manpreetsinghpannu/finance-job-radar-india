@@ -2237,5 +2237,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://visa.wd5.myworkdayjobs.com/visa/job/IN---Bengaluru-India/Associate-Finance-Analyst_REF092125W | Visa | Associate Finance Analyst | IN - Bengaluru, India | posted: 2026-12-24
 - [ ] https://www.linkedin.com/jobs/view/valuation-analyst-4503895575 | Multi Mulyankan Inc. | Valuation Analyst | Ahmedabad, Gujarat, India | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantitative-researcher-at-worldquant-4506123408 | WorldQuant | Quantitative Researcher | Mumbai, Maharashtra, India | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/capital-markets-services-representative-at-accenture-in-india-4506150892 | Accenture in India | Capital Markets Services Representative | Bengaluru, Karnataka, India | posted: 2026-12-24 | note: via LinkedIn
 
 ## Processed
