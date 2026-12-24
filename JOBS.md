@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 24 Dec, 16:52** (UK time) · **1142 open roles** at 574 firms · the radar checks every board about once an hour.
+Updated **Thu 24 Dec, 17:48** (UK time) · **1144 open roles** at 576 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,25 +10,30 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 24 Dec, 16:46** · hourly scan · checked 100 boards · **2 new roles**
+**Thu 24 Dec, 17:40** · hourly scan · checked 100 boards · **2 new roles**
 
-### Finance (FP&A) CV: 2
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-24 | [Senor Financial Analyst](https://www.linkedin.com/jobs/view/senor-financial-analyst-at-visa-4504987124) | Visa | Bengaluru, Karnataka, India |
-| 2026-12-24 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-safeguard-global-4506180901) | Safeguard Global | India |
+| 2026-12-24 | [XBRL Financial Analyst, Int](https://www.linkedin.com/jobs/view/xbrl-financial-analyst-int-at-toppan-merrill-4505211342) | Toppan Merrill | Coimbatore, Tamil Nadu, India |
+
+### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-24 | [Credit Officer Associate](https://www.linkedin.com/jobs/view/credit-officer-associate-at-natwest-group-4506305035) | NatWest Group | Gurugram, Haryana, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (275 matching)
+**Finance (FP&A) CV** (276 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Financial Planning Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696) · EduRun Group · Noida, Uttar Pradesh, India · posted 2026-12-22
 
-**Credit CV** (129 matching)
+**Credit CV** (130 matching)
 
 1. [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) · Risk Resources · Hyderabad, Telangana, India · posted 2026-12-22
 2. [AWM Credit Risk Associate](https://www.linkedin.com/jobs/view/awm-credit-risk-associate-at-jpmorganchase-4505185195) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-12-22
@@ -63,6 +68,23 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 24 December
+
+<details>
+<summary><b>17:40</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-24 | [XBRL Financial Analyst, Int](https://www.linkedin.com/jobs/view/xbrl-financial-analyst-int-at-toppan-merrill-4505211342) | Toppan Merrill | Coimbatore, Tamil Nadu, India |
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-24 | [Credit Officer Associate](https://www.linkedin.com/jobs/view/credit-officer-associate-at-natwest-group-4506305035) | NatWest Group | Gurugram, Haryana, India |
+
+</details>
 
 <details>
 <summary><b>16:46</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -1613,31 +1635,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 17:42</sub>
-
-<details>
-<summary><b>17:06</b> · hourly scan · <b>3 new</b> → Finance 2 · Credit 1</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-17 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-thinkwise-consulting-llp-4502005792) | ThinkWise Consulting LLP | Hyderabad, Telangana, India |
-| 2026-12-17 | [FP&A Specialist - Function Transparency - CP&O](https://www.linkedin.com/jobs/view/fp-a-specialist-function-transparency-cp-o-at-hitachi-energy-4479051377) | Hitachi Energy | Bengaluru, Karnataka, India |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-17 | [Credit Onboarding - Analyst (CST)](https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/MUFG-Global-Service-Private-Ltd---Bengaluru-BCIT/Credit-Onboarding---Analyst--CST-_10081491-WD) | MUFG | MUFG Global Service Private Ltd. - Bengaluru (BCIT |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (479)](#finance-fpa-cv-479) · [Credit (262)](#credit-cv-262) · [Equity (91)](#equity-cv-91) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (480)](#finance-fpa-cv-480) · [Credit (263)](#credit-cv-263) · [Equity (91)](#equity-cv-91) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 479
+### Finance (FP&A) CV: 480
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1648,6 +1650,7 @@ Everything matched so far, newest first within each CV: [Finance (479)](#finance
 | 2026-12-24 | [Associate Finance Analyst](https://visa.wd5.myworkdayjobs.com/visa/job/IN---Bengaluru-India/Associate-Finance-Analyst_REF092125W) | Visa | IN - Bengaluru, India |
 | 2026-12-24 | [Senor Financial Analyst](https://www.linkedin.com/jobs/view/senor-financial-analyst-at-visa-4504987124) | Visa | Bengaluru, Karnataka, India |
 | 2026-12-24 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-safeguard-global-4506180901) | Safeguard Global | India |
+| 2026-12-24 | [XBRL Financial Analyst, Int](https://www.linkedin.com/jobs/view/xbrl-financial-analyst-int-at-toppan-merrill-4505211342) | Toppan Merrill | Coimbatore, Tamil Nadu, India |
 | 2026-12-24 | [Financial Planning & Analysis Consultant](https://www.linkedin.com/jobs/view/financial-planning-analysis-consultant-at-futurebridge-4506140187) | FutureBridge | Mumbai, Maharashtra, India |
 | 2026-12-24 | [Treasury- Accounts and Finance from Logistics industry (TMS knowledge FX experience)](https://www.linkedin.com/jobs/view/treasury-accounts-and-finance-from-logistics-industry-tms-knowledge-fx-experience-4503878834) | Client of Talent Leads HR Solutions Pvt Ltd | Mumbai, Maharashtra, India |
 | 2026-12-24 | [Financial Controller - Operating Company Finance - Associate](https://www.kkr.com/careers/career-opportunities/post?gh_jid=6304110004) | KKR | Gurugram |
@@ -2121,10 +2124,11 @@ Everything matched so far, newest first within each CV: [Finance (479)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 262
+### Credit CV: 263
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-24 | [Credit Officer Associate](https://www.linkedin.com/jobs/view/credit-officer-associate-at-natwest-group-4506305035) | NatWest Group | Gurugram, Haryana, India |
 | 2026-12-24 | [Associate, Specialist, Credit Analysis - Digital Economy Group, Corporate Banking](https://www.linkedin.com/jobs/view/associate-specialist-credit-analysis-digital-economy-group-corporate-banking-at-dbs-bank-4506162506) | DBS Bank | Bengaluru, Karnataka, India |
 | 2026-12-23 | [Commercial Lending Management Credit Underwriting - SVP](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Commercial-Lending-Management-Credit-Underwriting---SVP_261015664) | Citi | Mumbai Maharashtra India |
 | 2026-12-23 | [Credit Risk Operations Associate](https://www.linkedin.com/jobs/view/credit-risk-operations-associate-at-stripe-4505993537) | Stripe | Bengaluru, Karnataka, India |
@@ -2822,7 +2826,7 @@ Everything matched so far, newest first within each CV: [Finance (479)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>223 roles taken off the list because the firm closed the posting</summary>
+<summary>218 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -3044,10 +3048,5 @@ Everything matched so far, newest first within each CV: [Finance (479)](#finance
 | Thu 17 Dec, 18:51 | Research Associate- NISM Fresher | RMoney |
 | Thu 17 Dec, 18:47 | Investment Associate | Antal International |
 | Thu 17 Dec, 18:46 | Risk Analyst | Workafy |
-| Thu 17 Dec, 17:47 | Financial Planning Analyst | ACG World |
-| Thu 17 Dec, 17:45 | Team Member_TREASURY INVESTMENTS/SUPPORT_0607_1314_1062455_HRR | Kotak Mahindra Bank |
-| Thu 17 Dec, 17:45 | Investment Associate | Confidentiel |
-| Thu 17 Dec, 17:08 | Junior Financial Analyst | Mitsubishi Chemical Group APAC |
-| Thu 17 Dec, 17:07 | Vulnerability Management Consultant-Consultant-MFT-KGS CH | KPMG India |
 
 </details>

@@ -2259,5 +2259,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-associate-at-weekday-ai-yc-w21-4506185436 | Weekday AI (YC W21) | Investment Associate | Mumbai Metropolitan Region | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/senor-financial-analyst-at-visa-4504987124 | Visa | Senor Financial Analyst | Bengaluru, Karnataka, India | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-safeguard-global-4506180901 | Safeguard Global | Finance Analyst | India | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-officer-associate-at-natwest-group-4506305035 | NatWest Group | Credit Officer Associate | Gurugram, Haryana, India | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/xbrl-financial-analyst-int-at-toppan-merrill-4505211342 | Toppan Merrill | XBRL Financial Analyst, Int | Coimbatore, Tamil Nadu, India | posted: 2026-12-24 | note: via LinkedIn
 
 ## Processed
