@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 24 Dec, 04:46** (UK time) · **1136 open roles** at 574 firms · the radar checks every board about once an hour.
+Updated **Thu 24 Dec, 05:50** (UK time) · **1135 open roles** at 574 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 24 Dec, 04:38** · hourly scan · checked 100 boards · **0 new roles**
+**Thu 24 Dec, 05:42** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Wed 23 Dec, 23:57** (1: Credit 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Thursday 24 December
 
-<sub>Nothing new at: 04:38, 03:55, 02:37, 01:41, 00:37</sub>
+<sub>Nothing new at: 05:42, 04:38, 03:55, 02:37, 01:41, 00:37</sub>
 
 ### Wednesday 23 December
 
@@ -1583,11 +1583,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 07:41, 07:14, 06:42, 05:41</sub>
+<sub>Nothing new at: 07:41, 07:14, 06:42</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (471)](#finance-fpa-cv-471) · [Credit (263)](#credit-cv-263) · [Equity (95)](#equity-cv-95) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (471)](#finance-fpa-cv-471) · [Credit (263)](#credit-cv-263) · [Equity (95)](#equity-cv-95) · [Investment (143)](#investment-ib--pe-cv-143) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
 ### Finance (FP&A) CV: 471
 
@@ -2433,7 +2433,7 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 144
+### Investment (IB / PE) CV: 143
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2543,7 +2543,6 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 | — | [T&T- HC- OT- M&A- Consultant- Mumbai/Delhi](https://southasiacareers.deloitte.com/job/Bengaluru-T&T-HC-OT-M&A-Consultant-MumbaiDelhi/58902344/) | Deloitte India | Bengaluru |
 | 2026-11-21 | [Technical Officer - Technical Valuation - Housing - Valuation - Nalgonda - Central Commercial Complex - J Grades](https://eofh.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/57666) | Tata Capital | Hyderabad, Telangana, India |
 | 2026-11-20 | [Assurance - Financial Markets - Valuation (Private Equity & Private Credit) - Associate](https://www.linkedin.com/jobs/view/assurance-financial-markets-valuation-private-equity-private-credit-associate-at-pwc-acceleration-center-india-4491920264) | PwC Acceleration Center India | Kolkata, West Bengal, India |
-| 2026-11-20 | [Qualitative & Quantitative Research-Investment Banking & Private Markets (Empowering Talent: Job Opportunities for Persons with Disabilities)](https://www.linkedin.com/jobs/view/qualitative-quantitative-research-investment-banking-private-markets-empowering-talent-job-opportunities-for-persons-with-disabilities-at-acuity-analytics-4475212795) | Acuity Analytics | Gurugram, Haryana, India |
 | 2026-11-20 | [Business Valuation - Associate](https://www.linkedin.com/jobs/view/business-valuation-associate-at-eide-bailly-4475215930) | Eide Bailly | Mumbai Metropolitan Region |
 | 2026-11-20 | [Consultant - Integration and Separation (M&A)](https://www.linkedin.com/jobs/view/consultant-integration-and-separation-m-a-at-kpmg-india-4405312803) | KPMG India | Mumbai, Maharashtra, India |
 | 2026-11-20 | [Consultant, Fund Solutions -Restructuring India](https://www.linkedin.com/jobs/view/consultant-fund-solutions-restructuring-india-at-kroll-4474856494) | Kroll | New Delhi, Delhi, India |
@@ -2772,6 +2771,7 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 24 Dec, 05:46 | Qualitative & Quantitative Research-Investment Banking & Private Markets (Empowering Talent: Job Opportunities for Persons with Disabilities) | Acuity Analytics |
 | Thu 24 Dec, 04:41 | Credit Research - Corporate Sector | Acuity Analytics |
 | Thu 24 Dec, 04:41 | Financial Analyst | Jobgether |
 | Thu 24 Dec, 04:40 | Credit Risk Analyst I - C09 - MUMBAI | Citi |
@@ -2993,6 +2993,5 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 | Thu 17 Dec, 08:43 | Private Equity Associate | Kotak Alternate Asset Managers Limited |
 | Thu 17 Dec, 07:44 | 4. Technical Research Analyst – Equity, Futures & Options | One Paper |
 | Thu 17 Dec, 07:15 | Analyst - Credit Risk Capital Management | HDFC Bank |
-| Thu 17 Dec, 05:43 | Associate FP&A | Revantage, A Blackstone Portfolio Company |
 
 </details>

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T04:46:44.578Z",
+ "generated_at": "2026-12-24T05:50:42.194Z",
  "order": [
   "finance",
   "credit",
@@ -1478,11 +1478,6 @@
    "id": "real_estate",
    "cv": "Real Estate CV",
    "score": 2
-  },
-  "https://www.linkedin.com/jobs/view/qualitative-quantitative-research-investment-banking-private-markets-empowering-talent-job-opportunities-for-persons-with-disabilities-at-acuity-analytics-4475212795": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-cummins-india-4475774905": {
    "id": "finance",
