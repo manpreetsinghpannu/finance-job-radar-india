@@ -2246,5 +2246,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://careers.ey.com/ey/job/Bengaluru-Associate-SaT-National-SaT-TCF-Valuation-Bangalore-KA-560001/1469274033/ | EY | Associate - SaT - National - SaT - TCF - Valuation - Bangalore | Bengaluru
 - [ ] https://www.linkedin.com/jobs/view/investment-analyst-at-greystar-4506175319 | Greystar | Investment Analyst | Bengaluru, Karnataka, India | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/inp006-financial-analyst-at-fedex-4506171434 | FedEx | INP006: Financial Analyst | Mumbai Metropolitan Region | posted: 2026-12-24 | note: via LinkedIn
 
 ## Processed

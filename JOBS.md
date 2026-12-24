@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 24 Dec, 12:42** (UK time) · **1140 open roles** at 574 firms · the radar checks every board about once an hour.
+Updated **Thu 24 Dec, 13:48** (UK time) · **1140 open roles** at 574 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 24 Dec, 12:38** · hourly scan · checked 100 boards · **1 new role**
+**Thu 24 Dec, 13:40** · hourly scan · checked 100 boards · **1 new role**
 
-### Equity CV: 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-24 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-greystar-4506175319) | Greystar | Bengaluru, Karnataka, India |
+| 2026-12-24 | [INP006: Financial Analyst](https://www.linkedin.com/jobs/view/inp006-financial-analyst-at-fedex-4506171434) | FedEx | Mumbai Metropolitan Region |
 
 ## Top picks for each CV
 
@@ -62,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 24 December
+
+<details>
+<summary><b>13:40</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-24 | [INP006: Financial Analyst](https://www.linkedin.com/jobs/view/inp006-financial-analyst-at-fedex-4506171434) | FedEx | Mumbai Metropolitan Region |
+
+</details>
 
 <details>
 <summary><b>12:38</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
@@ -1019,16 +1030,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 <sub>Nothing new at: 18:38</sub>
 
 <details>
-<summary><b>17:40</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+<summary><b>17:40</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
 
-#### Finance (FP&A) CV: 2
+#### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-20 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-sharepal-in-4502821689) | SharePal.in | Bengaluru, Karnataka, India |
 | 2026-12-20 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4503626014) | Anusha impex | Delhi, India |
 
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
+<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1613,8 +1623,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 13:44</sub>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (474)](#finance-fpa-cv-474) · [Credit (263)](#credit-cv-263) · [Equity (91)](#equity-cv-91) · [Investment (147)](#investment-ib--pe-cv-147) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
@@ -1623,6 +1631,7 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-24 | [INP006: Financial Analyst](https://www.linkedin.com/jobs/view/inp006-financial-analyst-at-fedex-4506171434) | FedEx | Mumbai Metropolitan Region |
 | 2026-12-24 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-codegotrendz-4504962793) | CodeGoTrendz | Noida, Uttar Pradesh, India |
 | 2026-12-24 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-hummingbird-talent-an-echai-company-4503898102) | Hummingbird Talent | Ahmedabad, Gujarat, India |
 | 2026-12-24 | [Financial Analyst, International [T500-31764]](https://www.linkedin.com/jobs/view/financial-analyst-international-t500-31764-at-inspire-4506158225) | Inspire | Hyderabad, Telangana, India |
@@ -1673,7 +1682,6 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | 2026-12-21 | [Associate Treasury Specialist](https://www.linkedin.com/jobs/view/associate-treasury-specialist-at-dow-4503128555) | Dow | Navi Mumbai, Maharashtra, India |
 | 2026-12-21 | [Specialist - Financial Reporting](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/Bangalore-India/Specialist---Financial-Reporting_JR1133627) | Diageo | Bangalore, India |
 | 2026-12-20 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-neev-systems-4502811970) | Neev Systems | Hyderabad, Telangana, India |
-| 2026-12-20 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-sharepal-in-4502821689) | SharePal.in | Bengaluru, Karnataka, India |
 | 2026-12-20 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-minolta-finance-ltd-4502833422) | MINOLTA FINANCE LTD | Mumbai, Maharashtra, India |
 | 2026-12-20 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-4503615274) | Oriostar Project Consultants LLP | Delhi, India |
 | 2026-12-20 | [Accountant - Lease Accounting](https://www.linkedin.com/jobs/view/accountant-lease-accounting-at-iff-4488130791) | IFF | Greater Hyderabad Area |
@@ -2802,10 +2810,11 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>225 roles taken off the list because the firm closed the posting</summary>
+<summary>223 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 24 Dec, 13:43 | Finance Associate | SharePal.in |
 | Thu 24 Dec, 12:41 | Finance Analyst | Brandtech Plus |
 | Thu 24 Dec, 12:40 | Financial Planning and Analysis Specialist | Saras Analytics |
 | Thu 24 Dec, 12:39 | Analyst - Equity Research | BNP Paribas |
@@ -3028,8 +3037,5 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | Thu 17 Dec, 15:41 | Financial Analyst | Combined Freight Forwarders |
 | Thu 17 Dec, 14:53 | Management Consulting Expert — AI Training & Evaluation | Rise Data Labs |
 | Thu 17 Dec, 13:54 | Credit Analyst - Credit Underwriting | Emirates NBD |
-| Thu 17 Dec, 13:47 | Finance Analyst for Chennai | Green Start Management Consultancy |
-| Thu 17 Dec, 13:45 | Credit Management Analyst | SBM Offshore |
-| Thu 17 Dec, 13:44 | Investment Banking Analyst | Rungta Advisors |
 
 </details>

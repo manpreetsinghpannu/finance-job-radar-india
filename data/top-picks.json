@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T12:42:41.673Z",
+ "generated_at": "2026-12-24T13:48:46.165Z",
  "order": [
   "finance",
   "credit",
@@ -5314,11 +5314,6 @@
    "cv": "Credit CV",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/finance-associate-at-sharepal-in-4502821689": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
-  },
   "https://www.linkedin.com/jobs/view/accountant-4503626014": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5948,6 +5943,11 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/inp006-financial-analyst-at-fedex-4506171434": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 19
   }
  }
 }
