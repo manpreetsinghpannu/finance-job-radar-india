@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 24 Dec, 19:26** (UK time) · **1141 open roles** at 575 firms · the radar checks every board about once an hour.
+Updated **Thu 24 Dec, 19:46** (UK time) · **1139 open roles** at 573 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 24 Dec, 19:20** · hourly scan · checked 100 boards · **0 new roles**
+**Thu 24 Dec, 19:38** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Thu 24 Dec, 18:41** (1: Fund 1); open it in the scan log below.
 
@@ -18,7 +18,7 @@ Nothing new this time. The last scan that found something was **Thu 24 Dec, 18:4
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (276 matching)
+**Finance (FP&A) CV** (275 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Financial Planning Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696) · EduRun Group · Noida, Uttar Pradesh, India · posted 2026-12-22
@@ -38,7 +38,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-4503820470) · Intensity Capital Advisors LLP · Mumbai, Maharashtra, India · posted 2026-12-23
 
-**Consulting CV** (35 matching)
+**Consulting CV** (34 matching)
 
 1. [Business Strategy Analyst J129](https://www.linkedin.com/jobs/view/business-strategy-analyst-j129-at-jobaaj-com-4505200405) · Jobaaj.com · Hyderabad, Telangana, India · posted 2026-12-24
 2. [Credit Strategy Associate - Card Portfolio Risk Strategy](https://www.linkedin.com/jobs/view/credit-strategy-associate-card-portfolio-risk-strategy-at-jpmorganchase-4504833300) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-12-21
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Thursday 24 December
 
-<sub>Nothing new at: 19:20</sub>
+<sub>Nothing new at: 19:38, 19:20</sub>
 
 <details>
 <summary><b>18:41</b> · hourly scan · <b>1 new</b> → Fund 1</summary>
@@ -274,15 +274,16 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>06:37</b> · hourly scan · <b>3 new</b> → Finance 3</summary>
+<summary><b>06:37</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
 
-#### Finance (FP&A) CV: 3
+#### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-24 | [Financial Planning & Analysis Consultant](https://www.linkedin.com/jobs/view/financial-planning-analysis-consultant-at-futurebridge-4506140187) | FutureBridge | Mumbai, Maharashtra, India |
 | 2026-12-24 | [Treasury- Accounts and Finance from Logistics industry (TMS knowledge FX experience)](https://www.linkedin.com/jobs/view/treasury-accounts-and-finance-from-logistics-industry-tms-knowledge-fx-experience-4503878834) | Client of Talent Leads HR Solutions Pvt Ltd | Mumbai, Maharashtra, India |
 | 2026-12-24 | [Treasury Middle Office](https://www.linkedin.com/jobs/view/treasury-middle-office-at-adani-enterprises-limited-4504958801) | Adani Enterprises Limited | Ahmedabad, Gujarat, India |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1619,9 +1620,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (479)](#finance-fpa-cv-479) · [Credit (263)](#credit-cv-263) · [Equity (90)](#equity-cv-90) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (477)](#finance-fpa-cv-477) · [Credit (263)](#credit-cv-263) · [Equity (90)](#equity-cv-90) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 479
+### Finance (FP&A) CV: 477
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1633,7 +1634,6 @@ Everything matched so far, newest first within each CV: [Finance (479)](#finance
 | 2026-12-24 | [Senor Financial Analyst](https://www.linkedin.com/jobs/view/senor-financial-analyst-at-visa-4504987124) | Visa | Bengaluru, Karnataka, India |
 | 2026-12-24 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-safeguard-global-4506180901) | Safeguard Global | India |
 | 2026-12-24 | [XBRL Financial Analyst, Int](https://www.linkedin.com/jobs/view/xbrl-financial-analyst-int-at-toppan-merrill-4505211342) | Toppan Merrill | Coimbatore, Tamil Nadu, India |
-| 2026-12-24 | [Financial Planning & Analysis Consultant](https://www.linkedin.com/jobs/view/financial-planning-analysis-consultant-at-futurebridge-4506140187) | FutureBridge | Mumbai, Maharashtra, India |
 | 2026-12-24 | [Treasury- Accounts and Finance from Logistics industry (TMS knowledge FX experience)](https://www.linkedin.com/jobs/view/treasury-accounts-and-finance-from-logistics-industry-tms-knowledge-fx-experience-4503878834) | Client of Talent Leads HR Solutions Pvt Ltd | Mumbai, Maharashtra, India |
 | 2026-12-24 | [Financial Controller - Operating Company Finance - Associate](https://www.kkr.com/careers/career-opportunities/post?gh_jid=6304110004) | KKR | Gurugram |
 | 2026-12-24 | [Treasury Middle Office](https://www.linkedin.com/jobs/view/treasury-middle-office-at-adani-enterprises-limited-4504958801) | Adani Enterprises Limited | Ahmedabad, Gujarat, India |
@@ -1990,7 +1990,6 @@ Everything matched so far, newest first within each CV: [Finance (479)](#finance
 | 2026-11-24 | [Managed Services - Treasury Finance & Accounting- Associate 2](https://www.linkedin.com/jobs/view/managed-services-treasury-finance-accounting-associate-2-at-pwc-acceleration-center-india-4484383254) | PwC Acceleration Center India | Bengaluru, Karnataka, India |
 | 2026-11-24 | [Finance Specialist - FP&A](https://jobs.bt.com/job/Finance-Specialist-FP-A/64846-en_GB) | BT Group | Gurugram IQ, Gurugram, India, |
 | 2026-11-24 | [Business Process Consulting_Treasury (Integrity)](https://www.linkedin.com/jobs/view/business-process-consulting-treasury-integrity-at-zensar-technologies-4494313580) | Zensar Technologies | Pune District, Maharashtra, India |
-| 2026-11-24 | [Accountant/Bookkeeper](https://www.linkedin.com/jobs/view/accountant-bookkeeper-at-team-everest-ngo-4494321310) | Team Everest NGO | Greater Chennai Area |
 | 2026-11-24 | [Financial Control Accountant](https://www.linkedin.com/jobs/view/financial-control-accountant-at-fnz-4484646120) | FNZ | Gurugram, Haryana, India |
 | 2026-11-24 | [Treasury Back office Officer](https://www.linkedin.com/jobs/view/treasury-back-office-officer-at-vanderlande-4484643055) | Vanderlande | Pune Division, Maharashtra, India |
 | 2026-11-24 | [Hiring Chartered Accountant Freshers - PUNE](https://www.linkedin.com/jobs/view/hiring-chartered-accountant-freshers-pune-at-ss-c-technologies-4258239802) | SS&C Technologies | Pune Division, Maharashtra, India |
@@ -2805,10 +2804,12 @@ Everything matched so far, newest first within each CV: [Finance (479)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>219 roles taken off the list because the firm closed the posting</summary>
+<summary>221 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 24 Dec, 19:44 | Financial Planning & Analysis Consultant | FutureBridge |
+| Thu 24 Dec, 19:44 | Accountant/Bookkeeper | Team Everest NGO |
 | Thu 24 Dec, 19:24 | Chartered Accountant | Best NanoTech |
 | Thu 24 Dec, 18:42 | Fund Accounting - Mumbai | CSC |
 | Thu 24 Dec, 18:42 | Equity Research / Valuation Analyst (Fresher) | Jobaaj.com |

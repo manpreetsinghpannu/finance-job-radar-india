@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T19:26:44.101Z",
+ "generated_at": "2026-12-24T19:46:35.234Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 276,
+   "matching": 275,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -156,7 +156,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 35,
+   "matching": 34,
    "picks": [
     {
      "title": "Business Strategy Analyst J129",
@@ -1805,11 +1805,6 @@
    "score": 6
   },
   "https://www.linkedin.com/jobs/view/business-process-consulting-treasury-integrity-at-zensar-technologies-4494313580": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/accountant-bookkeeper-at-team-everest-ngo-4494321310": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
@@ -5798,11 +5793,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 2
-  },
-  "https://www.linkedin.com/jobs/view/financial-planning-analysis-consultant-at-futurebridge-4506140187": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/treasury-middle-office-at-adani-enterprises-limited-4504958801": {
    "id": "finance",
