@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 24 Dec, 01:33** (UK time) · **1141 open roles** at 575 firms · the radar checks every board about once an hour.
+Updated **Thu 24 Dec, 01:48** (UK time) · **1141 open roles** at 575 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 24 Dec, 01:26** · hourly scan · checked 100 boards · **0 new roles**
+**Thu 24 Dec, 01:41** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Wed 23 Dec, 23:57** (1: Credit 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Thursday 24 December
 
-<sub>Nothing new at: 01:26, 00:37</sub>
+<sub>Nothing new at: 01:41, 00:37</sub>
 
 ### Wednesday 23 December
 
@@ -1597,7 +1597,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 04:09, 02:42, 01:42</sub>
+<sub>Nothing new at: 04:09, 02:42</sub>
 
 ## All open roles by CV
 
@@ -2791,9 +2791,9 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Thu 24 Dec, 01:31 | Credit Review-Lending Services (Empowering Talent: Job Opportunities for Persons with Disabilities) | Acuity Analytics |
-| Thu 24 Dec, 01:29 | Research Analyst | CoKaCo |
-| Thu 24 Dec, 01:28 | Financial Analyst - Corporate Development | HighRadius |
+| Thu 24 Dec, 01:46 | Credit Review-Lending Services (Empowering Talent: Job Opportunities for Persons with Disabilities) | Acuity Analytics |
+| Thu 24 Dec, 01:44 | Research Analyst | CoKaCo |
+| Thu 24 Dec, 01:43 | Financial Analyst - Corporate Development | HighRadius |
 | Thu 24 Dec, 00:40 | Investment Banking_ Rating Advisory, Gurgaon | Acuity Analytics |
 | Thu 24 Dec, 00:40 | Analyst II FP&A | Revantage, A Blackstone Portfolio Company |
 | Thu 24 Dec, 00:01 | Finance Analyst, Processor | Qualcomm |
@@ -3013,8 +3013,5 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | Thu 17 Dec, 02:44 | Fund Accounting or Reporting Analyst | Deutsche Bank |
 | Thu 17 Dec, 02:44 | Credit Analyst | Workafy |
 | Thu 17 Dec, 02:44 | Financial Reporting Analyst | Corenza |
-| Thu 17 Dec, 01:45 | Financial Analyst-Business Finance | HP |
-| Thu 17 Dec, 01:43 | Mergers and Acquisitions Associate | Elchemy |
-| Thu 17 Dec, 01:42 | Systematic Equity Active, Research Analyst, Officer | State Street |
 
 </details>
