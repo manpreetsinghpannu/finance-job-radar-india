@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T00:43:58.705Z",
+ "generated_at": "2026-12-24T01:33:36.084Z",
  "order": [
   "finance",
   "credit",
@@ -1499,11 +1499,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/credit-review-lending-services-empowering-talent-job-opportunities-for-persons-with-disabilities-at-acuity-analytics-4475226262": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/credit-research-corporate-sector-at-acuity-analytics-4474468481": {
    "id": "credit",
    "cv": "Credit CV",
@@ -1795,16 +1790,6 @@
    "score": 8
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-cleantech-industry-resources-cir-4399865536": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/research-analyst-at-cokaco-4492622264": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-corporate-development-at-highradius-4492624357": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
