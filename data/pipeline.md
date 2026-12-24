@@ -2262,5 +2262,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-officer-associate-at-natwest-group-4506305035 | NatWest Group | Credit Officer Associate | Gurugram, Haryana, India | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/xbrl-financial-analyst-int-at-toppan-merrill-4505211342 | Toppan Merrill | XBRL Financial Analyst, Int | Coimbatore, Tamil Nadu, India | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/eafs-fund-accountant-at-eisneramper-4506306013 | EisnerAmper | EAFS Fund Accountant | Bengaluru, Karnataka, India | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/valuation-analyst-at-world-business-lenders-llc-4506310390 | World Business Lenders, LLC | Valuation Analyst | New Delhi, Delhi, India | posted: 2026-12-24 | note: via LinkedIn
 
 ## Processed

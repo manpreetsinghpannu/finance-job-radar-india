@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T20:42:33.821Z",
+ "generated_at": "2026-12-24T21:53:49.010Z",
  "order": [
   "finance",
   "credit",
@@ -187,7 +187,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 30,
+   "matching": 31,
    "picks": [
     {
      "title": "Real Estate Portfolio Analyst",
@@ -1913,11 +1913,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/finance-analyst-4493023355": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/treasury-specialist-at-sulzer-4433442780": {
    "id": "finance",
@@ -5814,11 +5809,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/startup-investment-associate-at-keiretsu-forum-4503893360": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 10
-  },
   "https://visa.wd5.myworkdayjobs.com/visa/job/IN---Bengaluru-India/Associate-Finance-Analyst_REF092125W": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5928,6 +5918,11 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/valuation-analyst-at-world-business-lenders-llc-4506310390": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 18
   }
  }
 }
