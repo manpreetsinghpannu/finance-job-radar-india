@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 24 Dec, 18:48** (UK time) · **1142 open roles** at 576 firms · the radar checks every board about once an hour.
+Updated **Thu 24 Dec, 19:26** (UK time) · **1141 open roles** at 575 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,15 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 24 Dec, 18:41** · hourly scan · checked 100 boards · **1 new role**
+**Thu 24 Dec, 19:20** · hourly scan · checked 100 boards · **0 new roles**
 
-### Fund CV (written for India; tweak the header for UK roles): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-24 | [EAFS Fund Accountant](https://www.linkedin.com/jobs/view/eafs-fund-accountant-at-eisneramper-4506306013) | EisnerAmper | Bengaluru, Karnataka, India |
+Nothing new this time. The last scan that found something was **Thu 24 Dec, 18:41** (1: Fund 1); open it in the scan log below.
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (277 matching)
+**Finance (FP&A) CV** (276 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Financial Planning Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696) · EduRun Group · Noida, Uttar Pradesh, India · posted 2026-12-22
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 24 December
+
+<sub>Nothing new at: 19:20</sub>
 
 <details>
 <summary><b>18:41</b> · hourly scan · <b>1 new</b> → Fund 1</summary>
@@ -1621,9 +1619,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (480)](#finance-fpa-cv-480) · [Credit (263)](#credit-cv-263) · [Equity (90)](#equity-cv-90) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (479)](#finance-fpa-cv-479) · [Credit (263)](#credit-cv-263) · [Equity (90)](#equity-cv-90) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 480
+### Finance (FP&A) CV: 479
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1815,7 +1813,6 @@ Everything matched so far, newest first within each CV: [Finance (480)](#finance
 | 2026-12-09 | [Specialist - F&A - FP&A 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-IndiaTower-ATRIL-Commercial-CenterSec-72-Gurugram/Specialist---F-A---FP-A-4A_JR10040027) | Genpact | 1401-G-India:Tower A,TRIL Commercial Center,Sec-72 |
 | 2026-12-09 | [Specialist - Corporate FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-DLF-Commercial-Building-3-Phase-V-Gurugram/Specialist---Corporate-FP-A-4B_JR10040029) | Genpact | 1401-G-India: DLF Commercial Building 3, Phase V,  |
 | 2026-12-09 | [QUANTUM TREASURY TECHNO-FUNCTIONAL CONSULTANT](https://www.linkedin.com/jobs/view/quantum-treasury-techno-functional-consultant-at-jsm-consulting-inc-4500234436) | JSM Consulting Inc. | Hyderabad, Telangana, India |
-| 2026-12-09 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-best-nanotech-4499331047) | Best NanoTech | India |
 | 2026-12-09 | [Specialist, Accountant Representative II](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/84692) | BNY | Pune, MH, India · Hybrid |
 | 2026-12-08 | [P&I Finance Analyst](https://jobs.bt.com/job/P-I-Finance-Analyst/64412-en_GB) | BT Group | Gurugram IQ, Gurugram, India, |
 | 2026-12-08 | [Financial Planning Associate Analyst](https://www.linkedin.com/jobs/view/financial-planning-associate-analyst-at-the-cigna-group-4499835900) | The Cigna Group | Greater Hyderabad Area |
@@ -2812,6 +2809,7 @@ Everything matched so far, newest first within each CV: [Finance (480)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 24 Dec, 19:24 | Chartered Accountant | Best NanoTech |
 | Thu 24 Dec, 18:42 | Fund Accounting - Mumbai | CSC |
 | Thu 24 Dec, 18:42 | Equity Research / Valuation Analyst (Fresher) | Jobaaj.com |
 | Thu 24 Dec, 18:41 | BPO PE and Fund Accounting Analyst | NTT DATA North America |
@@ -3030,6 +3028,5 @@ Everything matched so far, newest first within each CV: [Finance (480)](#finance
 | Thu 17 Dec, 20:45 | Fund Accounting - India | Guggenheim Investments |
 | Thu 17 Dec, 20:44 | Finance Analyst | Siemens Digital Industries Software |
 | Thu 17 Dec, 20:15 | Treasury Specialist | Booking Holdings |
-| Thu 17 Dec, 18:51 | Research Associate- NISM Fresher | RMoney |
 
 </details>
