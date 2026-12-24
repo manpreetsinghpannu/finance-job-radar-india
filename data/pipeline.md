@@ -2257,5 +2257,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4B_JR10043073 | Genpact | Specialist - F&A - FP&A 4B | 1401-G-India: Stellar, STPI, Noida | posted: 2026-12-24
 - [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4B_JR10043072 | Genpact | Specialist - F&A - FP&A 4B | 1401-G-India: Stellar, STPI, Noida | posted: 2026-12-24
 - [ ] https://www.linkedin.com/jobs/view/investment-associate-at-weekday-ai-yc-w21-4506185436 | Weekday AI (YC W21) | Investment Associate | Mumbai Metropolitan Region | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/senor-financial-analyst-at-visa-4504987124 | Visa | Senor Financial Analyst | Bengaluru, Karnataka, India | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-safeguard-global-4506180901 | Safeguard Global | Finance Analyst | India | posted: 2026-12-24 | note: via LinkedIn
 
 ## Processed

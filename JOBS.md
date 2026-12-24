@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 24 Dec, 15:46** (UK time) · **1142 open roles** at 574 firms · the radar checks every board about once an hour.
+Updated **Thu 24 Dec, 16:35** (UK time) · **1143 open roles** at 574 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,26 +10,20 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 24 Dec, 15:39** · hourly scan · checked 100 boards · **3 new roles**
+**Thu 24 Dec, 16:28** · hourly scan · checked 100 boards · **2 new roles**
 
 ### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-24 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4B_JR10043073) | Genpact | 1401-G-India: Stellar, STPI, Noida |
-| 2026-12-24 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4B_JR10043072) | Genpact | 1401-G-India: Stellar, STPI, Noida |
-
-### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-24 | [Investment Associate](https://www.linkedin.com/jobs/view/investment-associate-at-weekday-ai-yc-w21-4506185436) | Weekday AI | Mumbai Metropolitan Region |
+| 2026-12-24 | [Senor Financial Analyst](https://www.linkedin.com/jobs/view/senor-financial-analyst-at-visa-4504987124) | Visa | Bengaluru, Karnataka, India |
+| 2026-12-24 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-safeguard-global-4506180901) | Safeguard Global | India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (274 matching)
+**Finance (FP&A) CV** (275 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Financial Planning Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696) · EduRun Group · Noida, Uttar Pradesh, India · posted 2026-12-22
@@ -69,6 +63,18 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 24 December
+
+<details>
+<summary><b>16:28</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-24 | [Senor Financial Analyst](https://www.linkedin.com/jobs/view/senor-financial-analyst-at-visa-4504987124) | Visa | Bengaluru, Karnataka, India |
+| 2026-12-24 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-safeguard-global-4506180901) | Safeguard Global | India |
+
+</details>
 
 <details>
 <summary><b>15:39</b> · hourly scan · <b>3 new</b> → Finance 2 · Investment 1</summary>
@@ -1640,9 +1646,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (478)](#finance-fpa-cv-478) · [Credit (263)](#credit-cv-263) · [Equity (91)](#equity-cv-91) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (479)](#finance-fpa-cv-479) · [Credit (263)](#credit-cv-263) · [Equity (91)](#equity-cv-91) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 478
+### Finance (FP&A) CV: 479
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1651,6 +1657,8 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | 2026-12-24 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-hummingbird-talent-an-echai-company-4503898102) | Hummingbird Talent | Ahmedabad, Gujarat, India |
 | 2026-12-24 | [Financial Analyst, International [T500-31764]](https://www.linkedin.com/jobs/view/financial-analyst-international-t500-31764-at-inspire-4506158225) | Inspire | Hyderabad, Telangana, India |
 | 2026-12-24 | [Associate Finance Analyst](https://visa.wd5.myworkdayjobs.com/visa/job/IN---Bengaluru-India/Associate-Finance-Analyst_REF092125W) | Visa | IN - Bengaluru, India |
+| 2026-12-24 | [Senor Financial Analyst](https://www.linkedin.com/jobs/view/senor-financial-analyst-at-visa-4504987124) | Visa | Bengaluru, Karnataka, India |
+| 2026-12-24 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-safeguard-global-4506180901) | Safeguard Global | India |
 | 2026-12-24 | [Financial Planning & Analysis Consultant](https://www.linkedin.com/jobs/view/financial-planning-analysis-consultant-at-futurebridge-4506140187) | FutureBridge | Mumbai, Maharashtra, India |
 | 2026-12-24 | [Treasury- Accounts and Finance from Logistics industry (TMS knowledge FX experience)](https://www.linkedin.com/jobs/view/treasury-accounts-and-finance-from-logistics-industry-tms-knowledge-fx-experience-4503878834) | Client of Talent Leads HR Solutions Pvt Ltd | Mumbai, Maharashtra, India |
 | 2026-12-24 | [Financial Controller - Operating Company Finance - Associate](https://www.kkr.com/careers/career-opportunities/post?gh_jid=6304110004) | KKR | Gurugram |
@@ -1759,7 +1767,6 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | 2026-12-15 | [Analyst II - FP&A](https://www.linkedin.com/jobs/view/analyst-ii-fp-a-at-novo-nordisk-4500705331) | Novo Nordisk | Bengaluru East, Karnataka, India |
 | 2026-12-15 | [Associate MIS/FP&A](https://careers.hcltech.com/job/Associate-MISFP-A/191646-en_US) | HCLTech |  |
 | 2026-12-15 | [Finance Business Partner - PRS](https://www.linkedin.com/jobs/view/finance-business-partner-prs-at-haleon-4501430665) | Haleon | Gurgaon, Haryana, India |
-| 2026-12-15 | [Treasury Assistant](https://www.linkedin.com/jobs/view/treasury-assistant-at-mafatlal-industries-limited-4500718633) | Mafatlal Industries Limited | Mumbai, Maharashtra, India |
 | 2026-12-15 | [Assistant Accountant [T500-31552]](https://www.linkedin.com/jobs/view/assistant-accountant-t500-31552-at-talent500-4502611961) | Talent500 | Hyderabad, Telangana, India |
 | 2026-12-15 | [Treasury Services End-to-End Implementation Analyst](https://www.linkedin.com/jobs/view/treasury-services-end-to-end-implementation-analyst-at-jpmorganchase-4502709544) | JPMorganChase | Bengaluru, Karnataka, India |
 | 2026-12-15 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Pegasus-2-Plot-A-8A-Noida-UP/Specialist---F-A---FP-A-4B_JR10041098) | Genpact | 1401-G-India: Pegasus 2, Plot A 8A, Noida, UP |
@@ -2827,10 +2834,11 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>226 roles taken off the list because the firm closed the posting</summary>
+<summary>225 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 24 Dec, 16:30 | Treasury Assistant | Mafatlal Industries Limited |
 | Thu 24 Dec, 15:45 | Treasury Risk | Three Across |
 | Thu 24 Dec, 15:43 | Equity Research Analyst | Intellectual Capital HR Consulting Pvt. Ltd. |
 | Thu 24 Dec, 15:42 | Valuation Controller-Associate | JPMorganChase |
@@ -3055,7 +3063,5 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | Thu 17 Dec, 16:44 | Financial Analyst (Remote) | Crewlia |
 | Thu 17 Dec, 16:44 | Financial Analyst (Remote) | Crewlia |
 | Thu 17 Dec, 16:43 | Wholesale Credit Risk APAC/EMEA - Real Estate - Analyst | JPMorganChase |
-| Thu 17 Dec, 15:49 | Valuation Reporting | The HIRD |
-| Thu 17 Dec, 15:47 | Growthally Advisors - Analyst - Debt Syndication | GrowthAlly Advisors Private Limited |
 
 </details>
