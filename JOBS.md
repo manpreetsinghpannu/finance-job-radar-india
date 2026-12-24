@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 24 Dec, 19:46** (UK time) · **1139 open roles** at 573 firms · the radar checks every board about once an hour.
+Updated **Thu 24 Dec, 20:42** (UK time) · **1136 open roles** at 570 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 24 Dec, 19:38** · hourly scan · checked 100 boards · **0 new roles**
+**Thu 24 Dec, 20:36** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Thu 24 Dec, 18:41** (1: Fund 1); open it in the scan log below.
 
@@ -18,7 +18,7 @@ Nothing new this time. The last scan that found something was **Thu 24 Dec, 18:4
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (275 matching)
+**Finance (FP&A) CV** (272 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Financial Planning Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696) · EduRun Group · Noida, Uttar Pradesh, India · posted 2026-12-22
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Thursday 24 December
 
-<sub>Nothing new at: 19:38, 19:20</sub>
+<sub>Nothing new at: 20:36, 19:38, 19:20</sub>
 
 <details>
 <summary><b>18:41</b> · hourly scan · <b>1 new</b> → Fund 1</summary>
@@ -254,14 +254,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>07:38</b> · hourly scan · <b>3 new</b> → Finance 2 · Investment 1</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-24 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-codegotrendz-4504962793) | CodeGoTrendz | Noida, Uttar Pradesh, India |
-| 2026-12-24 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-hummingbird-talent-an-echai-company-4503898102) | Hummingbird Talent | Ahmedabad, Gujarat, India |
+<summary><b>07:38</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
 
 #### Investment (IB / PE) CV: 1
 
@@ -269,7 +262,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|
 | 2026-12-24 | [Investment Banking Division - Associate, Investment Banking (Mumbai)](https://morganstanley.eightfold.ai/careers?pid=549801588448&domain=morganstanley.com) | Morgan Stanley | Mumbai, Maharashtra, India |
 
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
+<sub>3 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1603,32 +1596,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 20:42</sub>
-
-<details>
-<summary><b>20:10</b> · hourly scan · <b>1 new</b> → Fund 1</summary>
-
-#### Fund CV (written for India; tweak the header for UK roles): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-17 | [Executive-National-Assurance - FAAS -Fund Accounting- Mutual Funds- Mumbai](https://www.linkedin.com/jobs/view/executive-national-assurance-faas-fund-accounting-mutual-funds-mumbai-at-ey-4493817226) | EY | Bengaluru, Karnataka, India |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (477)](#finance-fpa-cv-477) · [Credit (263)](#credit-cv-263) · [Equity (90)](#equity-cv-90) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (474)](#finance-fpa-cv-474) · [Credit (263)](#credit-cv-263) · [Equity (90)](#equity-cv-90) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 477
+### Finance (FP&A) CV: 474
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-24 | [INP006: Financial Analyst](https://www.linkedin.com/jobs/view/inp006-financial-analyst-at-fedex-4506171434) | FedEx | Mumbai Metropolitan Region |
-| 2026-12-24 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-codegotrendz-4504962793) | CodeGoTrendz | Noida, Uttar Pradesh, India |
-| 2026-12-24 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-hummingbird-talent-an-echai-company-4503898102) | Hummingbird Talent | Ahmedabad, Gujarat, India |
 | 2026-12-24 | [Financial Analyst, International [T500-31764]](https://www.linkedin.com/jobs/view/financial-analyst-international-t500-31764-at-inspire-4506158225) | Inspire | Hyderabad, Telangana, India |
 | 2026-12-24 | [Associate Finance Analyst](https://visa.wd5.myworkdayjobs.com/visa/job/IN---Bengaluru-India/Associate-Finance-Analyst_REF092125W) | Visa | IN - Bengaluru, India |
 | 2026-12-24 | [Senor Financial Analyst](https://www.linkedin.com/jobs/view/senor-financial-analyst-at-visa-4504987124) | Visa | Bengaluru, Karnataka, India |
@@ -1753,7 +1729,6 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | 2026-12-14 | [Chartered Accountant – FP&A / Business Finance / Commercial Finance](https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398) | S N & Co. | Mumbai, Maharashtra, India |
 | 2026-12-14 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-time-hack-consulting-4500953274) | Time Hack Consulting | Bengaluru, Karnataka, India |
 | 2026-12-14 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-nielseniq-4500965278) | NielsenIQ | Pune/Pimpri-Chinchwad Area |
-| 2026-12-14 | [Financial Analyst /Associate (CA Inter/CFA)-Jasola, Delhi](https://www.linkedin.com/jobs/view/financial-analyst-associate-ca-inter-cfa-jasola-delhi-4500968173) | Inversion Advisory Services Private Limited | Delhi, India |
 | 2026-12-14 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-gates-corporation-4499954951) | Gates Corporation | Gurugram, Haryana, India |
 | 2026-12-14 | [Associate, Financial Planning & Analysis](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/84700) | BNY | Pune, MH, India · Hybrid |
 | 2026-12-14 | [Management Accountant (UK/US) (CA/ACCA Preferred)](https://www.linkedin.com/jobs/view/management-accountant-uk-us-ca-acca-preferred-at-ims-decimal-4500945773) | IMS Decimal | Ahmedabad, Gujarat, India |
@@ -2804,10 +2779,13 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>221 roles taken off the list because the firm closed the posting</summary>
+<summary>223 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 24 Dec, 20:41 | Financial Analyst | Hummingbird Talent |
+| Thu 24 Dec, 20:41 | Financial Planning Analyst | CodeGoTrendz |
+| Thu 24 Dec, 20:38 | Financial Analyst /Associate (CA Inter/CFA)-Jasola, Delhi | Inversion Advisory Services Private Limited |
 | Thu 24 Dec, 19:44 | Financial Planning & Analysis Consultant | FutureBridge |
 | Thu 24 Dec, 19:44 | Accountant/Bookkeeper | Team Everest NGO |
 | Thu 24 Dec, 19:24 | Chartered Accountant | Best NanoTech |
@@ -3028,6 +3006,5 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | Thu 17 Dec, 20:47 | Financial Analyst | Alantix Technologies |
 | Thu 17 Dec, 20:45 | Fund Accounting - India | Guggenheim Investments |
 | Thu 17 Dec, 20:44 | Finance Analyst | Siemens Digital Industries Software |
-| Thu 17 Dec, 20:15 | Treasury Specialist | Booking Holdings |
 
 </details>

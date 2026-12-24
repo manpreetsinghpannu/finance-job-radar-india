@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T19:46:35.234Z",
+ "generated_at": "2026-12-24T20:42:33.821Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 275,
+   "matching": 272,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -4254,11 +4254,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-associate-ca-inter-cfa-jasola-delhi-4500968173": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/accountant-at-suviron-equipment-private-limited-4499929865": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5808,16 +5803,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 16
-  },
-  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-codegotrendz-4504962793": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-hummingbird-talent-an-echai-company-4503898102": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-international-t500-31764-at-inspire-4506158225": {
    "id": "finance",
