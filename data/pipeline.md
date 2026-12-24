@@ -2248,4 +2248,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-analyst-at-greystar-4506175319 | Greystar | Investment Analyst | Bengaluru, Karnataka, India | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/inp006-financial-analyst-at-fedex-4506171434 | FedEx | INP006: Financial Analyst | Mumbai Metropolitan Region | posted: 2026-12-24 | note: via LinkedIn
 
+- [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4B_JR10043071 | Genpact | Specialist - F&A - FP&A 4B | 1401-G-India: Stellar, STPI, Noida | posted: 2026-12-24
+- [ ] https://www.linkedin.com/jobs/view/financial-research-analyst-equity-valuation-fresher-j130-at-jobaaj-com-4504998425 | Jobaaj.com | Financial Research Analyst - Equity & Valuation (Fresher) J130 | Pune City, Maharashtra, India | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/business-strategy-analyst-j129-at-jobaaj-com-4505200405 | Jobaaj.com | Business Strategy Analyst J129 | Hyderabad, Telangana, India | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-ubs-4479134287 | UBS | Financial Accountant | Pune Division, Maharashtra, India | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-risk-at-three-across-4500835463 | Three Across | Treasury Risk | Gurgaon, Haryana, India | posted: 2026-12-24 | note: via LinkedIn
+
 ## Processed
