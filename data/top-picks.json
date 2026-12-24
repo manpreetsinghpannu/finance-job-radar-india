@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T03:46:37.830Z",
+ "generated_at": "2026-12-24T04:02:12.308Z",
  "order": [
   "finance",
   "credit",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 78,
+   "matching": 77,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -783,11 +783,6 @@
    "id": "consulting",
    "cv": "Consulting CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/associate-treasury-operations-investments-at-axa-xl-4490359931": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 2
   },
   "https://southasiacareers.deloitte.com/job/Ahmedabad-Consultant-Onestream-All-Ahmedabad-Finance-Transformation-Business-Finance/61267244/": {
    "id": "consulting",
@@ -4098,11 +4093,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/investment-banking-associate-at-intellectual-capital-hr-consulting-pvt-ltd-4499129154": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/risk-analyst-at-northern-arc-capital-4500119120": {
    "id": "credit",
