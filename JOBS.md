@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 24 Dec, 02:46** (UK time) · **1141 open roles** at 575 firms · the radar checks every board about once an hour.
+Updated **Thu 24 Dec, 03:46** (UK time) · **1141 open roles** at 575 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 24 Dec, 02:37** · hourly scan · checked 100 boards · **0 new roles**
+**Thu 24 Dec, 03:39** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Wed 23 Dec, 23:57** (1: Credit 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Thursday 24 December
 
-<sub>Nothing new at: 02:37, 01:41, 00:37</sub>
+<sub>Nothing new at: 03:39, 02:37, 01:41, 00:37</sub>
 
 ### Wednesday 23 December
 
@@ -2787,7 +2787,7 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>219 roles taken off the list because the firm closed the posting</summary>
+<summary>218 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -3009,6 +3009,5 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | Thu 17 Dec, 07:15 | Analyst - Credit Risk Capital Management | HDFC Bank |
 | Thu 17 Dec, 05:43 | Associate FP&A | Revantage, A Blackstone Portfolio Company |
 | Thu 17 Dec, 04:43 | Finance - Private Markets Fund Controllership (SPVs) - Associate | KKR |
-| Thu 17 Dec, 02:49 | Equity Research Analyst | Equity research by Sagar |
 
 </details>
