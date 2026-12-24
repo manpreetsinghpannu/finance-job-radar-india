@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 24 Dec, 22:48** (UK time) · **1132 open roles** at 567 firms · the radar checks every board about once an hour.
+Updated **Thu 24 Dec, 23:45** (UK time) · **1131 open roles** at 566 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 24 Dec, 22:39** · hourly scan · checked 100 boards · **0 new roles**
+**Thu 24 Dec, 23:38** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Thu 24 Dec, 21:45** (1: Investment 1); open it in the scan log below.
 
@@ -18,7 +18,7 @@ Nothing new this time. The last scan that found something was **Thu 24 Dec, 21:4
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (272 matching)
+**Finance (FP&A) CV** (271 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Financial Planning Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696) · EduRun Group · Noida, Uttar Pradesh, India · posted 2026-12-22
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Thursday 24 December
 
-<sub>Nothing new at: 22:39, 22:03</sub>
+<sub>Nothing new at: 23:38, 22:39, 22:03</sub>
 
 <details>
 <summary><b>21:45</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
@@ -419,18 +419,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>09:38</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-23 | [COST ACCOUNTANT / FP&A – PLANT FINANCE](https://www.linkedin.com/jobs/view/cost-accountant-fp-a-%E2%80%93-plant-finance-at-rsaj-co-4504668017) | RSAJ & Co. | Indore, Madhya Pradesh, India |
-
-</details>
-
-<sub>Nothing new at: 08:39</sub>
+<sub>Nothing new at: 09:38, 08:39</sub>
 
 <details>
 <summary><b>07:45</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1592,9 +1581,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (472)](#finance-fpa-cv-472) · [Credit (261)](#credit-cv-261) · [Equity (90)](#equity-cv-90) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (471)](#finance-fpa-cv-471) · [Credit (261)](#credit-cv-261) · [Equity (90)](#equity-cv-90) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 472
+### Finance (FP&A) CV: 471
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1614,7 +1603,6 @@ Everything matched so far, newest first within each CV: [Finance (472)](#finance
 | 2026-12-24 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4B_JR10043072) | Genpact | 1401-G-India: Stellar, STPI, Noida |
 | 2026-12-23 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) | HH Global | Mumbai, Maharashtra, India |
 | 2026-12-23 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-lavender-laboratories-private-limited-4503573630) | LAVENDER LABORATORIES PRIVATE LIMITED | Sangli, Maharashtra, India |
-| 2026-12-23 | [COST ACCOUNTANT / FP&A – PLANT FINANCE](https://www.linkedin.com/jobs/view/cost-accountant-fp-a-%E2%80%93-plant-finance-at-rsaj-co-4504668017) | RSAJ & Co. | Indore, Madhya Pradesh, India |
 | 2026-12-23 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-viega-india-4503821210) | Viega India | Ahmedabad, Gujarat, India |
 | 2026-12-23 | [Associate Finance Analyst - OTC](https://www.linkedin.com/jobs/view/associate-finance-analyst-otc-at-dhl-4505940614) | DHL | Chennai, Tamil Nadu, India |
 | 2026-12-23 | [Finance Business Partner - Corporate IT Systems - VOIS](https://www.linkedin.com/jobs/view/finance-business-partner-corporate-it-systems-vois-at-vois-4503816910) | VOIS | Pune Division, Maharashtra, India |
@@ -2773,6 +2761,7 @@ Everything matched so far, newest first within each CV: [Finance (472)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 24 Dec, 23:45 | COST ACCOUNTANT / FP&A – PLANT FINANCE | RSAJ & Co. |
 | Thu 24 Dec, 22:48 | Financial Analyst - Reinsurance | Santam Insurance |
 | Thu 24 Dec, 22:45 | Credit Risk - Professional II | Fiserv |
 | Thu 24 Dec, 22:40 | Credit Field Intelligence | Navi |
@@ -2994,6 +2983,5 @@ Everything matched so far, newest first within each CV: [Finance (472)](#finance
 | Fri 18 Dec, 00:12 | Finance Analyst - Treasury Tower Operations-1 | Caterpillar Inc. |
 | Fri 18 Dec, 00:11 | Investment Analyst Fund Analysis | PFI Innovation Centre India |
 | Fri 18 Dec, 00:11 | Financial Analyst II | ICON plc |
-| Thu 17 Dec, 22:52 | Credit Analyst | CredFlow |
 
 </details>
