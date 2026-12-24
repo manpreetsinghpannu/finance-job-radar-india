@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 24 Dec, 16:35** (UK time) · **1143 open roles** at 574 firms · the radar checks every board about once an hour.
+Updated **Thu 24 Dec, 16:52** (UK time) · **1142 open roles** at 574 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 24 Dec, 16:28** · hourly scan · checked 100 boards · **2 new roles**
+**Thu 24 Dec, 16:46** · hourly scan · checked 100 boards · **2 new roles**
 
 ### Finance (FP&A) CV: 2
 
@@ -65,7 +65,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Thursday 24 December
 
 <details>
-<summary><b>16:28</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+<summary><b>16:46</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
 
 #### Finance (FP&A) CV: 2
 
@@ -1633,20 +1633,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>16:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-17 | [Chartered Accountant (CA) - Trainee](https://www.linkedin.com/jobs/view/chartered-accountant-ca-trainee-at-jda-capital-services-4502009094) | JDA CAPITAL SERVICES | Ahmedabad, Gujarat, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (479)](#finance-fpa-cv-479) · [Credit (263)](#credit-cv-263) · [Equity (91)](#equity-cv-91) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (479)](#finance-fpa-cv-479) · [Credit (262)](#credit-cv-262) · [Equity (91)](#equity-cv-91) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
 ### Finance (FP&A) CV: 479
 
@@ -2132,7 +2121,7 @@ Everything matched so far, newest first within each CV: [Finance (479)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 263
+### Credit CV: 262
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2325,7 +2314,6 @@ Everything matched so far, newest first within each CV: [Finance (479)](#finance
 | 2026-11-23 | [Associate, Credit Portfolio Management, Risk Management Group](https://www.linkedin.com/jobs/view/associate-credit-portfolio-management-risk-management-group-at-dbs-bank-4493670575) | DBS Bank | Greater Chennai Area |
 | 2026-11-23 | [US Credit Originations SME](https://www.linkedin.com/jobs/view/us-credit-originations-sme-at-art-technology-and-software-4492382420) | Art Technology and Software | India |
 | 2026-11-23 | [State Head - Retail Credit - Credit - Housing - EM - Indore - NRK Tech Park - MM](https://eofh.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/57804) | Tata Capital | Indore, Madhya Pradesh, India |
-| 2026-11-22 | [Wholesale Credit Risk EMEA Associate - Technology, Media & Telecoms](https://www.linkedin.com/jobs/view/wholesale-credit-risk-emea-associate-technology-media-telecoms-at-jpmorganchase-4449914663) | JPMorganChase | Mumbai, Maharashtra, India |
 | 2026-11-22 | [Operational Risk Analyst](https://www.linkedin.com/jobs/view/operational-risk-analyst-at-idfc-first-bank-4450911046) | IDFC FIRST Bank | Mumbai, Maharashtra, India |
 | 2026-11-21 | [Quality Executive - Retail MFB - Credit - Guduru - Hindur Road - J Grades](https://eofh.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/57627) | Tata Capital | India |
 | 2026-11-21 | [Vendor Risk Analyst](https://www.linkedin.com/jobs/view/vendor-risk-analyst-at-kaufman-rossin-4403196386) | Kaufman Rossin | Bengaluru, Karnataka, India |
@@ -2834,11 +2822,12 @@ Everything matched so far, newest first within each CV: [Finance (479)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>225 roles taken off the list because the firm closed the posting</summary>
+<summary>223 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Thu 24 Dec, 16:30 | Treasury Assistant | Mafatlal Industries Limited |
+| Thu 24 Dec, 16:48 | Wholesale Credit Risk EMEA Associate - Technology, Media & Telecoms | JPMorganChase |
+| Thu 24 Dec, 16:47 | Treasury Assistant | Mafatlal Industries Limited |
 | Thu 24 Dec, 15:45 | Treasury Risk | Three Across |
 | Thu 24 Dec, 15:43 | Equity Research Analyst | Intellectual Capital HR Consulting Pvt. Ltd. |
 | Thu 24 Dec, 15:42 | Valuation Controller-Associate | JPMorganChase |
@@ -3060,8 +3049,5 @@ Everything matched so far, newest first within each CV: [Finance (479)](#finance
 | Thu 17 Dec, 17:45 | Investment Associate | Confidentiel |
 | Thu 17 Dec, 17:08 | Junior Financial Analyst | Mitsubishi Chemical Group APAC |
 | Thu 17 Dec, 17:07 | Vulnerability Management Consultant-Consultant-MFT-KGS CH | KPMG India |
-| Thu 17 Dec, 16:44 | Financial Analyst (Remote) | Crewlia |
-| Thu 17 Dec, 16:44 | Financial Analyst (Remote) | Crewlia |
-| Thu 17 Dec, 16:43 | Wholesale Credit Risk APAC/EMEA - Real Estate - Analyst | JPMorganChase |
 
 </details>

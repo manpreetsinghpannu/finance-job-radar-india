@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T16:35:45.111Z",
+ "generated_at": "2026-12-24T16:52:59.573Z",
  "order": [
   "finance",
   "credit",
@@ -1643,11 +1643,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 1
-  },
-  "https://www.linkedin.com/jobs/view/wholesale-credit-risk-emea-associate-technology-media-telecoms-at-jpmorganchase-4449914663": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 19
   },
   "https://www.linkedin.com/jobs/view/associate-financial-reporting-hyderabad-at-deloitte-4466505246": {
    "id": "finance",
