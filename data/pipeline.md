@@ -2240,4 +2240,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/quantitative-researcher-at-worldquant-4506123408 | WorldQuant | Quantitative Researcher | Mumbai, Maharashtra, India | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/capital-markets-services-representative-at-accenture-in-india-4506150892 | Accenture in India | Capital Markets Services Representative | Bengaluru, Karnataka, India | posted: 2026-12-24 | note: via LinkedIn
 
+- [ ] https://www.kkr.com/careers/career-opportunities/post?gh_jid=6304110004 | KKR | Financial Controller - Operating Company Finance - Associate | Gurugram | posted: 2026-12-24
+- [ ] https://www.linkedin.com/jobs/view/associate-specialist-credit-analysis-digital-economy-group-corporate-banking-at-dbs-bank-4506162506 | DBS Bank | Associate, Specialist, Credit Analysis - Digital Economy Group, Corporate Banking | Bengaluru, Karnataka, India | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/crypto-trading-analyst-at-mudrex-4504997004 | Mudrex | Crypto Trading Analyst | Bengaluru, Karnataka, India | posted: 2026-12-24 | note: via LinkedIn
+
 ## Processed

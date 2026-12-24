@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T10:45:48.805Z",
+ "generated_at": "2026-12-24T11:47:02.861Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 270,
+   "matching": 271,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 129,
+   "matching": 130,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 81,
+   "matching": 82,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -1988,11 +1988,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/executive-sat-national-sat-tcf-valuation-mumbai-at-ey-4484622865": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/equity-research-analyst-buy-side-at-roan-analytics-4494730226": {
    "id": "equity",
@@ -5958,6 +5953,21 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 8
+  },
+  "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6304110004": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/associate-specialist-credit-analysis-digital-economy-group-corporate-banking-at-dbs-bank-4506162506": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 7
+  },
+  "https://www.linkedin.com/jobs/view/crypto-trading-analyst-at-mudrex-4504997004": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
