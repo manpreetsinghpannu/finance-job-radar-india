@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T22:09:59.374Z",
+ "generated_at": "2026-12-24T22:48:57.441Z",
  "order": [
   "finance",
   "credit",
@@ -1889,11 +1889,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 9
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-reinsurance-at-santam-insurance-4493007639": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/fund-accounting-associate-blr-at-alchelyst-4494366694": {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
@@ -1943,11 +1938,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/credit-field-intelligence-at-navi-4494357574": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/equity-research-analyst-buy-side-at-roan-analytics-4494730226": {
    "id": "equity",
@@ -2063,11 +2053,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/credit-risk-professional-ii-at-fiserv-4494937441": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/specialist-m-a-and-strategic-finance-at-darwinbox-4486889409": {
    "id": "investment",
