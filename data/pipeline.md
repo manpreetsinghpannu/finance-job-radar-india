@@ -2235,4 +2235,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/cost-accountant-at-tvat-ai-lab-private-limited-4503893369 | Tvat AI Lab Private Limited | Cost Accountant | Indore, Madhya Pradesh, India | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/startup-investment-associate-at-keiretsu-forum-4503893360 | Keiretsu Forum | Startup Investment Associate | Mumbai, Maharashtra, India | posted: 2026-12-24 | note: via LinkedIn
 
+- [ ] https://visa.wd5.myworkdayjobs.com/visa/job/IN---Bengaluru-India/Associate-Finance-Analyst_REF092125W | Visa | Associate Finance Analyst | IN - Bengaluru, India | posted: 2026-12-24
+- [ ] https://www.linkedin.com/jobs/view/valuation-analyst-4503895575 | Multi Mulyankan Inc. | Valuation Analyst | Ahmedabad, Gujarat, India | posted: 2026-12-24 | note: via LinkedIn
+
 ## Processed

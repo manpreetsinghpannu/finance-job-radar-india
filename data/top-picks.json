@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T09:02:14.715Z",
+ "generated_at": "2026-12-24T09:48:58.638Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 269,
+   "matching": 270,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 79,
+   "matching": 80,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -187,7 +187,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 28,
+   "matching": 29,
    "picks": [
     {
      "title": "Real Estate Portfolio Analyst",
@@ -5953,6 +5953,16 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 10
+  },
+  "https://visa.wd5.myworkdayjobs.com/visa/job/IN---Bengaluru-India/Associate-Finance-Analyst_REF092125W": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/valuation-analyst-4503895575": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 18
   }
  }
 }

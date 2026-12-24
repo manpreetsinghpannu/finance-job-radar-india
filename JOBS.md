@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 24 Dec, 09:02** (UK time) · **1141 open roles** at 578 firms · the radar checks every board about once an hour.
+Updated **Thu 24 Dec, 09:48** (UK time) · **1143 open roles** at 579 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,26 +10,25 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 24 Dec, 08:52** · hourly scan · checked 100 boards · **3 new roles**
+**Thu 24 Dec, 09:40** · hourly scan · checked 100 boards · **2 new roles**
 
-### Finance (FP&A) CV: 2
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-24 | [Financial Analyst, International [T500-31764]](https://www.linkedin.com/jobs/view/financial-analyst-international-t500-31764-at-inspire-4506158225) | Inspire | Hyderabad, Telangana, India |
-| 2026-12-24 | [Cost Accountant](https://www.linkedin.com/jobs/view/cost-accountant-at-tvat-ai-lab-private-limited-4503893369) | Tvat AI Lab Private Limited | Indore, Madhya Pradesh, India |
+| 2026-12-24 | [Associate Finance Analyst](https://visa.wd5.myworkdayjobs.com/visa/job/IN---Bengaluru-India/Associate-Finance-Analyst_REF092125W) | Visa | IN - Bengaluru, India |
 
 ### Investment (IB / PE) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-24 | [Startup Investment Associate](https://www.linkedin.com/jobs/view/startup-investment-associate-at-keiretsu-forum-4503893360) | Keiretsu Forum | Mumbai, Maharashtra, India |
+| 2026-12-24 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-4503895575) | Multi Mulyankan Inc. | Ahmedabad, Gujarat, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (269 matching)
+**Finance (FP&A) CV** (270 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Financial Planning Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696) · EduRun Group · Noida, Uttar Pradesh, India · posted 2026-12-22
@@ -44,7 +43,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-aptita-4505627073) · Aptita · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Equity Research Analyst (Fresher)](https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580) · HDFC SKY · Mumbai, Maharashtra, India · posted 2026-12-22
 
-**Investment (IB / PE) CV** (79 matching)
+**Investment (IB / PE) CV** (80 matching)
 
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-4503820470) · Intensity Capital Advisors LLP · Mumbai, Maharashtra, India · posted 2026-12-23
@@ -54,7 +53,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Credit Strategy Associate - Card Portfolio Risk Strategy](https://www.linkedin.com/jobs/view/credit-strategy-associate-card-portfolio-risk-strategy-at-jpmorganchase-4504833300) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-12-21
 2. [Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268549) · Kotak Mahindra Bank · Mumbai, Maharashtra, India · posted 2026-12-04
 
-**Real Estate CV** (28 matching)
+**Real Estate CV** (29 matching)
 
 1. [Real Estate Portfolio Analyst](https://www.linkedin.com/jobs/view/real-estate-portfolio-analyst-at-medline-4500392840) · Medline · Pune Division, Maharashtra, India · posted 2026-12-15
 2. [Property Research Analyst](https://www.linkedin.com/jobs/view/property-research-analyst-at-practomind-4498913397) · PractoMind · Bhubaneswar, Odisha, India · posted 2026-12-05
@@ -69,6 +68,23 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 24 December
+
+<details>
+<summary><b>09:40</b> · hourly scan · <b>2 new</b> → Finance 1 · Investment 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-24 | [Associate Finance Analyst](https://visa.wd5.myworkdayjobs.com/visa/job/IN---Bengaluru-India/Associate-Finance-Analyst_REF092125W) | Visa | IN - Bengaluru, India |
+
+#### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-24 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-4503895575) | Multi Mulyankan Inc. | Ahmedabad, Gujarat, India |
+
+</details>
 
 <details>
 <summary><b>08:52</b> · hourly scan · <b>3 new</b> → Finance 2 · Investment 1</summary>
@@ -1603,30 +1619,18 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>09:41</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-17 | [Risk Associate](https://www.linkedin.com/jobs/view/risk-associate-at-juicyscore-4503447737) | JuicyScore | India |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (477)](#finance-fpa-cv-477) · [Credit (263)](#credit-cv-263) · [Equity (93)](#equity-cv-93) · [Investment (145)](#investment-ib--pe-cv-145) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (478)](#finance-fpa-cv-478) · [Credit (263)](#credit-cv-263) · [Equity (93)](#equity-cv-93) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
-### Finance (FP&A) CV: 477
+### Finance (FP&A) CV: 478
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-24 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-codegotrendz-4504962793) | CodeGoTrendz | Noida, Uttar Pradesh, India |
 | 2026-12-24 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-hummingbird-talent-an-echai-company-4503898102) | Hummingbird Talent | Ahmedabad, Gujarat, India |
 | 2026-12-24 | [Financial Analyst, International [T500-31764]](https://www.linkedin.com/jobs/view/financial-analyst-international-t500-31764-at-inspire-4506158225) | Inspire | Hyderabad, Telangana, India |
+| 2026-12-24 | [Associate Finance Analyst](https://visa.wd5.myworkdayjobs.com/visa/job/IN---Bengaluru-India/Associate-Finance-Analyst_REF092125W) | Visa | IN - Bengaluru, India |
 | 2026-12-24 | [Financial Planning & Analysis Consultant](https://www.linkedin.com/jobs/view/financial-planning-analysis-consultant-at-futurebridge-4506140187) | FutureBridge | Mumbai, Maharashtra, India |
 | 2026-12-24 | [Treasury- Accounts and Finance from Logistics industry (TMS knowledge FX experience)](https://www.linkedin.com/jobs/view/treasury-accounts-and-finance-from-logistics-industry-tms-knowledge-fx-experience-4503878834) | Client of Talent Leads HR Solutions Pvt Ltd | Mumbai, Maharashtra, India |
 | 2026-12-24 | [Treasury Middle Office](https://www.linkedin.com/jobs/view/treasury-middle-office-at-adani-enterprises-limited-4504958801) | Adani Enterprises Limited | Ahmedabad, Gujarat, India |
@@ -2468,10 +2472,11 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 145
+### Investment (IB / PE) CV: 146
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-24 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-4503895575) | Multi Mulyankan Inc. | Ahmedabad, Gujarat, India |
 | 2026-12-24 | [Investment Banking Division - Associate, Investment Banking (Mumbai)](https://morganstanley.eightfold.ai/careers?pid=549801588448&domain=morganstanley.com) | Morgan Stanley | Mumbai, Maharashtra, India |
 | 2026-12-24 | [Startup Investment Associate](https://www.linkedin.com/jobs/view/startup-investment-associate-at-keiretsu-forum-4503893360) | Keiretsu Forum | Mumbai, Maharashtra, India |
 | 2026-12-23 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-4503820470) | Intensity Capital Advisors LLP | Mumbai, Maharashtra, India |
@@ -2804,7 +2809,7 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>223 roles taken off the list because the firm closed the posting</summary>
+<summary>219 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -3027,8 +3032,5 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | Thu 17 Dec, 11:07 | Technical Research Analyst – Equity, Futures & Options | One Paper |
 | Thu 17 Dec, 11:07 | Accountant, Budgeting and Forecasting | Jobgether |
 | Thu 17 Dec, 11:06 | Associate - Asset Management Reporting Data Services | BNP Paribas |
-| Thu 17 Dec, 09:45 | Associate of R&D Strategic Finance (FP&A) | Toast |
-| Thu 17 Dec, 09:45 | Financial Analyst-Projects | Jubilant Pharmova Limited |
-| Thu 17 Dec, 09:44 | Equity Trader | Finesse Stock Broking Services Private Limited |
 
 </details>
