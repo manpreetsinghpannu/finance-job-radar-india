@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T12:07:44.773Z",
+ "generated_at": "2026-12-24T12:42:41.673Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 271,
+   "matching": 270,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -187,7 +187,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 30,
+   "matching": 31,
    "picks": [
     {
      "title": "Real Estate Portfolio Analyst",
@@ -1824,11 +1824,6 @@
    "cv": "Credit CV",
    "score": 6
   },
-  "https://www.linkedin.com/jobs/view/financial-planning-and-analysis-specialist-at-saras-analytics-4493992720": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://www.linkedin.com/jobs/view/business-process-consulting-treasury-integrity-at-zensar-technologies-4494313580": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -1918,11 +1913,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/financial-reporting-specialist-at-alter-domus-4494120875": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": -2
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-reinsurance-at-santam-insurance-4493007639": {
    "id": "finance",
@@ -2688,11 +2678,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/analyst-equity-research-at-bnp-paribas-4496325720": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/corporate-finance-at-zeta-global-4495919791": {
    "id": "investment",
@@ -5484,11 +5469,6 @@
    "cv": "Equity CV",
    "score": 7
   },
-  "https://www.linkedin.com/jobs/view/research-analyst-at-ideatown-investments-4502886395": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 16
-  },
   "https://www.linkedin.com/jobs/view/treasury-executive-at-confidential-4502889458": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5784,11 +5764,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/finance-analyst-at-brandtech-plus-4504652927": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 19
-  },
   "https://www.linkedin.com/jobs/view/associate-sr-associate-market-risk-at-teli-labs-4504658556": {
    "id": "credit",
    "cv": "Credit CV",
@@ -5968,6 +5943,11 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/investment-analyst-at-greystar-4506175319": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 12
   }
  }
 }
