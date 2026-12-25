@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 25 Dec, 02:34** (UK time) · **1131 open roles** at 566 firms · the radar checks every board about once an hour.
+Updated **Fri 25 Dec, 02:50** (UK time) · **1130 open roles** at 565 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 25 Dec, 02:28** · hourly scan · checked 100 boards · **0 new roles**
+**Fri 25 Dec, 02:42** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 25 Dec, 01:38** (1: Equity 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 25 December
 
-<sub>Nothing new at: 02:28</sub>
+<sub>Nothing new at: 02:42</sub>
 
 <details>
 <summary><b>01:38</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
@@ -1583,11 +1583,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 02:43</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (471)](#finance-fpa-cv-471) · [Credit (261)](#credit-cv-261) · [Equity (91)](#equity-cv-91) · [Investment (145)](#investment-ib--pe-cv-145) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (471)](#finance-fpa-cv-471) · [Credit (261)](#credit-cv-261) · [Equity (90)](#equity-cv-90) · [Investment (145)](#investment-ib--pe-cv-145) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
 ### Finance (FP&A) CV: 471
 
@@ -2331,7 +2329,7 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 91
+### Equity CV: 90
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2404,7 +2402,6 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 | 2026-11-25 | [Research Analyst - Mining Sector](https://www.linkedin.com/jobs/view/research-analyst-mining-sector-at-ubs-4486361833) | UBS | Hyderabad, Telangana, India |
 | 2026-11-25 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-westraty-ventures-4494799667) | Westraty Ventures | Pune Division, Maharashtra, India |
 | 2026-11-24 | [Equity Research Analyst - BFSI](https://www.linkedin.com/jobs/view/equity-research-analyst-bfsi-at-anand-rathi-share-and-stock-brokers-ltd-4492664949) | Anand Rathi Share and Stock Brokers Ltd | Mumbai, Maharashtra, India |
-| 2026-11-24 | [Equity Research Analyst (Buy Side)](https://www.linkedin.com/jobs/view/equity-research-analyst-buy-side-at-roan-analytics-4494730226) | Roan Analytics | India |
 | 2026-11-24 | [Research Analyst (Equities)](https://www.linkedin.com/jobs/view/research-analyst-equities-at-imc-trading-4423926245) | IMC Trading | Mumbai Metropolitan Region |
 | 2026-11-24 | [Associate Analyst Equity Research (Sell Side)](https://www.linkedin.com/jobs/view/associate-analyst-equity-research-sell-side-at-roots-recruitment-services-4492686594) | Roots Recruitment Services | Mumbai, Maharashtra, India |
 | 2026-11-24 | [Equity Index Quant Research Specialist](https://www.linkedin.com/jobs/view/equity-index-quant-research-specialist-at-msci-inc-4476021681) | MSCI Inc. | Mumbai Metropolitan Region |
@@ -2763,11 +2760,12 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>215 roles taken off the list because the firm closed the posting</summary>
+<summary>216 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Fri 25 Dec, 02:31 | Leveraged Finance Credit Underwriting - Officer | Citi |
+| Fri 25 Dec, 02:45 | Leveraged Finance Credit Underwriting - Officer | Citi |
+| Fri 25 Dec, 02:44 | Equity Research Analyst (Buy Side) | Roan Analytics |
 | Fri 25 Dec, 00:07 | COST ACCOUNTANT / FP&A – PLANT FINANCE | RSAJ & Co. |
 | Thu 24 Dec, 22:48 | Financial Analyst - Reinsurance | Santam Insurance |
 | Thu 24 Dec, 22:45 | Credit Risk - Professional II | Fiserv |

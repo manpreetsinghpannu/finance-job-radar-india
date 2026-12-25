@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T02:34:56.798Z",
+ "generated_at": "2026-12-25T02:50:16.039Z",
  "order": [
   "finance",
   "credit",
@@ -1938,11 +1938,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/equity-research-analyst-buy-side-at-roan-analytics-4494730226": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 24
   },
   "https://www.linkedin.com/jobs/view/financial-consultant-financial-planning-and-analysis-at-optum-4493039970": {
    "id": "finance",
