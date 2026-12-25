@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 25 Dec, 06:47** (UK time) · **1128 open roles** at 565 firms · the radar checks every board about once an hour.
+Updated **Fri 25 Dec, 07:10** (UK time) · **1128 open roles** at 565 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 25 Dec, 06:40** · hourly scan · checked 100 boards · **1 new role**
+**Fri 25 Dec, 07:02** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-25 | [Procurement Finance Analyst](https://www.linkedin.com/jobs/view/procurement-finance-analyst-at-the-magnum-ice-cream-company-4506337372) | The Magnum Ice Cream Company | Pune/Pimpri-Chinchwad Area |
+Nothing new this time. The last scan that found something was **Fri 25 Dec, 06:40** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 25 December
+
+<sub>Nothing new at: 07:02</sub>
 
 <details>
 <summary><b>06:40</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
