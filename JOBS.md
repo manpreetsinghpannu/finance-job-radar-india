@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 25 Dec, 21:04** (UK time) · **1127 open roles** at 567 firms · the radar checks every board about once an hour.
+Updated **Fri 25 Dec, 21:46** (UK time) · **1125 open roles** at 566 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 25 Dec, 20:57** · hourly scan · checked 100 boards · **1 new role**
+**Fri 25 Dec, 21:38** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-25 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-star-polymers-inc-4504258227) | Star polymers inc. | Amritsar, Punjab, India |
+Nothing new this time. The last scan that found something was **Fri 25 Dec, 20:57** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -37,12 +33,12 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-aptita-4505627073) · Aptita · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Equity Research Analyst, MENA Focused](https://mlp.eightfold.ai/careers/job/755960573779) · Millennium · Bangalore, Karnataka, India · posted 2026-12-23
 
-**Investment (IB / PE) CV** (86 matching)
+**Investment (IB / PE) CV** (85 matching)
 
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-4503820470) · Intensity Capital Advisors LLP · Mumbai, Maharashtra, India · posted 2026-12-23
 
-**Consulting CV** (31 matching)
+**Consulting CV** (30 matching)
 
 1. [Business Strategy Analyst J129](https://www.linkedin.com/jobs/view/business-strategy-analyst-j129-at-jobaaj-com-4505200405) · Jobaaj.com · Hyderabad, Telangana, India · posted 2026-12-24
 2. [Credit Strategy Associate - Card Portfolio Risk Strategy](https://www.linkedin.com/jobs/view/credit-strategy-associate-card-portfolio-risk-strategy-at-jpmorganchase-4504833300) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-12-21
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 25 December
+
+<sub>Nothing new at: 21:38</sub>
 
 <details>
 <summary><b>20:57</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1524,11 +1522,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 21:42, 21:13</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (256)](#credit-cv-256) · [Equity (87)](#equity-cv-87) · [Investment (148)](#investment-ib--pe-cv-148) · [Consulting (44)](#consulting-cv-44) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (47)](#other-fits-no-cv-closely-may-still-be-worth-a-look-47)
+Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (255)](#credit-cv-255) · [Equity (87)](#equity-cv-87) · [Investment (147)](#investment-ib--pe-cv-147) · [Consulting (44)](#consulting-cv-44) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (47)](#other-fits-no-cv-closely-may-still-be-worth-a-look-47)
 
 ### Finance (FP&A) CV: 473
 
@@ -2008,7 +2004,7 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 256
+### Credit CV: 255
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2165,7 +2161,6 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-11-28 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-4495367155) | Axis Bank | Davangere, Karnataka, India |
 | 2026-11-28 | [Credit and Collections Specialist](https://www.linkedin.com/jobs/view/credit-and-collections-specialist-at-kroll-4477718299) | Kroll | Mumbai Metropolitan Region |
 | 2026-11-28 | [Carbon Credit Management Expert](https://www.linkedin.com/jobs/view/carbon-credit-management-expert-at-ag-horizon-pvt-ltd-4495365606) | AG Horizon Pvt. Ltd. | Gurugram, Haryana, India |
-| 2026-11-27 | [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-fiserv-4495311804) | Fiserv | Thane, Maharashtra, India |
 | 2026-11-27 | [Credit and Collection Executive](https://www.linkedin.com/jobs/view/credit-and-collection-executive-at-salarype-ai-4495080688) | Salarype Ai | Ahmedabad, Gujarat, India |
 | 2026-11-27 | [Analyst/ assistant RM - Japanese Corporate Banking Department](https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/India---New-Delhi-Branch/Analyst-Administrator_10080679-WD) | MUFG | India - New Delhi Branch |
 | 2026-11-27 | [Analyst/ assistant RM - Japanese Corporate Banking Department](https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/India---New-Delhi-Branch/Analyst-Administrator_10080678-WD) | MUFG | India - New Delhi Branch |
@@ -2361,7 +2356,7 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 148
+### Investment (IB / PE) CV: 147
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2417,7 +2412,6 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-12-15 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-vinz-civilz-4501427845) | VINZ CIVILZ | Coimbatore, Tamil Nadu, India |
 | 2026-12-15 | [Corporate Finance Specialist](https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-altkred-4500361919) | AltKred | Kolkata, West Bengal, India |
 | 2026-12-14 | [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) | PwC Acceleration Center India | Bengaluru East, Karnataka, India |
-| 2026-12-14 | [Consultant, M&A Value Creation](https://www.linkedin.com/jobs/view/consultant-m-a-value-creation-at-erm-4499977095) | ERM | New Delhi, Delhi, India |
 | 2026-12-14 | [SFA, Corporate Finance](https://www.linkedin.com/jobs/view/sfa-corporate-finance-at-expedia-group-4501254923) | Expedia Group | Bengaluru, Karnataka, India |
 | 2026-12-14 | [TM-Asset Mgmt Capital Markets](https://www.linkedin.com/jobs/view/tm-asset-mgmt-capital-markets-at-cognizant-4500970727) | Cognizant | Hyderabad, Telangana, India |
 | 2026-12-13 | [Investment banking founders office](https://www.linkedin.com/jobs/view/investment-banking-founders-office-at-planet-material-labs-4500902854) | Planet Material Labs | Faridabad, Haryana, India |
@@ -2704,6 +2698,8 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 25 Dec, 21:41 | Consultant, M&A Value Creation | ERM |
+| Fri 25 Dec, 21:40 | Credit Risk Analyst | Fiserv |
 | Fri 25 Dec, 20:40 | Team Member Counterparty Risk | YES BANK |
 | Fri 25 Dec, 19:45 | Credit Underwriter | Rippling |
 | Fri 25 Dec, 19:41 | Finance Analyst | Brown-Forman |
@@ -2910,7 +2906,5 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | Fri 18 Dec, 23:48 | Credit Officer | FREED |
 | Fri 18 Dec, 23:43 | Investment Banking Analyst | Workafy |
 | Fri 18 Dec, 21:47 | Financial Analyst | Hinduja Group Limited |
-| Fri 18 Dec, 21:43 | Credit & Collection/ AR / Order management | Quess Global Recruitment Services |
-| Fri 18 Dec, 21:14 | Analyst - Treasury PC | Barclays |
 
 </details>

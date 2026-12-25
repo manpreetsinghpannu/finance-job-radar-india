@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T21:04:59.894Z",
+ "generated_at": "2026-12-25T21:46:33.781Z",
  "order": [
   "finance",
   "credit",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 86,
+   "matching": 85,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -156,7 +156,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 31,
+   "matching": 30,
    "picks": [
     {
      "title": "Business Strategy Analyst J129",
@@ -2324,11 +2324,6 @@
    "cv": "Credit CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/credit-risk-analyst-at-fiserv-4495311804": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/assurance-%E2%80%93-risk-modelling-services-treasury-consulting-specialist-%E2%80%93-associate-at-pwc-acceleration-center-india-4477069571": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4163,11 +4158,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/consultant-m-a-value-creation-at-erm-4499977095": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/fp-a-analyst-at-gates-corporation-4499954951": {
    "id": "finance",
