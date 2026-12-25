@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 25 Dec, 07:46** (UK time) · **1127 open roles** at 564 firms · the radar checks every board about once an hour.
+Updated **Fri 25 Dec, 08:48** (UK time) · **1127 open roles** at 564 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 25 Dec, 07:38** · hourly scan · checked 100 boards · **0 new roles**
+**Fri 25 Dec, 08:39** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 25 Dec, 06:40** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 25 December
 
-<sub>Nothing new at: 07:38, 07:02</sub>
+<sub>Nothing new at: 08:39, 07:38, 07:02</sub>
 
 <details>
 <summary><b>06:40</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1544,7 +1544,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 09:42, 08:42</sub>
+<sub>Nothing new at: 09:42</sub>
 
 ## All open roles by CV
 
@@ -2720,7 +2720,7 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>219 roles taken off the list because the firm closed the posting</summary>
+<summary>217 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2941,7 +2941,5 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 | Fri 18 Dec, 09:48 | Financial Analyst - CMA | Arthtattva |
 | Fri 18 Dec, 09:45 | Accountant | Nbrs mining department |
 | Fri 18 Dec, 09:43 | Research Associate | RMoney |
-| Fri 18 Dec, 08:43 | Third Party Risk Analyst | Stripe |
-| Fri 18 Dec, 08:42 | Specialist - FP&A | Lennox |
 
 </details>
