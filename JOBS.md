@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 25 Dec, 10:26** (UK time) · **1129 open roles** at 565 firms · the radar checks every board about once an hour.
+Updated **Fri 25 Dec, 10:46** (UK time) · **1129 open roles** at 565 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 25 Dec, 10:18** · hourly scan · checked 100 boards · **1 new role**
+**Fri 25 Dec, 10:38** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| — | [Officer- Financial Planning and Analysis - C11](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Officer--Financial-Planning-and-Analysis---C11_25839729) | Citi | Mumbai Maharashtra India |
+Nothing new this time. The last scan that found something was **Fri 25 Dec, 10:18** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 25 December
+
+<sub>Nothing new at: 10:38</sub>
 
 <details>
 <summary><b>10:18</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1535,40 +1533,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <sub>Nothing new at: 11:40, 11:17</sub>
-
-<details>
-<summary><b>10:42</b> · hourly scan · <b>7 new</b> → Finance 3 · Credit 2 · Equity 1 · Other 1</summary>
-
-#### Finance (FP&A) CV: 3
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-18 | [Associate – Financial Planning & Analysis (FP&A) (Performance Reporting) – Mumbai (Dadar)](https://www.linkedin.com/jobs/view/associate-%E2%80%93-financial-planning-analysis-fp-a-performance-reporting-%E2%80%93-mumbai-dadar-at-bdo-india-4503954140) | BDO India | Mumbai, Maharashtra, India |
-| 2026-12-18 | [Financial Planning Analyst II](https://www.linkedin.com/jobs/view/financial-planning-analyst-ii-at-wolters-kluwer-4502907854) | Wolters Kluwer | Pune/Pimpri-Chinchwad Area |
-| 2026-12-18 | [US Appfolio Accountant - Night Shift](https://www.linkedin.com/jobs/view/us-appfolio-accountant-night-shift-at-rhc-india-4503961679) | RHC India | Ahmedabad, Gujarat, India |
-
-#### Credit CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0140__1062713](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281002) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
-| 2026-12-18 | [Credit Management Analyst](https://www.linkedin.com/jobs/view/credit-management-analyst-at-sbm-offshore-n-v-4503956638) | SBM Offshore N.V. | Bengaluru, Karnataka, India |
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-18 | [NGO Research Associate](https://www.linkedin.com/jobs/view/ngo-research-associate-at-helpyourngo-4502095894) | HelpYourNGO | Mumbai, Maharashtra, India |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-18 | [Hiring for Assistamt Manger - Portfolio Management Formulation](https://www.linkedin.com/jobs/view/hiring-for-assistamt-manger-portfolio-management-formulation-at-hetero-4502512026) | Hetero | Hyderabad, Telangana, India |
-
-<sub>3 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
 
 ## All open roles by CV
 
