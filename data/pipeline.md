@@ -2265,5 +2265,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/valuation-analyst-at-world-business-lenders-llc-4506310390 | World Business Lenders, LLC | Valuation Analyst | New Delhi, Delhi, India | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/research-analyst-broker-price-opinion-at-instant-bpo-4502144611 | INSTANT BPO | Research Analyst (Broker Price Opinion) | Nagercoil, Tamil Nadu, India | posted: 2026-12-25 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-and-analysis-fp-a-x9-at-ntt-data-north-america-4506310562 | NTT DATA North America | Financial Planning and Analysis (FP&A) X9 | Bengaluru, Karnataka, India | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/procurement-finance-analyst-at-the-magnum-ice-cream-company-4506337372 | The Magnum Ice Cream Company | Procurement Finance Analyst | Pune/Pimpri-Chinchwad Area | posted: 2026-12-25 | note: via LinkedIn
 
 ## Processed
