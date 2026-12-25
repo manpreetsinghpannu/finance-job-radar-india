@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T01:45:43.343Z",
+ "generated_at": "2026-12-25T02:34:56.798Z",
  "order": [
   "finance",
   "credit",
@@ -2393,11 +2393,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/leveraged-finance-credit-underwriting-officer-at-citi-4486919687": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/investment-banking-analyst-front-office-officer-at-citi-4486902954": {
    "id": "investment",
