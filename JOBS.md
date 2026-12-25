@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 25 Dec, 00:47** (UK time) · **1131 open roles** at 566 firms · the radar checks every board about once an hour.
+Updated **Fri 25 Dec, 01:45** (UK time) · **1132 open roles** at 566 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 25 Dec, 00:39** · hourly scan · checked 100 boards · **0 new roles**
+**Fri 25 Dec, 01:38** · hourly scan · checked 100 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Thu 24 Dec, 21:45** (1: Investment 1); open it in the scan log below.
+### Equity CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-25 | [Research Analyst (Broker Price Opinion)](https://www.linkedin.com/jobs/view/research-analyst-broker-price-opinion-at-instant-bpo-4502144611) | INSTANT BPO | Nagercoil, Tamil Nadu, India |
 
 ## Top picks for each CV
 
@@ -28,7 +32,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) · Risk Resources · Hyderabad, Telangana, India · posted 2026-12-22
 2. [AWM Credit Risk Associate](https://www.linkedin.com/jobs/view/awm-credit-risk-associate-at-jpmorganchase-4505185195) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-12-22
 
-**Equity CV** (67 matching)
+**Equity CV** (68 matching)
 
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-aptita-4505627073) · Aptita · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Equity Research Analyst (Fresher)](https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580) · HDFC SKY · Mumbai, Maharashtra, India · posted 2026-12-22
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 25 December
+
+<details>
+<summary><b>01:38</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
+
+#### Equity CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-25 | [Research Analyst (Broker Price Opinion)](https://www.linkedin.com/jobs/view/research-analyst-broker-price-opinion-at-instant-bpo-4502144611) | INSTANT BPO | Nagercoil, Tamil Nadu, India |
+
+</details>
 
 <sub>Nothing new at: 00:39, 00:00</sub>
 
@@ -1570,11 +1585,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 02:43, 01:41, 01:11</sub>
+<sub>Nothing new at: 02:43</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (471)](#finance-fpa-cv-471) · [Credit (261)](#credit-cv-261) · [Equity (90)](#equity-cv-90) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (471)](#finance-fpa-cv-471) · [Credit (261)](#credit-cv-261) · [Equity (91)](#equity-cv-91) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
 ### Finance (FP&A) CV: 471
 
@@ -2318,10 +2333,11 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 90
+### Equity CV: 91
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-25 | [Research Analyst (Broker Price Opinion)](https://www.linkedin.com/jobs/view/research-analyst-broker-price-opinion-at-instant-bpo-4502144611) | INSTANT BPO | Nagercoil, Tamil Nadu, India |
 | 2026-12-24 | [Financial Research Analyst - Equity & Valuation (Fresher) J130](https://www.linkedin.com/jobs/view/financial-research-analyst-equity-valuation-fresher-j130-at-jobaaj-com-4504998425) | Jobaaj.com | Pune City, Maharashtra, India |
 | 2026-12-24 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-greystar-4506175319) | Greystar | Bengaluru, Karnataka, India |
 | 2026-12-23 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-aptita-4505627073) | Aptita | Mumbai, Maharashtra, India |
@@ -2750,7 +2766,7 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>219 roles taken off the list because the firm closed the posting</summary>
+<summary>214 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2968,10 +2984,5 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 | Fri 18 Dec, 08:42 | Specialist - FP&A | Lennox |
 | Fri 18 Dec, 04:45 | Equity Research Associate - Cement | Emkay Global Financial Services Ltd |
 | Fri 18 Dec, 03:43 | Debt Syndication Analyst | Misha Capital |
-| Fri 18 Dec, 01:45 | Fund Accountant - Executive | TMF Group |
-| Fri 18 Dec, 01:14 | Wholesale Credit Risk Analyst | JPMorganChase |
-| Fri 18 Dec, 01:13 | Modeling & Valuations Analyst | Genpact |
-| Fri 18 Dec, 01:12 | Research Analyst | KERNWERK CAPITAL |
-| Fri 18 Dec, 01:12 | Treasury Analyst | Livspace |
 
 </details>

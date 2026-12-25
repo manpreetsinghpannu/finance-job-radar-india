@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T00:47:25.831Z",
+ "generated_at": "2026-12-25T01:45:43.343Z",
  "order": [
   "finance",
   "credit",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 67,
+   "matching": 68,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -5902,6 +5902,11 @@
   "https://www.linkedin.com/jobs/view/valuation-analyst-at-world-business-lenders-llc-4506310390": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/research-analyst-broker-price-opinion-at-instant-bpo-4502144611": {
+   "id": "equity",
+   "cv": "Equity CV",
    "score": 18
   }
  }
