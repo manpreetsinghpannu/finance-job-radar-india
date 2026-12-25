@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 25 Dec, 13:48** (UK time) · **1130 open roles** at 567 firms · the radar checks every board about once an hour.
+Updated **Fri 25 Dec, 14:45** (UK time) · **1127 open roles** at 567 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 25 Dec, 13:40** · hourly scan · checked 100 boards · **0 new roles**
+**Fri 25 Dec, 14:39** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 25 Dec, 12:39** (3: Finance 2 · Investment 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 25 December
 
-<sub>Nothing new at: 13:40</sub>
+<sub>Nothing new at: 14:39, 13:40</sub>
 
 <details>
 <summary><b>12:39</b> · hourly scan · <b>3 new</b> → Finance 2 · Investment 1</summary>
@@ -1514,7 +1514,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (261)](#credit-cv-261) · [Equity (88)](#equity-cv-88) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (44)](#consulting-cv-44) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (258)](#credit-cv-258) · [Equity (88)](#equity-cv-88) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (44)](#consulting-cv-44) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
 ### Finance (FP&A) CV: 473
 
@@ -1994,7 +1994,7 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 261
+### Credit CV: 258
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2139,8 +2139,6 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-12-01 | [Credit & Collections Analyst](https://www.linkedin.com/jobs/view/credit-collections-analyst-at-emagine-4496622761) | emagine | Bengaluru, Karnataka, India |
 | 2026-12-01 | [Central Securities Depository Risk Analyst](https://www.linkedin.com/jobs/view/central-securities-depository-risk-analyst-at-hsbc-4497049700) | HSBC | Bengaluru, Karnataka, India |
 | 2026-12-01 | [Corporate Credit Analysis - Singapore Coverage - Officer](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Corporate-Credit-Analysis---Singapore-Coverage---Officer_261009526) | Citi | Mumbai Maharashtra India |
-| 2026-12-01 | [Credit Officer - C12 - MUMBAI](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer---C12---MUMBAI_261010653) | Citi | Mumbai Maharashtra India |
-| 2026-12-01 | [Credit Officer - C13 - MUMBAI](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer---C13---MUMBAI_261010881-1) | Citi | Mumbai Maharashtra India |
 | 2026-12-01 | [Credit Risk Specialist](https://www.linkedin.com/jobs/view/credit-risk-specialist-at-r-systems-4496647018) | R Systems | Bengaluru, Karnataka, India |
 | 2026-11-30 | [Analyst/Agent - Credit & Collections](https://www.linkedin.com/jobs/view/analyst-agent-credit-collections-at-othain-group-inc-4494556434) | Othain Group Inc. | Hyderabad, Telangana, India |
 | 2026-11-30 | [Associate – Alt Credit- Secured Pvt. Finance & Mortgage](https://www.linkedin.com/jobs/view/associate-%E2%80%93-alt-credit-secured-pvt-finance-mortgage-at-bnp-paribas-4496376219) | BNP Paribas | Tamil Nadu, India |
@@ -2168,7 +2166,6 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-11-26 | [Team Member Counterparty Risk](https://www.linkedin.com/jobs/view/team-member-counterparty-risk-at-yes-bank-4479701716) | YES BANK | Mumbai Metropolitan Region |
 | 2026-11-26 | [Annual Reviews - FIG (Credit Analysis)](https://www.linkedin.com/jobs/view/annual-reviews-fig-credit-analysis-at-evalueserve-4493811819) | Evalueserve | Gurugram, Haryana, India |
 | 2026-11-25 | [Security Risk Analyst](https://www.linkedin.com/jobs/view/security-risk-analyst-at-mccormick-company-4393834451) | McCormick & Company | Gurugram, Haryana, India |
-| 2026-11-25 | [Risk Analyst, CAT Modeling - UW Services Ops](https://www.linkedin.com/jobs/view/risk-analyst-cat-modeling-uw-services-ops-at-axa-xl-4494617440) | AXA XL | Gurugram, Haryana, India |
 | 2026-11-25 | [Credit Underwriter](https://www.linkedin.com/jobs/view/credit-underwriter-at-rippling-4487072560) | Rippling | Bengaluru, Karnataka, India |
 | 2026-11-25 | [Consultant Expert - Credit Monitoring](https://www.linkedin.com/jobs/view/consultant-expert-credit-monitoring-at-societe-generale-global-solution-centre-4495227006) | Societe Generale Global Solution Centre | Bengaluru, Karnataka, India |
 | — | [Analyst, Portfolio Management US Direct Lending](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Analyst--Portfolio-Management-US-Direct-Lending_R8809) | Ares Management | Mumbai, India |
@@ -2689,10 +2686,13 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>214 roles taken off the list because the firm closed the posting</summary>
+<summary>217 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 25 Dec, 14:40 | Risk Analyst, CAT Modeling - UW Services Ops | AXA XL |
+| Fri 25 Dec, 14:40 | Credit Officer - C13 - MUMBAI | Citi |
+| Fri 25 Dec, 14:40 | Credit Officer - C12 - MUMBAI | Citi |
 | Fri 25 Dec, 13:43 | Financial Analyst | Planify Capital Limited |
 | Fri 25 Dec, 13:42 | Financial Planning Analyst | Viega India |
 | Fri 25 Dec, 13:41 | Credit Risk Underwriter | Fiserv |

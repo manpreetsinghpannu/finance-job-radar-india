@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T13:48:20.961Z",
+ "generated_at": "2026-12-25T14:45:23.884Z",
  "order": [
   "finance",
   "credit",
@@ -1974,11 +1974,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/risk-analyst-cat-modeling-uw-services-ops-at-axa-xl-4494617440": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/research-analyst-mining-sector-at-ubs-4486361833": {
    "id": "equity",
    "cv": "Equity CV",
@@ -2740,16 +2735,6 @@
    "score": 11
   },
   "https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Corporate-Credit-Analysis---Singapore-Coverage---Officer_261009526": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 5
-  },
-  "https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer---C12---MUMBAI_261010653": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 5
-  },
-  "https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer---C13---MUMBAI_261010881-1": {
    "id": "credit",
    "cv": "Credit CV",
    "score": 5
