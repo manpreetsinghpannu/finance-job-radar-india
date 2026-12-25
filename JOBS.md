@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 25 Dec, 03:47** (UK time) · **1130 open roles** at 565 firms · the radar checks every board about once an hour.
+Updated **Fri 25 Dec, 04:48** (UK time) · **1128 open roles** at 563 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 25 Dec, 03:39** · hourly scan · checked 100 boards · **0 new roles**
+**Fri 25 Dec, 04:40** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 25 Dec, 01:38** (1: Equity 1); open it in the scan log below.
 
@@ -18,7 +18,7 @@ Nothing new this time. The last scan that found something was **Fri 25 Dec, 01:3
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (259 matching)
+**Finance (FP&A) CV** (258 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Financial Planning Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696) · EduRun Group · Noida, Uttar Pradesh, India · posted 2026-12-22
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 25 December
 
-<sub>Nothing new at: 03:39, 02:42</sub>
+<sub>Nothing new at: 04:40, 03:39, 02:42</sub>
 
 <details>
 <summary><b>01:38</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
@@ -1184,20 +1184,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 07:14, 06:41</sub>
-
-<details>
-<summary><b>05:39</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-19 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4503344232) | Gainex R and D Solutions Pvt Ltd | Chennai, Tamil Nadu, India |
-
-</details>
-
-<sub>Nothing new at: 04:54, 03:39, 02:39, 01:47, 00:40</sub>
+<sub>Nothing new at: 07:14, 06:41, 05:39, 04:54, 03:39, 02:39, 01:47, 00:40</sub>
 
 ### Saturday 19 December
 
@@ -1559,24 +1546,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 05:41, 05:12</sub>
 
-<details>
-<summary><b>04:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-18 | [FP&A Analyst - CPET](https://www.linkedin.com/jobs/view/fp-a-analyst-cpet-at-pt-indorama-petrochemical-4502063301) | PT Indorama Petrochemical | Greater Kolkata Area |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (471)](#finance-fpa-cv-471) · [Credit (261)](#credit-cv-261) · [Equity (90)](#equity-cv-90) · [Investment (145)](#investment-ib--pe-cv-145) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (469)](#finance-fpa-cv-469) · [Credit (261)](#credit-cv-261) · [Equity (90)](#equity-cv-90) · [Investment (145)](#investment-ib--pe-cv-145) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 471
+### Finance (FP&A) CV: 469
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1645,7 +1619,6 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 | 2026-12-19 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-macsen-labs-ltd-4502578766) | Macsen Labs Ltd. | Udaipur, Rajasthan, India |
 | 2026-12-19 | [Banking & Treasury Operations](https://www.linkedin.com/jobs/view/banking-treasury-operations-at-adani-enterprises-limited-4503345243) | Adani Enterprises Limited | Ahmedabad, Gujarat, India |
 | 2026-12-19 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-panache-financial-advisory-pvt-ltd-4503317792) | Panache Financial Advisory Pvt Ltd | New Delhi, Delhi, India |
-| 2026-12-19 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4503344232) | Gainex R and D Solutions Pvt Ltd | Chennai, Tamil Nadu, India |
 | 2026-12-18 | [Associate – Financial Planning & Analysis (FP&A) (Performance Reporting) – Mumbai (Dadar)](https://www.linkedin.com/jobs/view/associate-%E2%80%93-financial-planning-analysis-fp-a-performance-reporting-%E2%80%93-mumbai-dadar-at-bdo-india-4503954140) | BDO India | Mumbai, Maharashtra, India |
 | 2026-12-18 | [Business Finance Analyst, Associate](https://www.linkedin.com/jobs/view/business-finance-analyst-associate-at-deutsche-bank-4503988550) | Deutsche Bank | Mumbai, Maharashtra, India |
 | 2026-12-18 | [FP&A Analyst - CPET](https://www.linkedin.com/jobs/view/fp-a-analyst-cpet-at-pt-indorama-petrochemical-4502063301) | PT Indorama Petrochemical | Greater Kolkata Area |
@@ -1937,7 +1910,6 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 | 2026-11-24 | [Data Management Financial Controller-Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811696) | JPMorgan Chase | Bengaluru, Karnataka, India |
 | 2026-11-24 | [Managed Services - Treasury Finance & Accounting- Associate 2](https://www.linkedin.com/jobs/view/managed-services-treasury-finance-accounting-associate-2-at-pwc-acceleration-center-india-4484383254) | PwC Acceleration Center India | Bengaluru, Karnataka, India |
 | 2026-11-24 | [Finance Specialist - FP&A](https://jobs.bt.com/job/Finance-Specialist-FP-A/64846-en_GB) | BT Group | Gurugram IQ, Gurugram, India, |
-| 2026-11-24 | [Business Process Consulting_Treasury (Integrity)](https://www.linkedin.com/jobs/view/business-process-consulting-treasury-integrity-at-zensar-technologies-4494313580) | Zensar Technologies | Pune District, Maharashtra, India |
 | 2026-11-24 | [Financial Control Accountant](https://www.linkedin.com/jobs/view/financial-control-accountant-at-fnz-4484646120) | FNZ | Gurugram, Haryana, India |
 | 2026-11-24 | [Treasury Back office Officer](https://www.linkedin.com/jobs/view/treasury-back-office-officer-at-vanderlande-4484643055) | Vanderlande | Pune Division, Maharashtra, India |
 | 2026-11-24 | [Hiring Chartered Accountant Freshers - PUNE](https://www.linkedin.com/jobs/view/hiring-chartered-accountant-freshers-pune-at-ss-c-technologies-4258239802) | SS&C Technologies | Pune Division, Maharashtra, India |
@@ -2749,10 +2721,12 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>215 roles taken off the list because the firm closed the posting</summary>
+<summary>216 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 25 Dec, 04:47 | Accountant | Gainex R and D Solutions Pvt Ltd |
+| Fri 25 Dec, 04:41 | Business Process Consulting_Treasury (Integrity) | Zensar Technologies |
 | Fri 25 Dec, 02:45 | Leveraged Finance Credit Underwriting - Officer | Citi |
 | Fri 25 Dec, 02:44 | Equity Research Analyst (Buy Side) | Roan Analytics |
 | Fri 25 Dec, 00:07 | COST ACCOUNTANT / FP&A – PLANT FINANCE | RSAJ & Co. |
@@ -2967,6 +2941,5 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 | Fri 18 Dec, 09:43 | Research Associate | RMoney |
 | Fri 18 Dec, 08:43 | Third Party Risk Analyst | Stripe |
 | Fri 18 Dec, 08:42 | Specialist - FP&A | Lennox |
-| Fri 18 Dec, 04:45 | Equity Research Associate - Cement | Emkay Global Financial Services Ltd |
 
 </details>
