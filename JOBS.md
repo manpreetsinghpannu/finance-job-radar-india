@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 25 Dec, 15:23** (UK time) · **1125 open roles** at 565 firms · the radar checks every board about once an hour.
+Updated **Fri 25 Dec, 15:46** (UK time) · **1125 open roles** at 565 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 25 Dec, 15:16** · hourly scan · checked 100 boards · **0 new roles**
+**Fri 25 Dec, 15:39** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 25 Dec, 12:39** (3: Finance 2 · Investment 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 25 December
 
-<sub>Nothing new at: 15:16, 14:39, 13:40</sub>
+<sub>Nothing new at: 15:39, 15:16, 14:39, 13:40</sub>
 
 <details>
 <summary><b>12:39</b> · hourly scan · <b>3 new</b> → Finance 2 · Investment 1</summary>
@@ -1499,8 +1499,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 15:42</sub>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (472)](#finance-fpa-cv-472) · [Credit (258)](#credit-cv-258) · [Equity (87)](#equity-cv-87) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (44)](#consulting-cv-44) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
@@ -2673,7 +2671,7 @@ Everything matched so far, newest first within each CV: [Finance (472)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>217 roles taken off the list because the firm closed the posting</summary>
+<summary>214 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2891,8 +2889,5 @@ Everything matched so far, newest first within each CV: [Finance (472)](#finance
 | Fri 18 Dec, 17:45 | Business Risk Analyst - Supply Chain Finance | IDFC FIRST Bank |
 | Fri 18 Dec, 17:45 | Experienced Professional, Financial Planning and Analysis | WSP in India |
 | Fri 18 Dec, 17:44 | Finance Analyst | Ellipse |
-| Fri 18 Dec, 15:43 | Financial Analyst – QSF Administration | TalentHunt India |
-| Fri 18 Dec, 15:43 | Associate - SaT - National - SaT - TCF - Valuation - Mumbai | EY |
-| Fri 18 Dec, 15:42 | Portfolio Management & Private Equity Associate (Remote) | Crewlia |
 
 </details>
