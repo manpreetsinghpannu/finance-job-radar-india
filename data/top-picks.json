@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T12:45:10.126Z",
+ "generated_at": "2026-12-25T13:48:20.961Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 265,
+   "matching": 264,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -1959,11 +1959,6 @@
    "cv": "Credit CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/credit-risk-underwriter-at-fiserv-4494913103": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/financial-analyst-portfolio-valuation-and-fund-advisory-%E2%80%93-structured-products-at-houlihan-lokey-4414665506": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2665,11 +2660,6 @@
    "score": 8
   },
   "https://www.linkedin.com/jobs/view/credit-financial-analyst-%E2%80%93-cma-data-project-reports-dpr-msme-loans-at-techdome-4496233917": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-planify-capital-limited-4496258406": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
@@ -5673,11 +5663,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 19
-  },
-  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-viega-india-4503821210": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
   },
   "https://www.linkedin.com/jobs/view/associate-finance-analyst-otc-at-dhl-4505940614": {
    "id": "finance",
