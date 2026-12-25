@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 25 Dec, 14:45** (UK time) · **1127 open roles** at 567 firms · the radar checks every board about once an hour.
+Updated **Fri 25 Dec, 15:23** (UK time) · **1125 open roles** at 565 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 25 Dec, 14:39** · hourly scan · checked 100 boards · **0 new roles**
+**Fri 25 Dec, 15:16** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 25 Dec, 12:39** (3: Finance 2 · Investment 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 25 December
 
-<sub>Nothing new at: 14:39, 13:40</sub>
+<sub>Nothing new at: 15:16, 14:39, 13:40</sub>
 
 <details>
 <summary><b>12:39</b> · hourly scan · <b>3 new</b> → Finance 2 · Investment 1</summary>
@@ -1501,22 +1501,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 15:42</sub>
 
-<details>
-<summary><b>14:50</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| — | [Associate/Senior Associate, Public Markets - Equity Trader (Derivatives focused)](https://jobs.temasek.com.sg/job/London-AssociateSenior-Associate%2C-Public-Markets-Equity-Trader-%28Derivatives-focused%29-ENG-SW1Y-6QY/1358279757/) | Temasek |  |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (258)](#credit-cv-258) · [Equity (88)](#equity-cv-88) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (44)](#consulting-cv-44) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (472)](#finance-fpa-cv-472) · [Credit (258)](#credit-cv-258) · [Equity (87)](#equity-cv-87) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (44)](#consulting-cv-44) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 473
+### Finance (FP&A) CV: 472
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1857,7 +1846,6 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-11-25 | [Associate, Financial Planning and Analysis (FP&A) - Mumbai](https://www.linkedin.com/jobs/view/associate-financial-planning-and-analysis-fp-a-mumbai-at-galaxy-4479202197) | Galaxy | Mumbai, Maharashtra, India |
 | 2026-11-25 | [Financial Analyst, Portfolio Valuation and Fund Advisory – Structured Products](https://www.linkedin.com/jobs/view/financial-analyst-portfolio-valuation-and-fund-advisory-%E2%80%93-structured-products-at-houlihan-lokey-4414665506) | Houlihan Lokey | Mumbai Metropolitan Region |
 | 2026-11-25 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-milestone-technologies-inc-4493405424) | Milestone Technologies, Inc. | Greater Hyderabad Area |
-| 2026-11-25 | [Financial Analyst - US](https://www.linkedin.com/jobs/view/financial-analyst-us-at-winter-4494921057) | Winter | Chennai, Tamil Nadu, India |
 | 2026-11-25 | [Financial Analyst, Business Finance](https://www.linkedin.com/jobs/view/financial-analyst-business-finance-at-phonepe-4493426328) | PhonePe | Bengaluru, Karnataka, India |
 | 2026-11-25 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-milestone-technologies-inc-4493440155) | Milestone Technologies, Inc. | Greater Hyderabad Area |
 | 2026-11-25 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-emerson-4494678412) | Emerson | Pune Division, Maharashtra, India |
@@ -2257,7 +2245,7 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 88
+### Equity CV: 87
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2326,7 +2314,6 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-11-26 | [Associate - Equity Research - Avendus Spark](https://www.linkedin.com/jobs/view/associate-equity-research-avendus-spark-at-avendus-4495289495) | Avendus | Chennai, Tamil Nadu, India |
 | 2026-11-25 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4494917402) | Kenvi Capital | Indore, Madhya Pradesh, India |
 | 2026-11-25 | [Research Analyst - Mining Sector](https://www.linkedin.com/jobs/view/research-analyst-mining-sector-at-ubs-4486361833) | UBS | Hyderabad, Telangana, India |
-| 2026-11-25 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-westraty-ventures-4494799667) | Westraty Ventures | Pune Division, Maharashtra, India |
 | 2026-11-24 | [Equity Research Analyst - BFSI](https://www.linkedin.com/jobs/view/equity-research-analyst-bfsi-at-anand-rathi-share-and-stock-brokers-ltd-4492664949) | Anand Rathi Share and Stock Brokers Ltd | Mumbai, Maharashtra, India |
 | 2026-11-24 | [Research Analyst (Equities)](https://www.linkedin.com/jobs/view/research-analyst-equities-at-imc-trading-4423926245) | IMC Trading | Mumbai Metropolitan Region |
 | 2026-11-24 | [Associate Analyst Equity Research (Sell Side)](https://www.linkedin.com/jobs/view/associate-analyst-equity-research-sell-side-at-roots-recruitment-services-4492686594) | Roots Recruitment Services | Mumbai, Maharashtra, India |
@@ -2690,6 +2677,8 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 25 Dec, 15:22 | Financial Analyst - US | Winter |
+| Fri 25 Dec, 15:18 | Investment Analyst | Westraty Ventures |
 | Fri 25 Dec, 14:40 | Risk Analyst, CAT Modeling - UW Services Ops | AXA XL |
 | Fri 25 Dec, 14:40 | Credit Officer - C13 - MUMBAI | Citi |
 | Fri 25 Dec, 14:40 | Credit Officer - C12 - MUMBAI | Citi |
@@ -2905,7 +2894,5 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | Fri 18 Dec, 15:43 | Financial Analyst – QSF Administration | TalentHunt India |
 | Fri 18 Dec, 15:43 | Associate - SaT - National - SaT - TCF - Valuation - Mumbai | EY |
 | Fri 18 Dec, 15:42 | Portfolio Management & Private Equity Associate (Remote) | Crewlia |
-| Fri 18 Dec, 14:53 | Investment Associate - InvIT | Alpha Alternatives |
-| Fri 18 Dec, 14:52 | Financial Planning Analyst | InCred Financial Services |
 
 </details>
