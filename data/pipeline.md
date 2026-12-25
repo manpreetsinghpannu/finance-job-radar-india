@@ -2268,4 +2268,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/procurement-finance-analyst-at-the-magnum-ice-cream-company-4506337372 | The Magnum Ice Cream Company | Procurement Finance Analyst | Pune/Pimpri-Chinchwad Area | posted: 2026-12-25 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-associate-at-the-nature-conservancy-4497147078 | The Nature Conservancy | Finance Associate | New Delhi, Delhi, India | posted: 2026-12-25 | note: via LinkedIn
 
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Officer--Financial-Planning-and-Analysis---C11_25839729 | Citi | Officer- Financial Planning and Analysis - C11 | Mumbai Maharashtra India
+
 ## Processed
