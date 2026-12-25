@@ -2275,4 +2275,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/ca-industrial-trainee-corporate-finance-at-phonepe-4495471467 | PhonePe | CA Industrial Trainee: Corporate Finance | Bengaluru, Karnataka, India | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-india-s-future-investors-money-entertainment-reality-show-4505254233 | India's Future Investors - Money Entertainment Reality Show | Financial Analyst | India | posted: 2026-12-25 | note: via LinkedIn
 
+- [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Associate_AIOC-S01680355-1 | Accenture | Capital Markets Services Associate | Bengaluru | posted: 2026-12-23
+- [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-New-Associate_AIOC-S01680350-1 | Accenture | Capital Markets Services New Associate | Mumbai | posted: 2026-12-23
+
 ## Processed

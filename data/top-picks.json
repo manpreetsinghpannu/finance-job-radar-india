@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:48:16.199Z",
+ "generated_at": "2026-12-25T18:05:47.703Z",
  "order": [
   "finance",
   "credit",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 84,
+   "matching": 86,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -5873,6 +5873,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Associate_AIOC-S01680355-1": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 9
+  },
+  "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-New-Associate_AIOC-S01680350-1": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 10
   }
  }
 }
