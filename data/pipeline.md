@@ -2271,5 +2271,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Officer--Financial-Planning-and-Analysis---C11_25839729 | Citi | Officer- Financial Planning and Analysis - C11 | Mumbai Maharashtra India
 - [ ] https://www.linkedin.com/jobs/view/junior-fp-a-analyst-gems-jewellery-at-aura-jewels-private-limited-4504253709 | Aura Jewels Private Limited | Junior FP&A Analyst: Gems & Jewellery | Mumbai, Maharashtra, India | posted: 2026-12-25 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/associate-specialist-operations-project-management-corporate-banking-technology-and-operations-at-dbs-bank-4495811215 | DBS Bank | Associate, Specialist, Operations, Project Management, Corporate Banking, Technology and Operations | Bharatpur-I, West Bengal, India | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-beta-4504255743 | BETA | Financial Analyst | Tiruvallur, Tamil Nadu, India | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/ca-industrial-trainee-corporate-finance-at-phonepe-4495471467 | PhonePe | CA Industrial Trainee: Corporate Finance | Bengaluru, Karnataka, India | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-india-s-future-investors-money-entertainment-reality-show-4505254233 | India's Future Investors - Money Entertainment Reality Show | Financial Analyst | India | posted: 2026-12-25 | note: via LinkedIn
 
 ## Processed

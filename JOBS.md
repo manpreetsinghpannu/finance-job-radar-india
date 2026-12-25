@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 25 Dec, 11:45** (UK time) · **1130 open roles** at 566 firms · the radar checks every board about once an hour.
+Updated **Fri 25 Dec, 12:45** (UK time) · **1133 open roles** at 568 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,25 +10,26 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 25 Dec, 11:38** · hourly scan · checked 100 boards · **2 new roles**
+**Fri 25 Dec, 12:39** · hourly scan · checked 100 boards · **3 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-25 | [Junior FP&A Analyst: Gems & Jewellery](https://www.linkedin.com/jobs/view/junior-fp-a-analyst-gems-jewellery-at-aura-jewels-private-limited-4504253709) | Aura Jewels Private Limited | Mumbai, Maharashtra, India |
-
-### Credit CV: 1
+### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-25 | [Associate, Specialist, Operations, Project Management, Corporate Banking, Technology and Operations](https://www.linkedin.com/jobs/view/associate-specialist-operations-project-management-corporate-banking-technology-and-operations-at-dbs-bank-4495811215) | DBS Bank | Bharatpur-I, West Bengal, India |
+| 2026-12-25 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-beta-4504255743) | BETA | Tiruvallur, Tamil Nadu, India |
+| 2026-12-25 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-india-s-future-investors-money-entertainment-reality-show-4505254233) | India's Future Investors - Money Entertainment Reality Show | India |
+
+### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-24 | [CA Industrial Trainee: Corporate Finance](https://www.linkedin.com/jobs/view/ca-industrial-trainee-corporate-finance-at-phonepe-4495471467) | PhonePe | Bengaluru, Karnataka, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (263 matching)
+**Finance (FP&A) CV** (265 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Financial Planning Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696) · EduRun Group · Noida, Uttar Pradesh, India · posted 2026-12-22
@@ -36,14 +37,14 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 **Credit CV** (126 matching)
 
 1. [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) · Risk Resources · Hyderabad, Telangana, India · posted 2026-12-22
-2. [AWM Credit Risk Associate](https://www.linkedin.com/jobs/view/awm-credit-risk-associate-at-jpmorganchase-4505185195) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-12-22
+2. [Commercial Lending Management Credit Underwriting - SVP](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Commercial-Lending-Management-Credit-Underwriting---SVP_261015664) · Citi · Mumbai Maharashtra India · posted 2026-12-23
 
 **Equity CV** (67 matching)
 
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-aptita-4505627073) · Aptita · Mumbai, Maharashtra, India · posted 2026-12-23
-2. [Equity Research Analyst (Fresher)](https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580) · HDFC SKY · Mumbai, Maharashtra, India · posted 2026-12-22
+2. [Equity Research Analyst, MENA Focused](https://mlp.eightfold.ai/careers/job/755960573779) · Millennium · Bangalore, Karnataka, India · posted 2026-12-23
 
-**Investment (IB / PE) CV** (83 matching)
+**Investment (IB / PE) CV** (84 matching)
 
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-4503820470) · Intensity Capital Advisors LLP · Mumbai, Maharashtra, India · posted 2026-12-23
@@ -68,6 +69,24 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 25 December
+
+<details>
+<summary><b>12:39</b> · hourly scan · <b>3 new</b> → Finance 2 · Investment 1</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-25 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-beta-4504255743) | BETA | Tiruvallur, Tamil Nadu, India |
+| 2026-12-25 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-india-s-future-investors-money-entertainment-reality-show-4505254233) | India's Future Investors - Money Entertainment Reality Show | India |
+
+#### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-24 | [CA Industrial Trainee: Corporate Finance](https://www.linkedin.com/jobs/view/ca-industrial-trainee-corporate-finance-at-phonepe-4495471467) | PhonePe | Bengaluru, Karnataka, India |
+
+</details>
 
 <details>
 <summary><b>11:38</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
@@ -1518,56 +1537,18 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>12:41</b> · hourly scan · <b>23 new</b> → Finance 3 · Credit 20</summary>
-
-#### Finance (FP&A) CV: 3
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-18 | [Financial Analyst-India Controllership](https://www.linkedin.com/jobs/view/financial-analyst-india-controllership-at-hp-4503978604) | HP | Bengaluru, Karnataka, India |
-| 2026-12-18 | [Finance Executive - Group Treasury](https://www.linkedin.com/jobs/view/finance-executive-group-treasury-at-equiniti-4503988330) | Equiniti | Chennai, Tamil Nadu, India |
-| 2026-12-18 | [Group Treasury – Capital Forecasting Specialist](https://www.linkedin.com/jobs/view/group-treasury-%E2%80%93-capital-forecasting-specialist-at-ubs-4502918651) | UBS | Pune Division, Maharashtra, India |
-
-#### Credit CV: 20
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0140__1096807](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281400) | Kotak Mahindra Bank | Maharashtra, India |
-| 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0211__1044163](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281411) | Kotak Mahindra Bank | Delhi, India |
-| 2026-12-18 | [Credit Analyst-MM_SUPPORT SERVICES_0140__1094421](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281406) | Kotak Mahindra Bank | Delhi, India |
-| 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0140__1068879](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281410) | Kotak Mahindra Bank | Telangana, India |
-| 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0140__1059555](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281422) | Kotak Mahindra Bank | Maharashtra, India |
-| 2026-12-18 | [Credit Analyst-MM_SUPPORT SERVICES_0140__1040991](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281437) | Kotak Mahindra Bank | Tamil Nadu, India |
-| 2026-12-18 | [Credit Analyst-MM_SUPPORT SERVICES_0140__1080644](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281439) | Kotak Mahindra Bank | Maharashtra, India |
-| 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0211__1100739](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281441) | Kotak Mahindra Bank | Rajasthan, India |
-| 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0140__1076836](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281442) | Kotak Mahindra Bank | Maharashtra, India |
-| 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0140__1078301](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281445) | Kotak Mahindra Bank | Tamil Nadu, India |
-| 2026-12-18 | [Credit Analyst-MM_SUPPORT SERVICES_0140__1069842](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281444) | Kotak Mahindra Bank | Karnataka, India |
-| 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0140__1074556](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281457) | Kotak Mahindra Bank | Maharashtra, India |
-| 2026-12-18 | [Credit Analyst-MM_SUPPORT SERVICES_0140__1039692](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281463) | Kotak Mahindra Bank | Telangana, India |
-| 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0140__1079163](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281465) | Kotak Mahindra Bank | Tamil Nadu, India |
-| 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0140__1069495](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281452) | Kotak Mahindra Bank | Karnataka, India |
-| 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0140__1050802](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281462) | Kotak Mahindra Bank | Maharashtra, India |
-| 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0140__1076813](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281472) | Kotak Mahindra Bank | Delhi, India |
-| 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0211__1040463](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281478) | Kotak Mahindra Bank | Maharashtra, India |
-| 2026-12-18 | [Walk in Drive For Credit Analyst on 22nd December at Bangalore](https://www.linkedin.com/jobs/view/walk-in-drive-for-credit-analyst-on-22nd-december-at-bangalore-at-infosys-bpm-4502941097) | Infosys BPM | Bengaluru, Karnataka, India |
-| 2026-12-18 | [Structured Finance Specialist](https://www.linkedin.com/jobs/view/structured-finance-specialist-at-the-hird-4502513911) | The HIRD | Bengaluru, Karnataka, India |
-
-<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (262)](#credit-cv-262) · [Equity (88)](#equity-cv-88) · [Investment (145)](#investment-ib--pe-cv-145) · [Consulting (44)](#consulting-cv-44) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (475)](#finance-fpa-cv-475) · [Credit (262)](#credit-cv-262) · [Equity (88)](#equity-cv-88) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (44)](#consulting-cv-44) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 473
+### Finance (FP&A) CV: 475
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-25 | [Junior FP&A Analyst: Gems & Jewellery](https://www.linkedin.com/jobs/view/junior-fp-a-analyst-gems-jewellery-at-aura-jewels-private-limited-4504253709) | Aura Jewels Private Limited | Mumbai, Maharashtra, India |
 | 2026-12-25 | [Procurement Finance Analyst](https://www.linkedin.com/jobs/view/procurement-finance-analyst-at-the-magnum-ice-cream-company-4506337372) | The Magnum Ice Cream Company | Pune/Pimpri-Chinchwad Area |
+| 2026-12-25 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-beta-4504255743) | BETA | Tiruvallur, Tamil Nadu, India |
+| 2026-12-25 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-india-s-future-investors-money-entertainment-reality-show-4505254233) | India's Future Investors - Money Entertainment Reality Show | India |
 | — | [Officer- Financial Planning and Analysis - C11](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Officer--Financial-Planning-and-Analysis---C11_25839729) | Citi | Mumbai Maharashtra India |
 | 2026-12-25 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-the-nature-conservancy-4497147078) | The Nature Conservancy | New Delhi, Delhi, India |
 | 2026-12-24 | [Financial Planning and Analysis (FP&A) X9](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-fp-a-x9-at-ntt-data-north-america-4506310562) | NTT DATA North America | Bengaluru, Karnataka, India |
@@ -2218,8 +2199,8 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-11-25 | [Risk Analyst, CAT Modeling - UW Services Ops](https://www.linkedin.com/jobs/view/risk-analyst-cat-modeling-uw-services-ops-at-axa-xl-4494617440) | AXA XL | Gurugram, Haryana, India |
 | 2026-11-25 | [Credit Underwriter](https://www.linkedin.com/jobs/view/credit-underwriter-at-rippling-4487072560) | Rippling | Bengaluru, Karnataka, India |
 | 2026-11-25 | [Consultant Expert - Credit Monitoring](https://www.linkedin.com/jobs/view/consultant-expert-credit-monitoring-at-societe-generale-global-solution-centre-4495227006) | Societe Generale Global Solution Centre | Bengaluru, Karnataka, India |
-| 2026-11-24 | [US Credit Research Analyst](https://www.linkedin.com/jobs/view/us-credit-research-analyst-at-guidepoint-4494101022) | Guidepoint | Mumbai Metropolitan Region |
 | — | [Analyst, Portfolio Management US Direct Lending](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Analyst--Portfolio-Management-US-Direct-Lending_R8809) | Ares Management | Mumbai, India |
+| 2026-11-24 | [US Credit Research Analyst](https://www.linkedin.com/jobs/view/us-credit-research-analyst-at-guidepoint-4494101022) | Guidepoint | Mumbai Metropolitan Region |
 | 2026-11-24 | [Vendor Risk Analyst](https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/Noida-Uttar-Pradesh-India/Vendor-Risk-Analyst_R26_4508) | Ameriprise Financial | Noida, Uttar Pradesh, India |
 | 2026-11-24 | [Vendor Risk Analyst](https://www.linkedin.com/jobs/view/vendor-risk-analyst-at-ameriprise-financial-services-llc-4494111895) | Ameriprise Financial Services, LLC | Noida, Uttar Pradesh, India |
 | 2026-11-24 | [Risk Analyst 2](https://www.linkedin.com/jobs/view/risk-analyst-2-at-jupiter-4480628073) | Jupiter | Bengaluru, Karnataka, India |
@@ -2400,12 +2381,13 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 145
+### Investment (IB / PE) CV: 146
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-24 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-4503895575) | Multi Mulyankan Inc. | Ahmedabad, Gujarat, India |
 | 2026-12-24 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-world-business-lenders-llc-4506310390) | World Business Lenders, LLC | New Delhi, Delhi, India |
+| 2026-12-24 | [CA Industrial Trainee: Corporate Finance](https://www.linkedin.com/jobs/view/ca-industrial-trainee-corporate-finance-at-phonepe-4495471467) | PhonePe | Bengaluru, Karnataka, India |
 | 2026-12-24 | [Investment Banking Division - Associate, Investment Banking (Mumbai)](https://morganstanley.eightfold.ai/careers?pid=549801588448&domain=morganstanley.com) | Morgan Stanley | Mumbai, Maharashtra, India |
 | — | [Associate - SaT - National - SaT - TCF - Valuation - Bangalore](https://careers.ey.com/ey/job/Bengaluru-Associate-SaT-National-SaT-TCF-Valuation-Bangalore-KA-560001/1469274033/) | EY | Bengaluru |
 | 2026-12-24 | [Investment Associate](https://www.linkedin.com/jobs/view/investment-associate-at-weekday-ai-yc-w21-4506185436) | Weekday AI | Mumbai Metropolitan Region |
