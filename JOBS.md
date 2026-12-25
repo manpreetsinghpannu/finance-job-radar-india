@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 25 Dec, 21:46** (UK time) · **1125 open roles** at 566 firms · the radar checks every board about once an hour.
+Updated **Fri 25 Dec, 22:51** (UK time) · **1125 open roles** at 566 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 25 Dec, 21:38** · hourly scan · checked 100 boards · **0 new roles**
+**Fri 25 Dec, 22:44** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 25 Dec, 20:57** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 25 December
 
-<sub>Nothing new at: 21:38</sub>
+<sub>Nothing new at: 22:44, 21:38</sub>
 
 <details>
 <summary><b>20:57</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1511,17 +1511,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 23:13</sub>
 
-<details>
-<summary><b>22:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-18 | [Treasury Specialist](https://www.linkedin.com/jobs/view/treasury-specialist-at-dow-4502572340) | Dow | Navi Mumbai, Maharashtra, India |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (255)](#credit-cv-255) · [Equity (87)](#equity-cv-87) · [Investment (147)](#investment-ib--pe-cv-147) · [Consulting (44)](#consulting-cv-44) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (47)](#other-fits-no-cv-closely-may-still-be-worth-a-look-47)
@@ -2694,7 +2683,7 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>208 roles taken off the list because the firm closed the posting</summary>
+<summary>207 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2905,6 +2894,5 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | Sat 19 Dec, 04:43 | Reporting Specialist - IB Credit and Market Risk Portfolio Analytics | UBS |
 | Fri 18 Dec, 23:48 | Credit Officer | FREED |
 | Fri 18 Dec, 23:43 | Investment Banking Analyst | Workafy |
-| Fri 18 Dec, 21:47 | Financial Analyst | Hinduja Group Limited |
 
 </details>
