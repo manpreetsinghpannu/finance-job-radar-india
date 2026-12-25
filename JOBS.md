@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 25 Dec, 18:05** (UK time) · **1127 open roles** at 565 firms · the radar checks every board about once an hour.
+Updated **Fri 25 Dec, 18:47** (UK time) · **1128 open roles** at 566 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 25 Dec, 17:58** · hourly scan · checked 100 boards · **2 new roles**
+**Fri 25 Dec, 18:39** · hourly scan · checked 100 boards · **1 new role**
 
-### Investment (IB / PE) CV: 2
+### Other (fits no CV closely, may still be worth a look): 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-23 | [Capital Markets Services New Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-New-Associate_AIOC-S01680350-1) | Accenture | Mumbai |
-| 2026-12-23 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Associate_AIOC-S01680355-1) | Accenture | Bengaluru |
+| 2026-12-25 | [Quant Trader](https://www.linkedin.com/jobs/view/quant-trader-at-super-trading-app-4505258067) | Super Trading App | Chandigarh, India |
 
 ## Top picks for each CV
 
@@ -63,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 25 December
+
+<details>
+<summary><b>18:39</b> · hourly scan · <b>1 new</b> → Other 1</summary>
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-25 | [Quant Trader](https://www.linkedin.com/jobs/view/quant-trader-at-super-trading-app-4505258067) | Super Trading App | Chandigarh, India |
+
+</details>
 
 <details>
 <summary><b>17:58</b> · hourly scan · <b>2 new</b> → Investment 2</summary>
@@ -1489,11 +1499,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 21:42, 21:13, 20:44, 19:44, 18:43</sub>
+<sub>Nothing new at: 21:42, 21:13, 20:44, 19:44</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (472)](#finance-fpa-cv-472) · [Credit (258)](#credit-cv-258) · [Equity (87)](#equity-cv-87) · [Investment (148)](#investment-ib--pe-cv-148) · [Consulting (44)](#consulting-cv-44) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (472)](#finance-fpa-cv-472) · [Credit (258)](#credit-cv-258) · [Equity (87)](#equity-cv-87) · [Investment (148)](#investment-ib--pe-cv-148) · [Consulting (44)](#consulting-cv-44) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (47)](#other-fits-no-cv-closely-may-still-be-worth-a-look-47)
 
 ### Finance (FP&A) CV: 472
 
@@ -2611,10 +2621,11 @@ Everything matched so far, newest first within each CV: [Finance (472)](#finance
 | 2026-11-09 | [Operations Team Member_Capital Market Operation-Fund Accounting_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/274517) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | — | [Associate, Fund Accounting (Public Credit)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Senior-Associate--Fund-Accounting--Public-Credit-_R8303) | Ares Management | Mumbai, India |
 
-### Other (fits no CV closely, may still be worth a look): 46
+### Other (fits no CV closely, may still be worth a look): 47
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-25 | [Quant Trader](https://www.linkedin.com/jobs/view/quant-trader-at-super-trading-app-4505258067) | Super Trading App | Chandigarh, India |
 | 2026-12-24 | [Quantitative Researcher](https://www.linkedin.com/jobs/view/quantitative-researcher-at-worldquant-4506123408) | WorldQuant | Mumbai, Maharashtra, India |
 | 2026-12-24 | [Crypto Trading Analyst](https://www.linkedin.com/jobs/view/crypto-trading-analyst-at-mudrex-4504997004) | Mudrex | Bengaluru, Karnataka, India |
 | 2026-12-23 | [Rates/FX Valuations Control](https://www.linkedin.com/jobs/view/rates-fx-valuations-control-at-ubs-4504683146) | UBS | Mumbai, Maharashtra, India |
