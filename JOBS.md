@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 25 Dec, 00:07** (UK time) · **1131 open roles** at 566 firms · the radar checks every board about once an hour.
+Updated **Fri 25 Dec, 00:47** (UK time) · **1131 open roles** at 566 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 25 Dec, 00:00** · hourly scan · checked 100 boards · **0 new roles**
+**Fri 25 Dec, 00:39** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Thu 24 Dec, 21:45** (1: Investment 1); open it in the scan log below.
 
@@ -59,11 +59,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 25 December
 
-<sub>Nothing new at: 00:00</sub>
+<sub>Nothing new at: 00:39, 00:00</sub>
 
 ### Thursday 24 December
 
-<sub>Nothing new at: 23:38, 22:39, 22:03</sub>
+<sub>Nothing new at: 22:39, 22:03</sub>
 
 <details>
 <summary><b>21:45</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
@@ -1572,17 +1572,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 02:43, 01:41, 01:11</sub>
 
-<details>
-<summary><b>00:08</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-17 | [Analyst, Central FP&A, India](https://www.linkedin.com/jobs/view/analyst-central-fp-a-india-at-mondel%C4%93z-international-4503907003) | Mondelēz International | Mumbai Metropolitan Region |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (471)](#finance-fpa-cv-471) · [Credit (261)](#credit-cv-261) · [Equity (90)](#equity-cv-90) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
@@ -2761,7 +2750,7 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>222 roles taken off the list because the firm closed the posting</summary>
+<summary>219 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2984,8 +2973,5 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 | Fri 18 Dec, 01:13 | Modeling & Valuations Analyst | Genpact |
 | Fri 18 Dec, 01:12 | Research Analyst | KERNWERK CAPITAL |
 | Fri 18 Dec, 01:12 | Treasury Analyst | Livspace |
-| Fri 18 Dec, 00:12 | Finance Analyst - Treasury Tower Operations-1 | Caterpillar Inc. |
-| Fri 18 Dec, 00:11 | Investment Analyst Fund Analysis | PFI Innovation Centre India |
-| Fri 18 Dec, 00:11 | Financial Analyst II | ICON plc |
 
 </details>
