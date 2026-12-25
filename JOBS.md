@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 25 Dec, 02:50** (UK time) · **1130 open roles** at 565 firms · the radar checks every board about once an hour.
+Updated **Fri 25 Dec, 03:47** (UK time) · **1130 open roles** at 565 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 25 Dec, 02:42** · hourly scan · checked 100 boards · **0 new roles**
+**Fri 25 Dec, 03:39** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 25 Dec, 01:38** (1: Equity 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 25 December
 
-<sub>Nothing new at: 02:42</sub>
+<sub>Nothing new at: 03:39, 02:42</sub>
 
 <details>
 <summary><b>01:38</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
@@ -1572,17 +1572,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>03:41</b> · hourly scan · <b>1 new</b> → Consulting 1</summary>
-
-#### Consulting CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| — | [Consultant / Quants Gen AI / Chennai / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Chennai-Consultant-Quants-Gen-AI-Chennai-Regulatory-&-Financial-Risk/61687344/) | Deloitte India | Chennai |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (471)](#finance-fpa-cv-471) · [Credit (261)](#credit-cv-261) · [Equity (90)](#equity-cv-90) · [Investment (145)](#investment-ib--pe-cv-145) · [Consulting (45)](#consulting-cv-45) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
@@ -2760,7 +2749,7 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>216 roles taken off the list because the firm closed the posting</summary>
+<summary>215 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2979,6 +2968,5 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 | Fri 18 Dec, 08:43 | Third Party Risk Analyst | Stripe |
 | Fri 18 Dec, 08:42 | Specialist - FP&A | Lennox |
 | Fri 18 Dec, 04:45 | Equity Research Associate - Cement | Emkay Global Financial Services Ltd |
-| Fri 18 Dec, 03:43 | Debt Syndication Analyst | Misha Capital |
 
 </details>
