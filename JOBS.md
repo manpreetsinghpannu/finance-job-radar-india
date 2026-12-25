@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 25 Dec, 10:46** (UK time) · **1129 open roles** at 565 firms · the radar checks every board about once an hour.
+Updated **Fri 25 Dec, 11:45** (UK time) · **1130 open roles** at 566 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,30 +10,40 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 25 Dec, 10:38** · hourly scan · checked 100 boards · **0 new roles**
+**Fri 25 Dec, 11:38** · hourly scan · checked 100 boards · **2 new roles**
 
-Nothing new this time. The last scan that found something was **Fri 25 Dec, 10:18** (1: Finance 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-25 | [Junior FP&A Analyst: Gems & Jewellery](https://www.linkedin.com/jobs/view/junior-fp-a-analyst-gems-jewellery-at-aura-jewels-private-limited-4504253709) | Aura Jewels Private Limited | Mumbai, Maharashtra, India |
+
+### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-25 | [Associate, Specialist, Operations, Project Management, Corporate Banking, Technology and Operations](https://www.linkedin.com/jobs/view/associate-specialist-operations-project-management-corporate-banking-technology-and-operations-at-dbs-bank-4495811215) | DBS Bank | Bharatpur-I, West Bengal, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (262 matching)
+**Finance (FP&A) CV** (263 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Financial Planning Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696) · EduRun Group · Noida, Uttar Pradesh, India · posted 2026-12-22
 
-**Credit CV** (125 matching)
+**Credit CV** (126 matching)
 
 1. [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) · Risk Resources · Hyderabad, Telangana, India · posted 2026-12-22
 2. [AWM Credit Risk Associate](https://www.linkedin.com/jobs/view/awm-credit-risk-associate-at-jpmorganchase-4505185195) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-12-22
 
-**Equity CV** (68 matching)
+**Equity CV** (67 matching)
 
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-aptita-4505627073) · Aptita · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Equity Research Analyst (Fresher)](https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580) · HDFC SKY · Mumbai, Maharashtra, India · posted 2026-12-22
 
-**Investment (IB / PE) CV** (82 matching)
+**Investment (IB / PE) CV** (83 matching)
 
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-4503820470) · Intensity Capital Advisors LLP · Mumbai, Maharashtra, India · posted 2026-12-23
@@ -58,6 +68,23 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 25 December
+
+<details>
+<summary><b>11:38</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-25 | [Junior FP&A Analyst: Gems & Jewellery](https://www.linkedin.com/jobs/view/junior-fp-a-analyst-gems-jewellery-at-aura-jewels-private-limited-4504253709) | Aura Jewels Private Limited | Mumbai, Maharashtra, India |
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-25 | [Associate, Specialist, Operations, Project Management, Corporate Banking, Technology and Operations](https://www.linkedin.com/jobs/view/associate-specialist-operations-project-management-corporate-banking-technology-and-operations-at-dbs-bank-4495811215) | DBS Bank | Bharatpur-I, West Bengal, India |
+
+</details>
 
 <sub>Nothing new at: 10:38</sub>
 
@@ -940,7 +967,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>13:42</b> · hourly scan · <b>5 new</b> → Finance 2 · Credit 1 · Equity 2</summary>
+<summary><b>13:42</b> · hourly scan · <b>4 new</b> → Finance 2 · Credit 1 · Equity 1</summary>
 
 #### Finance (FP&A) CV: 2
 
@@ -955,14 +982,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|
 | 2026-12-21 | [Financial Credit Risk Modeler](https://www.linkedin.com/jobs/view/financial-credit-risk-modeler-at-onemagnify-4502893103) | OneMagnify | Greater Chennai Area |
 
-#### Equity CV: 2
+#### Equity CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-21 | [Investment Research Analyst](https://www.linkedin.com/jobs/view/investment-research-analyst-at-algo-one-ai-4503644992) | Algo One AI | India |
 | 2026-12-21 | [Index Data Research Associate](https://www.linkedin.com/jobs/view/index-data-research-associate-at-iss-stoxx-4504579579) | ISS STOXX | Gurgaon, Haryana, India |
 
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
+<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1532,16 +1558,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 11:40, 11:17</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (472)](#finance-fpa-cv-472) · [Credit (261)](#credit-cv-261) · [Equity (89)](#equity-cv-89) · [Investment (145)](#investment-ib--pe-cv-145) · [Consulting (44)](#consulting-cv-44) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (262)](#credit-cv-262) · [Equity (88)](#equity-cv-88) · [Investment (145)](#investment-ib--pe-cv-145) · [Consulting (44)](#consulting-cv-44) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 472
+### Finance (FP&A) CV: 473
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-25 | [Junior FP&A Analyst: Gems & Jewellery](https://www.linkedin.com/jobs/view/junior-fp-a-analyst-gems-jewellery-at-aura-jewels-private-limited-4504253709) | Aura Jewels Private Limited | Mumbai, Maharashtra, India |
 | 2026-12-25 | [Procurement Finance Analyst](https://www.linkedin.com/jobs/view/procurement-finance-analyst-at-the-magnum-ice-cream-company-4506337372) | The Magnum Ice Cream Company | Pune/Pimpri-Chinchwad Area |
 | — | [Officer- Financial Planning and Analysis - C11](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Officer--Financial-Planning-and-Analysis---C11_25839729) | Citi | Mumbai Maharashtra India |
 | 2026-12-25 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-the-nature-conservancy-4497147078) | The Nature Conservancy | New Delhi, Delhi, India |
@@ -2015,10 +2040,11 @@ Everything matched so far, newest first within each CV: [Finance (472)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 261
+### Credit CV: 262
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-25 | [Associate, Specialist, Operations, Project Management, Corporate Banking, Technology and Operations](https://www.linkedin.com/jobs/view/associate-specialist-operations-project-management-corporate-banking-technology-and-operations-at-dbs-bank-4495811215) | DBS Bank | Bharatpur-I, West Bengal, India |
 | 2026-12-24 | [Credit Officer Associate](https://www.linkedin.com/jobs/view/credit-officer-associate-at-natwest-group-4506305035) | NatWest Group | Gurugram, Haryana, India |
 | 2026-12-24 | [Associate, Specialist, Credit Analysis - Digital Economy Group, Corporate Banking](https://www.linkedin.com/jobs/view/associate-specialist-credit-analysis-digital-economy-group-corporate-banking-at-dbs-bank-4506162506) | DBS Bank | Bengaluru, Karnataka, India |
 | 2026-12-23 | [Commercial Lending Management Credit Underwriting - SVP](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Commercial-Lending-Management-Credit-Underwriting---SVP_261015664) | Citi | Mumbai Maharashtra India |
@@ -2281,7 +2307,7 @@ Everything matched so far, newest first within each CV: [Finance (472)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 89
+### Equity CV: 88
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2302,7 +2328,6 @@ Everything matched so far, newest first within each CV: [Finance (472)](#finance
 | 2026-12-22 | [Research Associate - Food Retail](https://www.linkedin.com/jobs/view/research-associate-food-retail-at-ubs-4504438928) | UBS | Hyderabad, Telangana, India |
 | 2026-12-21 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-stockinvesta-4502860761) | Stockinvesta | Mumbai, Maharashtra, India |
 | 2026-12-21 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4502835631) | AUTUS Wealth Pvt. Ltd. | Pune Division, Maharashtra, India |
-| 2026-12-21 | [Investment Research Analyst](https://www.linkedin.com/jobs/view/investment-research-analyst-at-algo-one-ai-4503644992) | Algo One AI | India |
 | 2026-12-21 | [Retail Investment Research Analyst](https://www.linkedin.com/jobs/view/retail-investment-research-analyst-at-wells-fargo-4504846097) | Wells Fargo | Bengaluru, Karnataka, India |
 | 2026-12-21 | [Equity Research, Analyst – Technology services sector, Research, Mumbai](https://morganstanley.eightfold.ai/careers?pid=549801632554&domain=morganstanley.com) | Morgan Stanley | Mumbai, Maharashtra, India |
 | 2026-12-21 | [Securities Research Analyst - Corporate Banking/Underwriting](https://www.linkedin.com/jobs/view/securities-research-analyst-corporate-banking-underwriting-at-wells-fargo-4504593287) | Wells Fargo | Greater Hyderabad Area |
@@ -2710,10 +2735,11 @@ Everything matched so far, newest first within each CV: [Finance (472)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>214 roles taken off the list because the firm closed the posting</summary>
+<summary>212 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 25 Dec, 11:41 | Investment Research Analyst | Algo One AI |
 | Fri 25 Dec, 07:39 | Equity Research Associate - Chemical Sector (Only CA Freshers) | Asian Markets Securities |
 | Fri 25 Dec, 05:41 | Financial Planning and Analysis, Capital Reporting, Liquidity Reporting, Fin-Reporting | Tata Consultancy Services |
 | Fri 25 Dec, 05:40 | IN_Specialist 3_ Financial Modelling_Valuations_ Advisory_ Mumbai | PwC India |
@@ -2925,8 +2951,5 @@ Everything matched so far, newest first within each CV: [Finance (472)](#finance
 | Fri 18 Dec, 14:53 | Investment Associate - InvIT | Alpha Alternatives |
 | Fri 18 Dec, 14:52 | Financial Planning Analyst | InCred Financial Services |
 | Fri 18 Dec, 13:44 | Market Research Analyst | MICS International |
-| Fri 18 Dec, 11:43 | Credit Analyst | FINAYO |
-| Fri 18 Dec, 11:21 | Credit Risk Analyst | WeRize |
-| Fri 18 Dec, 10:48 | Research Analyst | Anand Shree Partners |
 
 </details>

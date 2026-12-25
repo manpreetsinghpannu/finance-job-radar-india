@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T10:46:09.942Z",
+ "generated_at": "2026-12-25T11:45:07.111Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 262,
+   "matching": 263,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 125,
+   "matching": 126,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 68,
+   "matching": 67,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 82,
+   "matching": 83,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -5344,11 +5344,6 @@
    "cv": "Credit CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/investment-research-analyst-at-algo-one-ai-4503644992": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 26
-  },
   "https://www.linkedin.com/jobs/view/index-data-research-associate-at-iss-stoxx-4504579579": {
    "id": "equity",
    "cv": "Equity CV",
@@ -5893,6 +5888,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/junior-fp-a-analyst-gems-jewellery-at-aura-jewels-private-limited-4504253709": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/associate-specialist-operations-project-management-corporate-banking-technology-and-operations-at-dbs-bank-4495811215": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 3
   }
  }
 }

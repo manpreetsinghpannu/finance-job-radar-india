@@ -2269,5 +2269,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-associate-at-the-nature-conservancy-4497147078 | The Nature Conservancy | Finance Associate | New Delhi, Delhi, India | posted: 2026-12-25 | note: via LinkedIn
 
 - [ ] https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Officer--Financial-Planning-and-Analysis---C11_25839729 | Citi | Officer- Financial Planning and Analysis - C11 | Mumbai Maharashtra India
+- [ ] https://www.linkedin.com/jobs/view/junior-fp-a-analyst-gems-jewellery-at-aura-jewels-private-limited-4504253709 | Aura Jewels Private Limited | Junior FP&A Analyst: Gems & Jewellery | Mumbai, Maharashtra, India | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-specialist-operations-project-management-corporate-banking-technology-and-operations-at-dbs-bank-4495811215 | DBS Bank | Associate, Specialist, Operations, Project Management, Corporate Banking, Technology and Operations | Bharatpur-I, West Bengal, India | posted: 2026-12-25 | note: via LinkedIn
 
 ## Processed
