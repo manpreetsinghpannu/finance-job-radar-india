@@ -2278,5 +2278,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-Associate_AIOC-S01680355-1 | Accenture | Capital Markets Services Associate | Bengaluru | posted: 2026-12-23
 - [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-New-Associate_AIOC-S01680350-1 | Accenture | Capital Markets Services New Associate | Mumbai | posted: 2026-12-23
 - [ ] https://www.linkedin.com/jobs/view/quant-trader-at-super-trading-app-4505258067 | Super Trading App | Quant Trader | Chandigarh, India | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/bpa-reporting-accountant-at-m-g-india-4484660415 | M&G India | BPA Reporting Accountant | Mumbai, Maharashtra, India | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-finance-at-pledge-realty-4505270147 | Pledge Realty | Assistant Accountant (Finance) | Lucknow, Uttar Pradesh, India | posted: 2026-12-25 | note: via LinkedIn
 
 ## Processed
