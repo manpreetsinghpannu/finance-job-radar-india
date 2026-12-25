@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 25 Dec, 20:47** (UK time) · **1126 open roles** at 566 firms · the radar checks every board about once an hour.
+Updated **Fri 25 Dec, 21:04** (UK time) · **1127 open roles** at 567 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 25 Dec, 20:39** · hourly scan · checked 100 boards · **0 new roles**
+**Fri 25 Dec, 20:57** · hourly scan · checked 100 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Fri 25 Dec, 19:38** (2: Finance 2); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-25 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-star-polymers-inc-4504258227) | Star polymers inc. | Amritsar, Punjab, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (266 matching)
+**Finance (FP&A) CV** (267 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Financial Planning Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696) · EduRun Group · Noida, Uttar Pradesh, India · posted 2026-12-22
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 25 December
+
+<details>
+<summary><b>20:57</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-25 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-star-polymers-inc-4504258227) | Star polymers inc. | Amritsar, Punjab, India |
+
+</details>
 
 <sub>Nothing new at: 20:39</sub>
 
@@ -1513,9 +1528,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (472)](#finance-fpa-cv-472) · [Credit (256)](#credit-cv-256) · [Equity (87)](#equity-cv-87) · [Investment (148)](#investment-ib--pe-cv-148) · [Consulting (44)](#consulting-cv-44) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (47)](#other-fits-no-cv-closely-may-still-be-worth-a-look-47)
+Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (256)](#credit-cv-256) · [Equity (87)](#equity-cv-87) · [Investment (148)](#investment-ib--pe-cv-148) · [Consulting (44)](#consulting-cv-44) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (47)](#other-fits-no-cv-closely-may-still-be-worth-a-look-47)
 
-### Finance (FP&A) CV: 472
+### Finance (FP&A) CV: 473
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1527,6 +1542,7 @@ Everything matched so far, newest first within each CV: [Finance (472)](#finance
 | 2026-12-25 | [Assistant Accountant (Finance)](https://www.linkedin.com/jobs/view/assistant-accountant-finance-at-pledge-realty-4505270147) | Pledge Realty | Lucknow, Uttar Pradesh, India |
 | — | [Officer- Financial Planning and Analysis - C11](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Officer--Financial-Planning-and-Analysis---C11_25839729) | Citi | Mumbai Maharashtra India |
 | 2026-12-25 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-the-nature-conservancy-4497147078) | The Nature Conservancy | New Delhi, Delhi, India |
+| 2026-12-25 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-star-polymers-inc-4504258227) | Star polymers inc. | Amritsar, Punjab, India |
 | 2026-12-24 | [Financial Planning and Analysis (FP&A) X9](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-fp-a-x9-at-ntt-data-north-america-4506310562) | NTT DATA North America | Bengaluru, Karnataka, India |
 | 2026-12-24 | [INP006: Financial Analyst](https://www.linkedin.com/jobs/view/inp006-financial-analyst-at-fedex-4506171434) | FedEx | Mumbai Metropolitan Region |
 | 2026-12-24 | [Financial Analyst, International [T500-31764]](https://www.linkedin.com/jobs/view/financial-analyst-international-t500-31764-at-inspire-4506158225) | Inspire | Hyderabad, Telangana, India |

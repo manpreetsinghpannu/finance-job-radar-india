@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T20:47:45.723Z",
+ "generated_at": "2026-12-25T21:04:59.894Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 266,
+   "matching": 267,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -5878,6 +5878,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/accountant-at-star-polymers-inc-4504258227": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
