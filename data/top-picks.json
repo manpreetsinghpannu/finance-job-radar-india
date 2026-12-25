@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T19:45:48.346Z",
+ "generated_at": "2026-12-25T20:47:45.723Z",
  "order": [
   "finance",
   "credit",
@@ -2168,11 +2168,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/team-member-counterparty-risk-at-yes-bank-4479701716": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 5
   },
   "https://southasiacareers.deloitte.com/job/Ahmedabad-Consultant-Oracle-EPBCS-Ahmedabad-Finance-Transformation-Business-Finance/61884244/": {
    "id": "consulting",
