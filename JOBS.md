@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 26 Dec, 07:47** (UK time) · **1120 open roles** at 563 firms · the radar checks every board about once an hour.
+Updated **Sat 26 Dec, 08:46** (UK time) · **1120 open roles** at 563 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 26 Dec, 07:39** · hourly scan · checked 100 boards · **3 new roles**
+**Sat 26 Dec, 08:39** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 3
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-26 | [Cost Accountant (Manufacturing)](https://www.linkedin.com/jobs/view/cost-accountant-manufacturing-at-kazibora-4504299205) | KaziBora | Vadodara, Gujarat, India |
-| 2026-12-26 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-duruper-4503580104) | Duruper | Bengaluru, Karnataka, India |
-| 2026-12-25 | [Accountant - Bangalore (Whitefield)](https://www.linkedin.com/jobs/view/accountant-bangalore-whitefield-at-talent-corner-hr-services-pvt-ltd-4504266666) | Talent Corner HR Services Pvt Ltd | Bengaluru, Karnataka, India |
+Nothing new this time. The last scan that found something was **Sat 26 Dec, 07:39** (3: Finance 3); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -64,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 26 December
+
+<sub>Nothing new at: 08:39</sub>
 
 <details>
 <summary><b>07:39</b> · hourly scan · <b>3 new</b> → Finance 3</summary>
