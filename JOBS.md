@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 26 Dec, 10:46** (UK time) · **1120 open roles** at 564 firms · the radar checks every board about once an hour.
+Updated **Sat 26 Dec, 11:49** (UK time) · **1119 open roles** at 564 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 26 Dec, 10:39** · hourly scan · checked 100 boards · **0 new roles**
+**Sat 26 Dec, 11:44** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 26 Dec, 09:56** (1: Credit 1); open it in the scan log below.
 
@@ -28,7 +28,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) · Risk Resources · Hyderabad, Telangana, India · posted 2026-12-22
 2. [Commercial Lending Management Credit Underwriting - SVP](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Commercial-Lending-Management-Credit-Underwriting---SVP_261015664) · Citi · Mumbai Maharashtra India · posted 2026-12-23
 
-**Equity CV** (66 matching)
+**Equity CV** (65 matching)
 
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-aptita-4505627073) · Aptita · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Equity Research Analyst, MENA Focused](https://mlp.eightfold.ai/careers/job/755960573779) · Millennium · Bangalore, Karnataka, India · posted 2026-12-23
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 26 December
 
-<sub>Nothing new at: 10:39</sub>
+<sub>Nothing new at: 11:44, 10:39</sub>
 
 <details>
 <summary><b>09:56</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -241,20 +241,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 04:40, 03:39, 02:42</sub>
-
-<details>
-<summary><b>01:38</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-25 | [Research Analyst (Broker Price Opinion)](https://www.linkedin.com/jobs/view/research-analyst-broker-price-opinion-at-instant-bpo-4502144611) | INSTANT BPO | Nagercoil, Tamil Nadu, India |
-
-</details>
-
-<sub>Nothing new at: 00:39, 00:00</sub>
+<sub>Nothing new at: 04:40, 03:39, 02:42, 01:38, 00:39, 00:00</sub>
 
 ### Thursday 24 December
 
@@ -1457,11 +1444,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 11:38</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (252)](#credit-cv-252) · [Equity (86)](#equity-cv-86) · [Investment (147)](#investment-ib--pe-cv-147) · [Consulting (44)](#consulting-cv-44) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (252)](#credit-cv-252) · [Equity (85)](#equity-cv-85) · [Investment (147)](#investment-ib--pe-cv-147) · [Consulting (44)](#consulting-cv-44) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
 ### Finance (FP&A) CV: 473
 
@@ -2198,11 +2183,10 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 86
+### Equity CV: 85
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-25 | [Research Analyst (Broker Price Opinion)](https://www.linkedin.com/jobs/view/research-analyst-broker-price-opinion-at-instant-bpo-4502144611) | INSTANT BPO | Nagercoil, Tamil Nadu, India |
 | 2026-12-24 | [Financial Research Analyst - Equity & Valuation (Fresher) J130](https://www.linkedin.com/jobs/view/financial-research-analyst-equity-valuation-fresher-j130-at-jobaaj-com-4504998425) | Jobaaj.com | Pune City, Maharashtra, India |
 | 2026-12-24 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-greystar-4506175319) | Greystar | Bengaluru, Karnataka, India |
 | 2026-12-23 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-aptita-4505627073) | Aptita | Mumbai, Maharashtra, India |
@@ -2626,10 +2610,11 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>207 roles taken off the list because the firm closed the posting</summary>
+<summary>206 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 26 Dec, 11:44 | Research Analyst (Broker Price Opinion) | INSTANT BPO |
 | Sat 26 Dec, 10:40 | Analyst, Portfolio Management US Direct Lending | Ares Management |
 | Sat 26 Dec, 09:58 | Research Associate – The Tony James Centre for Private Equity and Venture Capital | Indian Institute of Management Bangalore |
 | Sat 26 Dec, 06:43 | Quant Trader | Super Trading App |
@@ -2835,7 +2820,5 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | Sat 19 Dec, 14:55 | Finance Analyst, Associate | Qualcomm |
 | Sat 19 Dec, 12:02 | Financial Analyst | Xander Continental LLP |
 | Sat 19 Dec, 12:02 | Credit Analyst | Peoplemint Consultants |
-| Sat 19 Dec, 11:40 | Accountant | Achchhe Padosi |
-| Sat 19 Dec, 11:39 | Credit Executive | Shivaya Capital Private Limited |
 
 </details>
