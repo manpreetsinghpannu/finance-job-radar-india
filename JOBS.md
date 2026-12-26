@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 26 Dec, 05:47** (UK time) · **1119 open roles** at 563 firms · the radar checks every board about once an hour.
+Updated **Sat 26 Dec, 06:47** (UK time) · **1117 open roles** at 561 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 26 Dec, 05:40** · hourly scan · checked 100 boards · **1 new role**
+**Sat 26 Dec, 06:40** · hourly scan · checked 100 boards · **0 new roles**
 
-### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-26 | [Associate - Business Valuation](https://www.linkedin.com/jobs/view/associate-business-valuation-at-whitecrown-consulting-4505272540) | WhiteCrown Consulting | Gurugram, Haryana, India |
+Nothing new this time. The last scan that found something was **Sat 26 Dec, 05:40** (1: Investment 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -63,6 +59,8 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 26 December
 
+<sub>Nothing new at: 06:40</sub>
+
 <details>
 <summary><b>05:40</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
 
@@ -105,16 +103,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>18:39</b> · hourly scan · <b>1 new</b> → Other 1</summary>
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-25 | [Quant Trader](https://www.linkedin.com/jobs/view/quant-trader-at-super-trading-app-4505258067) | Super Trading App | Chandigarh, India |
-
-</details>
+<sub>Nothing new at: 18:39</sub>
 
 <details>
 <summary><b>17:58</b> · hourly scan · <b>2 new</b> → Investment 2</summary>
@@ -1475,25 +1464,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 06:41, 06:13</sub>
-
-<details>
-<summary><b>05:51</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-19 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-rishihood-university-4504326121) | Rishihood University | Sonipat, Haryana, India |
-| 2026-12-19 | [Banking & Treasury Operations](https://www.linkedin.com/jobs/view/banking-treasury-operations-at-adani-enterprises-limited-4503345243) | Adani Enterprises Limited | Ahmedabad, Gujarat, India |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (469)](#finance-fpa-cv-469) · [Credit (252)](#credit-cv-252) · [Equity (87)](#equity-cv-87) · [Investment (148)](#investment-ib--pe-cv-148) · [Consulting (44)](#consulting-cv-44) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (47)](#other-fits-no-cv-closely-may-still-be-worth-a-look-47)
+Everything matched so far, newest first within each CV: [Finance (469)](#finance-fpa-cv-469) · [Credit (252)](#credit-cv-252) · [Equity (86)](#equity-cv-86) · [Investment (148)](#investment-ib--pe-cv-148) · [Consulting (44)](#consulting-cv-44) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
 ### Finance (FP&A) CV: 469
 
@@ -2226,7 +2199,7 @@ Everything matched so far, newest first within each CV: [Finance (469)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 87
+### Equity CV: 86
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2293,7 +2266,6 @@ Everything matched so far, newest first within each CV: [Finance (469)](#finance
 | 2026-11-26 | [Equity Research Analyst - Global Research Center, Mumbai](https://www.linkedin.com/jobs/view/equity-research-analyst-global-research-center-mumbai-at-jpmorganchase-4487297697) | JPMorganChase | Mumbai, Maharashtra, India |
 | 2026-11-26 | [Multi Assets Index Quant Research Analyst](https://www.linkedin.com/jobs/view/multi-assets-index-quant-research-analyst-at-msci-inc-4493802851) | MSCI Inc. | Mumbai Metropolitan Region |
 | 2026-11-26 | [Associate - Equity Research - Avendus Spark](https://www.linkedin.com/jobs/view/associate-equity-research-avendus-spark-at-avendus-4495289495) | Avendus | Chennai, Tamil Nadu, India |
-| 2026-11-25 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4494917402) | Kenvi Capital | Indore, Madhya Pradesh, India |
 | 2026-11-25 | [Research Analyst - Mining Sector](https://www.linkedin.com/jobs/view/research-analyst-mining-sector-at-ubs-4486361833) | UBS | Hyderabad, Telangana, India |
 | 2026-11-24 | [Equity Research Analyst - BFSI](https://www.linkedin.com/jobs/view/equity-research-analyst-bfsi-at-anand-rathi-share-and-stock-brokers-ltd-4492664949) | Anand Rathi Share and Stock Brokers Ltd | Mumbai, Maharashtra, India |
 | 2026-11-24 | [Research Analyst (Equities)](https://www.linkedin.com/jobs/view/research-analyst-equities-at-imc-trading-4423926245) | IMC Trading | Mumbai Metropolitan Region |
@@ -2602,11 +2574,10 @@ Everything matched so far, newest first within each CV: [Finance (469)](#finance
 | 2026-11-09 | [Operations Team Member_Capital Market Operation-Fund Accounting_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/274517) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | — | [Associate, Fund Accounting (Public Credit)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Senior-Associate--Fund-Accounting--Public-Credit-_R8303) | Ares Management | Mumbai, India |
 
-### Other (fits no CV closely, may still be worth a look): 47
+### Other (fits no CV closely, may still be worth a look): 46
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-25 | [Quant Trader](https://www.linkedin.com/jobs/view/quant-trader-at-super-trading-app-4505258067) | Super Trading App | Chandigarh, India |
 | 2026-12-24 | [Quantitative Researcher](https://www.linkedin.com/jobs/view/quantitative-researcher-at-worldquant-4506123408) | WorldQuant | Mumbai, Maharashtra, India |
 | 2026-12-24 | [Crypto Trading Analyst](https://www.linkedin.com/jobs/view/crypto-trading-analyst-at-mudrex-4504997004) | Mudrex | Bengaluru, Karnataka, India |
 | 2026-12-23 | [Rates/FX Valuations Control](https://www.linkedin.com/jobs/view/rates-fx-valuations-control-at-ubs-4504683146) | UBS | Mumbai, Maharashtra, India |
@@ -2657,10 +2628,12 @@ Everything matched so far, newest first within each CV: [Finance (469)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>211 roles taken off the list because the firm closed the posting</summary>
+<summary>212 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 26 Dec, 06:43 | Quant Trader | Super Trading App |
+| Sat 26 Dec, 06:41 | Equity Research Analyst | Kenvi Capital |
 | Sat 26 Dec, 05:45 | Market Risk Analyst | ANZ |
 | Sat 26 Dec, 05:44 | Treasury Analyst | Aptean India |
 | Sat 26 Dec, 03:43 | Junior Financial Analyst | Asia Pacific Inc. |
@@ -2871,6 +2844,5 @@ Everything matched so far, newest first within each CV: [Finance (469)](#finance
 | Sat 19 Dec, 07:42 | Energy Portfolio Management | Manikaran Power Limited |
 | Sat 19 Dec, 07:42 | 1st Line Ops Risk Analyst | FNZ |
 | Sat 19 Dec, 07:41 | Investment Banking Associate | Leading Investment Banking |
-| Sat 19 Dec, 06:22 | Business Finance Analyst | People at Turno |
 
 </details>

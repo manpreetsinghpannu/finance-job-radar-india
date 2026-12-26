@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T05:47:01.340Z",
+ "generated_at": "2026-12-26T06:47:03.462Z",
  "order": [
   "finance",
   "credit",
@@ -1963,11 +1963,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/equity-research-analyst-4494917402": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 24
   },
   "https://www.linkedin.com/jobs/view/treasury-analyst-at-dassault-syst%C3%A8mes-4487033349": {
    "id": "finance",
@@ -5818,11 +5813,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/quant-trader-at-super-trading-app-4505258067": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/bpa-reporting-accountant-at-m-g-india-4484660415": {
    "id": "finance",
