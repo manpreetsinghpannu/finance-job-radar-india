@@ -2282,5 +2282,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/assistant-accountant-finance-at-pledge-realty-4505270147 | Pledge Realty | Assistant Accountant (Finance) | Lucknow, Uttar Pradesh, India | posted: 2026-12-25 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-star-polymers-inc-4504258227 | Star polymers inc. | Accountant | Amritsar, Punjab, India | posted: 2026-12-25 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/associate-business-valuation-at-whitecrown-consulting-4505272540 | WhiteCrown Consulting | Associate - Business Valuation | Gurugram, Haryana, India | posted: 2026-12-26 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/cost-accountant-manufacturing-at-kazibora-4504299205 | KaziBora | Cost Accountant (Manufacturing) | Vadodara, Gujarat, India | posted: 2026-12-26 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/chartered-accountant-at-duruper-4503580104 | Duruper | Chartered Accountant | Bengaluru, Karnataka, India | posted: 2026-12-26 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-bangalore-whitefield-at-talent-corner-hr-services-pvt-ltd-4504266666 | Talent Corner HR Services Pvt Ltd | Accountant - Bangalore (Whitefield) | Bengaluru, Karnataka, India | posted: 2026-12-25 | note: via LinkedIn
 
 ## Processed

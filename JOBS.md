@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 26 Dec, 06:47** (UK time) · **1117 open roles** at 561 firms · the radar checks every board about once an hour.
+Updated **Sat 26 Dec, 07:47** (UK time) · **1120 open roles** at 563 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,21 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 26 Dec, 06:40** · hourly scan · checked 100 boards · **0 new roles**
+**Sat 26 Dec, 07:39** · hourly scan · checked 100 boards · **3 new roles**
 
-Nothing new this time. The last scan that found something was **Sat 26 Dec, 05:40** (1: Investment 1); open it in the scan log below.
+### Finance (FP&A) CV: 3
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-26 | [Cost Accountant (Manufacturing)](https://www.linkedin.com/jobs/view/cost-accountant-manufacturing-at-kazibora-4504299205) | KaziBora | Vadodara, Gujarat, India |
+| 2026-12-26 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-duruper-4503580104) | Duruper | Bengaluru, Karnataka, India |
+| 2026-12-25 | [Accountant - Bangalore (Whitefield)](https://www.linkedin.com/jobs/view/accountant-bangalore-whitefield-at-talent-corner-hr-services-pvt-ltd-4504266666) | Talent Corner HR Services Pvt Ltd | Bengaluru, Karnataka, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (256 matching)
+**Finance (FP&A) CV** (259 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Financial Planning Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696) · EduRun Group · Noida, Uttar Pradesh, India · posted 2026-12-22
@@ -58,6 +64,19 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 26 December
+
+<details>
+<summary><b>07:39</b> · hourly scan · <b>3 new</b> → Finance 3</summary>
+
+#### Finance (FP&A) CV: 3
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-26 | [Cost Accountant (Manufacturing)](https://www.linkedin.com/jobs/view/cost-accountant-manufacturing-at-kazibora-4504299205) | KaziBora | Vadodara, Gujarat, India |
+| 2026-12-26 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-duruper-4503580104) | Duruper | Bengaluru, Karnataka, India |
+| 2026-12-25 | [Accountant - Bangalore (Whitefield)](https://www.linkedin.com/jobs/view/accountant-bangalore-whitefield-at-talent-corner-hr-services-pvt-ltd-4504266666) | Talent Corner HR Services Pvt Ltd | Bengaluru, Karnataka, India |
+
+</details>
 
 <sub>Nothing new at: 06:40</sub>
 
@@ -1439,39 +1458,16 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 09:39, 08:53</sub>
 
-<details>
-<summary><b>07:40</b> · hourly scan · <b>5 new</b> → Finance 2 · Credit 2 · Consulting 1</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-18 | [Financial Controller - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210703311) | JPMorgan Chase | Mumbai, Maharashtra, India |
-| 2026-12-19 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-panache-financial-advisory-pvt-ltd-4503317792) | Panache Financial Advisory Pvt Ltd | New Delhi, Delhi, India |
-
-#### Credit CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-17 | [Credit Documentation Specialist - Analyst/Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210817778) | JPMorgan Chase | Mumbai, Maharashtra, India |
-| 2026-12-17 | [Credit Support Specialist](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210814703) | JPMorgan Chase | Bengaluru, Karnataka, India |
-
-#### Consulting CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| — | [Consultant / Strategic Portfolio Management / Bengaluru / ServiceNow](https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-Strategic-Portfolio-Management-Bengaluru-ServiceNow/62505644/) | Deloitte India | Bengaluru |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (469)](#finance-fpa-cv-469) · [Credit (252)](#credit-cv-252) · [Equity (86)](#equity-cv-86) · [Investment (148)](#investment-ib--pe-cv-148) · [Consulting (44)](#consulting-cv-44) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (472)](#finance-fpa-cv-472) · [Credit (252)](#credit-cv-252) · [Equity (86)](#equity-cv-86) · [Investment (148)](#investment-ib--pe-cv-148) · [Consulting (44)](#consulting-cv-44) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 469
+### Finance (FP&A) CV: 472
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-26 | [Cost Accountant (Manufacturing)](https://www.linkedin.com/jobs/view/cost-accountant-manufacturing-at-kazibora-4504299205) | KaziBora | Vadodara, Gujarat, India |
+| 2026-12-26 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-duruper-4503580104) | Duruper | Bengaluru, Karnataka, India |
 | 2026-12-25 | [Junior FP&A Analyst: Gems & Jewellery](https://www.linkedin.com/jobs/view/junior-fp-a-analyst-gems-jewellery-at-aura-jewels-private-limited-4504253709) | Aura Jewels Private Limited | Mumbai, Maharashtra, India |
 | 2026-12-25 | [Procurement Finance Analyst](https://www.linkedin.com/jobs/view/procurement-finance-analyst-at-the-magnum-ice-cream-company-4506337372) | The Magnum Ice Cream Company | Pune/Pimpri-Chinchwad Area |
 | 2026-12-25 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-beta-4504255743) | BETA | Tiruvallur, Tamil Nadu, India |
@@ -1481,6 +1477,7 @@ Everything matched so far, newest first within each CV: [Finance (469)](#finance
 | — | [Officer- Financial Planning and Analysis - C11](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Officer--Financial-Planning-and-Analysis---C11_25839729) | Citi | Mumbai Maharashtra India |
 | 2026-12-25 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-the-nature-conservancy-4497147078) | The Nature Conservancy | New Delhi, Delhi, India |
 | 2026-12-25 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-star-polymers-inc-4504258227) | Star polymers inc. | Amritsar, Punjab, India |
+| 2026-12-25 | [Accountant - Bangalore (Whitefield)](https://www.linkedin.com/jobs/view/accountant-bangalore-whitefield-at-talent-corner-hr-services-pvt-ltd-4504266666) | Talent Corner HR Services Pvt Ltd | Bengaluru, Karnataka, India |
 | 2026-12-24 | [Financial Planning and Analysis (FP&A) X9](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-fp-a-x9-at-ntt-data-north-america-4506310562) | NTT DATA North America | Bengaluru, Karnataka, India |
 | 2026-12-24 | [INP006: Financial Analyst](https://www.linkedin.com/jobs/view/inp006-financial-analyst-at-fedex-4506171434) | FedEx | Mumbai Metropolitan Region |
 | 2026-12-24 | [Financial Analyst, International [T500-31764]](https://www.linkedin.com/jobs/view/financial-analyst-international-t500-31764-at-inspire-4506158225) | Inspire | Hyderabad, Telangana, India |
@@ -2628,7 +2625,7 @@ Everything matched so far, newest first within each CV: [Finance (469)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>212 roles taken off the list because the firm closed the posting</summary>
+<summary>208 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2840,9 +2837,5 @@ Everything matched so far, newest first within each CV: [Finance (469)](#finance
 | Sat 19 Dec, 10:44 | Model Risk (ECL) | IDFC FIRST Bank |
 | Sat 19 Dec, 10:43 | Analyst Macro Product Control | Barclays |
 | Sat 19 Dec, 09:42 | Chartered Accountant | ProHreach Hiring Solution |
-| Sat 19 Dec, 07:43 | FP&A & Financial Modelling Analyst – Group Finance | HuntingCube |
-| Sat 19 Dec, 07:42 | Energy Portfolio Management | Manikaran Power Limited |
-| Sat 19 Dec, 07:42 | 1st Line Ops Risk Analyst | FNZ |
-| Sat 19 Dec, 07:41 | Investment Banking Associate | Leading Investment Banking |
 
 </details>
