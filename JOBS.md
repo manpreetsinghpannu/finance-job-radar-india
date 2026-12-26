@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 26 Dec, 16:17** (UK time) · **1117 open roles** at 562 firms · the radar checks every board about once an hour.
+Updated **Sat 26 Dec, 16:34** (UK time) · **1117 open roles** at 562 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 26 Dec, 16:09** · hourly scan · checked 100 boards · **1 new role**
+**Sat 26 Dec, 16:27** · hourly scan · checked 100 boards · **1 new role**
 
 ### Other (fits no CV closely, may still be worth a look): 1
 
@@ -64,7 +64,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Saturday 26 December
 
 <details>
-<summary><b>16:09</b> · hourly scan · <b>1 new</b> → Other 1</summary>
+<summary><b>16:27</b> · hourly scan · <b>1 new</b> → Other 1</summary>
 
 #### Other (fits no CV closely, may still be worth a look): 1
 
@@ -2605,9 +2605,9 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sat 26 Dec, 16:12 | Analyst – Fund Accounting | BNP Paribas |
-| Sat 26 Dec, 16:12 | Fund Accountant - CA Fresher Chennai | CSC |
-| Sat 26 Dec, 16:11 | Analyst - Quant Analytics - Analytics Centre of Excellence | JPMorganChase |
+| Sat 26 Dec, 16:30 | Analyst – Fund Accounting | BNP Paribas |
+| Sat 26 Dec, 16:30 | Fund Accountant - CA Fresher Chennai | CSC |
+| Sat 26 Dec, 16:30 | Analyst - Quant Analytics - Analytics Centre of Excellence | JPMorganChase |
 | Sat 26 Dec, 14:43 | Investment Banking Analyst | Pesh Group |
 | Sat 26 Dec, 14:41 | Chartered Accountant | U B G & Company |
 | Sat 26 Dec, 13:41 | Annual Reviews - FIG (Credit Analysis) | Evalueserve |
