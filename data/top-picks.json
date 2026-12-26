@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T01:59:43.643Z",
+ "generated_at": "2026-12-26T02:46:33.333Z",
  "order": [
   "finance",
   "credit",
@@ -1559,11 +1559,6 @@
    "cv": "Credit CV",
    "score": 2
   },
-  "https://www.linkedin.com/jobs/view/am-financial-planning-analysis-at-tata-communications-4467841401": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/fp-a-analyst-a-d-mcs-ufmr-d-at-cytiva-4475223621": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -1708,11 +1703,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/credit-analyst-at-ayvens-4492379993": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/mgr-fund-accounting-at-northern-trust-4492604082": {
    "id": "fund",
