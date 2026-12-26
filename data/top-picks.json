@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T10:01:53.869Z",
+ "generated_at": "2026-12-26T10:46:39.665Z",
  "order": [
   "finance",
   "credit",
@@ -1813,11 +1813,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 16
-  },
-  "https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Analyst--Portfolio-Management-US-Direct-Lending_R8809": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 15
   },
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811696": {
    "id": "finance",
