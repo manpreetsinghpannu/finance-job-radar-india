@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 26 Dec, 17:46** (UK time) · **1116 open roles** at 561 firms · the radar checks every board about once an hour.
+Updated **Sat 26 Dec, 18:47** (UK time) · **1115 open roles** at 560 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 26 Dec, 17:39** · hourly scan · checked 100 boards · **0 new roles**
+**Sat 26 Dec, 18:39** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 26 Dec, 16:42** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 26 December
 
-<sub>Nothing new at: 17:39</sub>
+<sub>Nothing new at: 18:39, 17:39</sub>
 
 <details>
 <summary><b>16:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1429,11 +1429,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 19:40, 18:57, 18:39</sub>
+<sub>Nothing new at: 19:40, 18:57</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (251)](#credit-cv-251) · [Equity (86)](#equity-cv-86) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (44)](#consulting-cv-44) · [Real Estate (24)](#real-estate-cv-24) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (251)](#credit-cv-251) · [Equity (85)](#equity-cv-85) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (44)](#consulting-cv-44) · [Real Estate (24)](#real-estate-cv-24) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
 ### Finance (FP&A) CV: 473
 
@@ -2169,7 +2169,7 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 86
+### Equity CV: 85
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2235,7 +2235,6 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-11-30 | [Equity Research Contributor](https://www.linkedin.com/jobs/view/equity-research-contributor-at-shree-sharda-group-4495905446) | Shree Sharda Group | New Delhi, Delhi, India |
 | 2026-11-26 | [Equity Research Analyst - Global Research Center, Mumbai](https://www.linkedin.com/jobs/view/equity-research-analyst-global-research-center-mumbai-at-jpmorganchase-4487297697) | JPMorganChase | Mumbai, Maharashtra, India |
 | 2026-11-26 | [Multi Assets Index Quant Research Analyst](https://www.linkedin.com/jobs/view/multi-assets-index-quant-research-analyst-at-msci-inc-4493802851) | MSCI Inc. | Mumbai Metropolitan Region |
-| 2026-11-26 | [Associate - Equity Research - Avendus Spark](https://www.linkedin.com/jobs/view/associate-equity-research-avendus-spark-at-avendus-4495289495) | Avendus | Chennai, Tamil Nadu, India |
 | 2026-11-25 | [Research Analyst - Mining Sector](https://www.linkedin.com/jobs/view/research-analyst-mining-sector-at-ubs-4486361833) | UBS | Hyderabad, Telangana, India |
 | 2026-11-24 | [Equity Research Analyst - BFSI](https://www.linkedin.com/jobs/view/equity-research-analyst-bfsi-at-anand-rathi-share-and-stock-brokers-ltd-4492664949) | Anand Rathi Share and Stock Brokers Ltd | Mumbai, Maharashtra, India |
 | 2026-11-24 | [Research Analyst (Equities)](https://www.linkedin.com/jobs/view/research-analyst-equities-at-imc-trading-4423926245) | IMC Trading | Mumbai Metropolitan Region |
@@ -2598,6 +2597,7 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 26 Dec, 18:41 | Associate - Equity Research - Avendus Spark | Avendus |
 | Sat 26 Dec, 17:40 | Credit Analyst | DBG ventures |
 | Sat 26 Dec, 17:39 | Assistant Accountant-Australian Accounting-Surat | Auzin Advisory Private Limited |
 | Sat 26 Dec, 16:30 | Analyst – Fund Accounting | BNP Paribas |
@@ -2800,6 +2800,5 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | Sat 19 Dec, 22:56 | Investment Analyst | India's Future Investors - Money Entertainment Reality Show |
 | Sat 19 Dec, 20:42 | Credit Analyst - Noida // GyanDhan | GyanDhan |
 | Sat 19 Dec, 19:00 | FP&A Analyst – Forecasting & Budgeting | Greif |
-| Sat 19 Dec, 18:41 | Project Finance Analyst | Horizon Renewable Power Pvt. Ltd. |
 
 </details>
