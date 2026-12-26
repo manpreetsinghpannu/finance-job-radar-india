@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T12:44:55.946Z",
+ "generated_at": "2026-12-26T13:45:56.756Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 121,
+   "matching": 122,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -2063,11 +2063,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/annual-reviews-fig-credit-analysis-at-evalueserve-4493811819": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/financial-planning-and-analyst-at-johnson-matthey-4483451025": {
    "id": "finance",
@@ -5848,6 +5843,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/business-development-associate-debt-syndication-j134-at-jobaaj-com-4505294300": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 9
   }
  }
 }

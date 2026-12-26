@@ -2288,5 +2288,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/accountant-4505280648 | jivi overseas accounting pvt ltd company | Accountant | Ajmer, Rajasthan, India | posted: 2026-12-26 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-operations-at-barota-finance-limited-4505273843 | Barota Finance Limited | Credit Operations | Ajmer, Rajasthan, India | posted: 2026-12-26 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/internal-chartered-accountant-4505283480 | SSD Agencies | Internal - Chartered Accountant | Bhopal, Madhya Pradesh, India | posted: 2026-12-26 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/business-development-associate-debt-syndication-j134-at-jobaaj-com-4505294300 | Jobaaj.com | Business Development Associate - Debt Syndication J134 | Vadodara, Gujarat, India | posted: 2026-12-26 | note: via LinkedIn
 
 ## Processed
