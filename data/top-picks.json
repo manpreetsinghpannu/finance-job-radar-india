@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T04:47:32.019Z",
+ "generated_at": "2026-12-26T05:47:01.340Z",
  "order": [
   "finance",
   "credit",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 83,
+   "matching": 84,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -187,7 +187,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 27,
+   "matching": 28,
    "picks": [
     {
      "title": "Real Estate Portfolio Analyst",
@@ -1219,11 +1219,6 @@
    "cv": "Credit CV",
    "score": 5
   },
-  "https://www.linkedin.com/jobs/view/treasury-analyst-at-aptean-india-4491855342": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
-  },
   "https://www.linkedin.com/jobs/view/financial-analyst-lease-enablement-at-hp-4492072091": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2053,11 +2048,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/market-risk-analyst-at-anz-4495296085": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/fund-accountant-ca-fresher-chennai-at-csc-4493812488": {
    "id": "fund",
@@ -5848,6 +5838,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/associate-business-valuation-at-whitecrown-consulting-4505272540": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 15
   }
  }
 }

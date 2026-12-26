@@ -2281,5 +2281,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/bpa-reporting-accountant-at-m-g-india-4484660415 | M&G India | BPA Reporting Accountant | Mumbai, Maharashtra, India | posted: 2026-12-25 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-accountant-finance-at-pledge-realty-4505270147 | Pledge Realty | Assistant Accountant (Finance) | Lucknow, Uttar Pradesh, India | posted: 2026-12-25 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-star-polymers-inc-4504258227 | Star polymers inc. | Accountant | Amritsar, Punjab, India | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-business-valuation-at-whitecrown-consulting-4505272540 | WhiteCrown Consulting | Associate - Business Valuation | Gurugram, Haryana, India | posted: 2026-12-26 | note: via LinkedIn
 
 ## Processed
