@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 26 Dec, 03:47** (UK time) · **1120 open roles** at 563 firms · the radar checks every board about once an hour.
+Updated **Sat 26 Dec, 04:47** (UK time) · **1120 open roles** at 563 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 26 Dec, 03:39** · hourly scan · checked 100 boards · **0 new roles**
+**Sat 26 Dec, 04:39** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 25 Dec, 20:57** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 26 December
 
-<sub>Nothing new at: 03:39, 02:59, 02:38, 01:53, 00:41</sub>
+<sub>Nothing new at: 04:39, 03:39, 02:59, 02:38, 01:53, 00:41</sub>
 
 ### Friday 25 December
 
@@ -1476,17 +1476,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>04:39</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-19 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-4503320772) | uttkarsh micro finance bank | Basti, Uttar Pradesh, India |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (470)](#finance-fpa-cv-470) · [Credit (253)](#credit-cv-253) · [Equity (87)](#equity-cv-87) · [Investment (147)](#investment-ib--pe-cv-147) · [Consulting (44)](#consulting-cv-44) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (47)](#other-fits-no-cv-closely-may-still-be-worth-a-look-47)
@@ -2654,7 +2643,7 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>210 roles taken off the list because the firm closed the posting</summary>
+<summary>209 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2867,6 +2856,5 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 | Sat 19 Dec, 07:42 | 1st Line Ops Risk Analyst | FNZ |
 | Sat 19 Dec, 07:41 | Investment Banking Associate | Leading Investment Banking |
 | Sat 19 Dec, 06:22 | Business Finance Analyst | People at Turno |
-| Sat 19 Dec, 04:43 | Reporting Specialist - IB Credit and Market Risk Portfolio Analytics | UBS |
 
 </details>
