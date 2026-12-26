@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 26 Dec, 09:47** (UK time) · **1122 open roles** at 565 firms · the radar checks every board about once an hour.
+Updated **Sat 26 Dec, 10:01** (UK time) · **1121 open roles** at 564 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 26 Dec, 09:40** · hourly scan · checked 100 boards · **1 new role**
+**Sat 26 Dec, 09:56** · hourly scan · checked 100 boards · **1 new role**
 
 ### Credit CV: 1
 
@@ -64,7 +64,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Saturday 26 December
 
 <details>
-<summary><b>09:40</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
+<summary><b>09:56</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
 
 #### Credit CV: 1
 
@@ -1480,7 +1480,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (253)](#credit-cv-253) · [Equity (86)](#equity-cv-86) · [Investment (148)](#investment-ib--pe-cv-148) · [Consulting (44)](#consulting-cv-44) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (253)](#credit-cv-253) · [Equity (86)](#equity-cv-86) · [Investment (147)](#investment-ib--pe-cv-147) · [Consulting (44)](#consulting-cv-44) · [Real Estate (24)](#real-estate-cv-24) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
 ### Finance (FP&A) CV: 473
 
@@ -2309,7 +2309,7 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 148
+### Investment (IB / PE) CV: 147
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2413,7 +2413,6 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-11-27 | [Capital Markets Services Specialist](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Operations-Specialist_AIOC-S01660005-1) | Accenture | Bengaluru |
 | 2026-11-26 | [Investment Banking Analyst](https://www.linkedin.com/jobs/view/investment-banking-analyst-at-pesh-group-4493484617) | Pesh Group | Pune Division, Maharashtra, India |
 | 2026-11-26 | [Valuation Controller-Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811553) | JPMorgan Chase | Bengaluru, Karnataka, India |
-| 2026-11-26 | [Research Associate – The Tony James Centre for Private Equity and Venture Capital](https://www.linkedin.com/jobs/view/research-associate-%E2%80%93-the-tony-james-centre-for-private-equity-and-venture-capital-at-indian-institute-of-management-bangalore-4495013228) | Indian Institute of Management Bangalore | Bengaluru, Karnataka, India |
 | 2026-11-26 | [Analyst, Restructuring India](https://www.linkedin.com/jobs/view/analyst-restructuring-india-at-kroll-4459572680) | Kroll | New Delhi, Delhi, India |
 | 2026-11-25 | [Specialist - M&A and Strategic Finance](https://www.linkedin.com/jobs/view/specialist-m-a-and-strategic-finance-at-darwinbox-4486889409) | Darwinbox | Hyderabad, Telangana, India |
 | 2026-11-24 | [UK-M&A- Annual Report & Accounts-Experienced Associate](https://www.linkedin.com/jobs/view/uk-m-a-annual-report-accounts-experienced-associate-at-pwc-acceleration-center-india-4492697669) | PwC Acceleration Center India | Kolkata, West Bengal, India |
@@ -2651,6 +2650,7 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 26 Dec, 09:58 | Research Associate – The Tony James Centre for Private Equity and Venture Capital | Indian Institute of Management Bangalore |
 | Sat 26 Dec, 06:43 | Quant Trader | Super Trading App |
 | Sat 26 Dec, 06:41 | Equity Research Analyst | Kenvi Capital |
 | Sat 26 Dec, 05:45 | Market Risk Analyst | ANZ |

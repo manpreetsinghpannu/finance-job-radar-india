@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T09:47:10.048Z",
+ "generated_at": "2026-12-26T10:01:53.869Z",
  "order": [
   "finance",
   "credit",
@@ -2173,11 +2173,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/research-associate-%E2%80%93-the-tony-james-centre-for-private-equity-and-venture-capital-at-indian-institute-of-management-bangalore-4495013228": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 11
   },
   "https://southasiacareers.deloitte.com/job/Ahmedabad-Consultant-Oracle-ARCS-Ahmedabad-Finance-Transformation-Business-Finance/61096144/": {
    "id": "consulting",
