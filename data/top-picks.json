@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T02:46:33.333Z",
+ "generated_at": "2026-12-26T03:06:34.072Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 121,
+   "matching": 120,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -4448,11 +4448,6 @@
    "id": "real_estate",
    "cv": "Real Estate CV",
    "score": 6
-  },
-  "https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer----MUMBAI_261016373": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/business-finance-analyst-ca-mba-at-corenza-4503046812": {
    "id": "finance",
