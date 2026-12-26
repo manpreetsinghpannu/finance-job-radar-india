@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T09:14:54.379Z",
+ "generated_at": "2026-12-26T09:47:10.048Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 120,
+   "matching": 121,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -5852,6 +5852,11 @@
   "https://www.linkedin.com/jobs/view/accountant-4505280648": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/credit-operations-at-barota-finance-limited-4505273843": {
+   "id": "credit",
+   "cv": "Credit CV",
    "score": 8
   }
  }
