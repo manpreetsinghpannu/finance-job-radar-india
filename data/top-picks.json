@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T03:06:34.072Z",
+ "generated_at": "2026-12-26T03:47:32.471Z",
  "order": [
   "finance",
   "credit",
@@ -2018,11 +2018,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": -2
-  },
-  "https://www.linkedin.com/jobs/view/junior-financial-analyst-at-asia-pacific-inc-4493458973": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/investment-banking-analyst-at-pesh-group-4493484617": {
    "id": "investment",
