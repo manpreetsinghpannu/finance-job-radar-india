@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T15:47:14.991Z",
+ "generated_at": "2026-12-26T16:17:56.826Z",
  "order": [
   "finance",
   "credit",
@@ -2034,16 +2034,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/fund-accountant-ca-fresher-chennai-at-csc-4493812488": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/analyst-%E2%80%93-fund-accounting-at-bnp-paribas-4495290007": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 15
-  },
   "https://www.linkedin.com/jobs/view/officer-3-financial-reporting-at-iq-eq-4495272843": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2163,11 +2153,6 @@
    "id": "consulting",
    "cv": "Consulting CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/analyst-quant-analytics-analytics-centre-of-excellence-at-jpmorganchase-4495568972": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/fp-a-at-done-4495072620": {
    "id": "finance",
@@ -5843,6 +5828,11 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/quantitative-researcher-at-millennium-4471351400": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
