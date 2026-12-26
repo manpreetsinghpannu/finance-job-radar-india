@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 26 Dec, 20:38** (UK time) · **1115 open roles** at 560 firms · the radar checks every board about once an hour.
+Updated **Sat 26 Dec, 20:53** (UK time) · **1115 open roles** at 560 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 26 Dec, 20:31** · hourly scan · checked 100 boards · **0 new roles**
+**Sat 26 Dec, 20:46** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 26 Dec, 16:42** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 26 December
 
-<sub>Nothing new at: 20:31, 19:40, 18:39, 17:39</sub>
+<sub>Nothing new at: 20:46, 19:40, 18:39, 17:39</sub>
 
 <details>
 <summary><b>16:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1416,7 +1416,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 19 December
 
-<sub>Nothing new at: 23:57, 23:39, 22:53, 21:38, 20:40</sub>
+<sub>Nothing new at: 23:57, 23:39, 22:53, 21:38</sub>
 
 ## All open roles by CV
 
@@ -2580,7 +2580,7 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>202 roles taken off the list because the firm closed the posting</summary>
+<summary>201 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2785,6 +2785,5 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | Sat 19 Dec, 23:39 | Capital Markets Operations Analyst | Accenture |
 | Sat 19 Dec, 23:39 | Credit Analyst 1 - C10 | Citi |
 | Sat 19 Dec, 22:56 | Investment Analyst | India's Future Investors - Money Entertainment Reality Show |
-| Sat 19 Dec, 20:42 | Credit Analyst - Noida // GyanDhan | GyanDhan |
 
 </details>
