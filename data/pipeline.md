@@ -2296,5 +2296,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092 | Jobaaj.com | Financial Analyst (FP&A) J150 | Bengaluru, Karnataka, India | posted: 2026-12-27 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/aif-fund-accountant-j138-at-jobaaj-com-4505517739 | Jobaaj.com | AIF Fund Accountant J138 | Mumbai, Maharashtra, India | posted: 2026-12-27 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-associate-at-theunbound-4504746208 | TheUnbound | Finance Associate | Delhi, India | posted: 2026-12-27 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/project-accountant-at-larsen-toubro-4498956664 | Larsen & Toubro | project accountant | Ahmedabad, Gujarat, India | posted: 2026-12-27 | note: via LinkedIn
 
 ## Processed

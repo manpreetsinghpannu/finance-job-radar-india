@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T17:44:20.758Z",
+ "generated_at": "2026-12-27T18:44:43.770Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 257,
+   "matching": 258,
    "picks": [
     {
      "title": "Financial Analyst (FP&A) J150",
@@ -5759,6 +5759,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/project-accountant-at-larsen-toubro-4498956664": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
