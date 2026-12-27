@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 27 Dec, 07:14** (UK time) · **1108 open roles** at 557 firms · the radar checks every board about once an hour.
+Updated **Sun 27 Dec, 07:44** (UK time) · **1108 open roles** at 557 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 27 Dec, 07:07** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 27 Dec, 07:38** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 26 Dec, 16:42** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 27 December
 
-<sub>Nothing new at: 07:07, 06:51, 05:39, 04:38, 03:38, 02:38, 01:39, 00:54, 00:10</sub>
+<sub>Nothing new at: 07:38, 07:07, 06:51, 05:39, 04:38, 03:38, 02:38, 01:39, 00:54, 00:10</sub>
 
 ### Saturday 26 December
 
@@ -1403,19 +1403,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 11:40, 10:58, 09:42, 08:38</sub>
 
-<details>
-<summary><b>07:40</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-20 | [Equity Research Associate](https://www.linkedin.com/jobs/view/equity-research-associate-at-systematix-group-4504506145) | Systematix Group | Mumbai, Maharashtra, India |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (470)](#finance-fpa-cv-470) · [Credit (248)](#credit-cv-248) · [Equity (85)](#equity-cv-85) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (43)](#consulting-cv-43) · [Real Estate (24)](#real-estate-cv-24) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
@@ -2571,7 +2558,7 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>201 roles taken off the list because the firm closed the posting</summary>
+<summary>200 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2775,6 +2762,5 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 | Sun 20 Dec, 09:45 | Credit Documentation Specialist - Analyst | JPMorgan Chase |
 | Sun 20 Dec, 09:43 | Financial Analyst II | Hewlett Packard Enterprise |
 | Sun 20 Dec, 08:41 | Capital Markets Services Specialist | Accenture in India |
-| Sun 20 Dec, 07:40 | Analyst - Credit & Account Management (Oceania) | MUFG |
 
 </details>
