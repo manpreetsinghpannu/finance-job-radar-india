@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 27 Dec, 00:46** (UK time) · **1111 open roles** at 558 firms · the radar checks every board about once an hour.
+Updated **Sun 27 Dec, 00:59** (UK time) · **1111 open roles** at 558 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 27 Dec, 00:39** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 27 Dec, 00:54** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 26 Dec, 16:42** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 27 December
 
-<sub>Nothing new at: 00:39, 00:10</sub>
+<sub>Nothing new at: 00:54, 00:10</sub>
 
 ### Saturday 26 December
 
@@ -2580,8 +2580,8 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sun 27 Dec, 00:40 | Corporate Strategy Analyst | ERM |
-| Sun 27 Dec, 00:40 | Accountant | Duruper |
+| Sun 27 Dec, 00:55 | Corporate Strategy Analyst | ERM |
+| Sun 27 Dec, 00:55 | Accountant | Duruper |
 | Sat 26 Dec, 23:38 | Finance Business Partner – Global Functions (Technology & Central Functions) | Castrol |
 | Sat 26 Dec, 23:37 | Associate - Financial Reporting | BNP Paribas |
 | Sat 26 Dec, 18:41 | Associate - Equity Research - Avendus Spark | Avendus |
