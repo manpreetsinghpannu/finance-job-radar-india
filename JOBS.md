@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 27 Dec, 09:46** (UK time) · **1108 open roles** at 557 firms · the radar checks every board about once an hour.
+Updated **Sun 27 Dec, 10:46** (UK time) · **1107 open roles** at 556 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 27 Dec, 09:38** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 27 Dec, 10:39** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 26 Dec, 16:42** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 27 December
 
-<sub>Nothing new at: 09:38, 08:39, 07:38, 07:07, 06:51, 05:39, 04:38, 03:38, 02:38, 01:39, 00:54, 00:10</sub>
+<sub>Nothing new at: 10:39, 09:38, 08:39, 07:38, 07:07, 06:51, 05:39, 04:38, 03:38, 02:38, 01:39, 00:54, 00:10</sub>
 
 ### Saturday 26 December
 
@@ -1405,7 +1405,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (470)](#finance-fpa-cv-470) · [Credit (248)](#credit-cv-248) · [Equity (85)](#equity-cv-85) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (43)](#consulting-cv-43) · [Real Estate (24)](#real-estate-cv-24) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (470)](#finance-fpa-cv-470) · [Credit (248)](#credit-cv-248) · [Equity (85)](#equity-cv-85) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (43)](#consulting-cv-43) · [Real Estate (24)](#real-estate-cv-24) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
 ### Finance (FP&A) CV: 470
 
@@ -2453,7 +2453,7 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 | — | [AM-Asset Management](https://careers.nomura.com/Nomura/job/Gurugram-AM-Asset-Management/1437613200/) | Nomura | Gurugram |
 | — | [Analyst/Associate, Real Estate Debt](https://careers.gic.com.sg/job/London-AnalystAssociate%2C-Real-Estate-Debt/1369516266/) | GIC |  |
 
-### Fund CV (written for India; tweak the header for UK roles): 46
+### Fund CV (written for India; tweak the header for UK roles): 45
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2485,7 +2485,6 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 | 2026-12-03 | [Subject Matter Expert - Fund Accounting](https://www.linkedin.com/jobs/view/subject-matter-expert-fund-accounting-at-hsbc-4498154619) | HSBC | Kolkata, West Bengal, India |
 | 2026-12-02 | [Controllers - AWM Public Fund Accounting - Associate - Hyderabad](https://www.linkedin.com/jobs/view/controllers-awm-public-fund-accounting-associate-hyderabad-at-goldman-sachs-4496911364) | Goldman Sachs | Hyderabad, Telangana, India |
 | 2026-12-02 | [Supervisor - Hedge Fund Accounting](https://www.linkedin.com/jobs/view/supervisor-hedge-fund-accounting-at-the-citco-group-limited-4495196258) | The Citco Group Limited | Maharashtra, India |
-| 2026-12-02 | [Central Fund Accountant - BL, CT, MU, CL](https://www.linkedin.com/jobs/view/central-fund-accountant-bl-ct-mu-cl-at-amicorp-group-4497664170) | Amicorp Group | Bengaluru East, Karnataka, India |
 | 2026-11-30 | [Implementation Associate, Portfolio Monitoring & Valuations](https://www.linkedin.com/jobs/view/implementation-associate-portfolio-monitoring-valuations-at-73-strings-4491171298) | 73 Strings | Hyderabad, Telangana, India |
 | 2026-11-26 | [Fund Accounting & Reporting, AS](https://www.linkedin.com/jobs/view/fund-accounting-reporting-as-at-deutsche-bank-4495545199) | Deutsche Bank | Bengaluru, Karnataka, India |
 | 2026-11-24 | [Fund Accounting, Associate (BLR)](https://www.linkedin.com/jobs/view/fund-accounting-associate-blr-at-alchelyst-4494366694) | Alchelyst | Bengaluru, Karnataka, India |
@@ -2558,10 +2557,11 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>197 roles taken off the list because the firm closed the posting</summary>
+<summary>198 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 27 Dec, 10:40 | Central Fund Accountant - BL, CT, MU, CL | Amicorp Group |
 | Sun 27 Dec, 05:42 | Credit Management Analyst | SBM Offshore N.V. |
 | Sun 27 Dec, 05:40 | IB Counterparty Credit Risk Stress Testing Analyst | UBS |
 | Sun 27 Dec, 04:45 | Associate - Risk Controls - Market Risk | BNP Paribas |

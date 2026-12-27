@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T09:46:29.378Z",
+ "generated_at": "2026-12-27T10:46:43.337Z",
  "order": [
   "finance",
   "credit",
@@ -2758,11 +2758,6 @@
    "id": "real_estate",
    "cv": "Real Estate CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/central-fund-accountant-bl-ct-mu-cl-at-amicorp-group-4497664170": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/portfolio-analyst-program-loyalty-at-idfc-first-bank-4481101141": {
    "id": "equity",
