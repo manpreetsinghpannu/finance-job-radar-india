@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 27 Dec, 19:18** (UK time) · **1102 open roles** at 556 firms · the radar checks every board about once an hour.
+Updated **Sun 27 Dec, 19:45** (UK time) · **1100 open roles** at 554 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 27 Dec, 19:13** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 27 Dec, 19:39** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sun 27 Dec, 18:38** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 27 December
 
-<sub>Nothing new at: 19:13</sub>
+<sub>Nothing new at: 19:39, 19:13</sub>
 
 <details>
 <summary><b>18:38</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1345,26 +1345,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 23:45, 22:52, 22:38, 21:38, 20:38, 20:02</sub>
 
-<details>
-<summary><b>19:39</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-20 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-minolta-finance-ltd-4502833422) | MINOLTA FINANCE LTD | Mumbai, Maharashtra, India |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-20 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-umeed-investments-ltd-4503633025) | UMEED INVESTMENTS LTD. | Gurugram, Haryana, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (468)](#finance-fpa-cv-468) · [Credit (245)](#credit-cv-245) · [Equity (85)](#equity-cv-85) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (43)](#consulting-cv-43) · [Real Estate (24)](#real-estate-cv-24) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (468)](#finance-fpa-cv-468) · [Credit (244)](#credit-cv-244) · [Equity (85)](#equity-cv-85) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (43)](#consulting-cv-43) · [Real Estate (24)](#real-estate-cv-24) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
 
 ### Finance (FP&A) CV: 468
 
@@ -1839,7 +1822,7 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 245
+### Credit CV: 244
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2066,7 +2049,6 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 | 2026-11-11 | [Credit Analyst-FIG](https://careers.idfcfirst.bank.in/global/en/job/P-231313/Credit-Analyst-FIG) | IDFC FIRST Bank | Mumbai, Maharashtra, India |
 | 2026-11-11 | [Credit Analyst_Support Services-Credit_New Delhi](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/274782) | Kotak Mahindra Bank | Delhi, India |
 | 2026-11-11 | [Post-Trade Services & Risk Analyst– India](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Bangalore---Bagmane-Tridib/Post-Trade-Services---Risk-Analyst--India_34967-1) | CME Group | Bangalore - Bagmane Tridib |
-| 2026-11-11 | [Analyst - Credit Analysis](https://www.linkedin.com/jobs/view/analyst-credit-analysis-at-first-citizens-india-4489949406) | First Citizens India | Bengaluru, Karnataka, India |
 | — | [FS - RC - FSRM - CSTC - CREDIT RISK MGMT _Wholesale Credit Quality Assurance- SENIOR_MUM](https://careers.ey.com/ey/job/Mumbai-FS-RC-FSRM-CSTC-CREDIT-RISK-MGMT-_Wholesale-Credit-Quality-Assurance-SENIOR_MUM-MH-400072/1436448233/) | EY | Mumbai |
 | — | [Associate - SaT - National - SaT - TCF - Capital and Debt Advisory - Hyderabad](https://careers.ey.com/ey/job/Hyderabad-Associate-SaT-National-SaT-TCF-Capital-and-Debt-Advisory-Hyderabad-500032/1455827733/) | EY | Hyderabad |
 | 2026-11-10 | [Liquidity Risk Reporting - Analyst](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Chennai-DLF-IT-Park/Liquidity-Risk-Reporting---Analyst_JR-0000137283) | Barclays | Chennai, DLF IT Park · Noida, Candor TechSpace |
@@ -2457,7 +2439,7 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 | 2026-11-09 | [Operations Team Member_Capital Market Operation-Fund Accounting_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/274517) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | — | [Associate, Fund Accounting (Public Credit)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Senior-Associate--Fund-Accounting--Public-Credit-_R8303) | Ares Management | Mumbai, India |
 
-### Other (fits no CV closely, may still be worth a look): 46
+### Other (fits no CV closely, may still be worth a look): 45
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2476,7 +2458,6 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 | 2026-12-12 | [Quantitative Researcher](https://www.linkedin.com/jobs/view/quantitative-researcher-at-ideation-street-capital-4500556443) | Ideation Street Capital | Jaipur, Rajasthan, India |
 | 2026-12-12 | [FX Product Controller](https://www.linkedin.com/jobs/view/fx-product-controller-at-ubs-4492584163) | UBS | Pune Division, Maharashtra, India |
 | 2026-12-11 | [Investment Professional, Quant (Systematic)](https://mlp.eightfold.ai/careers/job/755960293156) | Millennium |  |
-| 2026-12-09 | [Valuations / Pricing, Associate 2](https://www.linkedin.com/jobs/view/valuations-pricing-associate-2-at-state-street-4500236272) | State Street | Pune Division, Maharashtra, India |
 | 2026-12-09 | [Specialist, OPS Data Management & Quantitative Analysis](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/83948) | BNY | Pune, MH, India |
 | 2026-12-09 | [Specialist, OPS Data Management & Quantitative Analysis II](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/83951) | BNY | Pune, MH, India |
 | 2026-12-08 | [Associate - Product Controller, Investments](https://www.linkedin.com/jobs/view/associate-product-controller-investments-at-jpmorganchase-4490184677) | JPMorganChase | Mumbai, Maharashtra, India |
@@ -2511,10 +2492,12 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>197 roles taken off the list because the firm closed the posting</summary>
+<summary>199 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 27 Dec, 19:42 | Analyst - Credit Analysis | First Citizens India |
+| Sun 27 Dec, 19:40 | Valuations / Pricing, Associate 2 | State Street |
 | Sun 27 Dec, 19:15 | Cost Accountant / Analyst (m/f) | HP |
 | Sun 27 Dec, 17:41 | Financial Analyst | Jobaaj.com |
 | Sun 27 Dec, 15:42 | Specialist-FP&A | 3M |

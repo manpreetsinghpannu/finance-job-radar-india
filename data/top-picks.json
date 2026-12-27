@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T19:18:18.994Z",
+ "generated_at": "2026-12-27T19:45:05.371Z",
  "order": [
   "finance",
   "credit",
@@ -639,11 +639,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/analyst-credit-analysis-at-first-citizens-india-4489949406": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-gallagher-mohan-4482054940": {
    "id": "finance",
@@ -3509,11 +3504,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/valuations-pricing-associate-2-at-state-street-4500236272": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/fraud-risk-analyst-at-u-s-bank-4500264221": {
    "id": "credit",
