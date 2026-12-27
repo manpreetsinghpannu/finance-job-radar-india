@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 27 Dec, 12:49** (UK time) · **1107 open roles** at 557 firms · the radar checks every board about once an hour.
+Updated **Sun 27 Dec, 13:47** (UK time) · **1104 open roles** at 557 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 27 Dec, 12:41** · hourly scan · checked 100 boards · **1 new role**
+**Sun 27 Dec, 13:39** · hourly scan · checked 100 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-27 | [Junior Financial Analyst](https://www.linkedin.com/jobs/view/junior-financial-analyst-4504740323) | Chartered Accountant Firm | Navi Mumbai, Maharashtra, India |
+Nothing new this time. The last scan that found something was **Sun 27 Dec, 12:41** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 27 December
+
+<sub>Nothing new at: 13:39</sub>
 
 <details>
 <summary><b>12:41</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1399,9 +1397,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (471)](#finance-fpa-cv-471) · [Credit (248)](#credit-cv-248) · [Equity (85)](#equity-cv-85) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (43)](#consulting-cv-43) · [Real Estate (24)](#real-estate-cv-24) · [Fund (44)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-44) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (470)](#finance-fpa-cv-470) · [Credit (246)](#credit-cv-246) · [Equity (85)](#equity-cv-85) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (43)](#consulting-cv-43) · [Real Estate (24)](#real-estate-cv-24) · [Fund (44)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-44) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 471
+### Finance (FP&A) CV: 470
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1718,7 +1716,6 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 | 2026-11-27 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-american-express-4495093687) | American Express | Gurugram, Haryana, India |
 | 2026-11-27 | [Data / Financial Analyst (Microsoft Dynamics GP) - Remote](https://www.linkedin.com/jobs/view/data-financial-analyst-microsoft-dynamics-gp-remote-at-kake-4493898437) | Kake | Hyderabad, Telangana, India |
 | 2026-11-27 | [FP&A](https://www.linkedin.com/jobs/view/fp-a-at-done-4495072620) | &Done | Gurugram, Haryana, India |
-| 2026-11-27 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-cushman-wakefield-4495595415) | Cushman & Wakefield | Gurgaon, Haryana, India |
 | 2026-11-27 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-yum%21-brands-4485835589) | Yum! Brands | Gurugram, Haryana, India |
 | 2026-11-27 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-zimmer-biomet-4486902774) | Zimmer Biomet | Bengaluru, Karnataka, India |
 | 2026-11-27 | [Specialist-FP&A](https://www.linkedin.com/jobs/view/specialist-fp-a-at-3m-4493875731) | 3M | Bengaluru, Karnataka, India |
@@ -1877,7 +1874,7 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 248
+### Credit CV: 246
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2004,7 +2001,6 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 | 2026-12-04 | [Branch credit officer](https://www.linkedin.com/jobs/view/branch-credit-officer-at-aye-finance-ltd-4495765623) | Aye Finance Ltd | Madhupur, Jharkhand, India |
 | 2026-12-04 | [Credit Management](https://www.linkedin.com/jobs/view/credit-management-at-exl-4446577569) | EXL | Noida, Uttar Pradesh, India |
 | 2026-12-03 | [Credit Analyst - SME ME](https://www.linkedin.com/jobs/view/credit-analyst-sme-me-at-standard-chartered-india-4497101974) | Standard Chartered India | Chennai, Tamil Nadu, India |
-| 2026-12-03 | [Risk Analyst, Stress Testing Portfolio Analytics](https://www.linkedin.com/jobs/view/risk-analyst-stress-testing-portfolio-analytics-at-ubs-4497144410) | UBS | Mumbai, Maharashtra, India |
 | 2026-12-03 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-chevron-4486232758) | Chevron | Bengaluru, Karnataka, India |
 | 2026-12-03 | [IN_Senior Associate_ IRDA-Debt_ Debt - Advisory_Gurugram](https://www.linkedin.com/jobs/view/in-senior-associate-irda-debt-debt-advisory-gurugram-at-pwc-india-4495472541) | PwC India | Gurugram, Haryana, India |
 | 2026-12-02 | [Analyst, Credit Analyst, Small Medium Enterprises](https://www.linkedin.com/jobs/view/analyst-credit-analyst-small-medium-enterprises-at-dbs-bank-4497800074) | DBS Bank | Mumbai, Maharashtra, India |
@@ -2091,7 +2087,6 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 | 2026-11-14 | [Quality Executive - Retail MFB - Credit - Kundgol - Koliwad Complex - J Grades](https://eofh.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/57242) | Tata Capital | India |
 | 2026-11-14 | [Associate - SaT - National - SaT - TCF - Capital and Debt Advisory - Mumbai](https://www.linkedin.com/jobs/view/associate-sat-national-sat-tcf-capital-and-debt-advisory-mumbai-at-ey-4467390998) | EY | Mumbai, Maharashtra, India |
 | 2026-11-14 | [Assurance – Risk Modelling Services - Market/ Liquidity Risk Specialist - Associate](https://www.linkedin.com/jobs/view/assurance-%E2%80%93-risk-modelling-services-market-liquidity-risk-specialist-associate-at-pwc-acceleration-center-india-4481032866) | PwC Acceleration Center India | Bengaluru East, Karnataka, India |
-| 2026-11-13 | [Analyst - Wholesale Credit Risk Quantitative Research](https://www.linkedin.com/jobs/view/analyst-wholesale-credit-risk-quantitative-research-at-jpmorganchase-4482803839) | JPMorganChase | Mumbai, Maharashtra, India |
 | — | [Consultant - Business Consulting Risk - FS - Market Risk Analyst- FSRM - Bangalore](https://careers.ey.com/ey/job/Mumbai-Consultant-Business-Consulting-Risk-FS-Market-Risk-Analyst-FSRM-Bangalore-MH-400028/1437461133/) | EY | Mumbai |
 | 2026-11-13 | [Trainee – Credit Portfolio Management, Societe Generale India (Mumbai)](https://www.linkedin.com/jobs/view/trainee-%E2%80%93-credit-portfolio-management-societe-generale-india-mumbai-at-societe-generale-4474339377) | Societe Generale | Mumbai Metropolitan Region |
 | 2026-11-13 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-hp-4490736881) | HP | Bengaluru, Karnataka, India |
@@ -2551,10 +2546,14 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>194 roles taken off the list because the firm closed the posting</summary>
+<summary>198 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 27 Dec, 13:44 | Finance Business Partner | Cushman & Wakefield |
+| Sun 27 Dec, 13:43 | Risk Analyst, Stress Testing Portfolio Analytics | UBS |
+| Sun 27 Dec, 13:43 | Risk Analyst, Stress Testing Portfolio Analytics | UBS |
+| Sun 27 Dec, 13:40 | Analyst - Wholesale Credit Risk Quantitative Research | JPMorganChase |
 | Sun 27 Dec, 11:42 | Associate Fund Accountant | CSC |
 | Sun 27 Dec, 10:40 | Central Fund Accountant - BL, CT, MU, CL | Amicorp Group |
 | Sun 27 Dec, 05:42 | Credit Management Analyst | SBM Offshore N.V. |

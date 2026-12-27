@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T12:49:46.842Z",
+ "generated_at": "2026-12-27T13:47:30.206Z",
  "order": [
   "finance",
   "credit",
@@ -849,11 +849,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/analyst-wholesale-credit-risk-quantitative-research-at-jpmorganchase-4482803839": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 22
   },
   "https://www.linkedin.com/jobs/view/trainee-%E2%80%93-credit-portfolio-management-societe-generale-india-mumbai-at-societe-generale-4474339377": {
    "id": "credit",
@@ -2150,11 +2145,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-at-cushman-wakefield-4495595415": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/commercial-analyst-at-yum%21-brands-4485835589": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2899,11 +2889,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/risk-analyst-stress-testing-portfolio-analytics-at-ubs-4497144410": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
   },
   "https://www.tower-research.com/open-positions/?gh_jid=8441554": {
    "id": "other",
