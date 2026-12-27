@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T04:45:28.936Z",
+ "generated_at": "2026-12-27T05:45:17.739Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 121,
+   "matching": 120,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -2849,11 +2849,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/ib-counterparty-credit-risk-stress-testing-analyst-at-ubs-4497101800": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/controllership-financial-analyst-at-hp-4498110412": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4708,11 +4703,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 22
-  },
-  "https://www.linkedin.com/jobs/view/credit-management-analyst-at-sbm-offshore-n-v-4503956638": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/ngo-research-associate-at-helpyourngo-4502095894": {
    "id": "equity",
