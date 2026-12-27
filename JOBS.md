@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 27 Dec, 13:47** (UK time) · **1104 open roles** at 557 firms · the radar checks every board about once an hour.
+Updated **Sun 27 Dec, 14:13** (UK time) · **1106 open roles** at 558 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,18 +10,29 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 27 Dec, 13:39** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 27 Dec, 14:04** · hourly scan · checked 100 boards · **3 new roles**
 
-Nothing new this time. The last scan that found something was **Sun 27 Dec, 12:41** (1: Finance 1); open it in the scan log below.
+### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-27 | [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) | Jobaaj.com | Bengaluru, Karnataka, India |
+| 2026-12-27 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-theunbound-4504746208) | TheUnbound | Delhi, India |
+
+### Fund CV (written for India; tweak the header for UK roles): 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-27 | [AIF Fund Accountant J138](https://www.linkedin.com/jobs/view/aif-fund-accountant-j138-at-jobaaj-com-4505517739) | Jobaaj.com | Mumbai, Maharashtra, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (256 matching)
+**Finance (FP&A) CV** (258 matching)
 
-1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
-2. [Financial Planning Analyst (FP&A)](https://www.linkedin.com/jobs/view/financial-planning-analyst-fp-a-at-edurun-group-4503147696) · EduRun Group · Noida, Uttar Pradesh, India · posted 2026-12-22
+1. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
+2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 
 **Credit CV** (120 matching)
 
@@ -48,7 +59,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Real Estate Portfolio Analyst](https://www.linkedin.com/jobs/view/real-estate-portfolio-analyst-at-medline-4500392840) · Medline · Pune Division, Maharashtra, India · posted 2026-12-15
 2. [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-4503820470) · Intensity Capital Advisors LLP · Mumbai, Maharashtra, India · posted 2026-12-23
 
-**Fund CV (written for India; tweak the header for UK roles)** (35 matching)
+**Fund CV (written for India; tweak the header for UK roles)** (36 matching)
 
 1. [Fund Accounting &/or Reporting Analyst, AS](https://www.linkedin.com/jobs/view/fund-accounting-or-reporting-analyst-as-at-deutsche-bank-4504866310) · Deutsche Bank · Mumbai, Maharashtra, India · posted 2026-12-21
 2. [AIF Fund Accounting & Operations Executive](https://www.linkedin.com/jobs/view/aif-fund-accounting-operations-executive-at-corpzo-4504446435) · CorpZo · Greater Delhi Area · posted 2026-12-22
@@ -58,6 +69,24 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 27 December
+
+<details>
+<summary><b>14:04</b> · hourly scan · <b>3 new</b> → Finance 2 · Fund 1</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-27 | [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) | Jobaaj.com | Bengaluru, Karnataka, India |
+| 2026-12-27 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-theunbound-4504746208) | TheUnbound | Delhi, India |
+
+#### Fund CV (written for India; tweak the header for UK roles): 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-27 | [AIF Fund Accountant J138](https://www.linkedin.com/jobs/view/aif-fund-accountant-j138-at-jobaaj-com-4505517739) | Jobaaj.com | Mumbai, Maharashtra, India |
+
+</details>
 
 <sub>Nothing new at: 13:39</sub>
 
@@ -1383,27 +1412,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 14:38</sub>
 
-<details>
-<summary><b>13:56</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-20 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-4503615274) | Oriostar Project Consultants LLP | Delhi, India |
-| 2026-12-20 | [Accountant - Lease Accounting](https://www.linkedin.com/jobs/view/accountant-lease-accounting-at-iff-4488130791) | IFF | Greater Hyderabad Area |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (470)](#finance-fpa-cv-470) · [Credit (246)](#credit-cv-246) · [Equity (85)](#equity-cv-85) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (43)](#consulting-cv-43) · [Real Estate (24)](#real-estate-cv-24) · [Fund (44)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-44) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (471)](#finance-fpa-cv-471) · [Credit (246)](#credit-cv-246) · [Equity (85)](#equity-cv-85) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (43)](#consulting-cv-43) · [Real Estate (24)](#real-estate-cv-24) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 470
+### Finance (FP&A) CV: 471
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-27 | [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) | Jobaaj.com | Bengaluru, Karnataka, India |
 | 2026-12-27 | [Junior Financial Analyst](https://www.linkedin.com/jobs/view/junior-financial-analyst-4504740323) | Chartered Accountant Firm | Navi Mumbai, Maharashtra, India |
+| 2026-12-27 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-theunbound-4504746208) | TheUnbound | Delhi, India |
 | 2026-12-26 | [Cost Accountant (Manufacturing)](https://www.linkedin.com/jobs/view/cost-accountant-manufacturing-at-kazibora-4504299205) | KaziBora | Vadodara, Gujarat, India |
 | 2026-12-26 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-duruper-4503580104) | Duruper | Bengaluru, Karnataka, India |
 | 2026-12-26 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4505280648) | jivi overseas accounting pvt ltd company | Ajmer, Rajasthan, India |
@@ -1607,7 +1626,6 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 | 2026-12-08 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-electronic-arts-ea-4497455702) | Electronic Arts | Hyderabad, Telangana, India |
 | 2026-12-08 | [Financial Planning & Analysis Professional](https://www.linkedin.com/jobs/view/financial-planning-analysis-professional-at-umicore-4497421908) | Umicore | Pune Division, Maharashtra, India |
 | 2026-12-08 | [Financial Controller - Analyst](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Chennai-DLF-IT-Park/Financial-Controller---Analyst_JR-0000137921-1) | Barclays | Chennai, DLF IT Park |
-| 2026-12-08 | [Associate Accountant](https://visa.wd5.myworkdayjobs.com/visa/job/IN---Bengaluru-India/Associate-Accountant_REF091460W) | Visa | IN - Bengaluru, India |
 | 2026-12-08 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-The-Square-4th-Floor-Andheri-East-Mumbai/Specialist---F-A---FP-A-4B_JR10039933) | Genpact | 1401-GIPL: The Square, 4th Floor, Andheri East, Mu |
 | 2026-12-08 | [Advanced Specialist, Controlling (Finance Business Partner)](https://www.linkedin.com/jobs/view/advanced-specialist-controlling-finance-business-partner-at-harman-india-4497441037) | HARMAN India | Bengaluru, Karnataka, India |
 | 2026-12-08 | [Financial Planning and Analysis Specialist - VOIS](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-specialist-vois-at-vois-4497466113) | VOIS | Pune Division, Maharashtra, India |
@@ -2443,10 +2461,11 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 | — | [AM-Asset Management](https://careers.nomura.com/Nomura/job/Gurugram-AM-Asset-Management/1437613200/) | Nomura | Gurugram |
 | — | [Analyst/Associate, Real Estate Debt](https://careers.gic.com.sg/job/London-AnalystAssociate%2C-Real-Estate-Debt/1369516266/) | GIC |  |
 
-### Fund CV (written for India; tweak the header for UK roles): 44
+### Fund CV (written for India; tweak the header for UK roles): 45
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-27 | [AIF Fund Accountant J138](https://www.linkedin.com/jobs/view/aif-fund-accountant-j138-at-jobaaj-com-4505517739) | Jobaaj.com | Mumbai, Maharashtra, India |
 | 2026-12-24 | [EAFS Fund Accountant](https://www.linkedin.com/jobs/view/eafs-fund-accountant-at-eisneramper-4506306013) | EisnerAmper | Bengaluru, Karnataka, India |
 | 2026-12-22 | [AIF Fund Accounting & Operations Executive](https://www.linkedin.com/jobs/view/aif-fund-accounting-operations-executive-at-corpzo-4504446435) | CorpZo | Greater Delhi Area |
 | 2026-12-22 | [Fund Accountant - CA Fresher Bangalore](https://www.linkedin.com/jobs/view/fund-accountant-ca-fresher-bangalore-at-csc-4503543896) | CSC | Mumbai, Maharashtra, India |
@@ -2550,6 +2569,7 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 27 Dec, 14:04 | Associate Accountant | Visa |
 | Sun 27 Dec, 13:44 | Finance Business Partner | Cushman & Wakefield |
 | Sun 27 Dec, 13:43 | Risk Analyst, Stress Testing Portfolio Analytics | UBS |
 | Sun 27 Dec, 13:43 | Risk Analyst, Stress Testing Portfolio Analytics | UBS |
@@ -2747,6 +2767,5 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 | Sun 20 Dec, 18:39 | FP&A Analyst | American Express Global Business Travel |
 | Sun 20 Dec, 16:13 | Financial Analyst | Talent to Opportunity |
 | Sun 20 Dec, 15:43 | Consultant, FP&A Supply Chain Corporate APAC | The Coca-Cola Company |
-| Sun 20 Dec, 14:04 | OCT Trade Support - Finance Business Partner | A.P. Moller - Maersk |
 
 </details>
