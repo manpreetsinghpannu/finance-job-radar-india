@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 27 Dec, 14:40** (UK time) · **1101 open roles** at 554 firms · the radar checks every board about once an hour.
+Updated **Sun 27 Dec, 15:00** (UK time) · **1104 open roles** at 557 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 27 Dec, 14:32** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 27 Dec, 14:50** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sun 27 Dec, 14:04** (3: Finance 2 · Fund 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 27 December
 
-<sub>Nothing new at: 14:32</sub>
+<sub>Nothing new at: 14:50</sub>
 
 <details>
 <summary><b>14:04</b> · hourly scan · <b>3 new</b> → Finance 2 · Fund 1</summary>
@@ -1403,9 +1403,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (468)](#finance-fpa-cv-468) · [Credit (244)](#credit-cv-244) · [Equity (85)](#equity-cv-85) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (43)](#consulting-cv-43) · [Real Estate (24)](#real-estate-cv-24) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (470)](#finance-fpa-cv-470) · [Credit (245)](#credit-cv-245) · [Equity (85)](#equity-cv-85) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (43)](#consulting-cv-43) · [Real Estate (24)](#real-estate-cv-24) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 468
+### Finance (FP&A) CV: 470
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1878,7 +1878,7 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 244
+### Credit CV: 245
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2549,15 +2549,12 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>203 roles taken off the list because the firm closed the posting</summary>
+<summary>200 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sun 27 Dec, 14:35 | Credit and Collection Executive | Salarype Ai |
-| Sun 27 Dec, 14:35 | Treasury Analyst | Puma Energy |
-| Sun 27 Dec, 14:35 | Credit to Collections Analyst - VOIS | VOIS |
-| Sun 27 Dec, 14:33 | Financial Planning Analyst | Xpressbees |
-| Sun 27 Dec, 14:32 | Accountant | Workday |
+| Sun 27 Dec, 14:53 | Credit to Collections Analyst - VOIS | VOIS |
+| Sun 27 Dec, 14:51 | Accountant | Workday |
 | Sun 27 Dec, 14:04 | Associate Accountant | Visa |
 | Sun 27 Dec, 13:44 | Finance Business Partner | Cushman & Wakefield |
 | Sun 27 Dec, 13:43 | Risk Analyst, Stress Testing Portfolio Analytics | UBS |
