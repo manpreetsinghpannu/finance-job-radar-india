@@ -2292,5 +2292,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/climate-research-analyst-at-iss-stoxx-4498561361 | ISS STOXX | Climate Research Analyst | Mumbai Metropolitan Region | posted: 2026-12-26 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantitative-researcher-at-millennium-4471351400 | Millennium | Quantitative Researcher | Bengaluru, Karnataka, India | posted: 2026-12-26 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/transactional-accountant-india-italian-or-german-speaking-at-tag-software-group-4338416238 | TAG Software Group | Transactional Accountant (India - Italian or German Speaking) | India | posted: 2026-12-26 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-financial-analyst-4504740323 | Chartered Accountant Firm ( AKT Associates ) | Junior Financial Analyst | Navi Mumbai, Maharashtra, India | posted: 2026-12-27 | note: via LinkedIn
 
 ## Processed
