@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 27 Dec, 19:45** (UK time) · **1100 open roles** at 554 firms · the radar checks every board about once an hour.
+Updated **Sun 27 Dec, 20:03** (UK time) · **1101 open roles** at 555 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 27 Dec, 19:39** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 27 Dec, 19:56** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sun 27 Dec, 18:38** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 27 December
 
-<sub>Nothing new at: 19:39, 19:13</sub>
+<sub>Nothing new at: 19:56, 19:13</sub>
 
 <details>
 <summary><b>18:38</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1343,11 +1343,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 20 December
 
-<sub>Nothing new at: 23:45, 22:52, 22:38, 21:38, 20:38, 20:02</sub>
+<sub>Nothing new at: 23:45, 22:52, 22:38, 21:38, 20:38</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (468)](#finance-fpa-cv-468) · [Credit (244)](#credit-cv-244) · [Equity (85)](#equity-cv-85) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (43)](#consulting-cv-43) · [Real Estate (24)](#real-estate-cv-24) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
+Everything matched so far, newest first within each CV: [Finance (468)](#finance-fpa-cv-468) · [Credit (244)](#credit-cv-244) · [Equity (85)](#equity-cv-85) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (43)](#consulting-cv-43) · [Real Estate (24)](#real-estate-cv-24) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
 ### Finance (FP&A) CV: 468
 
@@ -2492,12 +2492,11 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>199 roles taken off the list because the firm closed the posting</summary>
+<summary>198 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sun 27 Dec, 19:42 | Analyst - Credit Analysis | First Citizens India |
-| Sun 27 Dec, 19:40 | Valuations / Pricing, Associate 2 | State Street |
+| Sun 27 Dec, 19:59 | Analyst - Credit Analysis | First Citizens India |
 | Sun 27 Dec, 19:15 | Cost Accountant / Analyst (m/f) | HP |
 | Sun 27 Dec, 17:41 | Financial Analyst | Jobaaj.com |
 | Sun 27 Dec, 15:42 | Specialist-FP&A | 3M |
