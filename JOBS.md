@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 27 Dec, 20:44** (UK time) · **1101 open roles** at 555 firms · the radar checks every board about once an hour.
+Updated **Sun 27 Dec, 21:42** (UK time) · **1102 open roles** at 556 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 27 Dec, 20:39** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 27 Dec, 21:36** · hourly scan · checked 100 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Sun 27 Dec, 18:38** (1: Finance 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-27 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-foundrings-llp-4506654627) | Foundrings LLP | Bengaluru, Karnataka, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (258 matching)
+**Finance (FP&A) CV** (259 matching)
 
 1. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 27 December
+
+<details>
+<summary><b>21:36</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-27 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-foundrings-llp-4506654627) | Foundrings LLP | Bengaluru, Karnataka, India |
+
+</details>
 
 <sub>Nothing new at: 20:39, 19:56, 19:13</sub>
 
@@ -1343,18 +1358,19 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 20 December
 
-<sub>Nothing new at: 23:45, 22:52, 22:38, 21:38</sub>
+<sub>Nothing new at: 23:45, 22:52, 22:38</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (468)](#finance-fpa-cv-468) · [Credit (244)](#credit-cv-244) · [Equity (85)](#equity-cv-85) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (43)](#consulting-cv-43) · [Real Estate (24)](#real-estate-cv-24) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (469)](#finance-fpa-cv-469) · [Credit (244)](#credit-cv-244) · [Equity (85)](#equity-cv-85) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (43)](#consulting-cv-43) · [Real Estate (24)](#real-estate-cv-24) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 468
+### Finance (FP&A) CV: 469
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-27 | [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) | Jobaaj.com | Bengaluru, Karnataka, India |
 | 2026-12-27 | [Junior Financial Analyst](https://www.linkedin.com/jobs/view/junior-financial-analyst-4504740323) | Chartered Accountant Firm | Navi Mumbai, Maharashtra, India |
+| 2026-12-27 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-foundrings-llp-4506654627) | Foundrings LLP | Bengaluru, Karnataka, India |
 | 2026-12-27 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-theunbound-4504746208) | TheUnbound | Delhi, India |
 | 2026-12-27 | [project accountant](https://www.linkedin.com/jobs/view/project-accountant-at-larsen-toubro-4498956664) | Larsen & Toubro | Ahmedabad, Gujarat, India |
 | 2026-12-26 | [Cost Accountant (Manufacturing)](https://www.linkedin.com/jobs/view/cost-accountant-manufacturing-at-kazibora-4504299205) | KaziBora | Vadodara, Gujarat, India |
@@ -2493,7 +2509,7 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>197 roles taken off the list because the firm closed the posting</summary>
+<summary>195 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2692,7 +2708,5 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 | Mon 21 Dec, 06:42 | Founder's Office cum Financial Controller | Karo Sambhav |
 | Mon 21 Dec, 01:40 | Corp FP&A - Financial Analyst | Bottomline |
 | Mon 21 Dec, 00:50 | FP&A Operations Analyst | GE Vernova |
-| Sun 20 Dec, 21:41 | Personal Accountant | OpenHire |
-| Sun 20 Dec, 21:38 | Quant Research Analyst | Neo Wealth and Asset Management |
 
 </details>
