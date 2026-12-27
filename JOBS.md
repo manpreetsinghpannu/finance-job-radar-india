@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sun 27 Dec, 15:00** (UK time) · **1104 open roles** at 557 firms · the radar checks every board about once an hour.
+Updated **Sun 27 Dec, 15:48** (UK time) · **1103 open roles** at 556 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sun 27 Dec, 14:50** · hourly scan · checked 100 boards · **0 new roles**
+**Sun 27 Dec, 15:40** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sun 27 Dec, 14:04** (3: Finance 2 · Fund 1); open it in the scan log below.
 
@@ -18,7 +18,7 @@ Nothing new this time. The last scan that found something was **Sun 27 Dec, 14:0
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (257 matching)
+**Finance (FP&A) CV** (258 matching)
 
 1. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 27 December
 
-<sub>Nothing new at: 14:50</sub>
+<sub>Nothing new at: 15:40, 14:50</sub>
 
 <details>
 <summary><b>14:04</b> · hourly scan · <b>3 new</b> → Finance 2 · Fund 1</summary>
@@ -1390,22 +1390,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 16:38, 16:12</sub>
 
-<details>
-<summary><b>15:39</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-20 | [Risk Analyst_SUPPORT SERVICES_0897__1049849](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281754) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (470)](#finance-fpa-cv-470) · [Credit (245)](#credit-cv-245) · [Equity (85)](#equity-cv-85) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (43)](#consulting-cv-43) · [Real Estate (24)](#real-estate-cv-24) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (469)](#finance-fpa-cv-469) · [Credit (245)](#credit-cv-245) · [Equity (85)](#equity-cv-85) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (43)](#consulting-cv-43) · [Real Estate (24)](#real-estate-cv-24) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 470
+### Finance (FP&A) CV: 469
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1624,6 +1613,7 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 | 2026-12-07 | [Finance Executive – FP&A](https://www.linkedin.com/jobs/view/finance-executive-%E2%80%93-fp-a-at-lykora-consulting-services-private-limited-4499243422) | Lykora Consulting Services Private Limited | Mumbai, Maharashtra, India |
 | 2026-12-07 | [FP&A Systems Analyst](https://www.linkedin.com/jobs/view/fp-a-systems-analyst-at-rzr-4499225095) | RZR | Bengaluru, Karnataka, India |
 | 2026-12-07 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-medgenome-4498065680) | MEDGENOME | Bengaluru, Karnataka, India |
+| 2026-12-07 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-xpressbees-busybees-logistics-solutions-pvt-ltd-4499243210) | Xpressbees | Pune District, Maharashtra, India |
 | 2026-12-07 | [Associate Financial Analyst II](https://www.linkedin.com/jobs/view/associate-financial-analyst-ii-at-swiss-re-4498431255) | Swiss Re | Bengaluru, Karnataka, India |
 | 2026-12-07 | [Financial Planning & Investment Advisory](https://www.linkedin.com/jobs/view/financial-planning-investment-advisory-at-ithought-4498054931) | ithought | Chennai, Tamil Nadu, India |
 | 2026-12-07 | [Business Treasury Analyst](https://www.linkedin.com/jobs/view/business-treasury-analyst-at-nouryon-4499257168) | Nouryon | Navi Mumbai, Maharashtra, India |
@@ -1723,7 +1713,6 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 | 2026-11-27 | [FP&A](https://www.linkedin.com/jobs/view/fp-a-at-done-4495072620) | &Done | Gurugram, Haryana, India |
 | 2026-11-27 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-yum%21-brands-4485835589) | Yum! Brands | Gurugram, Haryana, India |
 | 2026-11-27 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-zimmer-biomet-4486902774) | Zimmer Biomet | Bengaluru, Karnataka, India |
-| 2026-11-27 | [Specialist-FP&A](https://www.linkedin.com/jobs/view/specialist-fp-a-at-3m-4493875731) | 3M | Bengaluru, Karnataka, India |
 | 2026-11-27 | [Commercial Finance Specialist](https://www.linkedin.com/jobs/view/commercial-finance-specialist-at-philips-4495310045) | Philips | Bengaluru, Karnataka, India |
 | 2026-11-27 | [Global Trading Market Risk - Product Control Advisor](https://www.linkedin.com/jobs/view/global-trading-market-risk-product-control-advisor-at-exxonmobil-india-careers-4426310244) | ExxonMobil India Careers | Bengaluru, Karnataka, India |
 | 2026-11-27 | [Specialist, Financial Planning & Analysis Representative](https://www.linkedin.com/jobs/view/specialist-financial-planning-analysis-representative-at-bny-4479792198) | BNY | Pune/Pimpri-Chinchwad Area |
@@ -1859,6 +1848,7 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 | 2026-11-12 | [Specialist, Financial Planning and Analysis-Hyderabad](https://www.linkedin.com/jobs/view/specialist-financial-planning-and-analysis-hyderabad-at-deloitte-4452754536) | Deloitte | Hyderabad, Telangana, India |
 | 2026-11-12 | [Specialist - Treasury](https://www.linkedin.com/jobs/view/specialist-treasury-at-stonex-group-inc-4466913370) | StoneX Group Inc. | Bengaluru, Karnataka, India |
 | 2026-11-11 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-gallagher-mohan-4482054940) | Gallagher & Mohan | Delhi, India |
+| 2026-11-11 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-puma-energy-4471399584) | Puma Energy | Mumbai Metropolitan Region |
 | 2026-11-11 | [Financial Reporting Analyst](https://www.linkedin.com/jobs/view/financial-reporting-analyst-at-ups-4248971796) | UPS | Chennai, Tamil Nadu, India |
 | 2026-11-11 | [Group Treasury Operations Specialist (EMEA)](https://www.linkedin.com/jobs/view/group-treasury-operations-specialist-emea-at-ubs-4488683443) | UBS | Hyderabad, Telangana, India |
 | 2026-11-10 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-4487444610) | GL and Associate Company | Bengaluru, Karnataka, India |
@@ -2033,6 +2023,7 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 | 2026-11-28 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-4495367155) | Axis Bank | Davangere, Karnataka, India |
 | 2026-11-28 | [Credit and Collections Specialist](https://www.linkedin.com/jobs/view/credit-and-collections-specialist-at-kroll-4477718299) | Kroll | Mumbai Metropolitan Region |
 | 2026-11-28 | [Carbon Credit Management Expert](https://www.linkedin.com/jobs/view/carbon-credit-management-expert-at-ag-horizon-pvt-ltd-4495365606) | AG Horizon Pvt. Ltd. | Gurugram, Haryana, India |
+| 2026-11-27 | [Credit and Collection Executive](https://www.linkedin.com/jobs/view/credit-and-collection-executive-at-salarype-ai-4495080688) | Salarype Ai | Ahmedabad, Gujarat, India |
 | 2026-11-27 | [Analyst/ assistant RM - Japanese Corporate Banking Department](https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/India---New-Delhi-Branch/Analyst-Administrator_10080679-WD) | MUFG | India - New Delhi Branch |
 | 2026-11-27 | [Analyst/ assistant RM - Japanese Corporate Banking Department](https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/India---New-Delhi-Branch/Analyst-Administrator_10080678-WD) | MUFG | India - New Delhi Branch |
 | 2026-11-27 | [Wealth - Model Risk Management Analyst II](https://citi.wd5.myworkdayjobs.com/2/job/Gurugram-Haryana-India/Wealth---Model-Risk-Management-Analyst-II_261013045) | Citi | Gurugram Haryana India |
@@ -2553,6 +2544,7 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 27 Dec, 15:42 | Specialist-FP&A | 3M |
 | Sun 27 Dec, 14:53 | Credit to Collections Analyst - VOIS | VOIS |
 | Sun 27 Dec, 14:51 | Accountant | Workday |
 | Sun 27 Dec, 14:04 | Associate Accountant | Visa |
@@ -2752,6 +2744,5 @@ Everything matched so far, newest first within each CV: [Finance (470)](#finance
 | Sun 20 Dec, 18:41 | Corporate Financial Analyst | ANR Business Consulting |
 | Sun 20 Dec, 18:39 | FP&A Analyst | American Express Global Business Travel |
 | Sun 20 Dec, 16:13 | Financial Analyst | Talent to Opportunity |
-| Sun 20 Dec, 15:43 | Consultant, FP&A Supply Chain Corporate APAC | The Coca-Cola Company |
 
 </details>
