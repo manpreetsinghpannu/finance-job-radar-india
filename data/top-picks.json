@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T00:18:08.137Z",
+ "generated_at": "2026-12-27T00:46:54.488Z",
  "order": [
   "finance",
   "credit",
@@ -2264,11 +2264,6 @@
    "cv": "Credit CV",
    "score": 9
   },
-  "https://www.linkedin.com/jobs/view/corporate-strategy-analyst-at-erm-4494246012": {
-   "id": "consulting",
-   "cv": "Consulting CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-altum-credo-home-finance-private-limited-4494222999": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2443,11 +2438,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/accountant-at-duruper-4494226955": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/finance-executive-r2r-treasury-at-coats-4495913491": {
    "id": "finance",
