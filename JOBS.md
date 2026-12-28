@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 28 Dec, 03:43** (UK time) · **1099 open roles** at 554 firms · the radar checks every board about once an hour.
+Updated **Mon 28 Dec, 04:48** (UK time) · **1099 open roles** at 554 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 28 Dec, 03:39** · hourly scan · checked 100 boards · **0 new roles**
+**Mon 28 Dec, 04:40** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Mon 28 Dec, 00:37** (1: Investment 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Monday 28 December
 
-<sub>Nothing new at: 03:39, 03:21, 02:40, 01:39</sub>
+<sub>Nothing new at: 04:40, 03:39, 03:21, 02:40, 01:39</sub>
 
 <details>
 <summary><b>00:37</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
@@ -1335,18 +1335,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-21 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-chitravanshm-society-4502837814) | Chitravanshm Society | Allahabad, Uttar Pradesh, India |
 
 <sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
-<details>
-<summary><b>04:38</b> · hourly scan · <b>2 new</b> → Investment 2</summary>
-
-#### Investment (IB / PE) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-21 | [Investor Relations- Private Equity Group](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210818235) | JPMorgan Chase | Mumbai, Maharashtra, India |
-| 2026-12-21 | [Capital Markets Services Associate](https://www.linkedin.com/jobs/view/capital-markets-services-associate-at-accenture-in-india-4504542886) | Accenture in India | Chennai, Tamil Nadu, India |
 
 </details>
 
