@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T00:44:23.086Z",
+ "generated_at": "2026-12-28T01:46:20.250Z",
  "order": [
   "finance",
   "credit",
@@ -649,11 +649,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": -5
-  },
-  "https://www.linkedin.com/jobs/view/treasury-analyst-at-puma-energy-4471399584": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
   },
   "https://www.linkedin.com/jobs/view/hiring-private-equity-accounting-professionals%21-at-ss-c-technologies-4219655014": {
    "id": "investment",
@@ -2129,11 +2124,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/credit-and-collection-executive-at-salarype-ai-4495080688": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/commercial-analyst-at-yum%21-brands-4485835589": {
    "id": "finance",
