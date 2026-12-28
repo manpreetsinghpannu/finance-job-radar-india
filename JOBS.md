@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 28 Dec, 18:45** (UK time) · **1112 open roles** at 559 firms · the radar checks every board about once an hour.
+Updated **Mon 28 Dec, 19:48** (UK time) · **1111 open roles** at 559 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 28 Dec, 18:39** · hourly scan · checked 101 boards · **0 new roles**
+**Mon 28 Dec, 19:39** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Mon 28 Dec, 16:38** (1: Finance 1); open it in the scan log below.
 
@@ -18,7 +18,7 @@ Nothing new this time. The last scan that found something was **Mon 28 Dec, 16:3
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (264 matching)
+**Finance (FP&A) CV** (263 matching)
 
 1. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Monday 28 December
 
-<sub>Nothing new at: 18:39, 17:51</sub>
+<sub>Nothing new at: 19:39, 18:39, 17:51</sub>
 
 <details>
 <summary><b>16:38</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -261,20 +261,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 27 December
 
-<sub>Nothing new at: 23:54, 23:21, 22:38</sub>
-
-<details>
-<summary><b>21:36</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-27 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-foundrings-llp-4506654627) | Foundrings LLP | Bengaluru, Karnataka, India |
-
-</details>
-
-<sub>Nothing new at: 20:39, 19:56, 19:13</sub>
+<sub>Nothing new at: 23:54, 23:21, 22:38, 21:36, 20:39, 19:56, 19:13</sub>
 
 <details>
 <summary><b>18:38</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1245,13 +1232,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 20:40, 20:06, 19:41</sub>
+<sub>Nothing new at: 20:40, 20:06</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (476)](#finance-fpa-cv-476) · [Credit (248)](#credit-cv-248) · [Equity (85)](#equity-cv-85) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (43)](#consulting-cv-43) · [Real Estate (25)](#real-estate-cv-25) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
+Everything matched so far, newest first within each CV: [Finance (475)](#finance-fpa-cv-475) · [Credit (248)](#credit-cv-248) · [Equity (85)](#equity-cv-85) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (43)](#consulting-cv-43) · [Real Estate (25)](#real-estate-cv-25) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
 
-### Finance (FP&A) CV: 476
+### Finance (FP&A) CV: 475
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1272,7 +1259,6 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 | 2026-12-28 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-4505008433) | SVNM Trust | Surat, Gujarat, India |
 | 2026-12-27 | [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) | Jobaaj.com | Bengaluru, Karnataka, India |
 | 2026-12-27 | [Junior Financial Analyst](https://www.linkedin.com/jobs/view/junior-financial-analyst-4504740323) | Chartered Accountant Firm | Navi Mumbai, Maharashtra, India |
-| 2026-12-27 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-foundrings-llp-4506654627) | Foundrings LLP | Bengaluru, Karnataka, India |
 | 2026-12-27 | [JUNIOR TREASURY -Manufacturing only](https://www.linkedin.com/jobs/view/junior-treasury-manufacturing-only-4505526567) | Client of Talent-S-Get | Bilaspur, Haryana, India |
 | 2026-12-27 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-theunbound-4504746208) | TheUnbound | Delhi, India |
 | 2026-12-27 | [project accountant](https://www.linkedin.com/jobs/view/project-accountant-at-larsen-toubro-4498956664) | Larsen & Toubro | Ahmedabad, Gujarat, India |
@@ -2406,10 +2392,11 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>198 roles taken off the list because the firm closed the posting</summary>
+<summary>196 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 28 Dec, 19:43 | Financial Analyst | Foundrings LLP |
 | Mon 28 Dec, 17:41 | FP&A Analyst | Crewlia |
 | Mon 28 Dec, 17:41 | Investment Associate | Weekday AI |
 | Mon 28 Dec, 16:41 | CA Industrial Trainee: Corporate Finance | PhonePe |
@@ -2605,8 +2592,5 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 | Mon 21 Dec, 21:42 | Quantitative Analyst | Invesco |
 | Mon 21 Dec, 20:12 | Research Analyst | ConsultupIndia |
 | Mon 21 Dec, 20:10 | Credit Analyst: Working Capital/Term Loan | Oxyzo Financial Services |
-| Mon 21 Dec, 19:44 | Financial Analyst | Innefu Labs |
-| Mon 21 Dec, 19:42 | CCS Fund Accounting | Akron Intel |
-| Mon 21 Dec, 18:45 | Capital Markets Operations Analyst | Accenture |
 
 </details>
