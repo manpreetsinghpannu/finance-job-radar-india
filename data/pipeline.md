@@ -2327,5 +2327,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/chartered-accountant-4505008433 | SVNM Trust | Chartered Accountant | Surat, Gujarat, India | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-t500-29867-at-costco-it-4506819175 | Costco IT | Finance Analyst [T500-29867] | Hyderabad, Telangana, India | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/project-finance-analyst-4505009703 | Vefes Engineering Pvt Ltd | Project Finance Analyst | Mumbai, Maharashtra, India | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/analyst-market-liquidity-risk-at-mufg-4506817710 | MUFG | Analyst-Market & Liquidity Risk | Greater Bengaluru Area | posted: 2026-12-28 | note: via LinkedIn
 
 ## Processed

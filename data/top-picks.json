@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T15:49:23.646Z",
+ "generated_at": "2026-12-28T16:29:14.250Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 123,
+   "matching": 124,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -5818,6 +5818,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/analyst-market-liquidity-risk-at-mufg-4506817710": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
   }
  }
 }
