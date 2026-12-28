@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T09:50:34.173Z",
+ "generated_at": "2026-12-28T10:46:27.220Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 259,
+   "matching": 260,
    "picks": [
     {
      "title": "Financial Analyst (FP&A) J150",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 121,
+   "matching": 122,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -73,15 +73,14 @@
      "sponsor": null
     },
     {
-     "title": "AWM Credit Risk Associate",
-     "company": "JPMorganChase",
-     "location": "Mumbai, Maharashtra, India",
-     "posted": "2026-12-22",
-     "url": "https://www.linkedin.com/jobs/view/awm-credit-risk-associate-at-jpmorganchase-4505185195",
+     "title": "Analyst, Credit Risk Management",
+     "company": "PhonePe",
+     "location": "Bengaluru, Karnataka, India",
+     "posted": "2026-12-28",
+     "url": "https://www.linkedin.com/jobs/view/analyst-credit-risk-management-at-phonepe-4505002001",
      "score": 18,
      "why": [
-      "Credit Risk",
-      "Risk Associate"
+      "Credit Risk"
      ],
      "sponsor": null
     }
@@ -123,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 83,
+   "matching": 84,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -188,8 +187,20 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 28,
+   "matching": 29,
    "picks": [
+    {
+     "title": "Property Accountant",
+     "company": "Versatile Club Employer of Record",
+     "location": "India",
+     "posted": "2026-12-28",
+     "url": "https://www.linkedin.com/jobs/view/property-accountant-at-versatile-club-employer-of-record-4505561491",
+     "score": 14,
+     "why": [
+      "Property"
+     ],
+     "sponsor": null
+    },
     {
      "title": "Real Estate Portfolio Analyst",
      "company": "Medline",
@@ -199,18 +210,6 @@
      "score": 14,
      "why": [
       "Real Estate"
-     ],
-     "sponsor": null
-    },
-    {
-     "title": "Investment Analyst (Alternative Investments)",
-     "company": "Priwexus",
-     "location": "Mumbai, Maharashtra, India",
-     "posted": "2026-12-28",
-     "url": "https://www.linkedin.com/jobs/view/investment-analyst-alternative-investments-at-priwexus-4505543972",
-     "score": 13,
-     "why": [
-      "Investment Analyst"
      ],
      "sponsor": null
     }
@@ -5784,6 +5783,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/analyst-credit-risk-management-at-phonepe-4505002001": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/mergers-and-acquisitions-professional-at-rashmi-group-4504794351": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/property-accountant-at-versatile-club-employer-of-record-4505561491": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 14
   }
  }
 }
