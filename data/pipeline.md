@@ -2307,4 +2307,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-analyst-alternative-investments-at-priwexus-4505543972 | Priwexus | Investment Analyst (Alternative Investments) | Mumbai, Maharashtra, India | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-4504776467 | sohan dairy | Financial Analyst | Gwalior, Madhya Pradesh, India | posted: 2026-12-28 | note: via LinkedIn
 
+- [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4A_JR10043233 | Genpact | Specialist - F&A - FP&A 4A | 1401-G-India: Stellar, STPI, Noida | posted: 2026-12-28
+
 ## Processed
