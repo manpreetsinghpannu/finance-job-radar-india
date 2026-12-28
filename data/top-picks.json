@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T21:45:05.983Z",
+ "generated_at": "2026-12-28T22:45:34.055Z",
  "order": [
   "finance",
   "credit",
@@ -2263,11 +2263,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-rehbar-financial-services-4495379543": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/credit-analyst-at-abc-aditya-birla-housing-finance-limited-4463353657": {
    "id": "credit",
