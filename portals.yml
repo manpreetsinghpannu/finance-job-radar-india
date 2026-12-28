@@ -587,3 +587,6 @@ tracked_companies:
     careers_url: https://careers.marutisuzuki.com
     provider: phenom
     # added by find-ats (phenom) 2026-11-30
+  - name: "Bank of America"
+    careers_url: https://bac.avature.net/careers
+    # added by find-ats (avature) 2026-12-28

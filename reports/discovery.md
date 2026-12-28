@@ -1,11 +1,11 @@
-# Discovery report: 2026-12-21 16:53 UTC
+# Discovery report: 2026-12-28 17:49 UTC
 
 Checked 100 companies that the name lookup could not resolve.
-Added to portals.yml: **0**. Still not scannable: **100**.
+Added to portals.yml: **1**. Still not scannable: **99**.
 
 ## Added
 
-- none this run
+- **Bank of America**: avature → https://bac.avature.net/careers
 
 ## Not scannable automatically
 
@@ -20,7 +20,6 @@ Set a job alert on their own site, or follow them on LinkedIn.
 | Deutsche Bank | no hiring system link found | https://careers.db.com/ |
 | UBS | no hiring system link found | https://www.ubs.com/global/en/careers.html |
 | BNP Paribas | no hiring system link found | https://group.bnpparibas/en/careers |
-| Bank of America | no hiring system link found | https://careers.bankofamerica.com/ |
 | Wells Fargo | no hiring system link found | https://www.wellsfargojobs.com/ |
 | American Express | no hiring system link found | https://www.americanexpress.com/en-us/careers/ |
 | Credit Agricole CIB | no hiring system link found | ca-cib.com |
@@ -115,52 +114,57 @@ Set a job alert on their own site, or follow them on LinkedIn.
 | Microsoft | no hiring system link found | careers.microsoft.com |
 | Tesco Bengaluru | no hiring system link found | tescobengaluru.com |
 
-## Boards that could not be read this week (45)
+## Boards that could not be read this week (50)
 
 The hourly scan keeps trying these, but they return nothing until fixed. Usually the company moved to a new careers site.
 
-- **Vanguard**: HTTP 429 Too Many Requests
-- **BlackRock**: HTTP 429 Too Many Requests
-- **Invesco**: HTTP 429 Too Many Requests
-- **Franklin Templeton**: HTTP 429 Too Many Requests
 - **Invesco (Early Careers)**: HTTP 429 Too Many Requests
+- **Invesco**: HTTP 429 Too Many Requests
+- **BlackRock**: HTTP 429 Too Many Requests
+- **Franklin Templeton**: HTTP 429 Too Many Requests
 - **Wellington Management**: HTTP 429 Too Many Requests
-- **MUFG**: HTTP 429 Too Many Requests
-- **Fidelity International**: HTTP 429 Too Many Requests
 - **Barclays**: HTTP 429 Too Many Requests
+- **Fidelity International**: HTTP 429 Too Many Requests
+- **MUFG**: HTTP 429 Too Many Requests
+- **Blackstone (Campus)**: HTTP 429 Too Many Requests
 - **PIMCO**: HTTP 429 Too Many Requests
 - **Blackstone**: HTTP 429 Too Many Requests
 - **Ares Management**: HTTP 429 Too Many Requests
-- **Blackstone (Campus)**: HTTP 429 Too Many Requests
 - **Bain Capital**: HTTP 429 Too Many Requests
 - **S&P Global**: HTTP 429 Too Many Requests
+- **LSEG (Graduates)**: HTTP 429 Too Many Requests
+- **LSEG**: HTTP 429 Too Many Requests
 - **Nasdaq**: HTTP 429 Too Many Requests
 - **Revolut**: HTTP 429 Too Many Requests
 - **CME Group**: HTTP 429 Too Many Requests
 - **Marsh McLennan**: HTTP 429 Too Many Requests
 - **AIG**: HTTP 429 Too Many Requests
+- **Accenture**: HTTP 429 Too Many Requests
+- **Mastercard**: HTTP 429 Too Many Requests
 - **Visa**: HTTP 429 Too Many Requests
 - **PayPal**: HTTP 429 Too Many Requests
-- **Mastercard**: HTTP 429 Too Many Requests
 - **GSK**: HTTP 429 Too Many Requests
-- **AstraZeneca**: HTTP 429 Too Many Requests
 - **AstraZeneca (Emerging Talent)**: HTTP 429 Too Many Requests
 - **Unilever**: HTTP 429 Too Many Requests
+- **AstraZeneca**: HTTP 429 Too Many Requests
+- **Unilever (Early Careers)**: HTTP 429 Too Many Requests
 - **Diageo**: HTTP 429 Too Many Requests
+- **Shell**: HTTP 429 Too Many Requests
+- **Rolls-Royce**: HTTP 429 Too Many Requests
 - **Houlihan Lokey (Campus)**: HTTP 429 Too Many Requests
 - **Houlihan Lokey (Lateral)**: HTTP 429 Too Many Requests
+- **MSCI**: fetch failed
 - **Citi**: HTTP 429 Too Many Requests
 - **Mizuho**: HTTP 429 Too Many Requests
-- **State Street**: HTTP 429 Too Many Requests
-- **MSCI**: fetch failed
+- **Northern Trust**: HTTP 429 Too Many Requests
+- **BP**: HTTP 429 Too Many Requests
 - **Wipro**: bamboohr: /careers/list redirected (302 -> https://www.bamboohr.com) — no such tenant
 - **Societe Generale**: fetch failed
 - **Principal Global Services**: fetch failed
 - **Duff & Phelps (Kroll)**: HTTP 404 Not Found
-- **DBS Bank**: HTTP 429 Too Many Requests
 - **ZS Associates**: fetch failed
-- **Reckitt**: This operation was aborted
 - **EY**: This operation was aborted
+- **Brookfield**: HTTP 429 Too Many Requests
 - **Walmart Global Tech**: HTTP 404 Not Found
+- **Bank of America**: HTTP 403 Forbidden
 - **Target India**: HTTP 429 Too Many Requests
-- **EXL**: This operation was aborted
