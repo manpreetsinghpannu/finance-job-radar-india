@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T06:47:26.400Z",
+ "generated_at": "2026-12-28T07:48:14.706Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 254,
+   "matching": 255,
    "picks": [
     {
      "title": "Financial Analyst (FP&A) J150",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 62,
+   "matching": 63,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -188,7 +188,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 27,
+   "matching": 28,
    "picks": [
     {
      "title": "Real Estate Portfolio Analyst",
@@ -203,14 +203,14 @@
      "sponsor": null
     },
     {
-     "title": "Valuation Analyst",
-     "company": "Intensity Capital Advisors LLP",
+     "title": "Investment Analyst (Alternative Investments)",
+     "company": "Priwexus",
      "location": "Mumbai, Maharashtra, India",
-     "posted": "2026-12-23",
-     "url": "https://www.linkedin.com/jobs/view/valuation-analyst-4503820470",
-     "score": 11,
+     "posted": "2026-12-28",
+     "url": "https://www.linkedin.com/jobs/view/investment-analyst-alternative-investments-at-priwexus-4505543972",
+     "score": 13,
      "why": [
-      "Valuation"
+      "Investment Analyst"
      ],
      "sponsor": null
     }
@@ -5759,6 +5759,16 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/investment-analyst-alternative-investments-at-priwexus-4505543972": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-4504776467": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }

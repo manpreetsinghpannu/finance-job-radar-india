@@ -2304,5 +2304,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-fundraising-at-tnc-aviation-4505549455 | TNC AVIATION | Financial Analyst - Fundraising | New Delhi, Delhi, India | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-graviton-research-capital-4506674766 | Graviton Research Capital | Finance Analyst | Gurugram, Haryana, India | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/fresher-cre-credit-analytics-from-tier-1-institutes-only-at-oaknorth-in-india-4504760543 | OakNorth in India | Fresher - CRE- Credit Analytics (From Tier 1 institutes only) | Gurugram, Haryana, India | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-alternative-investments-at-priwexus-4505543972 | Priwexus | Investment Analyst (Alternative Investments) | Mumbai, Maharashtra, India | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-4504776467 | sohan dairy | Financial Analyst | Gwalior, Madhya Pradesh, India | posted: 2026-12-28 | note: via LinkedIn
 
 ## Processed
