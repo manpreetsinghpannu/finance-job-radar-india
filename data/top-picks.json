@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T19:48:08.999Z",
+ "generated_at": "2026-12-28T20:47:35.026Z",
  "order": [
   "finance",
   "credit",
@@ -89,7 +89,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 62,
+   "matching": 61,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -187,7 +187,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 29,
+   "matching": 28,
    "picks": [
     {
      "title": "Property Accountant",
@@ -5688,11 +5688,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/investment-analyst-alternative-investments-at-priwexus-4505543972": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 13
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-4504776467": {
    "id": "finance",
