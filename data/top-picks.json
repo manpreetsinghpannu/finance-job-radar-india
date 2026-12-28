@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T12:36:57.823Z",
+ "generated_at": "2026-12-28T12:54:14.728Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 123,
+   "matching": 124,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -5798,6 +5798,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/associate-transactional-processing-credit-management-at-harman-india-4504798409": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 9
   },
   "https://www.linkedin.com/jobs/view/associate-specialist-market-risk-risk-management-group-at-dbs-bank-4499248291": {
    "id": "credit",

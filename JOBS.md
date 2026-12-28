@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 28 Dec, 12:36** (UK time) · **1113 open roles** at 563 firms · the radar checks every board about once an hour.
+Updated **Mon 28 Dec, 12:54** (UK time) · **1114 open roles** at 563 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 28 Dec, 12:30** · hourly scan · checked 100 boards · **4 new roles**
+**Mon 28 Dec, 12:45** · hourly scan · checked 100 boards · **5 new roles**
 
 ### Finance (FP&A) CV: 3
 
@@ -20,10 +20,11 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 | 2026-12-28 | [FINANCIAL ANALYST TRAINEE - MOHALI](https://www.linkedin.com/jobs/view/financial-analyst-trainee-mohali-at-one-bcg-one-business-consulting-group-4505577555) | ONE BCG - ONE Business Consulting Group | Sahibzada Ajit Singh Nagar, Punjab, India |
 | 2026-12-27 | [JUNIOR TREASURY -Manufacturing only](https://www.linkedin.com/jobs/view/junior-treasury-manufacturing-only-4505526567) | Client of Talent-S-Get | Bilaspur, Haryana, India |
 
-### Credit CV: 1
+### Credit CV: 2
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-28 | [Associate, Transactional Processing (Credit Management)](https://www.linkedin.com/jobs/view/associate-transactional-processing-credit-management-at-harman-india-4504798409) | HARMAN India | Bengaluru, Karnataka, India |
 | 2026-12-28 | [Associate, Specialist, Market Risk, Risk Management Group](https://www.linkedin.com/jobs/view/associate-specialist-market-risk-risk-management-group-at-dbs-bank-4499248291) | DBS Bank | Mumbai, Maharashtra, India |
 
 ## Top picks for each CV
@@ -35,7 +36,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 
-**Credit CV** (123 matching)
+**Credit CV** (124 matching)
 
 1. [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) · Risk Resources · Hyderabad, Telangana, India · posted 2026-12-22
 2. [Analyst, Credit Risk Management](https://www.linkedin.com/jobs/view/analyst-credit-risk-management-at-phonepe-4505002001) · PhonePe · Bengaluru, Karnataka, India · posted 2026-12-28
@@ -72,7 +73,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Monday 28 December
 
 <details>
-<summary><b>12:30</b> · hourly scan · <b>4 new</b> → Finance 3 · Credit 1</summary>
+<summary><b>12:45</b> · hourly scan · <b>5 new</b> → Finance 3 · Credit 2</summary>
 
 #### Finance (FP&A) CV: 3
 
@@ -82,10 +83,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-28 | [FINANCIAL ANALYST TRAINEE - MOHALI](https://www.linkedin.com/jobs/view/financial-analyst-trainee-mohali-at-one-bcg-one-business-consulting-group-4505577555) | ONE BCG - ONE Business Consulting Group | Sahibzada Ajit Singh Nagar, Punjab, India |
 | 2026-12-27 | [JUNIOR TREASURY -Manufacturing only](https://www.linkedin.com/jobs/view/junior-treasury-manufacturing-only-4505526567) | Client of Talent-S-Get | Bilaspur, Haryana, India |
 
-#### Credit CV: 1
+#### Credit CV: 2
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-28 | [Associate, Transactional Processing (Credit Management)](https://www.linkedin.com/jobs/view/associate-transactional-processing-credit-management-at-harman-india-4504798409) | HARMAN India | Bengaluru, Karnataka, India |
 | 2026-12-28 | [Associate, Specialist, Market Risk, Risk Management Group](https://www.linkedin.com/jobs/view/associate-specialist-market-risk-risk-management-group-at-dbs-bank-4499248291) | DBS Bank | Mumbai, Maharashtra, India |
 
 </details>
@@ -1338,21 +1340,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>12:38</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-21 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-rrayze-business-solutions-4504593483) | Rrayze Business Solutions | Gurugram, Haryana, India |
-| 2026-12-21 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-johnson-matthey-4483451025) | Johnson Matthey | Bawal, Haryana, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (477)](#finance-fpa-cv-477) · [Credit (246)](#credit-cv-246) · [Equity (85)](#equity-cv-85) · [Investment (147)](#investment-ib--pe-cv-147) · [Consulting (43)](#consulting-cv-43) · [Real Estate (25)](#real-estate-cv-25) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
+Everything matched so far, newest first within each CV: [Finance (477)](#finance-fpa-cv-477) · [Credit (247)](#credit-cv-247) · [Equity (85)](#equity-cv-85) · [Investment (147)](#investment-ib--pe-cv-147) · [Consulting (43)](#consulting-cv-43) · [Real Estate (25)](#real-estate-cv-25) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
 
 ### Finance (FP&A) CV: 477
 
@@ -1836,11 +1826,12 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 246
+### Credit CV: 247
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-28 | [Analyst, Credit Risk Management](https://www.linkedin.com/jobs/view/analyst-credit-risk-management-at-phonepe-4505002001) | PhonePe | Bengaluru, Karnataka, India |
+| 2026-12-28 | [Associate, Transactional Processing (Credit Management)](https://www.linkedin.com/jobs/view/associate-transactional-processing-credit-management-at-harman-india-4504798409) | HARMAN India | Bengaluru, Karnataka, India |
 | 2026-12-28 | [Fresher - CRE- Credit Analytics (From Tier 1 institutes only)](https://www.linkedin.com/jobs/view/fresher-cre-credit-analytics-from-tier-1-institutes-only-at-oaknorth-in-india-4504760543) | OakNorth in India | Gurugram, Haryana, India |
 | 2026-12-28 | [Associate, Specialist, Market Risk, Risk Management Group](https://www.linkedin.com/jobs/view/associate-specialist-market-risk-risk-management-group-at-dbs-bank-4499248291) | DBS Bank | Mumbai, Maharashtra, India |
 | 2026-12-26 | [Business Development Associate - Debt Syndication J134](https://www.linkedin.com/jobs/view/business-development-associate-debt-syndication-j134-at-jobaaj-com-4505294300) | Jobaaj.com | Vadodara, Gujarat, India |
@@ -2510,7 +2501,7 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>196 roles taken off the list because the firm closed the posting</summary>
+<summary>192 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2706,9 +2697,5 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | Mon 21 Dec, 14:44 | Financial Planning & Analysis_SUPPORT SERVICES_0607__1061164 | Kotak Mahindra Bank |
 | Mon 21 Dec, 14:42 | Stock Trader | Sunny Kumar Trader |
 | Mon 21 Dec, 14:42 | Senoir accountant | Garnet builder and developers |
-| Mon 21 Dec, 12:47 | Structured Finance Analyst | Intain |
-| Mon 21 Dec, 12:43 | Credit Research - Banking Analyst | Acuity Analytics |
-| Mon 21 Dec, 12:40 | FP&A | Omnicom Global Solutions |
-| Mon 21 Dec, 12:39 | Equity Research Associate | Axis Capital Ltd. |
 
 </details>
