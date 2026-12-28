@@ -2314,5 +2314,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/analyst-credit-risk-management-at-phonepe-4505002001 | PhonePe | Analyst, Credit Risk Management | Bengaluru, Karnataka, India | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/mergers-and-acquisitions-professional-at-rashmi-group-4504794351 | Rashmi Group | Mergers And Acquisitions Professional | Kolkata, West Bengal, India | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/property-accountant-at-versatile-club-employer-of-record-4505561491 | Versatile Club Employer of Record | Property Accountant | India | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-rzr-4499225095 | RZR | FP&A Analyst | Bengaluru, Karnataka, India | posted: 2026-12-28 | note: via LinkedIn
 
 ## Processed
