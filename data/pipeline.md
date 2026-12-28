@@ -2320,5 +2320,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/associate-specialist-market-risk-risk-management-group-at-dbs-bank-4499248291 | DBS Bank | Associate, Specialist, Market Risk, Risk Management Group | Mumbai, Maharashtra, India | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-trainee-mohali-at-one-bcg-one-business-consulting-group-4505577555 | ONE BCG - ONE Business Consulting Group | FINANCIAL ANALYST TRAINEE - MOHALI | Sahibzada Ajit Singh Nagar, Punjab, India | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/junior-treasury-manufacturing-only-4505526567 | Client of Talent-S-Get | JUNIOR TREASURY -Manufacturing only | Bilaspur, Haryana, India | posted: 2026-12-27 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fundraiser-financial-analyst-at-tnc-aviation-4505577478 | TNC AVIATION | Fundraiser ( Financial Analyst ) | New Delhi, Delhi, India | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-collections-representative-contract-at-cai-software-llc-4504797760 | CAI Software, LLC | Credit & Collections Representative(Contract) | Greater Bengaluru Area | posted: 2026-12-28 | note: via LinkedIn
 
 ## Processed
