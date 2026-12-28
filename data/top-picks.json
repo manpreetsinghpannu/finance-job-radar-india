@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T23:14:01.054Z",
+ "generated_at": "2026-12-28T23:45:49.293Z",
  "order": [
   "finance",
   "credit",
@@ -2248,11 +2248,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 1
-  },
-  "https://www.linkedin.com/jobs/view/financial-planning-analyst-4495367762": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/credit-analysis-valuation-%E2%80%93-officer-at-citi-4486907751": {
    "id": "investment",
