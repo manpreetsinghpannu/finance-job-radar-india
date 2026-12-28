@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 28 Dec, 04:48** (UK time) · **1099 open roles** at 554 firms · the radar checks every board about once an hour.
+Updated **Mon 28 Dec, 05:47** (UK time) · **1099 open roles** at 554 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 28 Dec, 04:40** · hourly scan · checked 100 boards · **0 new roles**
+**Mon 28 Dec, 05:40** · hourly scan · checked 100 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Mon 28 Dec, 00:37** (1: Investment 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-28 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-crewlia-4506676322) | Crewlia | India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (251 matching)
+**Finance (FP&A) CV** (252 matching)
 
 1. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 28 December
+
+<details>
+<summary><b>05:40</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-28 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-crewlia-4506676322) | Crewlia | India |
+
+</details>
 
 <sub>Nothing new at: 04:40, 03:39, 03:21, 02:40, 01:39</sub>
 
@@ -1324,28 +1339,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>05:40</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-21 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-arise-techglobal-4502837957) | Arise TechGlobal | Delhi, India |
-| 2026-12-21 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-chitravanshm-society-4502837814) | Chitravanshm Society | Allahabad, Uttar Pradesh, India |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (466)](#finance-fpa-cv-466) · [Credit (243)](#credit-cv-243) · [Equity (85)](#equity-cv-85) · [Investment (147)](#investment-ib--pe-cv-147) · [Consulting (43)](#consulting-cv-43) · [Real Estate (24)](#real-estate-cv-24) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (467)](#finance-fpa-cv-467) · [Credit (243)](#credit-cv-243) · [Equity (85)](#equity-cv-85) · [Investment (147)](#investment-ib--pe-cv-147) · [Consulting (43)](#consulting-cv-43) · [Real Estate (24)](#real-estate-cv-24) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
 
-### Finance (FP&A) CV: 466
+### Finance (FP&A) CV: 467
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-28 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-crewlia-4506676322) | Crewlia | India |
 | 2026-12-27 | [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) | Jobaaj.com | Bengaluru, Karnataka, India |
 | 2026-12-27 | [Junior Financial Analyst](https://www.linkedin.com/jobs/view/junior-financial-analyst-4504740323) | Chartered Accountant Firm | Navi Mumbai, Maharashtra, India |
 | 2026-12-27 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-foundrings-llp-4506654627) | Foundrings LLP | Bengaluru, Karnataka, India |
@@ -2430,7 +2432,7 @@ Everything matched so far, newest first within each CV: [Finance (466)](#finance
 | 2026-11-09 | [Operations Team Member_Capital Market Operation-Fund Accounting_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/274517) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | — | [Associate, Fund Accounting (Public Credit)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Senior-Associate--Fund-Accounting--Public-Credit-_R8303) | Ares Management | Mumbai, India |
 
-### Other (fits no CV closely, may still be worth a look): 46
+### Other (fits no CV closely, may still be worth a look): 45
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2449,7 +2451,6 @@ Everything matched so far, newest first within each CV: [Finance (466)](#finance
 | 2026-12-12 | [Quantitative Researcher](https://www.linkedin.com/jobs/view/quantitative-researcher-at-ideation-street-capital-4500556443) | Ideation Street Capital | Jaipur, Rajasthan, India |
 | 2026-12-12 | [FX Product Controller](https://www.linkedin.com/jobs/view/fx-product-controller-at-ubs-4492584163) | UBS | Pune Division, Maharashtra, India |
 | 2026-12-11 | [Investment Professional, Quant (Systematic)](https://mlp.eightfold.ai/careers/job/755960293156) | Millennium |  |
-| 2026-12-09 | [Valuations / Pricing, Associate 2](https://www.linkedin.com/jobs/view/valuations-pricing-associate-2-at-state-street-4500236272) | State Street | Pune Division, Maharashtra, India |
 | 2026-12-09 | [Specialist, OPS Data Management & Quantitative Analysis](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/83948) | BNY | Pune, MH, India |
 | 2026-12-09 | [Specialist, OPS Data Management & Quantitative Analysis II](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/83951) | BNY | Pune, MH, India |
 | 2026-12-08 | [Associate - Product Controller, Investments](https://www.linkedin.com/jobs/view/associate-product-controller-investments-at-jpmorganchase-4490184677) | JPMorganChase | Mumbai, Maharashtra, India |
@@ -2484,10 +2485,11 @@ Everything matched so far, newest first within each CV: [Finance (466)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>197 roles taken off the list because the firm closed the posting</summary>
+<summary>198 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 28 Dec, 05:43 | Valuations / Pricing, Associate 2 | State Street |
 | Mon 28 Dec, 03:42 | Junior Financial Analyst (m/f) | HP |
 | Mon 28 Dec, 01:41 | Credit and Collection Executive | Salarype Ai |
 | Mon 28 Dec, 01:40 | Treasury Analyst | Puma Energy |
