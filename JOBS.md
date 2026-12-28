@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 28 Dec, 17:51** (UK time) · **1114 open roles** at 561 firms · the radar checks every board about once an hour.
+Updated **Mon 28 Dec, 18:45** (UK time) · **1112 open roles** at 559 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 28 Dec, 17:51** · new firms added: roles already open at firms added this day (no alerts sent) · checked 101 boards · **0 new roles**
+**Mon 28 Dec, 18:39** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Mon 28 Dec, 16:38** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Monday 28 December
 
-<sub>Nothing new at: 17:51</sub>
+<sub>Nothing new at: 18:39, 17:51</sub>
 
 <details>
 <summary><b>16:38</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1246,35 +1246,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <sub>Nothing new at: 20:40, 20:06, 19:41</sub>
-
-<details>
-<summary><b>18:42</b> · hourly scan · <b>4 new</b> → Finance 1 · Credit 1 · Investment 1 · Fund 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-21 | [FP&A - Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-sun-pharma-4503108811) | SUN PHARMA | Mumbai Metropolitan Region |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-21 | [Expert - Credit & Risk GES Q2C Credit Mgmt](https://www.linkedin.com/jobs/view/expert-credit-risk-ges-q2c-credit-mgmt-at-dsm-firmenich-4503118313) | dsm-firmenich | Hyderabad, Telangana, India |
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-21 | [Investor Relations- Private Equity Group](https://www.linkedin.com/jobs/view/investor-relations-private-equity-group-at-jpmorganchase-4504831447) | JPMorganChase | Mumbai, Maharashtra, India |
-
-#### Fund CV (written for India; tweak the header for UK roles): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-21 | [Fund Accounting &/or Reporting Analyst, AS](https://www.linkedin.com/jobs/view/fund-accounting-or-reporting-analyst-as-at-deutsche-bank-4504866310) | Deutsche Bank | Mumbai, Maharashtra, India |
-
-</details>
 
 ## All open roles by CV
 
