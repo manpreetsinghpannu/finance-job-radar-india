@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 28 Dec, 05:47** (UK time) · **1099 open roles** at 554 firms · the radar checks every board about once an hour.
+Updated **Mon 28 Dec, 06:15** (UK time) · **1103 open roles** at 558 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,24 +10,32 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 28 Dec, 05:40** · hourly scan · checked 100 boards · **1 new role**
+**Mon 28 Dec, 06:08** · hourly scan · checked 100 boards · **4 new roles**
 
-### Finance (FP&A) CV: 1
+### Finance (FP&A) CV: 3
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-28 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-crewlia-4506676322) | Crewlia | India |
+| 2026-12-28 | [Financial Analyst - Fundraising](https://www.linkedin.com/jobs/view/financial-analyst-fundraising-at-tnc-aviation-4505549455) | TNC AVIATION | New Delhi, Delhi, India |
+| 2026-12-28 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-graviton-research-capital-4506674766) | Graviton Research Capital | Gurugram, Haryana, India |
+| 2026-12-28 | [Financial Planning and Analysis](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-at-viega-india-4504755588) | Viega India | Ahmedabad, Gujarat, India |
+
+### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-28 | [Fresher - CRE- Credit Analytics (From Tier 1 institutes only)](https://www.linkedin.com/jobs/view/fresher-cre-credit-analytics-from-tier-1-institutes-only-at-oaknorth-in-india-4504760543) | OakNorth in India | Gurugram, Haryana, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (252 matching)
+**Finance (FP&A) CV** (255 matching)
 
 1. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 
-**Credit CV** (120 matching)
+**Credit CV** (121 matching)
 
 1. [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) · Risk Resources · Hyderabad, Telangana, India · posted 2026-12-22
 2. [AWM Credit Risk Associate](https://www.linkedin.com/jobs/view/awm-credit-risk-associate-at-jpmorganchase-4505185195) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-12-22
@@ -62,6 +70,25 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 28 December
+
+<details>
+<summary><b>06:08</b> · hourly scan · <b>4 new</b> → Finance 3 · Credit 1</summary>
+
+#### Finance (FP&A) CV: 3
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-28 | [Financial Analyst - Fundraising](https://www.linkedin.com/jobs/view/financial-analyst-fundraising-at-tnc-aviation-4505549455) | TNC AVIATION | New Delhi, Delhi, India |
+| 2026-12-28 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-graviton-research-capital-4506674766) | Graviton Research Capital | Gurugram, Haryana, India |
+| 2026-12-28 | [Financial Planning and Analysis](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-at-viega-india-4504755588) | Viega India | Ahmedabad, Gujarat, India |
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-28 | [Fresher - CRE- Credit Analytics (From Tier 1 institutes only)](https://www.linkedin.com/jobs/view/fresher-cre-credit-analytics-from-tier-1-institutes-only-at-oaknorth-in-india-4504760543) | OakNorth in India | Gurugram, Haryana, India |
+
+</details>
 
 <details>
 <summary><b>05:40</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1341,13 +1368,16 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (467)](#finance-fpa-cv-467) · [Credit (243)](#credit-cv-243) · [Equity (85)](#equity-cv-85) · [Investment (147)](#investment-ib--pe-cv-147) · [Consulting (43)](#consulting-cv-43) · [Real Estate (24)](#real-estate-cv-24) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
+Everything matched so far, newest first within each CV: [Finance (470)](#finance-fpa-cv-470) · [Credit (244)](#credit-cv-244) · [Equity (85)](#equity-cv-85) · [Investment (147)](#investment-ib--pe-cv-147) · [Consulting (43)](#consulting-cv-43) · [Real Estate (24)](#real-estate-cv-24) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
 
-### Finance (FP&A) CV: 467
+### Finance (FP&A) CV: 470
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-28 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-crewlia-4506676322) | Crewlia | India |
+| 2026-12-28 | [Financial Analyst - Fundraising](https://www.linkedin.com/jobs/view/financial-analyst-fundraising-at-tnc-aviation-4505549455) | TNC AVIATION | New Delhi, Delhi, India |
+| 2026-12-28 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-graviton-research-capital-4506674766) | Graviton Research Capital | Gurugram, Haryana, India |
+| 2026-12-28 | [Financial Planning and Analysis](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-at-viega-india-4504755588) | Viega India | Ahmedabad, Gujarat, India |
 | 2026-12-27 | [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) | Jobaaj.com | Bengaluru, Karnataka, India |
 | 2026-12-27 | [Junior Financial Analyst](https://www.linkedin.com/jobs/view/junior-financial-analyst-4504740323) | Chartered Accountant Firm | Navi Mumbai, Maharashtra, India |
 | 2026-12-27 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-foundrings-llp-4506654627) | Foundrings LLP | Bengaluru, Karnataka, India |
@@ -1815,10 +1845,11 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 243
+### Credit CV: 244
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-28 | [Fresher - CRE- Credit Analytics (From Tier 1 institutes only)](https://www.linkedin.com/jobs/view/fresher-cre-credit-analytics-from-tier-1-institutes-only-at-oaknorth-in-india-4504760543) | OakNorth in India | Gurugram, Haryana, India |
 | 2026-12-26 | [Business Development Associate - Debt Syndication J134](https://www.linkedin.com/jobs/view/business-development-associate-debt-syndication-j134-at-jobaaj-com-4505294300) | Jobaaj.com | Vadodara, Gujarat, India |
 | 2026-12-26 | [Credit Operations](https://www.linkedin.com/jobs/view/credit-operations-at-barota-finance-limited-4505273843) | Barota Finance Limited | Ajmer, Rajasthan, India |
 | 2026-12-25 | [Associate, Specialist, Operations, Project Management, Corporate Banking, Technology and Operations](https://www.linkedin.com/jobs/view/associate-specialist-operations-project-management-corporate-banking-technology-and-operations-at-dbs-bank-4495811215) | DBS Bank | Bharatpur-I, West Bengal, India |

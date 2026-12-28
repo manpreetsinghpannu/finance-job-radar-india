@@ -2300,5 +2300,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-foundrings-llp-4506654627 | Foundrings LLP | Financial Analyst | Bengaluru, Karnataka, India | posted: 2026-12-27 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/corporate-finance-and-development-id-%23-942-at-aviate-4501526603 | Aviate | Corporate Finance and Development (ID # 942) | Bengaluru, Karnataka, India | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-crewlia-4506676322 | Crewlia | FP&A Analyst | India | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-and-analysis-at-viega-india-4504755588 | Viega India | Financial Planning and Analysis | Ahmedabad, Gujarat, India | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-fundraising-at-tnc-aviation-4505549455 | TNC AVIATION | Financial Analyst - Fundraising | New Delhi, Delhi, India | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-graviton-research-capital-4506674766 | Graviton Research Capital | Finance Analyst | Gurugram, Haryana, India | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fresher-cre-credit-analytics-from-tier-1-institutes-only-at-oaknorth-in-india-4504760543 | OakNorth in India | Fresher - CRE- Credit Analytics (From Tier 1 institutes only) | Gurugram, Haryana, India | posted: 2026-12-28 | note: via LinkedIn
 
 ## Processed
