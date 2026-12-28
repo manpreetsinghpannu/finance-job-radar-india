@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T14:48:22.158Z",
+ "generated_at": "2026-12-28T15:49:23.646Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 263,
+   "matching": 264,
    "picks": [
     {
      "title": "Financial Analyst (FP&A) J150",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 124,
+   "matching": 123,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 83,
+   "matching": 82,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -156,7 +156,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 27,
+   "matching": 26,
    "picks": [
     {
      "title": "Business Strategy Analyst J129",
@@ -2223,11 +2223,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-altum-credo-home-finance-private-limited-4494222999": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Operations-Specialist_AIOC-S01660005-1": {
    "id": "investment",
@@ -4404,11 +4399,6 @@
    "cv": "Credit CV",
    "score": 5
   },
-  "https://www.linkedin.com/jobs/view/investment-banking-%E2%80%93-debt-advisory-at-misha-capital-4502363833": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/fund-services-otc-valuation-specialist-at-the-citco-group-limited-4501695130": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -5823,6 +5813,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/project-finance-analyst-4505009703": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 19
   }
  }
 }
