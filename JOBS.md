@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 28 Dec, 22:45** (UK time) · **1109 open roles** at 558 firms · the radar checks every board about once an hour.
+Updated **Mon 28 Dec, 23:14** (UK time) · **1109 open roles** at 558 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 28 Dec, 22:39** · hourly scan · checked 101 boards · **0 new roles**
+**Mon 28 Dec, 23:05** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Mon 28 Dec, 21:38** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Monday 28 December
 
-<sub>Nothing new at: 22:39</sub>
+<sub>Nothing new at: 23:05, 22:39</sub>
 
 <details>
 <summary><b>21:38</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1219,17 +1219,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>22:55</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-21 | [Associate Treasury Specialist](https://www.linkedin.com/jobs/view/associate-treasury-specialist-at-dow-4503128555) | Dow | Navi Mumbai, Maharashtra, India |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (474)](#finance-fpa-cv-474) · [Credit (248)](#credit-cv-248) · [Equity (84)](#equity-cv-84) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (43)](#consulting-cv-43) · [Real Estate (25)](#real-estate-cv-25) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
@@ -2386,7 +2375,7 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>196 roles taken off the list because the firm closed the posting</summary>
+<summary>195 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2585,6 +2574,5 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | Tue 22 Dec, 03:41 | IT Embedded Risk Associate | The Depository Trust & Clearing Corporation |
 | Tue 22 Dec, 02:45 | Credit Analyst | Chinmay Finlease Limited |
 | Tue 22 Dec, 02:45 | Credit Monitoring Executive_Comm. Bank HO & Support_0163_1288_1044292 | Kotak Mahindra Bank |
-| Mon 21 Dec, 22:56 | Credit Underwriter - Credit Analysis, Home Loans | ACURA SOLUTIONS LTD |
 
 </details>
