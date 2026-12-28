@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 28 Dec, 20:47** (UK time) · **1110 open roles** at 558 firms · the radar checks every board about once an hour.
+Updated **Mon 28 Dec, 21:45** (UK time) · **1110 open roles** at 559 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 28 Dec, 20:39** · hourly scan · checked 101 boards · **0 new roles**
+**Mon 28 Dec, 21:38** · hourly scan · checked 101 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Mon 28 Dec, 16:38** (1: Finance 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-28 | [Financial Planning and Analyst (3–6 years) (CA or CFA)](https://www.linkedin.com/jobs/view/financial-planning-and-analyst-3%E2%80%936-years-ca-or-cfa-at-eunoia-consulting-llp-4505030647) | Eunoia Consulting LLP | Pune City, Maharashtra, India |
 
 ## Top picks for each CV
 
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 28 December
+
+<details>
+<summary><b>21:38</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-28 | [Financial Planning and Analyst (3–6 years) (CA or CFA)](https://www.linkedin.com/jobs/view/financial-planning-and-analyst-3%E2%80%936-years-ca-or-cfa-at-eunoia-consulting-llp-4505030647) | Eunoia Consulting LLP | Pune City, Maharashtra, India |
+
+</details>
 
 <sub>Nothing new at: 20:39, 19:39, 18:39, 17:51</sub>
 
@@ -1217,17 +1232,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>21:42</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-21 | [Research Analyst - Competitive Intelligence](https://mmc.wd1.myworkdayjobs.com/mmc/job/Gurugram---Horizon/Research-Analyst---Competitive-Intelligence_R_376687-1) | Marsh McLennan | Gurugram - Horizon |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (475)](#finance-fpa-cv-475) · [Credit (248)](#credit-cv-248) · [Equity (84)](#equity-cv-84) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (43)](#consulting-cv-43) · [Real Estate (25)](#real-estate-cv-25) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
@@ -1247,6 +1251,7 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 | 2026-12-28 | [FINANCIAL ANALYST TRAINEE - MOHALI](https://www.linkedin.com/jobs/view/financial-analyst-trainee-mohali-at-one-bcg-one-business-consulting-group-4505577555) | ONE BCG - ONE Business Consulting Group | Sahibzada Ajit Singh Nagar, Punjab, India |
 | 2026-12-28 | [Fundraiser ( Financial Analyst )](https://www.linkedin.com/jobs/view/fundraiser-financial-analyst-at-tnc-aviation-4505577478) | TNC AVIATION | New Delhi, Delhi, India |
 | 2026-12-28 | [Finance Analyst [T500-29867]](https://www.linkedin.com/jobs/view/finance-analyst-t500-29867-at-costco-it-4506819175) | Costco IT | Hyderabad, Telangana, India |
+| 2026-12-28 | [Financial Planning and Analyst (3–6 years) (CA or CFA)](https://www.linkedin.com/jobs/view/financial-planning-and-analyst-3%E2%80%936-years-ca-or-cfa-at-eunoia-consulting-llp-4505030647) | Eunoia Consulting LLP | Pune City, Maharashtra, India |
 | 2026-12-28 | [AGM-Corp FP&A PF Member Opex](https://www.linkedin.com/jobs/view/agm-corp-fp-a-pf-member-opex-at-vodafone-idea-limited-4505030017) | Vodafone Idea Limited | Mumbai Metropolitan Region |
 | 2026-12-28 | [Treasury Associate](https://www.linkedin.com/jobs/view/treasury-associate-at-nuuk-4504998167) | NUUK | Gurugram, Haryana, India |
 | 2026-12-28 | [Specialist - F&A - FP&A 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4A_JR10043233) | Genpact | 1401-G-India: Stellar, STPI, Noida |
@@ -1304,7 +1309,6 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 | 2026-12-22 | [Strategic Finance Associate](https://www.linkedin.com/jobs/view/strategic-finance-associate-at-refold-ai-4505426263) | Refold AI | Bengaluru, Karnataka, India |
 | 2026-12-22 | [SME- ERP Treasury/R2R](https://www.linkedin.com/jobs/view/sme-erp-treasury-r2r-at-elanco-4503152711) | Elanco | Bengaluru, Karnataka, India |
 | 2026-12-22 | [Treasury Solutions Specialist [T500-31697]](https://www.linkedin.com/jobs/view/treasury-solutions-specialist-t500-31697-at-adm-4505168548) | ADM | Bengaluru, Karnataka, India |
-| 2026-12-21 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-michael-page-4504048168) | Michael Page | Navi Mumbai, Maharashtra, India |
 | 2026-12-21 | [FP&A - Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-sun-pharma-4503108811) | SUN PHARMA | Mumbai Metropolitan Region |
 | 2026-12-21 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-arise-techglobal-4502837957) | Arise TechGlobal | Delhi, India |
 | 2026-12-21 | [Finance Analyst CE&B](https://www.linkedin.com/jobs/view/finance-analyst-ce-b-at-johnson-johnson-innovative-medicine-4504578848) | Johnson & Johnson Innovative Medicine | Bengaluru, Karnataka, India |
@@ -2389,6 +2393,7 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 28 Dec, 21:39 | FP&A Analyst | Michael Page |
 | Mon 28 Dec, 20:42 | Investment Analyst (Alternative Investments) | Priwexus |
 | Mon 28 Dec, 19:43 | Financial Analyst | Foundrings LLP |
 | Mon 28 Dec, 17:41 | FP&A Analyst | Crewlia |
@@ -2583,6 +2588,5 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 | Tue 22 Dec, 02:45 | Credit Analyst | Chinmay Finlease Limited |
 | Tue 22 Dec, 02:45 | Credit Monitoring Executive_Comm. Bank HO & Support_0163_1288_1044292 | Kotak Mahindra Bank |
 | Mon 21 Dec, 22:56 | Credit Underwriter - Credit Analysis, Home Loans | ACURA SOLUTIONS LTD |
-| Mon 21 Dec, 21:42 | Quantitative Analyst | Invesco |
 
 </details>

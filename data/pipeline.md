@@ -2329,5 +2329,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/project-finance-analyst-4505009703 | Vefes Engineering Pvt Ltd | Project Finance Analyst | Mumbai, Maharashtra, India | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/analyst-market-liquidity-risk-at-mufg-4506817710 | MUFG | Analyst-Market & Liquidity Risk | Greater Bengaluru Area | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/agm-corp-fp-a-pf-member-opex-at-vodafone-idea-limited-4505030017 | Vodafone Idea Limited | AGM-Corp FP&A PF Member Opex | Mumbai Metropolitan Region | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-and-analyst-3%E2%80%936-years-ca-or-cfa-at-eunoia-consulting-llp-4505030647 | Eunoia Consulting LLP | Financial Planning and Analyst (3–6 years) (CA or CFA) | Pune City, Maharashtra, India | posted: 2026-12-28 | note: via LinkedIn
 
 ## Processed

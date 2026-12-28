@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T20:47:35.026Z",
+ "generated_at": "2026-12-28T21:45:05.983Z",
  "order": [
   "finance",
   "credit",
@@ -5094,11 +5094,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-michael-page-4504048168": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
-  },
   "https://www.linkedin.com/jobs/view/credit-strategy-associate-card-portfolio-risk-strategy-at-jpmorganchase-4504833300": {
    "id": "consulting",
    "cv": "Consulting CV",
@@ -5798,6 +5793,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/financial-planning-and-analyst-3%E2%80%936-years-ca-or-cfa-at-eunoia-consulting-llp-4505030647": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }
