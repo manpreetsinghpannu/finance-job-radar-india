@@ -2323,4 +2323,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/fundraiser-financial-analyst-at-tnc-aviation-4505577478 | TNC AVIATION | Fundraiser ( Financial Analyst ) | New Delhi, Delhi, India | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-collections-representative-contract-at-cai-software-llc-4504797760 | CAI Software, LLC | Credit & Collections Representative(Contract) | Greater Bengaluru Area | posted: 2026-12-28 | note: via LinkedIn
 
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Fund-Accounting-Specialist_261018539 | Citi | Fund Accounting Specialist | Pune Maharashtra India | posted: 2026-12-28
+- [ ] https://www.linkedin.com/jobs/view/chartered-accountant-4505008433 | SVNM Trust | Chartered Accountant | Surat, Gujarat, India | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-t500-29867-at-costco-it-4506819175 | Costco IT | Finance Analyst [T500-29867] | Hyderabad, Telangana, India | posted: 2026-12-28 | note: via LinkedIn
+
 ## Processed

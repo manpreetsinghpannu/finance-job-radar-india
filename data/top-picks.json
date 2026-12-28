@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T13:46:39.489Z",
+ "generated_at": "2026-12-28T14:48:22.158Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 264,
+   "matching": 263,
    "picks": [
     {
      "title": "Financial Analyst (FP&A) J150",
@@ -218,7 +218,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 36,
+   "matching": 37,
    "picks": [
     {
      "title": "Fund Accounting &/or Reporting Analyst, AS",
@@ -4839,11 +4839,6 @@
    "cv": "Credit CV",
    "score": 3
   },
-  "https://www.linkedin.com/jobs/view/chartered-accountant-at-panache-financial-advisory-pvt-ltd-4503317792": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://www.linkedin.com/jobs/view/financial-planning-and-analysis-professional-at-the-hiring-room-4503358678": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5634,20 +5629,10 @@
    "cv": "Investment (IB / PE) CV",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/cost-accountant-manufacturing-at-kazibora-4504299205": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/chartered-accountant-at-duruper-4503580104": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/accountant-bangalore-whitefield-at-talent-corner-hr-services-pvt-ltd-4504266666": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
   },
   "https://www.linkedin.com/jobs/view/accountant-4505280648": {
    "id": "finance",
@@ -5823,6 +5808,21 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
+  },
+  "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Fund-Accounting-Specialist_261018539": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/chartered-accountant-4505008433": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-t500-29867-at-costco-it-4506819175": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }
