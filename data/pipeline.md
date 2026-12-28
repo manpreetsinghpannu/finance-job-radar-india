@@ -2308,5 +2308,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-4504776467 | sohan dairy | Financial Analyst | Gwalior, Madhya Pradesh, India | posted: 2026-12-28 | note: via LinkedIn
 
 - [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4A_JR10043233 | Genpact | Specialist - F&A - FP&A 4A | 1401-G-India: Stellar, STPI, Noida | posted: 2026-12-28
+- [ ] https://www.linkedin.com/jobs/view/operations-finance-analyst-at-foundrings-llp-4506696190 | Foundrings LLP | Operations Finance Analyst | Ahmedabad, Gujarat, India | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-ca-at-techwise-digital-4505555991 | TechWise Digital | Financial Analyst - CA | Bengaluru, Karnataka, India | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-associate-at-nuuk-4504998167 | NUUK | Treasury Associate | Gurugram, Haryana, India | posted: 2026-12-28 | note: via LinkedIn
 
 ## Processed
