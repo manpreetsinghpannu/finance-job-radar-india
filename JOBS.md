@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Mon 28 Dec, 03:29** (UK time) · **1100 open roles** at 554 firms · the radar checks every board about once an hour.
+Updated **Mon 28 Dec, 03:43** (UK time) · **1099 open roles** at 554 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Mon 28 Dec, 03:21** · hourly scan · checked 100 boards · **0 new roles**
+**Mon 28 Dec, 03:39** · hourly scan · checked 100 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Mon 28 Dec, 00:37** (1: Investment 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Monday 28 December
 
-<sub>Nothing new at: 03:21, 02:40, 01:39</sub>
+<sub>Nothing new at: 03:39, 03:21, 02:40, 01:39</sub>
 
 <details>
 <summary><b>00:37</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
@@ -1350,13 +1350,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 03:40</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (467)](#finance-fpa-cv-467) · [Credit (243)](#credit-cv-243) · [Equity (85)](#equity-cv-85) · [Investment (147)](#investment-ib--pe-cv-147) · [Consulting (43)](#consulting-cv-43) · [Real Estate (24)](#real-estate-cv-24) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (466)](#finance-fpa-cv-466) · [Credit (243)](#credit-cv-243) · [Equity (85)](#equity-cv-85) · [Investment (147)](#investment-ib--pe-cv-147) · [Consulting (43)](#consulting-cv-43) · [Real Estate (24)](#real-estate-cv-24) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 467
+### Finance (FP&A) CV: 466
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1615,7 +1613,6 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 | 2026-12-04 | [Assurance – Financial Market - Treasury – Associate 2](https://www.linkedin.com/jobs/view/assurance-%E2%80%93-financial-market-treasury-%E2%80%93-associate-2-at-pwc-acceleration-center-india-4425790036) | PwC Acceleration Center India | Kolkata, West Bengal, India |
 | 2026-12-04 | [Chartered Accountant -( Finance & accounts, and Credit & Risk Analysis)](https://www.linkedin.com/jobs/view/chartered-accountant-finance-accounts-and-credit-risk-analysis-at-sree-murali-mohana-boiled-raw-rice-mill-private-limited-4495776352) | Sree Murali Mohana Boiled & Raw Rice Mill Private Limited | Kakinada, Andhra Pradesh, India |
 | 2026-12-04 | [Group Treasury - L&F Management and Forecasting Specialist](https://www.linkedin.com/jobs/view/group-treasury-l-f-management-and-forecasting-specialist-at-ubs-4497509771) | UBS | Pune Division, Maharashtra, India |
-| 2026-12-03 | [Junior Financial Analyst (m/f)](https://www.linkedin.com/jobs/view/junior-financial-analyst-m-f-at-hp-4498117161) | HP | Bengaluru, Karnataka, India |
 | 2026-12-03 | [Associate FP&A Analyst](https://www.linkedin.com/jobs/view/associate-fp-a-analyst-at-boeing-4495452658) | Boeing | Delhi, Delhi, India |
 | 2026-12-03 | [Controllership-Financial Analyst](https://www.linkedin.com/jobs/view/controllership-financial-analyst-at-hp-4498110412) | HP | Bengaluru, Karnataka, India |
 | 2026-12-03 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-4497670219) | Cyient | Wanaparthy, Telangana, India |
@@ -2499,10 +2496,11 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>196 roles taken off the list because the firm closed the posting</summary>
+<summary>197 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 28 Dec, 03:42 | Junior Financial Analyst (m/f) | HP |
 | Mon 28 Dec, 01:41 | Credit and Collection Executive | Salarype Ai |
 | Mon 28 Dec, 01:40 | Treasury Analyst | Puma Energy |
 | Mon 28 Dec, 00:40 | Financial Planning Analyst | Xpressbees |

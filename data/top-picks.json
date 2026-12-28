@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T03:29:02.427Z",
+ "generated_at": "2026-12-28T03:43:55.827Z",
  "order": [
   "finance",
   "credit",
@@ -2789,11 +2789,6 @@
    "id": "real_estate",
    "cv": "Real Estate CV",
    "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/junior-financial-analyst-m-f-at-hp-4498117161": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/associate-fp-a-analyst-at-boeing-4495452658": {
    "id": "finance",
