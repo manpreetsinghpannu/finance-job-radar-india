@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T16:46:47.880Z",
+ "generated_at": "2026-12-28T17:46:54.291Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 265,
+   "matching": 264,
    "picks": [
     {
      "title": "Financial Analyst (FP&A) J150",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 81,
+   "matching": 80,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -5504,11 +5504,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 6
   },
-  "https://www.linkedin.com/jobs/view/investment-associate-at-weekday-ai-yc-w21-4506185436": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/senor-financial-analyst-at-visa-4504987124": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5683,11 +5678,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-crewlia-4506676322": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-fundraising-at-tnc-aviation-4505549455": {
    "id": "finance",
