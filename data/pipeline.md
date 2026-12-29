@@ -2333,5 +2333,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://careers.ey.com/ey/job/Bengaluru-Risk-Analyst-KA-560048/1469548533/ | EY | Risk Analyst | Bengaluru
 - [ ] https://www.linkedin.com/jobs/view/investment-operations-associate-at-selections-hr-services-private-limited-4506895800 | Selections HR Services Private Limited | Investment Operations Associate | Pune City, Maharashtra, India | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accounting-supervisor-at-hc-global-fund-services-llc-4505055740 | HC Global Fund Services, LLC | Fund Accounting Supervisor | Goregaon, Maharashtra, India | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-associate-at-act-4505860023 | ACT | Finance Associate | Bengaluru, Karnataka, India | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/asset-intelligence-asset-management-at-candi-solar-4504795528 | Candi Solar | Asset Intelligence - Asset Management | Pune/Pimpri-Chinchwad Area | posted: 2026-12-29 | note: via LinkedIn
 
 ## Processed

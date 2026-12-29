@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T05:48:26.761Z",
+ "generated_at": "2026-12-29T06:49:46.668Z",
  "order": [
   "finance",
   "credit",
@@ -186,7 +186,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 27,
+   "matching": 28,
    "picks": [
     {
      "title": "Property Accountant",
@@ -217,7 +217,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 34,
+   "matching": 35,
    "picks": [
     {
      "title": "Fund Accounting &/or Reporting Analyst, AS",
@@ -4908,11 +4908,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 7
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-arise-techglobal-4502837957": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 16
-  },
   "https://www.linkedin.com/jobs/view/accountant-at-chitravanshm-society-4502837814": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5772,6 +5767,21 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/fund-accounting-supervisor-at-hc-global-fund-services-llc-4505055740": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/finance-associate-at-act-4505860023": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/asset-intelligence-asset-management-at-candi-solar-4504795528": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 8
   }
  }
 }
