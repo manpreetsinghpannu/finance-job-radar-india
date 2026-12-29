@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 29 Dec, 16:48** (UK time) · **1120 open roles** at 564 firms · the radar checks every board about once an hour.
+Updated **Tue 29 Dec, 17:09** (UK time) · **1119 open roles** at 563 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 29 Dec, 16:37** · hourly scan · checked 101 boards · **1 new role**
+**Tue 29 Dec, 16:59** · hourly scan · checked 101 boards · **1 new role**
 
 ### Finance (FP&A) CV: 1
 
@@ -64,7 +64,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Tuesday 29 December
 
 <details>
-<summary><b>16:37</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+<summary><b>16:59</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
 
 #### Finance (FP&A) CV: 1
 
@@ -1206,7 +1206,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (478)](#finance-fpa-cv-478) · [Credit (250)](#credit-cv-250) · [Equity (85)](#equity-cv-85) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (477)](#finance-fpa-cv-477) · [Credit (250)](#credit-cv-250) · [Equity (85)](#equity-cv-85) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
 ### Finance (FP&A) CV: 478
 
@@ -1312,7 +1312,6 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | 2026-12-19 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-rishihood-university-4504326121) | Rishihood University | Sonipat, Haryana, India |
 | 2026-12-19 | [Costing and financial analyst](https://www.linkedin.com/jobs/view/costing-and-financial-analyst-at-fishin-india-pvt-ltd-4502598119) | Fishin' India Pvt Ltd | Hyderabad, Telangana, India |
 | 2026-12-19 | [Financial Planning And Analysis Professional](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-professional-at-the-hiring-room-4503358678) | The Hiring Room | Gurgaon, Haryana, India |
-| 2026-12-19 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-macsen-labs-ltd-4502578766) | Macsen Labs Ltd. | Udaipur, Rajasthan, India |
 | 2026-12-19 | [Banking & Treasury Operations](https://www.linkedin.com/jobs/view/banking-treasury-operations-at-adani-enterprises-limited-4503345243) | Adani Enterprises Limited | Ahmedabad, Gujarat, India |
 | 2026-12-18 | [Associate – Financial Planning & Analysis (FP&A) (Performance Reporting) – Mumbai (Dadar)](https://www.linkedin.com/jobs/view/associate-%E2%80%93-financial-planning-analysis-fp-a-performance-reporting-%E2%80%93-mumbai-dadar-at-bdo-india-4503954140) | BDO India | Mumbai, Maharashtra, India |
 | 2026-12-18 | [Business Finance Analyst, Associate](https://www.linkedin.com/jobs/view/business-finance-analyst-associate-at-deutsche-bank-4503988550) | Deutsche Bank | Mumbai, Maharashtra, India |
@@ -2371,11 +2370,12 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>191 roles taken off the list because the firm closed the posting</summary>
+<summary>192 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Tue 29 Dec, 16:40 | Credit Officer | SK Finance Ltd |
+| Tue 29 Dec, 17:01 | Credit Officer | SK Finance Ltd |
+| Tue 29 Dec, 17:00 | Finance Associate | Macsen Labs Ltd. |
 | Tue 29 Dec, 15:42 | Financial Analyst - Fundraising | TNC AVIATION |
 | Tue 29 Dec, 14:47 | Structured Finance Specialist | The HIRD |
 | Tue 29 Dec, 13:42 | Financial Analyst | BETA |

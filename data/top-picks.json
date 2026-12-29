@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:48:35.948Z",
+ "generated_at": "2026-12-29T17:09:58.384Z",
  "order": [
   "finance",
   "credit",
@@ -4804,11 +4804,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/finance-associate-at-macsen-labs-ltd-4502578766": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/credit-infra-senior-associate-at-pwc-acceleration-center-india-4477314039": {
    "id": "credit",
