@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 29 Dec, 21:50** (UK time) · **1118 open roles** at 561 firms · the radar checks every board about once an hour.
+Updated **Tue 29 Dec, 22:10** (UK time) · **1119 open roles** at 562 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 29 Dec, 21:39** · hourly scan · checked 101 boards · **0 new roles**
+**Tue 29 Dec, 22:00** · hourly scan · checked 101 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Tue 29 Dec, 18:43** (2: Finance 2); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-talent-connect-pro-4506242778) | Talent Connect Pro | Gurugram, Haryana, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (244 matching)
+**Finance (FP&A) CV** (245 matching)
 
 1. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
@@ -59,7 +63,18 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Tuesday 29 December
 
-<sub>Nothing new at: 21:39, 20:43, 19:42</sub>
+<details>
+<summary><b>22:00</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-talent-connect-pro-4506242778) | Talent Connect Pro | Gurugram, Haryana, India |
+
+</details>
+
+<sub>Nothing new at: 20:43, 19:42</sub>
 
 <details>
 <summary><b>18:43</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -1197,9 +1212,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (476)](#finance-fpa-cv-476) · [Credit (249)](#credit-cv-249) · [Equity (86)](#equity-cv-86) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (477)](#finance-fpa-cv-477) · [Credit (249)](#credit-cv-249) · [Equity (86)](#equity-cv-86) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 476
+### Finance (FP&A) CV: 477
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1211,6 +1226,7 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 | 2026-12-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-chinmay-finlease-limited-4505303058) | Chinmay Finlease Limited | Ahmedabad, Gujarat, India |
 | 2026-12-29 | [Financial Planning Analyst - Record TO Report](https://www.linkedin.com/jobs/view/financial-planning-analyst-record-to-report-at-edurun-group-4505848827) | EduRun Group | Noida, Uttar Pradesh, India |
 | 2026-12-29 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-haleon-4489003100) | Haleon | Greater Bengaluru Area |
+| 2026-12-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-talent-connect-pro-4506242778) | Talent Connect Pro | Gurugram, Haryana, India |
 | 2026-12-29 | [FP&A Professional - Umicore Japan](https://www.linkedin.com/jobs/view/fp-a-professional-umicore-japan-at-umicore-4505077649) | Umicore | Pune Division, Maharashtra, India |
 | 2026-12-29 | [FP&A Professional - Fuel Cell](https://www.linkedin.com/jobs/view/fp-a-professional-fuel-cell-at-umicore-4505088246) | Umicore | Pune Division, Maharashtra, India |
 | 2026-12-29 | [Finance Executive – Accounts Payable & Treasury Operations](https://www.linkedin.com/jobs/view/finance-executive-%E2%80%93-accounts-payable-treasury-operations-at-v2solutions-4505061632) | V2Solutions | Mumbai, Maharashtra, India |

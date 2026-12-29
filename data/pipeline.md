@@ -2364,5 +2364,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/operations-and-research-analyst-at-zephyr-wealth-4506225882 | Zephyr Wealth | Operations and Research Analyst | Greater Bengaluru Area | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-record-to-report-at-edurun-group-4505848827 | EduRun Group | Financial Planning Analyst - Record TO Report | Noida, Uttar Pradesh, India | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-haleon-4489003100 | Haleon | Finance Analyst | Greater Bengaluru Area | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-talent-connect-pro-4506242778 | Talent Connect Pro | Financial Analyst | Gurugram, Haryana, India | posted: 2026-12-29 | note: via LinkedIn
 
 ## Processed
