@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:52:42.585Z",
+ "generated_at": "2026-12-29T19:54:50.599Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 245,
+   "matching": 244,
    "picks": [
     {
      "title": "Financial Analyst (FP&A) J150",
@@ -5694,11 +5694,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/financial-planning-and-analyst-3%E2%80%936-years-ca-or-cfa-at-eunoia-consulting-llp-4505030647": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
   },
   "https://careers.ey.com/ey/job/Bengaluru-Risk-Analyst-KA-560048/1469548533/": {
    "id": "credit",
