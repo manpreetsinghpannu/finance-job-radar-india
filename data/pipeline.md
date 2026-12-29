@@ -2360,4 +2360,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-chinmay-finlease-limited-4505303058 | Chinmay Finlease Limited | Financial Analyst | Ahmedabad, Gujarat, India | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-officer-4505092612 | Phoenix Manpower Services | Credit Officer | Gujarat, India | posted: 2026-12-29 | note: via LinkedIn
 
+- [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPLAssotech-Business-CresterraPlot-22Sec-135-Noida/Specialist---F-A---FP-A-4B_JR10043333 | Genpact | Specialist - F&A - FP&A 4B | 1401-GIPL:Assotech Business Cresterra,Plot 22,Sec 135 Noida | posted: 2026-12-29
+
 ## Processed
