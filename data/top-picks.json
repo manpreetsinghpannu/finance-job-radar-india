@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T05:12:31.055Z",
+ "generated_at": "2026-12-29T05:48:26.761Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 239,
+   "matching": 237,
    "picks": [
     {
      "title": "Financial Analyst (FP&A) J150",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 117,
+   "matching": 118,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -217,7 +217,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 33,
+   "matching": 34,
    "picks": [
     {
      "title": "Fund Accounting &/or Reporting Analyst, AS",
@@ -1427,11 +1427,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 1
-  },
-  "https://www.linkedin.com/jobs/view/consultant-integration-and-separation-m-a-at-kpmg-india-4405312803": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/associate-asset-management-performance-attribution-reporting-at-bnp-paribas-4442506785": {
    "id": "real_estate",
@@ -3888,11 +3883,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/accountant-at-dalnex-4499935513": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://www.linkedin.com/jobs/view/chartered-accountant-%E2%80%93-fp-a-business-finance-commercial-finance-at-s-n-co-4499947398": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4737,11 +4727,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/assistant-officer-%E2%80%93-financial-reporting-at-confidential-4503906909": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/assurance-financial-markets-valuation-process-analyst-associate-at-pwc-acceleration-center-india-4502537960": {
    "id": "investment",
@@ -5777,6 +5762,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://careers.ey.com/ey/job/Bengaluru-Risk-Analyst-KA-560048/1469548533/": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/investment-operations-associate-at-selections-hr-services-private-limited-4506895800": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 15
   }
  }
 }

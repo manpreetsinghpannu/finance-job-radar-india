@@ -2331,4 +2331,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/agm-corp-fp-a-pf-member-opex-at-vodafone-idea-limited-4505030017 | Vodafone Idea Limited | AGM-Corp FP&A PF Member Opex | Mumbai Metropolitan Region | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-and-analyst-3%E2%80%936-years-ca-or-cfa-at-eunoia-consulting-llp-4505030647 | Eunoia Consulting LLP | Financial Planning and Analyst (3–6 years) (CA or CFA) | Pune City, Maharashtra, India | posted: 2026-12-28 | note: via LinkedIn
 
+- [ ] https://careers.ey.com/ey/job/Bengaluru-Risk-Analyst-KA-560048/1469548533/ | EY | Risk Analyst | Bengaluru
+- [ ] https://www.linkedin.com/jobs/view/investment-operations-associate-at-selections-hr-services-private-limited-4506895800 | Selections HR Services Private Limited | Investment Operations Associate | Pune City, Maharashtra, India | posted: 2026-12-29 | note: via LinkedIn
+
 ## Processed
