@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 29 Dec, 08:49** (UK time) · **1111 open roles** at 560 firms · the radar checks every board about once an hour.
+Updated **Tue 29 Dec, 09:45** (UK time) · **1111 open roles** at 560 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 29 Dec, 08:40** · hourly scan · checked 101 boards · **2 new roles**
+**Tue 29 Dec, 09:38** · hourly scan · checked 101 boards · **0 new roles**
 
-### Fund CV (written for India; tweak the header for UK roles): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-29 | [Fund Accountant](https://www.linkedin.com/jobs/view/fund-accountant-at-thoughtfocus-4505869223) | ThoughtFocus | Greater Bengaluru Area |
-
-### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-29 | [Quantitative Finance & Trading Systems Expert](https://www.linkedin.com/jobs/view/quantitative-finance-trading-systems-expert-at-giantmind-solutions-4505842853) | GiantMind Solutions | India |
+Nothing new this time. The last scan that found something was **Tue 29 Dec, 08:40** (2: Fund 1 · Other 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -68,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 29 December
+
+<sub>Nothing new at: 09:38</sub>
 
 <details>
 <summary><b>08:40</b> · hourly scan · <b>2 new</b> → Fund 1 · Other 1</summary>
