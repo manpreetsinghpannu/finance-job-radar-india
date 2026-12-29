@@ -2362,5 +2362,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPLAssotech-Business-CresterraPlot-22Sec-135-Noida/Specialist---F-A---FP-A-4B_JR10043333 | Genpact | Specialist - F&A - FP&A 4B | 1401-GIPL:Assotech Business Cresterra,Plot 22,Sec 135 Noida | posted: 2026-12-29
 - [ ] https://www.linkedin.com/jobs/view/operations-and-research-analyst-at-zephyr-wealth-4506225882 | Zephyr Wealth | Operations and Research Analyst | Greater Bengaluru Area | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-record-to-report-at-edurun-group-4505848827 | EduRun Group | Financial Planning Analyst - Record TO Report | Noida, Uttar Pradesh, India | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-haleon-4489003100 | Haleon | Finance Analyst | Greater Bengaluru Area | posted: 2026-12-29 | note: via LinkedIn
 
 ## Processed

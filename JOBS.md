@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 29 Dec, 17:52** (UK time) · **1119 open roles** at 563 firms · the radar checks every board about once an hour.
+Updated **Tue 29 Dec, 18:52** (UK time) · **1119 open roles** at 562 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,20 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 29 Dec, 17:43** · hourly scan · checked 101 boards · **1 new role**
+**Tue 29 Dec, 18:43** · hourly scan · checked 101 boards · **2 new roles**
 
-### Equity CV: 1
+### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-29 | [Operations and Research Analyst](https://www.linkedin.com/jobs/view/operations-and-research-analyst-at-zephyr-wealth-4506225882) | Zephyr Wealth | Greater Bengaluru Area |
+| 2026-12-29 | [Financial Planning Analyst - Record TO Report](https://www.linkedin.com/jobs/view/financial-planning-analyst-record-to-report-at-edurun-group-4505848827) | EduRun Group | Noida, Uttar Pradesh, India |
+| 2026-12-29 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-haleon-4489003100) | Haleon | Greater Bengaluru Area |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (244 matching)
+**Finance (FP&A) CV** (245 matching)
 
 1. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
@@ -62,6 +63,18 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 29 December
+
+<details>
+<summary><b>18:43</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-29 | [Financial Planning Analyst - Record TO Report](https://www.linkedin.com/jobs/view/financial-planning-analyst-record-to-report-at-edurun-group-4505848827) | EduRun Group | Noida, Uttar Pradesh, India |
+| 2026-12-29 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-haleon-4489003100) | Haleon | Greater Bengaluru Area |
+
+</details>
 
 <details>
 <summary><b>17:43</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
@@ -223,13 +236,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 <sub>Nothing new at: 07:38</sub>
 
 <details>
-<summary><b>06:41</b> · hourly scan · <b>3 new</b> → Finance 1 · Real Estate 1 · Fund 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-29 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-act-4505860023) | ACT | Bengaluru, Karnataka, India |
+<summary><b>06:41</b> · hourly scan · <b>2 new</b> → Real Estate 1 · Fund 1</summary>
 
 #### Real Estate CV: 1
 
@@ -242,6 +249,8 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-29 | [Fund Accounting Supervisor](https://www.linkedin.com/jobs/view/fund-accounting-supervisor-at-hc-global-fund-services-llc-4505055740) | HC Global Fund Services, LLC | Goregaon, Maharashtra, India |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1202,7 +1211,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 21:40, 20:42, 19:40, 19:18, 18:41</sub>
+<sub>Nothing new at: 21:40, 20:42, 19:40, 19:18</sub>
 
 ## All open roles by CV
 
@@ -1218,11 +1227,12 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | 2026-12-29 | [Business Finance Analyst](https://www.linkedin.com/jobs/view/business-finance-analyst-at-ceragon-networks-4507024494) | Ceragon Networks | Saraswati Vihar, Delhi, India |
 | 2026-12-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-mayden-care-4507034459) | Mayden Care | India |
 | 2026-12-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-chinmay-finlease-limited-4505303058) | Chinmay Finlease Limited | Ahmedabad, Gujarat, India |
+| 2026-12-29 | [Financial Planning Analyst - Record TO Report](https://www.linkedin.com/jobs/view/financial-planning-analyst-record-to-report-at-edurun-group-4505848827) | EduRun Group | Noida, Uttar Pradesh, India |
+| 2026-12-29 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-haleon-4489003100) | Haleon | Greater Bengaluru Area |
 | 2026-12-29 | [FP&A Professional - Umicore Japan](https://www.linkedin.com/jobs/view/fp-a-professional-umicore-japan-at-umicore-4505077649) | Umicore | Pune Division, Maharashtra, India |
 | 2026-12-29 | [FP&A Professional - Fuel Cell](https://www.linkedin.com/jobs/view/fp-a-professional-fuel-cell-at-umicore-4505088246) | Umicore | Pune Division, Maharashtra, India |
 | 2026-12-29 | [Finance Executive – Accounts Payable & Treasury Operations](https://www.linkedin.com/jobs/view/finance-executive-%E2%80%93-accounts-payable-treasury-operations-at-v2solutions-4505061632) | V2Solutions | Mumbai, Maharashtra, India |
 | 2026-12-29 | [Commercial Pricing Analyst](https://www.linkedin.com/jobs/view/commercial-pricing-analyst-at-version-1-4496446646) | Version 1 | Bengaluru, Karnataka, India |
-| 2026-12-29 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-act-4505860023) | ACT | Bengaluru, Karnataka, India |
 | 2026-12-29 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4505066766) | BMSPL | Mumbai, Maharashtra, India |
 | 2026-12-29 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-4505877054) | ASA India Financial Advisory Services LLP | Noida, Uttar Pradesh, India |
 | 2026-12-29 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPLAssotech-Business-CresterraPlot-22Sec-135-Noida/Specialist---F-A---FP-A-4B_JR10043333) | Genpact | 1401-GIPL:Assotech Business Cresterra,Plot 22,Sec  |
@@ -1519,7 +1529,6 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | 2026-11-30 | [Finance Business Partner for Global Functions](https://www.linkedin.com/jobs/view/finance-business-partner-for-global-functions-at-elsevier-4495699386) | Elsevier | Chennai, Tamil Nadu, India |
 | 2026-11-30 | [Finance Executive - R2R & Treasury](https://www.linkedin.com/jobs/view/finance-executive-r2r-treasury-at-coats-4495913491) | Coats | Bengaluru, Karnataka, India |
 | 2026-11-30 | [Financial Controller - Analyst](https://www.linkedin.com/jobs/view/financial-controller-analyst-at-jpmorganchase-4377562034) | JPMorganChase | Bengaluru, Karnataka, India |
-| 2026-11-29 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-ecolibrium-4494291220) | Ecolibrium | Bangalore Urban, Karnataka, India |
 | 2026-11-29 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-plastic-bank-4494500294) | Plastic Bank | Greater Bengaluru Area |
 | 2026-11-29 | [Financial Reporting Analyst](https://www.linkedin.com/jobs/view/financial-reporting-analyst-at-bisways-consulting-group-4495610763) | BISWAYS CONSULTING GROUP | Chennai, Tamil Nadu, India |
 | 2026-11-29 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-dashpute-and-associates-4494243867) | Dashpute and Associates | Pune Division, Maharashtra, India |
@@ -2370,10 +2379,12 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>191 roles taken off the list because the firm closed the posting</summary>
+<summary>190 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 29 Dec, 18:46 | Finance Associate | ACT |
+| Tue 29 Dec, 18:44 | FP&A Analyst | Ecolibrium |
 | Tue 29 Dec, 17:44 | Credit Research Analyst | LKP Securities Limited |
 | Tue 29 Dec, 17:01 | Credit Officer | SK Finance Ltd |
 | Tue 29 Dec, 17:00 | Finance Associate | Macsen Labs Ltd. |
@@ -2562,8 +2573,5 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | Tue 22 Dec, 19:42 | Consultant - Business Valuation | KPMG India |
 | Tue 22 Dec, 19:19 | Associate- Qual/Quant | Acuity Analytics |
 | Tue 22 Dec, 19:19 | Accountant (Invoice To Cash) | Caterpillar Inc. |
-| Tue 22 Dec, 18:45 | Risk Analyst | People at Turno |
-| Tue 22 Dec, 18:43 | Equity Research Analyst — Energy Transition Focus | Kanou Capital LLP |
-| Tue 22 Dec, 18:42 | Financial Analyst - Voice & Non-Voice | Kriya Digital Studio |
 
 </details>
