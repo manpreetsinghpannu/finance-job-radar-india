@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 29 Dec, 13:45** (UK time) · **1119 open roles** at 564 firms · the radar checks every board about once an hour.
+Updated **Tue 29 Dec, 14:12** (UK time) · **1120 open roles** at 565 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 29 Dec, 13:39** · hourly scan · checked 101 boards · **2 new roles**
+**Tue 29 Dec, 14:05** · hourly scan · checked 101 boards · **1 new role**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-29 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-4505877054) | ASA India Financial Advisory Services LLP | Noida, Uttar Pradesh, India |
-
-### Equity CV: 1
+### Investment (IB / PE) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-29 | [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-cfa-society-india-4505082748) | CFA Society India | Mumbai, Maharashtra, India |
+| 2026-12-29 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-maatrum-technologies-4506223142) | Maatrum Technologies | Chennai, Tamil Nadu, India |
 
 ## Top picks for each CV
 
@@ -43,17 +37,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-aptita-4505627073) · Aptita · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Equity Research Analyst (Fresher)](https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580) · HDFC SKY · Mumbai, Maharashtra, India · posted 2026-12-22
 
-**Investment (IB / PE) CV** (73 matching)
+**Investment (IB / PE) CV** (74 matching)
 
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
-2. [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-4503820470) · Intensity Capital Advisors LLP · Mumbai, Maharashtra, India · posted 2026-12-23
+2. [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-maatrum-technologies-4506223142) · Maatrum Technologies · Chennai, Tamil Nadu, India · posted 2026-12-29
 
 **Consulting CV** (21 matching)
 
 1. [Business Strategy Analyst J129](https://www.linkedin.com/jobs/view/business-strategy-analyst-j129-at-jobaaj-com-4505200405) · Jobaaj.com · Hyderabad, Telangana, India · posted 2026-12-24
 2. [Consultant / GBS Strategy & Ops / Mumbai / Finance Transformation / Global Business Services](https://southasiacareers.deloitte.com/job/Mumbai-Consultant-GBS-Strategy-&-Ops-Mumbai-Finance-Transformation-Global-Business-Services/62274244/) · Deloitte India · Mumbai
 
-**Real Estate CV** (27 matching)
+**Real Estate CV** (28 matching)
 
 1. [Property Accountant](https://www.linkedin.com/jobs/view/property-accountant-at-versatile-club-employer-of-record-4505561491) · Versatile Club Employer of Record · India · posted 2026-12-28
 2. [Real Estate Portfolio Analyst](https://www.linkedin.com/jobs/view/real-estate-portfolio-analyst-at-medline-4500392840) · Medline · Pune Division, Maharashtra, India · posted 2026-12-15
@@ -68,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 29 December
+
+<details>
+<summary><b>14:05</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
+
+#### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-29 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-maatrum-technologies-4506223142) | Maatrum Technologies | Chennai, Tamil Nadu, India |
+
+</details>
 
 <details>
 <summary><b>13:39</b> · hourly scan · <b>2 new</b> → Finance 1 · Equity 1</summary>
@@ -1202,7 +1207,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (477)](#finance-fpa-cv-477) · [Credit (251)](#credit-cv-251) · [Equity (85)](#equity-cv-85) · [Investment (141)](#investment-ib--pe-cv-141) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (477)](#finance-fpa-cv-477) · [Credit (251)](#credit-cv-251) · [Equity (85)](#equity-cv-85) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
 ### Finance (FP&A) CV: 477
 
@@ -2032,10 +2037,11 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 141
+### Investment (IB / PE) CV: 142
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-29 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-maatrum-technologies-4506223142) | Maatrum Technologies | Chennai, Tamil Nadu, India |
 | 2026-12-28 | [Corporate Finance and Development (ID # 942)](https://www.linkedin.com/jobs/view/corporate-finance-and-development-id-%23-942-at-aviate-4501526603) | Aviate | Bengaluru, Karnataka, India |
 | 2026-12-28 | [Mergers And Acquisitions Professional](https://www.linkedin.com/jobs/view/mergers-and-acquisitions-professional-at-rashmi-group-4504794351) | Rashmi Group | Kolkata, West Bengal, India |
 | 2026-12-26 | [Associate - Business Valuation](https://www.linkedin.com/jobs/view/associate-business-valuation-at-whitecrown-consulting-4505272540) | WhiteCrown Consulting | Gurugram, Haryana, India |

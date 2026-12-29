@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T13:45:03.656Z",
+ "generated_at": "2026-12-29T14:12:01.747Z",
  "order": [
   "finance",
   "credit",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 73,
+   "matching": 74,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -140,11 +140,11 @@
     },
     {
      "title": "Valuation Analyst",
-     "company": "Intensity Capital Advisors LLP",
-     "location": "Mumbai, Maharashtra, India",
-     "posted": "2026-12-23",
-     "url": "https://www.linkedin.com/jobs/view/valuation-analyst-4503820470",
-     "score": 17,
+     "company": "Maatrum Technologies",
+     "location": "Chennai, Tamil Nadu, India",
+     "posted": "2026-12-29",
+     "url": "https://www.linkedin.com/jobs/view/valuation-analyst-at-maatrum-technologies-4506223142",
+     "score": 18,
      "why": [
       "Valuation"
      ],
@@ -188,7 +188,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 27,
+   "matching": 28,
    "picks": [
     {
      "title": "Property Accountant",
@@ -5844,6 +5844,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/valuation-analyst-at-maatrum-technologies-4506223142": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 18
   }
  }
 }
