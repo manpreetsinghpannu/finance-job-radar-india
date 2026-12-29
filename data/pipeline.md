@@ -2354,5 +2354,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Fund-Accounting-Analyst_261019145 | Citi | Fund Accounting Analyst | Pune Maharashtra India | posted: 2026-12-29
 - [ ] https://www.linkedin.com/jobs/view/fp-a-professional-fuel-cell-at-umicore-4505088246 | Umicore | FP&A Professional - Fuel Cell | Pune Division, Maharashtra, India | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/supervisor-fund-accounting-immediate-joiner-at-fundtec-4505066883 | Fundtec | Supervisor - Fund Accounting (Immediate Joiner) | Greater Kolkata Area | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/research-analyst-at-cfa-society-india-4505082748 | CFA Society India | Research Analyst | Mumbai, Maharashtra, India | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/chartered-accountant-4505877054 | ASA India Financial Advisory Services LLP | Chartered Accountant | Noida, Uttar Pradesh, India | posted: 2026-12-29 | note: via LinkedIn
 
 ## Processed
