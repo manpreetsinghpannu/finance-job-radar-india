@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T23:45:49.293Z",
+ "generated_at": "2026-12-29T00:45:15.641Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 263,
+   "matching": 239,
    "picks": [
     {
      "title": "Financial Analyst (FP&A) J150",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 124,
+   "matching": 117,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -89,7 +89,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 61,
+   "matching": 57,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 80,
+   "matching": 74,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -139,15 +139,14 @@
      "sponsor": null
     },
     {
-     "title": "EYP-M&A Deals-Advance Analyst",
-     "company": "EY",
-     "location": "Pune City, Maharashtra, India",
-     "posted": "2026-12-07",
-     "url": "https://www.linkedin.com/jobs/view/eyp-m-a-deals-advance-analyst-at-ey-4498460887",
-     "score": 18,
+     "title": "Valuation Analyst",
+     "company": "Intensity Capital Advisors LLP",
+     "location": "Mumbai, Maharashtra, India",
+     "posted": "2026-12-23",
+     "url": "https://www.linkedin.com/jobs/view/valuation-analyst-4503820470",
+     "score": 17,
      "why": [
-      "M&A",
-      "Deals"
+      "Valuation"
      ],
      "sponsor": null
     }
@@ -156,7 +155,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 26,
+   "matching": 21,
    "picks": [
     {
      "title": "Business Strategy Analyst J129",
@@ -187,7 +186,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 28,
+   "matching": 27,
    "picks": [
     {
      "title": "Property Accountant",
@@ -218,7 +217,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 37,
+   "matching": 33,
    "picks": [
     {
      "title": "Fund Accounting &/or Reporting Analyst, AS",
@@ -2843,11 +2842,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/subject-matter-expert-fund-accounting-at-hsbc-4498154619": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-4497670219": {
    "id": "finance",
