@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T06:49:46.668Z",
+ "generated_at": "2026-12-29T07:46:42.569Z",
  "order": [
   "finance",
   "credit",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 74,
+   "matching": 73,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -186,7 +186,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 28,
+   "matching": 27,
    "picks": [
     {
      "title": "Property Accountant",
@@ -3702,11 +3702,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/fixed-income-valuation-at-rightmatch-hr-services-private-limited-4499136378": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/associate-treasury-analyst-at-mitel-4499153016": {
    "id": "finance",
