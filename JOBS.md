@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 29 Dec, 14:47** (UK time) · **1121 open roles** at 566 firms · the radar checks every board about once an hour.
+Updated **Tue 29 Dec, 15:47** (UK time) · **1120 open roles** at 565 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,25 +10,15 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 29 Dec, 14:40** · hourly scan · checked 101 boards · **2 new roles**
+**Tue 29 Dec, 15:39** · hourly scan · checked 101 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-chinmay-finlease-limited-4505303058) | Chinmay Finlease Limited | Ahmedabad, Gujarat, India |
-
-### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-29 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-4505092612) | Phoenix Manpower Services | Gujarat, India |
+Nothing new this time. The last scan that found something was **Tue 29 Dec, 14:40** (2: Finance 1 · Credit 1); open it in the scan log below.
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (245 matching)
+**Finance (FP&A) CV** (244 matching)
 
 1. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
@@ -68,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 29 December
+
+<sub>Nothing new at: 15:39</sub>
 
 <details>
 <summary><b>14:40</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
@@ -421,13 +413,12 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 <sub>Nothing new at: 06:40</sub>
 
 <details>
-<summary><b>06:08</b> · hourly scan · <b>3 new</b> → Finance 2 · Credit 1</summary>
+<summary><b>06:08</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
 
-#### Finance (FP&A) CV: 2
+#### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-28 | [Financial Analyst - Fundraising](https://www.linkedin.com/jobs/view/financial-analyst-fundraising-at-tnc-aviation-4505549455) | TNC AVIATION | New Delhi, Delhi, India |
 | 2026-12-28 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-graviton-research-capital-4506674766) | Graviton Research Capital | Gurugram, Haryana, India |
 
 #### Credit CV: 1
@@ -436,7 +427,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|
 | 2026-12-28 | [Fresher - CRE- Credit Analytics (From Tier 1 institutes only)](https://www.linkedin.com/jobs/view/fresher-cre-credit-analytics-from-tier-1-institutes-only-at-oaknorth-in-india-4504760543) | OakNorth in India | Gurugram, Haryana, India |
 
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
+<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1215,13 +1206,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 15:40</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (478)](#finance-fpa-cv-478) · [Credit (251)](#credit-cv-251) · [Equity (85)](#equity-cv-85) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (477)](#finance-fpa-cv-477) · [Credit (251)](#credit-cv-251) · [Equity (85)](#equity-cv-85) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 478
+### Finance (FP&A) CV: 477
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1239,7 +1228,6 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 | 2026-12-29 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4505066766) | BMSPL | Mumbai, Maharashtra, India |
 | 2026-12-29 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-4505877054) | ASA India Financial Advisory Services LLP | Noida, Uttar Pradesh, India |
 | 2026-12-28 | [Project Finance Analyst](https://www.linkedin.com/jobs/view/project-finance-analyst-4505009703) | Vefes Engineering Pvt Ltd | Mumbai, Maharashtra, India |
-| 2026-12-28 | [Financial Analyst - Fundraising](https://www.linkedin.com/jobs/view/financial-analyst-fundraising-at-tnc-aviation-4505549455) | TNC AVIATION | New Delhi, Delhi, India |
 | 2026-12-28 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-graviton-research-capital-4506674766) | Graviton Research Capital | Gurugram, Haryana, India |
 | 2026-12-28 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-4504776467) | sohan dairy | Gwalior, Madhya Pradesh, India |
 | 2026-12-28 | [Operations Finance Analyst](https://www.linkedin.com/jobs/view/operations-finance-analyst-at-foundrings-llp-4506696190) | Foundrings LLP | Ahmedabad, Gujarat, India |
@@ -2385,10 +2373,11 @@ Everything matched so far, newest first within each CV: [Finance (478)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>190 roles taken off the list because the firm closed the posting</summary>
+<summary>191 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 29 Dec, 15:42 | Financial Analyst - Fundraising | TNC AVIATION |
 | Tue 29 Dec, 14:47 | Structured Finance Specialist | The HIRD |
 | Tue 29 Dec, 13:42 | Financial Analyst | BETA |
 | Tue 29 Dec, 12:42 | Financial Analyst | India's Future Investors - Money Entertainment Reality Show |
