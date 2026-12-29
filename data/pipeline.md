@@ -2343,4 +2343,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/quantitative-finance-trading-systems-expert-at-giantmind-solutions-4505842853 | GiantMind Solutions | Quantitative Finance & Trading Systems Expert | India | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/fund-accountant-at-thoughtfocus-4505869223 | ThoughtFocus | Fund Accountant | Greater Bengaluru Area | posted: 2026-12-29 | note: via LinkedIn
 
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer---C13---MUMBAI_261018148 | Citi | Credit Officer - C13 - MUMBAI | Mumbai Maharashtra India | posted: 2026-12-29
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-ceragon-networks-4507015910 | Ceragon Networks | FP&A Analyst | Bengaluru, Karnataka, India | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/business-finance-analyst-at-ceragon-networks-4507024494 | Ceragon Networks | Business Finance Analyst | Saraswati Vihar, Delhi, India | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-pricing-analyst-at-version-1-4496446646 | Version 1 | Commercial Pricing Analyst | Bengaluru, Karnataka, India | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-4505066766 | BMSPL | Accountant | Mumbai, Maharashtra, India | posted: 2026-12-29 | note: via LinkedIn
+
 ## Processed
