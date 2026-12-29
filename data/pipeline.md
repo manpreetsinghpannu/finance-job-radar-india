@@ -2365,5 +2365,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-record-to-report-at-edurun-group-4505848827 | EduRun Group | Financial Planning Analyst - Record TO Report | Noida, Uttar Pradesh, India | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-haleon-4489003100 | Haleon | Finance Analyst | Greater Bengaluru Area | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-talent-connect-pro-4506242778 | Talent Connect Pro | Financial Analyst | Gurugram, Haryana, India | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-deep-tech-venture-capital-at-intellectual-capital-hr-consulting-pvt-ltd-4505313906 | Intellectual Capital HR Consulting Pvt. Ltd. | Investment Associate - Deep-Tech Venture Capital | Delhi, India | posted: 2026-12-29 | note: via LinkedIn
 
 ## Processed

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T23:11:17.131Z",
+ "generated_at": "2026-12-29T23:52:44.512Z",
  "order": [
   "finance",
   "credit",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 73,
+   "matching": 74,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -5839,6 +5839,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/investment-associate-deep-tech-venture-capital-at-intellectual-capital-hr-consulting-pvt-ltd-4505313906": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 9
   }
  }
 }
