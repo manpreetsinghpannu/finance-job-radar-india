@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 29 Dec, 22:50** (UK time) · **1118 open roles** at 562 firms · the radar checks every board about once an hour.
+Updated **Tue 29 Dec, 23:11** (UK time) · **1118 open roles** at 561 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 29 Dec, 22:41** · hourly scan · checked 101 boards · **0 new roles**
+**Tue 29 Dec, 23:01** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Tue 29 Dec, 22:00** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Tuesday 29 December
 
-<sub>Nothing new at: 22:41</sub>
+<sub>Nothing new at: 23:01</sub>
 
 <details>
 <summary><b>22:00</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1290,7 +1290,7 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 | 2026-12-21 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-cushman-wakefield-4504035633) | Cushman & Wakefield | Gurugram, Haryana, India |
 | 2026-12-21 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-johnson-matthey-4483451025) | Johnson Matthey | Bawal, Haryana, India |
 | 2026-12-21 | [Financial Reporting Analyst](https://www.linkedin.com/jobs/view/financial-reporting-analyst-at-drip-capital-4504593165) | Drip Capital | Mumbai, Maharashtra, India |
-| 2026-12-21 | [Treasury Executive](https://www.linkedin.com/jobs/view/treasury-executive-at-rassense-private-limited-4502884634) | Rassense Private Limited | Bengaluru, Karnataka, India |
+| 2026-12-21 | [Treasury Executive](https://www.linkedin.com/jobs/view/treasury-executive-at-confidential-4502889458) | Confidential | Bengaluru, Karnataka, India |
 | 2026-12-21 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-chitravanshm-society-4502837814) | Chitravanshm Society | Allahabad, Uttar Pradesh, India |
 | 2026-12-21 | [General Accountant](https://www.linkedin.com/jobs/view/general-accountant-at-great-values-sourcing-hub-4503629857) | Great Values Sourcing Hub | Pudukkottai, Tamil Nadu, India |
 | 2026-12-21 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPLAssotech-Business-CresterraPlot-22Sec-135-Noida/Specialist---F-A---FP-A-4B_JR10042165) | Genpact | 1401-GIPL:Assotech Business Cresterra,Plot 22,Sec  |
@@ -2362,11 +2362,11 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>188 roles taken off the list because the firm closed the posting</summary>
+<summary>185 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Tue 29 Dec, 22:42 | Treasury Executive | Confidential |
+| Tue 29 Dec, 23:03 | Treasury Executive | Rassense Private Limited |
 | Tue 29 Dec, 19:51 | Financial Planning and Analyst (3–6 years) (CA or CFA) | Eunoia Consulting LLP |
 | Tue 29 Dec, 18:46 | Finance Associate | ACT |
 | Tue 29 Dec, 18:44 | FP&A Analyst | Ecolibrium |
@@ -2551,8 +2551,5 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 | Wed 23 Dec, 00:44 | Accountant | Pune Technical Trading Company |
 | Tue 22 Dec, 23:41 | Investment Analyst | Holland Advisors |
 | Tue 22 Dec, 23:39 | FP&A COE Finance Analyst | eBay |
-| Tue 22 Dec, 22:55 | FP&A Junior Analyst | Hempel A/S |
-| Tue 22 Dec, 22:53 | Valuation Analyst | Sthapatya Evaluators & Actuaries |
-| Tue 22 Dec, 22:53 | Accountant | Rajesh Suresh Jain & Associates, Chartered Accountants |
 
 </details>
