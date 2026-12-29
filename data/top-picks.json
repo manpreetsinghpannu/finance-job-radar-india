@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T08:23:43.620Z",
+ "generated_at": "2026-12-29T08:49:42.981Z",
  "order": [
   "finance",
   "credit",
@@ -217,7 +217,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 35,
+   "matching": 36,
    "picks": [
     {
      "title": "Fund Accounting &/or Reporting Analyst, AS",
@@ -5283,11 +5283,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/treasury-executive-at-nibav-home-lifts-4505908985": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/treasury-operations-associate-at-vensure-employer-solutions-4503581905": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5797,6 +5792,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/quantitative-finance-trading-systems-expert-at-giantmind-solutions-4505842853": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/fund-accountant-at-thoughtfocus-4505869223": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 14
   }
  }
 }
