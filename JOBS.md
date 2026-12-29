@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 29 Dec, 02:47** (UK time) · **1107 open roles** at 557 firms · the radar checks every board about once an hour.
+Updated **Tue 29 Dec, 03:45** (UK time) · **1107 open roles** at 557 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 29 Dec, 02:40** · hourly scan · checked 101 boards · **0 new roles**
+**Tue 29 Dec, 03:37** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Mon 28 Dec, 21:38** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Tuesday 29 December
 
-<sub>Nothing new at: 02:40, 01:39, 01:04, 00:38</sub>
+<sub>Nothing new at: 03:37, 02:40, 01:39, 01:04, 00:38</sub>
 
 ### Monday 28 December
 
@@ -1194,8 +1194,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-22 | [Research analyst broker price opinion](https://www.linkedin.com/jobs/view/research-analyst-broker-price-opinion-at-instant-bpo-4504416196) | INSTANT BPO | Kanyakumari, Tamil Nadu, India |
 
 </details>
-
-<sub>Nothing new at: 03:38</sub>
 
 ## All open roles by CV
 
@@ -2351,7 +2349,7 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>195 roles taken off the list because the firm closed the posting</summary>
+<summary>194 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2549,6 +2547,5 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | Tue 22 Dec, 07:40 | Credit Risk Analyst | Deloitte |
 | Tue 22 Dec, 05:42 | Credit Strategy Associate - Card Portfolio Risk Strategy | JPMorgan Chase |
 | Tue 22 Dec, 03:56 | Intermediate SMSF Accountant – Pune, India | Stake |
-| Tue 22 Dec, 03:41 | IT Embedded Risk Associate | The Depository Trust & Clearing Corporation |
 
 </details>
