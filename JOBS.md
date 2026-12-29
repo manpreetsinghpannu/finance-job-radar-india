@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 29 Dec, 22:10** (UK time) · **1119 open roles** at 562 firms · the radar checks every board about once an hour.
+Updated **Tue 29 Dec, 22:50** (UK time) · **1118 open roles** at 562 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,15 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 29 Dec, 22:00** · hourly scan · checked 101 boards · **1 new role**
+**Tue 29 Dec, 22:41** · hourly scan · checked 101 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-talent-connect-pro-4506242778) | Talent Connect Pro | Gurugram, Haryana, India |
+Nothing new this time. The last scan that found something was **Tue 29 Dec, 22:00** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (245 matching)
+**Finance (FP&A) CV** (244 matching)
 
 1. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 29 December
+
+<sub>Nothing new at: 22:41</sub>
 
 <details>
 <summary><b>22:00</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1199,22 +1197,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>22:49</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-22 | [Research Analyst (MBA Finance, 1-3 Yrs)](https://www.linkedin.com/jobs/view/research-analyst-mba-finance-1-3-yrs-at-brose-group-4503549353) | Brose Group | Pune Division, Maharashtra, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (477)](#finance-fpa-cv-477) · [Credit (249)](#credit-cv-249) · [Equity (86)](#equity-cv-86) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (476)](#finance-fpa-cv-476) · [Credit (249)](#credit-cv-249) · [Equity (86)](#equity-cv-86) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 477
+### Finance (FP&A) CV: 476
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1303,7 +1290,6 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | 2026-12-21 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-cushman-wakefield-4504035633) | Cushman & Wakefield | Gurugram, Haryana, India |
 | 2026-12-21 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-johnson-matthey-4483451025) | Johnson Matthey | Bawal, Haryana, India |
 | 2026-12-21 | [Financial Reporting Analyst](https://www.linkedin.com/jobs/view/financial-reporting-analyst-at-drip-capital-4504593165) | Drip Capital | Mumbai, Maharashtra, India |
-| 2026-12-21 | [Treasury Executive](https://www.linkedin.com/jobs/view/treasury-executive-at-confidential-4502889458) | Confidential | Bengaluru, Karnataka, India |
 | 2026-12-21 | [Treasury Executive](https://www.linkedin.com/jobs/view/treasury-executive-at-rassense-private-limited-4502884634) | Rassense Private Limited | Bengaluru, Karnataka, India |
 | 2026-12-21 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-chitravanshm-society-4502837814) | Chitravanshm Society | Allahabad, Uttar Pradesh, India |
 | 2026-12-21 | [General Accountant](https://www.linkedin.com/jobs/view/general-accountant-at-great-values-sourcing-hub-4503629857) | Great Values Sourcing Hub | Pudukkottai, Tamil Nadu, India |
@@ -2376,10 +2362,11 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>187 roles taken off the list because the firm closed the posting</summary>
+<summary>188 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 29 Dec, 22:42 | Treasury Executive | Confidential |
 | Tue 29 Dec, 19:51 | Financial Planning and Analyst (3–6 years) (CA or CFA) | Eunoia Consulting LLP |
 | Tue 29 Dec, 18:46 | Finance Associate | ACT |
 | Tue 29 Dec, 18:44 | FP&A Analyst | Ecolibrium |
