@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 29 Dec, 17:09** (UK time) · **1119 open roles** at 563 firms · the radar checks every board about once an hour.
+Updated **Tue 29 Dec, 17:52** (UK time) · **1119 open roles** at 563 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,24 +10,24 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 29 Dec, 16:59** · hourly scan · checked 101 boards · **1 new role**
+**Tue 29 Dec, 17:43** · hourly scan · checked 101 boards · **1 new role**
 
-### Finance (FP&A) CV: 1
+### Equity CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-29 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPLAssotech-Business-CresterraPlot-22Sec-135-Noida/Specialist---F-A---FP-A-4B_JR10043333) | Genpact | 1401-GIPL:Assotech Business Cresterra,Plot 22,Sec  |
+| 2026-12-29 | [Operations and Research Analyst](https://www.linkedin.com/jobs/view/operations-and-research-analyst-at-zephyr-wealth-4506225882) | Zephyr Wealth | Greater Bengaluru Area |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (245 matching)
+**Finance (FP&A) CV** (244 matching)
 
 1. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 
-**Credit CV** (120 matching)
+**Credit CV** (119 matching)
 
 1. [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) · Risk Resources · Hyderabad, Telangana, India · posted 2026-12-22
 2. [Analyst, Credit Risk Management](https://www.linkedin.com/jobs/view/analyst-credit-risk-management-at-phonepe-4505002001) · PhonePe · Bengaluru, Karnataka, India · posted 2026-12-28
@@ -62,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 29 December
+
+<details>
+<summary><b>17:43</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
+
+#### Equity CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-29 | [Operations and Research Analyst](https://www.linkedin.com/jobs/view/operations-and-research-analyst-at-zephyr-wealth-4506225882) | Zephyr Wealth | Greater Bengaluru Area |
+
+</details>
 
 <details>
 <summary><b>16:59</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1191,24 +1202,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 21:40, 20:42, 19:40, 19:18, 18:41, 17:40</sub>
-
-<details>
-<summary><b>17:20</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-22 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-rtx-4505436179) | RTX | Bengaluru, Karnataka, India |
-
-</details>
+<sub>Nothing new at: 21:40, 20:42, 19:40, 19:18, 18:41</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (477)](#finance-fpa-cv-477) · [Credit (250)](#credit-cv-250) · [Equity (85)](#equity-cv-85) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (477)](#finance-fpa-cv-477) · [Credit (249)](#credit-cv-249) · [Equity (86)](#equity-cv-86) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 478
+### Finance (FP&A) CV: 477
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1690,7 +1690,7 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 250
+### Credit CV: 249
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1789,7 +1789,6 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | 2026-12-13 | [Credit Assessment Officer](https://www.linkedin.com/jobs/view/credit-assessment-officer-at-anz-4501785419) | ANZ | Bengaluru, Karnataka, India |
 | 2026-12-12 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-at-iti-finance-limited-4501356274) | ITI Finance Limited | Bengaluru, Karnataka, India |
 | 2026-12-12 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-at-ujjivan-small-finance-bank-4499560838) | Ujjivan Small Finance Bank | Habra, West Bengal, India |
-| 2026-12-11 | [Credit Research Analyst](https://www.linkedin.com/jobs/view/credit-research-analyst-at-lkp-securities-limited-4499138179) | LKP Securities Limited | Mumbai, Maharashtra, India |
 | 2026-12-11 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-northern-arc-capital-4500119120) | Northern Arc Capital | Chennai, Tamil Nadu, India |
 | 2026-12-11 | [Credit Risk Modelling Specialist](https://www.linkedin.com/jobs/view/credit-risk-modelling-specialist-4499792842) | Client of Anthroplace | Mumbai, Maharashtra, India |
 | 2026-12-11 | [An'yst, Credit Initiation](https://www.linkedin.com/jobs/view/an-yst-credit-initiation-at-standard-chartered-india-4500114208) | Standard Chartered India | Hyderabad, Telangana, India |
@@ -1945,11 +1944,12 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 85
+### Equity CV: 86
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-29 | [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-cfa-society-india-4505082748) | CFA Society India | Mumbai, Maharashtra, India |
+| 2026-12-29 | [Operations and Research Analyst](https://www.linkedin.com/jobs/view/operations-and-research-analyst-at-zephyr-wealth-4506225882) | Zephyr Wealth | Greater Bengaluru Area |
 | 2026-12-26 | [Climate Research Analyst](https://www.linkedin.com/jobs/view/climate-research-analyst-at-iss-stoxx-4498561361) | ISS STOXX | Mumbai Metropolitan Region |
 | 2026-12-24 | [Financial Research Analyst - Equity & Valuation (Fresher) J130](https://www.linkedin.com/jobs/view/financial-research-analyst-equity-valuation-fresher-j130-at-jobaaj-com-4504998425) | Jobaaj.com | Pune City, Maharashtra, India |
 | 2026-12-24 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-greystar-4506175319) | Greystar | Bengaluru, Karnataka, India |
@@ -2370,10 +2370,11 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>192 roles taken off the list because the firm closed the posting</summary>
+<summary>191 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 29 Dec, 17:44 | Credit Research Analyst | LKP Securities Limited |
 | Tue 29 Dec, 17:01 | Credit Officer | SK Finance Ltd |
 | Tue 29 Dec, 17:00 | Finance Associate | Macsen Labs Ltd. |
 | Tue 29 Dec, 15:42 | Financial Analyst - Fundraising | TNC AVIATION |
@@ -2564,7 +2565,5 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | Tue 22 Dec, 18:45 | Risk Analyst | People at Turno |
 | Tue 22 Dec, 18:43 | Equity Research Analyst — Energy Transition Focus | Kanou Capital LLP |
 | Tue 22 Dec, 18:42 | Financial Analyst - Voice & Non-Voice | Kriya Digital Studio |
-| Tue 22 Dec, 17:22 | Treasury Operations Specialist | The Global Institute for Health and Human Rights |
-| Tue 22 Dec, 17:21 | Associate/Senior Associate-Credit Review | Acuity Analytics |
 
 </details>
