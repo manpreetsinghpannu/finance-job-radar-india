@@ -2348,5 +2348,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/business-finance-analyst-at-ceragon-networks-4507024494 | Ceragon Networks | Business Finance Analyst | Saraswati Vihar, Delhi, India | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/commercial-pricing-analyst-at-version-1-4496446646 | Version 1 | Commercial Pricing Analyst | Bengaluru, Karnataka, India | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-4505066766 | BMSPL | Accountant | Mumbai, Maharashtra, India | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-professional-umicore-japan-at-umicore-4505077649 | Umicore | FP&A Professional - Umicore Japan | Pune Division, Maharashtra, India | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-mayden-care-4507034459 | Mayden Care | Financial Analyst | India | posted: 2026-12-29 | note: via LinkedIn
 
 ## Processed

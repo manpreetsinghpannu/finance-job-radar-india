@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 29 Dec, 10:44** (UK time) · **1116 open roles** at 563 firms · the radar checks every board about once an hour.
+Updated **Tue 29 Dec, 11:44** (UK time) · **1117 open roles** at 564 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,28 +10,20 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 29 Dec, 10:38** · hourly scan · checked 101 boards · **5 new roles**
+**Tue 29 Dec, 11:38** · hourly scan · checked 101 boards · **2 new roles**
 
-### Finance (FP&A) CV: 4
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-29 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-ceragon-networks-4507015910) | Ceragon Networks | Bengaluru, Karnataka, India |
-| 2026-12-29 | [Business Finance Analyst](https://www.linkedin.com/jobs/view/business-finance-analyst-at-ceragon-networks-4507024494) | Ceragon Networks | Saraswati Vihar, Delhi, India |
-| 2026-12-29 | [Commercial Pricing Analyst](https://www.linkedin.com/jobs/view/commercial-pricing-analyst-at-version-1-4496446646) | Version 1 | Bengaluru, Karnataka, India |
-| 2026-12-29 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4505066766) | BMSPL | Mumbai, Maharashtra, India |
-
-### Credit CV: 1
+### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-29 | [Credit Officer - C13 - MUMBAI](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer---C13---MUMBAI_261018148) | Citi | Mumbai Maharashtra India |
+| 2026-12-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-mayden-care-4507034459) | Mayden Care | India |
+| 2026-12-29 | [FP&A Professional - Umicore Japan](https://www.linkedin.com/jobs/view/fp-a-professional-umicore-japan-at-umicore-4505077649) | Umicore | Pune Division, Maharashtra, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (244 matching)
+**Finance (FP&A) CV** (245 matching)
 
 1. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
@@ -71,6 +63,18 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 29 December
+
+<details>
+<summary><b>11:38</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-mayden-care-4507034459) | Mayden Care | India |
+| 2026-12-29 | [FP&A Professional - Umicore Japan](https://www.linkedin.com/jobs/view/fp-a-professional-umicore-japan-at-umicore-4505077649) | Umicore | Pune Division, Maharashtra, India |
+
+</details>
 
 <details>
 <summary><b>10:38</b> · hourly scan · <b>5 new</b> → Finance 4 · Credit 1</summary>
@@ -243,19 +247,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>13:40</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-28 | [Fundraiser ( Financial Analyst )](https://www.linkedin.com/jobs/view/fundraiser-financial-analyst-at-tnc-aviation-4505577478) | TNC AVIATION | New Delhi, Delhi, India |
+<summary><b>13:40</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
 
 #### Credit CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-28 | [Credit & Collections Representative(Contract)](https://www.linkedin.com/jobs/view/credit-collections-representative-contract-at-cai-software-llc-4504797760) | CAI Software, LLC | Greater Bengaluru Area |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1203,38 +1203,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>11:42</b> · hourly scan · <b>7 new</b> → Finance 1 · Credit 3 · Equity 3</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-22 | [Financial Analyst II-Investments [T500-31711]](https://www.linkedin.com/jobs/view/financial-analyst-ii-investments-t500-31711-at-ansr-4505176573) | ANSR | Bengaluru, Karnataka, India |
-
-#### Credit CV: 3
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-22 | [AWM Credit Risk Associate](https://www.linkedin.com/jobs/view/awm-credit-risk-associate-at-jpmorganchase-4505185195) | JPMorganChase | Mumbai, Maharashtra, India |
-| 2026-12-22 | [Walk in Drive For Credit Analyst on 24th December at Bangalore](https://www.linkedin.com/jobs/view/walk-in-drive-for-credit-analyst-on-24th-december-at-bangalore-at-infosys-bpm-4504453056) | Infosys BPM | Bengaluru, Karnataka, India |
-| 2026-12-22 | [Walk in Drive For Credit Risk Underwriter on 24th December- Bangalore](https://www.linkedin.com/jobs/view/walk-in-drive-for-credit-risk-underwriter-on-24th-december-bangalore-at-infosys-bpm-4504455012) | Infosys BPM | Bengaluru, Karnataka, India |
-
-#### Equity CV: 3
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-22 | [Equity Research Analyst (Fresher)](https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580) | HDFC SKY | Mumbai, Maharashtra, India |
-| 2026-12-22 | [Equity Research Associate (Institutional)](https://www.linkedin.com/jobs/view/equity-research-associate-institutional-at-hdfc-sky-4505172838) | HDFC SKY | Mumbai, Maharashtra, India |
-| 2026-12-22 | [Research Associate - Food Retail](https://www.linkedin.com/jobs/view/research-associate-food-retail-at-ubs-4504438928) | UBS | Hyderabad, Telangana, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (477)](#finance-fpa-cv-477) · [Credit (251)](#credit-cv-251) · [Equity (84)](#equity-cv-84) · [Investment (141)](#investment-ib--pe-cv-141) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (478)](#finance-fpa-cv-478) · [Credit (251)](#credit-cv-251) · [Equity (84)](#equity-cv-84) · [Investment (141)](#investment-ib--pe-cv-141) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 477
+### Finance (FP&A) CV: 478
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1242,6 +1215,8 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | 2026-12-29 | [Finance Analyst - Electronica](https://www.linkedin.com/jobs/view/finance-analyst-electronica-at-acura-solutions-ltd-4505856480) | ACURA SOLUTIONS LTD | Ahmedabad, Gujarat, India |
 | 2026-12-29 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-ceragon-networks-4507015910) | Ceragon Networks | Bengaluru, Karnataka, India |
 | 2026-12-29 | [Business Finance Analyst](https://www.linkedin.com/jobs/view/business-finance-analyst-at-ceragon-networks-4507024494) | Ceragon Networks | Saraswati Vihar, Delhi, India |
+| 2026-12-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-mayden-care-4507034459) | Mayden Care | India |
+| 2026-12-29 | [FP&A Professional - Umicore Japan](https://www.linkedin.com/jobs/view/fp-a-professional-umicore-japan-at-umicore-4505077649) | Umicore | Pune Division, Maharashtra, India |
 | 2026-12-29 | [Finance Executive – Accounts Payable & Treasury Operations](https://www.linkedin.com/jobs/view/finance-executive-%E2%80%93-accounts-payable-treasury-operations-at-v2solutions-4505061632) | V2Solutions | Mumbai, Maharashtra, India |
 | 2026-12-29 | [Commercial Pricing Analyst](https://www.linkedin.com/jobs/view/commercial-pricing-analyst-at-version-1-4496446646) | Version 1 | Bengaluru, Karnataka, India |
 | 2026-12-29 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-act-4505860023) | ACT | Bengaluru, Karnataka, India |
@@ -1255,7 +1230,6 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | 2026-12-28 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-rzr-4499225095) | RZR | Bengaluru, Karnataka, India |
 | 2026-12-28 | [Financial Analyst // 3+ years // CMA/ CFA /CA/ MBA-Finance // Hyderabad // upto 15 LPA](https://www.linkedin.com/jobs/view/financial-analyst-3%2B-years-cma-cfa-ca-mba-finance-hyderabad-upto-15-lpa-at-talentiser-4505579412) | Talentiser | Hyderabad, Telangana, India |
 | 2026-12-28 | [FINANCIAL ANALYST TRAINEE - MOHALI](https://www.linkedin.com/jobs/view/financial-analyst-trainee-mohali-at-one-bcg-one-business-consulting-group-4505577555) | ONE BCG - ONE Business Consulting Group | Sahibzada Ajit Singh Nagar, Punjab, India |
-| 2026-12-28 | [Fundraiser ( Financial Analyst )](https://www.linkedin.com/jobs/view/fundraiser-financial-analyst-at-tnc-aviation-4505577478) | TNC AVIATION | New Delhi, Delhi, India |
 | 2026-12-28 | [Finance Analyst [T500-29867]](https://www.linkedin.com/jobs/view/finance-analyst-t500-29867-at-costco-it-4506819175) | Costco IT | Hyderabad, Telangana, India |
 | 2026-12-28 | [Financial Planning and Analyst (3–6 years) (CA or CFA)](https://www.linkedin.com/jobs/view/financial-planning-and-analyst-3%E2%80%936-years-ca-or-cfa-at-eunoia-consulting-llp-4505030647) | Eunoia Consulting LLP | Pune City, Maharashtra, India |
 | 2026-12-28 | [AGM-Corp FP&A PF Member Opex](https://www.linkedin.com/jobs/view/agm-corp-fp-a-pf-member-opex-at-vodafone-idea-limited-4505030017) | Vodafone Idea Limited | Mumbai Metropolitan Region |
@@ -2393,10 +2367,11 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>191 roles taken off the list because the firm closed the posting</summary>
+<summary>192 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 29 Dec, 11:43 | Fundraiser ( Financial Analyst ) | TNC AVIATION |
 | Tue 29 Dec, 08:42 | Treasury Executive | Nibav Home Lifts |
 | Tue 29 Dec, 07:42 | Fixed Income Valuation | RightMatch HR Services Private Limited |
 | Tue 29 Dec, 06:44 | Financial Analyst | Arise TechGlobal |
