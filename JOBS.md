@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 29 Dec, 14:12** (UK time) · **1120 open roles** at 565 firms · the radar checks every board about once an hour.
+Updated **Tue 29 Dec, 14:47** (UK time) · **1121 open roles** at 566 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,25 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 29 Dec, 14:05** · hourly scan · checked 101 boards · **1 new role**
+**Tue 29 Dec, 14:40** · hourly scan · checked 101 boards · **2 new roles**
 
-### Investment (IB / PE) CV: 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-29 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-maatrum-technologies-4506223142) | Maatrum Technologies | Chennai, Tamil Nadu, India |
+| 2026-12-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-chinmay-finlease-limited-4505303058) | Chinmay Finlease Limited | Ahmedabad, Gujarat, India |
+
+### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-29 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-4505092612) | Phoenix Manpower Services | Gujarat, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (244 matching)
+**Finance (FP&A) CV** (245 matching)
 
 1. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
@@ -37,7 +43,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-aptita-4505627073) · Aptita · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Equity Research Analyst (Fresher)](https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580) · HDFC SKY · Mumbai, Maharashtra, India · posted 2026-12-22
 
-**Investment (IB / PE) CV** (74 matching)
+**Investment (IB / PE) CV** (73 matching)
 
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-maatrum-technologies-4506223142) · Maatrum Technologies · Chennai, Tamil Nadu, India · posted 2026-12-29
@@ -62,6 +68,23 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 29 December
+
+<details>
+<summary><b>14:40</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-chinmay-finlease-limited-4505303058) | Chinmay Finlease Limited | Ahmedabad, Gujarat, India |
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-29 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-4505092612) | Phoenix Manpower Services | Gujarat, India |
+
+</details>
 
 <details>
 <summary><b>14:05</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
@@ -1194,22 +1217,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 15:40</sub>
 
-<details>
-<summary><b>14:40</b> · hourly scan · <b>1 new</b> → Real Estate 1</summary>
-
-#### Real Estate CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-22 | [Asset Management - Request for Proposal - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210815101) | JPMorgan Chase | Mumbai, Maharashtra, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (477)](#finance-fpa-cv-477) · [Credit (251)](#credit-cv-251) · [Equity (85)](#equity-cv-85) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (478)](#finance-fpa-cv-478) · [Credit (251)](#credit-cv-251) · [Equity (85)](#equity-cv-85) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 477
+### Finance (FP&A) CV: 478
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1218,6 +1230,7 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | 2026-12-29 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-ceragon-networks-4507015910) | Ceragon Networks | Bengaluru, Karnataka, India |
 | 2026-12-29 | [Business Finance Analyst](https://www.linkedin.com/jobs/view/business-finance-analyst-at-ceragon-networks-4507024494) | Ceragon Networks | Saraswati Vihar, Delhi, India |
 | 2026-12-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-mayden-care-4507034459) | Mayden Care | India |
+| 2026-12-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-chinmay-finlease-limited-4505303058) | Chinmay Finlease Limited | Ahmedabad, Gujarat, India |
 | 2026-12-29 | [FP&A Professional - Umicore Japan](https://www.linkedin.com/jobs/view/fp-a-professional-umicore-japan-at-umicore-4505077649) | Umicore | Pune Division, Maharashtra, India |
 | 2026-12-29 | [FP&A Professional - Fuel Cell](https://www.linkedin.com/jobs/view/fp-a-professional-fuel-cell-at-umicore-4505088246) | Umicore | Pune Division, Maharashtra, India |
 | 2026-12-29 | [Finance Executive – Accounts Payable & Treasury Operations](https://www.linkedin.com/jobs/view/finance-executive-%E2%80%93-accounts-payable-treasury-operations-at-v2solutions-4505061632) | V2Solutions | Mumbai, Maharashtra, India |
@@ -1698,6 +1711,7 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | 2026-12-29 | [Risk Analyst - Rmcc Risk Analyst, Integrated Risk, Management Analyst](https://www.linkedin.com/jobs/view/risk-analyst-rmcc-risk-analyst-integrated-risk-management-analyst-at-planet-solutions-4505857515) | Planet Solutions | Navi Mumbai, Maharashtra, India |
 | 2026-12-29 | [Credit Officer - C13 - MUMBAI](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer---C13---MUMBAI_261018148) | Citi | Mumbai Maharashtra India |
 | — | [Risk Analyst](https://careers.ey.com/ey/job/Bengaluru-Risk-Analyst-KA-560048/1469548533/) | EY | Bengaluru |
+| 2026-12-29 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-4505092612) | Phoenix Manpower Services | Gujarat, India |
 | 2026-12-28 | [Analyst, Credit Risk Management](https://www.linkedin.com/jobs/view/analyst-credit-risk-management-at-phonepe-4505002001) | PhonePe | Bengaluru, Karnataka, India |
 | 2026-12-28 | [Analyst-Market & Liquidity Risk](https://www.linkedin.com/jobs/view/analyst-market-liquidity-risk-at-mufg-4506817710) | MUFG | Greater Bengaluru Area |
 | 2026-12-28 | [Associate, Transactional Processing (Credit Management)](https://www.linkedin.com/jobs/view/associate-transactional-processing-credit-management-at-harman-india-4504798409) | HARMAN India | Bengaluru, Karnataka, India |
@@ -1761,7 +1775,6 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | 2026-12-18 | [Walk in Drive For Credit Analyst on 22nd December at Bangalore](https://www.linkedin.com/jobs/view/walk-in-drive-for-credit-analyst-on-22nd-december-at-bangalore-at-infosys-bpm-4502941097) | Infosys BPM | Bengaluru, Karnataka, India |
 | 2026-12-18 | [Walk in Drive For Credit Risk Underwriter on 22nd December- Bangalore](https://www.linkedin.com/jobs/view/walk-in-drive-for-credit-risk-underwriter-on-22nd-december-bangalore-at-infosys-bpm-4502933518) | Infosys BPM | Bengaluru, Karnataka, India |
 | 2026-12-18 | [Analyst, Credit Analysis - Bangalore](https://www.linkedin.com/jobs/view/analyst-credit-analysis-bangalore-at-northern-trust-4502533920) | Northern Trust | Bengaluru, Karnataka, India |
-| 2026-12-18 | [Structured Finance Specialist](https://www.linkedin.com/jobs/view/structured-finance-specialist-at-the-hird-4502513911) | The HIRD | Bengaluru, Karnataka, India |
 | 2026-12-17 | [Credit Analyst - Working Capital, Credit Underwriting](https://www.linkedin.com/jobs/view/credit-analyst-working-capital-credit-underwriting-at-acura-solutions-ltd-4502358042) | ACURA SOLUTIONS LTD | Navi Mumbai, Maharashtra, India |
 | 2026-12-17 | [Credit Analyst - Chartered Accountant, MBA](https://www.linkedin.com/jobs/view/credit-analyst-chartered-accountant-mba-at-acura-solutions-ltd-4502359063) | ACURA SOLUTIONS LTD | Mumbai, Maharashtra, India |
 | 2026-12-17 | [Credit Analyst - Credit Underwriting, Working Capital, Large Corporates](https://www.linkedin.com/jobs/view/credit-analyst-credit-underwriting-working-capital-large-corporates-at-acura-solutions-ltd-4502350503) | ACURA SOLUTIONS LTD | Navi Mumbai, Maharashtra, India |
@@ -2372,10 +2385,11 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>189 roles taken off the list because the firm closed the posting</summary>
+<summary>190 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 29 Dec, 14:47 | Structured Finance Specialist | The HIRD |
 | Tue 29 Dec, 13:42 | Financial Analyst | BETA |
 | Tue 29 Dec, 12:42 | Financial Analyst | India's Future Investors - Money Entertainment Reality Show |
 | Tue 29 Dec, 12:41 | Transfer pricing analyst | Buchprufer Consultants LLP |

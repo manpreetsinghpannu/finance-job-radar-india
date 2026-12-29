@@ -2357,5 +2357,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/research-analyst-at-cfa-society-india-4505082748 | CFA Society India | Research Analyst | Mumbai, Maharashtra, India | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/chartered-accountant-4505877054 | ASA India Financial Advisory Services LLP | Chartered Accountant | Noida, Uttar Pradesh, India | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/valuation-analyst-at-maatrum-technologies-4506223142 | Maatrum Technologies | Valuation Analyst | Chennai, Tamil Nadu, India | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-chinmay-finlease-limited-4505303058 | Chinmay Finlease Limited | Financial Analyst | Ahmedabad, Gujarat, India | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-officer-4505092612 | Phoenix Manpower Services | Credit Officer | Gujarat, India | posted: 2026-12-29 | note: via LinkedIn
 
 ## Processed
