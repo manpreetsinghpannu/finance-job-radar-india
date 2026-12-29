@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 29 Dec, 19:54** (UK time) · **1118 open roles** at 561 firms · the radar checks every board about once an hour.
+Updated **Tue 29 Dec, 20:53** (UK time) · **1118 open roles** at 561 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 29 Dec, 19:42** · hourly scan · checked 101 boards · **0 new roles**
+**Tue 29 Dec, 20:43** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Tue 29 Dec, 18:43** (2: Finance 2); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Tuesday 29 December
 
-<sub>Nothing new at: 19:42</sub>
+<sub>Nothing new at: 20:43, 19:42</sub>
 
 <details>
 <summary><b>18:43</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -1195,7 +1195,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 21:40, 20:42</sub>
+<sub>Nothing new at: 21:40</sub>
 
 ## All open roles by CV
 
@@ -2362,7 +2362,7 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>188 roles taken off the list because the firm closed the posting</summary>
+<summary>187 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2553,6 +2553,5 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 | Tue 22 Dec, 22:55 | FP&A Junior Analyst | Hempel A/S |
 | Tue 22 Dec, 22:53 | Valuation Analyst | Sthapatya Evaluators & Actuaries |
 | Tue 22 Dec, 22:53 | Accountant | Rajesh Suresh Jain & Associates, Chartered Accountants |
-| Tue 22 Dec, 20:48 | Investment Analyst - Unity Venture Studio | Favcy Venture Builders |
 
 </details>
