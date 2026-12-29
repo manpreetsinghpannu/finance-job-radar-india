@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T07:46:42.569Z",
+ "generated_at": "2026-12-29T08:23:43.620Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 237,
+   "matching": 240,
    "picks": [
     {
      "title": "Financial Analyst (FP&A) J150",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 118,
+   "matching": 119,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -5777,6 +5777,26 @@
    "id": "real_estate",
    "cv": "Real Estate CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-electronica-at-acura-solutions-ltd-4505856480": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/financial-planning-analyst-budgeting-variance-analysis-forecasting-at-auditics-private-limited-4505858357": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/risk-analyst-rmcc-risk-analyst-integrated-risk-management-analyst-at-planet-solutions-4505857515": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/finance-executive-%E2%80%93-accounts-payable-treasury-operations-at-v2solutions-4505061632": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 13
   }
  }
 }

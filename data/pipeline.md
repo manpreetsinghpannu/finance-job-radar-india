@@ -2336,5 +2336,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/fund-accounting-supervisor-at-hc-global-fund-services-llc-4505055740 | HC Global Fund Services, LLC | Fund Accounting Supervisor | Goregaon, Maharashtra, India | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-associate-at-act-4505860023 | ACT | Finance Associate | Bengaluru, Karnataka, India | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/asset-intelligence-asset-management-at-candi-solar-4504795528 | Candi Solar | Asset Intelligence - Asset Management | Pune/Pimpri-Chinchwad Area | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-electronica-at-acura-solutions-ltd-4505856480 | ACURA SOLUTIONS LTD | Finance Analyst - Electronica | Ahmedabad, Gujarat, India | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-budgeting-variance-analysis-forecasting-at-auditics-private-limited-4505858357 | Auditics Private Limited | Financial Planning Analyst - Budgeting, Variance Analysis, Forecasting | Navi Mumbai, Maharashtra, India | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-rmcc-risk-analyst-integrated-risk-management-analyst-at-planet-solutions-4505857515 | Planet Solutions | Risk Analyst - Rmcc Risk Analyst, Integrated Risk, Management Analyst | Navi Mumbai, Maharashtra, India | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-executive-%E2%80%93-accounts-payable-treasury-operations-at-v2solutions-4505061632 | V2Solutions | Finance Executive – Accounts Payable & Treasury Operations | Mumbai, Maharashtra, India | posted: 2026-12-29 | note: via LinkedIn
 
 ## Processed
