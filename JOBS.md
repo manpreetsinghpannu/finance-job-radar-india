@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 30 Dec, 13:51** (UK time) · **1120 open roles** at 563 firms · the radar checks every board about once an hour.
+Updated **Wed 30 Dec, 14:53** (UK time) · **1121 open roles** at 563 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 30 Dec, 13:41** · hourly scan · checked 101 boards · **2 new roles**
+**Wed 30 Dec, 14:43** · hourly scan · checked 101 boards · **1 new role**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-30 | [Financial Analyst executive](https://www.linkedin.com/jobs/view/financial-analyst-executive-at-codegotrendz-4506524584) | CodeGoTrendz | Noida, Uttar Pradesh, India |
-
-### Credit CV: 1
+### Equity CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-30 | [Analyst- Credit Risk](https://www.linkedin.com/jobs/view/analyst-credit-risk-at-hsbc-4507382192) | HSBC | Bengaluru, Karnataka, India |
+| 2026-12-30 | [Research Analyst, GESS - Global Capability Center](https://www.linkedin.com/jobs/view/research-analyst-gess-global-capability-center-at-alvarez-marsal-4500274393) | Alvarez & Marsal | Gurugram, Haryana, India |
 
 ## Top picks for each CV
 
@@ -38,7 +32,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) · Risk Resources · Hyderabad, Telangana, India · posted 2026-12-22
 2. [Analyst- Credit Risk](https://www.linkedin.com/jobs/view/analyst-credit-risk-at-hsbc-4507382192) · HSBC · Bengaluru, Karnataka, India · posted 2026-12-30
 
-**Equity CV** (55 matching)
+**Equity CV** (56 matching)
 
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-aptita-4505627073) · Aptita · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Equity Research Analyst, MENA Focused](https://mlp.eightfold.ai/careers/job/755960573779) · Millennium · Bangalore, Karnataka, India · posted 2026-12-23
@@ -68,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 30 December
+
+<details>
+<summary><b>14:43</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
+
+#### Equity CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-30 | [Research Analyst, GESS - Global Capability Center](https://www.linkedin.com/jobs/view/research-analyst-gess-global-capability-center-at-alvarez-marsal-4500274393) | Alvarez & Marsal | Gurugram, Haryana, India |
+
+</details>
 
 <details>
 <summary><b>13:41</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
@@ -1176,7 +1181,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (475)](#finance-fpa-cv-475) · [Credit (249)](#credit-cv-249) · [Equity (86)](#equity-cv-86) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (44)](#consulting-cv-44) · [Real Estate (26)](#real-estate-cv-26) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (475)](#finance-fpa-cv-475) · [Credit (249)](#credit-cv-249) · [Equity (87)](#equity-cv-87) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (44)](#consulting-cv-44) · [Real Estate (26)](#real-estate-cv-26) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
 ### Finance (FP&A) CV: 475
 
@@ -1912,10 +1917,11 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 86
+### Equity CV: 87
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-30 | [Research Analyst, GESS - Global Capability Center](https://www.linkedin.com/jobs/view/research-analyst-gess-global-capability-center-at-alvarez-marsal-4500274393) | Alvarez & Marsal | Gurugram, Haryana, India |
 | 2026-12-30 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-kodo-4506512925) | Kodo | Mumbai Metropolitan Region |
 | 2026-12-29 | [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-cfa-society-india-4505082748) | CFA Society India | Mumbai, Maharashtra, India |
 | 2026-12-29 | [Operations and Research Analyst](https://www.linkedin.com/jobs/view/operations-and-research-analyst-at-zephyr-wealth-4506225882) | Zephyr Wealth | Greater Bengaluru Area |

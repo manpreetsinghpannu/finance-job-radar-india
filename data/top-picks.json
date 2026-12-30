@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T13:51:24.800Z",
+ "generated_at": "2026-12-30T14:53:34.989Z",
  "order": [
   "finance",
   "credit",
@@ -89,7 +89,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 55,
+   "matching": 56,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -5848,6 +5848,11 @@
   "https://www.linkedin.com/jobs/view/analyst-credit-risk-at-hsbc-4507382192": {
    "id": "credit",
    "cv": "Credit CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/research-analyst-gess-global-capability-center-at-alvarez-marsal-4500274393": {
+   "id": "equity",
+   "cv": "Equity CV",
    "score": 18
   }
  }
