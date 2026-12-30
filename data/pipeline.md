@@ -2370,5 +2370,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-fundraiser-at-tnc-aviation-4505865533 | TNC AVIATION | Financial Analyst ( Fundraiser ) | New Delhi, Delhi, India | posted: 2026-12-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/fp-a-3-to-6-years-qualified-ca-or-cfa-at-eunoia-consulting-llp-4505331987 | Eunoia Consulting LLP | FP&A (3 to 6 Years) (Qualified CA or CFA) | Pune City, Maharashtra, India | posted: 2026-12-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-associate-at-credalis-4505354336 | Credalis | Investment Associate | Raipur, Chhattisgarh, India | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-and-analysis-analyst-fp-and-variance-analysis-budgeting-at-auditics-private-limited-4506504722 | Auditics Private Limited | Financial Planning and Analysis Analyst - Fp and , Variance Analysis, Budgeting | Mumbai, Maharashtra, India | posted: 2026-12-30 | note: via LinkedIn
 
 ## Processed

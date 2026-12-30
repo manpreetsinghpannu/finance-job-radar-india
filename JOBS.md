@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 30 Dec, 07:50** (UK time) · **1121 open roles** at 565 firms · the radar checks every board about once an hour.
+Updated **Wed 30 Dec, 08:52** (UK time) · **1122 open roles** at 565 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,25 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 30 Dec, 07:41** · hourly scan · checked 101 boards · **2 new roles**
+**Wed 30 Dec, 08:42** · hourly scan · checked 101 boards · **1 new role**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-30 | [FP&A (3 to 6 Years) (Qualified CA or CFA)](https://www.linkedin.com/jobs/view/fp-a-3-to-6-years-qualified-ca-or-cfa-at-eunoia-consulting-llp-4505331987) | Eunoia Consulting LLP | Pune City, Maharashtra, India |
-
-### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-30 | [Investment Associate](https://www.linkedin.com/jobs/view/investment-associate-at-credalis-4505354336) | Credalis | Raipur, Chhattisgarh, India |
+| 2026-12-30 | [Financial Planning and Analysis Analyst - Fp and , Variance Analysis, Budgeting](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-analyst-fp-and-variance-analysis-budgeting-at-auditics-private-limited-4506504722) | Auditics Private Limited | Mumbai, Maharashtra, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (233 matching)
+**Finance (FP&A) CV** (234 matching)
 
 1. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
@@ -68,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 30 December
+
+<details>
+<summary><b>08:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-30 | [Financial Planning and Analysis Analyst - Fp and , Variance Analysis, Budgeting](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-analyst-fp-and-variance-analysis-budgeting-at-auditics-private-limited-4506504722) | Auditics Private Limited | Mumbai, Maharashtra, India |
+
+</details>
 
 <details>
 <summary><b>07:41</b> · hourly scan · <b>2 new</b> → Finance 1 · Investment 1</summary>
@@ -1176,16 +1181,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 09:38, 08:39</sub>
+<sub>Nothing new at: 09:38</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (476)](#finance-fpa-cv-476) · [Credit (249)](#credit-cv-249) · [Equity (86)](#equity-cv-86) · [Investment (145)](#investment-ib--pe-cv-145) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (477)](#finance-fpa-cv-477) · [Credit (249)](#credit-cv-249) · [Equity (86)](#equity-cv-86) · [Investment (145)](#investment-ib--pe-cv-145) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 476
+### Finance (FP&A) CV: 477
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-30 | [Financial Planning and Analysis Analyst - Fp and , Variance Analysis, Budgeting](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-analyst-fp-and-variance-analysis-budgeting-at-auditics-private-limited-4506504722) | Auditics Private Limited | Mumbai, Maharashtra, India |
 | 2026-12-30 | [Financial Analyst ( Fundraiser )](https://www.linkedin.com/jobs/view/financial-analyst-fundraiser-at-tnc-aviation-4505865533) | TNC AVIATION | New Delhi, Delhi, India |
 | 2026-12-30 | [FP&A (3 to 6 Years) (Qualified CA or CFA)](https://www.linkedin.com/jobs/view/fp-a-3-to-6-years-qualified-ca-or-cfa-at-eunoia-consulting-llp-4505331987) | Eunoia Consulting LLP | Pune City, Maharashtra, India |
 | 2026-12-29 | [Financial Planning Analyst - Budgeting, Variance Analysis, Forecasting](https://www.linkedin.com/jobs/view/financial-planning-analyst-budgeting-variance-analysis-forecasting-at-auditics-private-limited-4505858357) | Auditics Private Limited | Navi Mumbai, Maharashtra, India |
@@ -2346,7 +2352,7 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>175 roles taken off the list because the firm closed the posting</summary>
+<summary>172 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2522,8 +2528,5 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 | Wed 23 Dec, 13:43 | Research Analyst | S&P Global |
 | Wed 23 Dec, 12:42 | FP&A Analyst – Financial Planning, Reporting & Analysis | Geist Brewing Co. |
 | Wed 23 Dec, 11:00 | Research Associate - Chemicals | Emkay Global Financial Services Ltd |
-| Wed 23 Dec, 08:43 | Portfolio Management & Securitisation Expert | Capgemini |
-| Wed 23 Dec, 08:42 | Financial Controller | Cloudstaff |
-| Wed 23 Dec, 08:41 | Financial Analyst-Supply Chain | HP |
 
 </details>
