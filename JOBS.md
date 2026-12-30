@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 30 Dec, 00:52** (UK time) · **1119 open roles** at 562 firms · the radar checks every board about once an hour.
+Updated **Wed 30 Dec, 01:50** (UK time) · **1119 open roles** at 562 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 30 Dec, 00:43** · hourly scan · checked 101 boards · **0 new roles**
+**Wed 30 Dec, 01:41** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Tue 29 Dec, 23:42** (1: Investment 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Wednesday 30 December
 
-<sub>Nothing new at: 00:43</sub>
+<sub>Nothing new at: 01:41, 00:43</sub>
 
 ### Tuesday 29 December
 
@@ -1185,17 +1185,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <sub>Nothing new at: 03:00, 02:40</sub>
-
-<details>
-<summary><b>01:40</b> · hourly scan · <b>1 new</b> → Fund 1</summary>
-
-#### Fund CV (written for India; tweak the header for UK roles): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-22 | [Fund Accountant - CA Fresher Bangalore](https://www.linkedin.com/jobs/view/fund-accountant-ca-fresher-bangalore-at-csc-4503543896) | CSC | Mumbai, Maharashtra, India |
-
-</details>
 
 ## All open roles by CV
 
@@ -2363,7 +2352,7 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>182 roles taken off the list because the firm closed the posting</summary>
+<summary>181 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2548,6 +2537,5 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 | Wed 23 Dec, 04:41 | Accountant | Client of Shree Vardhaman Services |
 | Wed 23 Dec, 03:44 | Equity Research (Banking & Insurance Sector) | Acuity Analytics |
 | Wed 23 Dec, 03:03 | Procurement Risk Analyst | Cummins India |
-| Wed 23 Dec, 01:41 | Consultant - Personal property valuation | KPMG India |
 
 </details>
