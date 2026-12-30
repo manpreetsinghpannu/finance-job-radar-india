@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T21:53:32.146Z",
+ "generated_at": "2026-12-30T22:55:44.402Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 236,
+   "matching": 234,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -2163,11 +2163,6 @@
   "https://www.linkedin.com/jobs/view/treasury-analyst-at-zimmer-biomet-4486902774": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 5
-  },
-  "https://citi.wd5.myworkdayjobs.com/2/job/Gurugram-Haryana-India/Wealth---Model-Risk-Management-Analyst-II_261013045": {
-   "id": "credit",
-   "cv": "Credit CV",
    "score": 5
   },
   "https://www.linkedin.com/jobs/view/assurance-%E2%80%93-risk-modelling-services-treasury-consulting-specialist-%E2%80%93-associate-at-pwc-acceleration-center-india-4477069571": {
@@ -5550,11 +5545,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-3%2B-years-cma-cfa-ca-mba-finance-hyderabad-upto-15-lpa-at-talentiser-4505579412": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/associate-transactional-processing-credit-management-at-harman-india-4504798409": {
    "id": "credit",
    "cv": "Credit CV",
@@ -5569,11 +5559,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/junior-treasury-manufacturing-only-4505526567": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/credit-collections-representative-contract-at-cai-software-llc-4504797760": {
    "id": "credit",
