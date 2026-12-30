@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T14:53:34.989Z",
+ "generated_at": "2026-12-30T15:48:57.222Z",
  "order": [
   "finance",
   "credit",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 72,
+   "matching": 73,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -139,14 +139,14 @@
      "sponsor": null
     },
     {
-     "title": "Valuation Analyst",
-     "company": "Maatrum Technologies",
-     "location": "Chennai, Tamil Nadu, India",
-     "posted": "2026-12-29",
-     "url": "https://www.linkedin.com/jobs/view/valuation-analyst-at-maatrum-technologies-4506223142",
+     "title": "Investment Banking Analyst",
+     "company": "PInterview- Management Consultant Coaching",
+     "location": "Delhi, India",
+     "posted": "2026-12-30",
+     "url": "https://www.linkedin.com/jobs/view/investment-banking-analyst-at-pinterview-management-consultant-coaching-4505389168",
      "score": 18,
      "why": [
-      "Valuation"
+      "Investment Banking"
      ],
      "sponsor": null
     }
@@ -3030,11 +3030,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-medgenome-4498065680": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/financial-planning-investment-advisory-at-ithought-4498054931": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5853,6 +5848,11 @@
   "https://www.linkedin.com/jobs/view/research-analyst-gess-global-capability-center-at-alvarez-marsal-4500274393": {
    "id": "equity",
    "cv": "Equity CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-analyst-at-pinterview-management-consultant-coaching-4505389168": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
    "score": 18
   }
  }
