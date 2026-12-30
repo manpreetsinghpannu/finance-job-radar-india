@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T12:51:34.281Z",
+ "generated_at": "2026-12-30T13:51:24.800Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 235,
+   "matching": 236,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 110,
+   "matching": 111,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -73,11 +73,11 @@
      "sponsor": null
     },
     {
-     "title": "Analyst, Credit Risk Management",
-     "company": "PhonePe",
+     "title": "Analyst- Credit Risk",
+     "company": "HSBC",
      "location": "Bengaluru, Karnataka, India",
-     "posted": "2026-12-28",
-     "url": "https://www.linkedin.com/jobs/view/analyst-credit-risk-management-at-phonepe-4505002001",
+     "posted": "2026-12-30",
+     "url": "https://www.linkedin.com/jobs/view/analyst-credit-risk-at-hsbc-4507382192",
      "score": 18,
      "why": [
       "Credit Risk"
@@ -2310,11 +2310,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 1
   },
-  "https://www.linkedin.com/jobs/view/financial-reporting-analyst-at-bisways-consulting-group-4495610763": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
-  },
   "https://www.linkedin.com/jobs/view/ach-credit-sme-retail-hyderabad-at-aditya-birla-capital-4463366381": {
    "id": "credit",
    "cv": "Credit CV",
@@ -2341,11 +2336,6 @@
    "score": 10
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-jivo-wellness-4495921533": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/finance-analyst-cre-at-clik-ai-4495913839": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
@@ -5849,6 +5839,16 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-executive-at-codegotrendz-4506524584": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/analyst-credit-risk-at-hsbc-4507382192": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 18
   }
  }
 }

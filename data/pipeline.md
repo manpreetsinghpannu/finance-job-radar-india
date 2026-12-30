@@ -2377,5 +2377,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://careers.ey.com/ey/job/Consultant-junior-en-mod%C3%A9lisation-quantitative-HF/1469783033/ | EY | Consultant junior en modélisation quantitative H/F
 - [ ] https://www.linkedin.com/jobs/view/investment-analyst-at-kodo-4506512925 | Kodo | Investment Analyst | Mumbai Metropolitan Region | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-executive-at-codegotrendz-4506524584 | CodeGoTrendz | Financial Analyst executive | Noida, Uttar Pradesh, India | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/analyst-credit-risk-at-hsbc-4507382192 | HSBC | Analyst- Credit Risk | Bengaluru, Karnataka, India | posted: 2026-12-30 | note: via LinkedIn
 
 ## Processed
