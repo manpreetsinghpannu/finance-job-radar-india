@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 30 Dec, 22:55** (UK time) · **1115 open roles** at 559 firms · the radar checks every board about once an hour.
+Updated **Wed 30 Dec, 23:58** (UK time) · **1113 open roles** at 558 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 30 Dec, 22:41** · hourly scan · checked 101 boards · **0 new roles**
+**Wed 30 Dec, 23:46** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Wed 30 Dec, 19:52** (1: Credit 1); open it in the scan log below.
 
@@ -18,7 +18,7 @@ Nothing new this time. The last scan that found something was **Wed 30 Dec, 19:5
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (234 matching)
+**Finance (FP&A) CV** (233 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Wednesday 30 December
 
-<sub>Nothing new at: 22:41, 21:41, 20:41</sub>
+<sub>Nothing new at: 23:46, 22:41, 21:41, 20:41</sub>
 
 <details>
 <summary><b>19:52</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -781,22 +781,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 08:39</sub>
-
-<details>
-<summary><b>07:39</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-26 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-duruper-4503580104) | Duruper | Bengaluru, Karnataka, India |
-
-<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
-<sub>Nothing new at: 06:40</sub>
+<sub>Nothing new at: 08:39, 07:39, 06:40</sub>
 
 <details>
 <summary><b>05:40</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
@@ -1153,24 +1138,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 05:42, 04:38, 03:55, 02:37, 01:41, 00:37</sub>
 
-### Wednesday 23 December
-
-<details>
-<summary><b>23:57</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-23 | [Credit Specialist](https://www.linkedin.com/jobs/view/credit-specialist-at-johnson-controls-4503867230) | Johnson Controls | Gurgaon, Haryana, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (471)](#finance-fpa-cv-471) · [Credit (247)](#credit-cv-247) · [Equity (88)](#equity-cv-88) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (44)](#consulting-cv-44) · [Real Estate (26)](#real-estate-cv-26) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (470)](#finance-fpa-cv-470) · [Credit (247)](#credit-cv-247) · [Equity (88)](#equity-cv-88) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (44)](#consulting-cv-44) · [Real Estate (26)](#real-estate-cv-26) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
 
-### Finance (FP&A) CV: 471
+### Finance (FP&A) CV: 470
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1212,7 +1184,6 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 | 2026-12-27 | [Junior Financial Analyst](https://www.linkedin.com/jobs/view/junior-financial-analyst-4504740323) | Chartered Accountant Firm | Navi Mumbai, Maharashtra, India |
 | 2026-12-27 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-theunbound-4504746208) | TheUnbound | Delhi, India |
 | 2026-12-27 | [project accountant](https://www.linkedin.com/jobs/view/project-accountant-at-larsen-toubro-4498956664) | Larsen & Toubro | Ahmedabad, Gujarat, India |
-| 2026-12-26 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-duruper-4503580104) | Duruper | Bengaluru, Karnataka, India |
 | 2026-12-26 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4505280648) | jivi overseas accounting pvt ltd company | Ajmer, Rajasthan, India |
 | 2026-12-26 | [Internal - Chartered Accountant](https://www.linkedin.com/jobs/view/internal-chartered-accountant-4505283480) | SSD Agencies | Bhopal, Madhya Pradesh, India |
 | 2026-12-26 | [Transactional Accountant (India - Italian or German Speaking)](https://www.linkedin.com/jobs/view/transactional-accountant-india-italian-or-german-speaking-at-tag-software-group-4338416238) | TAG Software Group | India |
@@ -2274,7 +2245,7 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 | 2026-11-09 | [Operations Team Member_Capital Market Operation-Fund Accounting_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/274517) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | — | [Associate, Fund Accounting (Public Credit)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Senior-Associate--Fund-Accounting--Public-Credit-_R8303) | Ares Management | Mumbai, India |
 
-### Other (fits no CV closely, may still be worth a look): 46
+### Other (fits no CV closely, may still be worth a look): 45
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2304,7 +2275,6 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 | 2026-12-02 | [Quantitative Researcher](https://www.linkedin.com/jobs/view/quantitative-researcher-at-groww-4496913931) | Groww | Bengaluru, Karnataka, India |
 | 2026-12-02 | [Quantitative Researcher - Early Career (INDIA)](https://www.linkedin.com/jobs/view/quantitative-researcher-early-career-india-at-trexquant-investment-lp-4317149828) | Trexquant Investment LP | Gurugram, Haryana, India |
 | 2026-12-01 | [Fixed Income Division - Associate/Senior Associate, Rates Trading Assistant (Mumbai)](https://morganstanley.eightfold.ai/careers?pid=549801634533&domain=morganstanley.com) | Morgan Stanley | Mumbai, Maharashtra, India |
-| 2026-11-30 | [Analyst - Fixed Income Product controller](https://www.linkedin.com/jobs/view/analyst-fixed-income-product-controller-at-jefferies-4495929467) | Jefferies | Mumbai, Maharashtra, India |
 | 2026-11-30 | [Associate - Fixed Income Product controller](https://www.linkedin.com/jobs/view/associate-fixed-income-product-controller-at-jefferies-4495937118) | Jefferies | Mumbai, Maharashtra, India |
 | 2026-11-28 | [Monitoring and Evaluation Officer, South Asia Hub – Health Systems (Learning and Impact)](https://www.linkedin.com/jobs/view/monitoring-and-evaluation-officer-south-asia-hub-%E2%80%93-health-systems-learning-and-impact-at-path-4483333221) | PATH | Greater Delhi Area |
 | 2026-11-28 | [Cost and Management Accountants (CMA)- Articleship- 15 months 1](https://www.linkedin.com/jobs/view/cost-and-management-accountants-cma-articleship-15-months-1-at-holcim-4463351288) | Holcim | Navi Mumbai, Maharashtra, India |
@@ -2328,10 +2298,12 @@ Everything matched so far, newest first within each CV: [Finance (471)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>177 roles taken off the list because the firm closed the posting</summary>
+<summary>179 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 30 Dec, 23:55 | Chartered Accountant | Duruper |
+| Wed 30 Dec, 23:47 | Analyst - Fixed Income Product controller | Jefferies |
 | Wed 30 Dec, 22:45 | JUNIOR TREASURY -Manufacturing only | Client of Talent-S-Get |
 | Wed 30 Dec, 22:44 | Financial Analyst // 3+ years // CMA/ CFA /CA/ MBA-Finance // Hyderabad // upto 15 LPA | Talentiser |
 | Wed 30 Dec, 22:41 | Wealth - Model Risk Management Analyst II | Citi |
