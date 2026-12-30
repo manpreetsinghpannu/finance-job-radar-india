@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 30 Dec, 15:48** (UK time) · **1121 open roles** at 563 firms · the radar checks every board about once an hour.
+Updated **Wed 30 Dec, 16:52** (UK time) · **1121 open roles** at 563 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 30 Dec, 15:41** · hourly scan · checked 101 boards · **1 new role**
+**Wed 30 Dec, 16:41** · hourly scan · checked 101 boards · **0 new roles**
 
-### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-30 | [Investment Banking Analyst](https://www.linkedin.com/jobs/view/investment-banking-analyst-at-pinterview-management-consultant-coaching-4505389168) | PInterview- Management Consultant Coaching | Delhi, India |
+Nothing new this time. The last scan that found something was **Wed 30 Dec, 15:41** (1: Investment 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 30 December
+
+<sub>Nothing new at: 16:41</sub>
 
 <details>
 <summary><b>15:41</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
@@ -1176,8 +1174,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 <sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
-
-<sub>Nothing new at: 16:41</sub>
 
 ## All open roles by CV
 
@@ -2347,7 +2343,7 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>176 roles taken off the list because the firm closed the posting</summary>
+<summary>175 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2526,6 +2522,5 @@ Everything matched so far, newest first within each CV: [Finance (474)](#finance
 | Wed 23 Dec, 18:19 | Team Member - Credit Monitoring_SUPPORT SERVICES_0212_1288_1046371 | Kotak Mahindra Bank |
 | Wed 23 Dec, 17:50 | Credit Risk Analyst | SMBC Group |
 | Wed 23 Dec, 17:47 | Specialist - F&A - Treasury 4B | Genpact |
-| Wed 23 Dec, 16:43 | Treasury Analyst | The Global Institute for Health and Human Rights |
 
 </details>
