@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T18:55:39.656Z",
+ "generated_at": "2026-12-30T19:41:25.518Z",
  "order": [
   "finance",
   "credit",
@@ -4480,11 +4480,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 11
   },
-  "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281002": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 15
-  },
   "https://www.linkedin.com/jobs/view/financial-planning-analyst-ii-at-wolters-kluwer-4502907854": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5844,6 +5839,11 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/underwriting-analyst-at-insurelab-4506552637": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 18
   }
  }
 }

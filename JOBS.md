@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 30 Dec, 18:55** (UK time) · **1119 open roles** at 561 firms · the radar checks every board about once an hour.
+Updated **Wed 30 Dec, 19:41** (UK time) · **1119 open roles** at 562 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 30 Dec, 18:42** · hourly scan · checked 101 boards · **0 new roles**
+**Wed 30 Dec, 19:33** · hourly scan · checked 101 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Wed 30 Dec, 17:41** (1: Equity 1); open it in the scan log below.
+### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-30 | [Underwriting Analyst](https://www.linkedin.com/jobs/view/underwriting-analyst-at-insurelab-4506552637) | InsureLab | India |
 
 ## Top picks for each CV
 
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 30 December
+
+<details>
+<summary><b>19:33</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-30 | [Underwriting Analyst](https://www.linkedin.com/jobs/view/underwriting-analyst-at-insurelab-4506552637) | InsureLab | India |
+
+</details>
 
 <sub>Nothing new at: 18:42, 18:08</sub>
 
@@ -1155,17 +1170,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 22:41, 21:37, 20:57</sub>
 
-<details>
-<summary><b>19:40</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-23 | [Credit Risk Operations Associate](https://www.linkedin.com/jobs/view/credit-risk-operations-associate-at-stripe-4505993537) | Stripe | Bengaluru, Karnataka, India |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (248)](#credit-cv-248) · [Equity (88)](#equity-cv-88) · [Investment (145)](#investment-ib--pe-cv-145) · [Consulting (44)](#consulting-cv-44) · [Real Estate (26)](#real-estate-cv-26) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
@@ -1653,6 +1657,7 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-30 | [Analyst- Credit Risk](https://www.linkedin.com/jobs/view/analyst-credit-risk-at-hsbc-4507382192) | HSBC | Bengaluru, Karnataka, India |
+| 2026-12-30 | [Underwriting Analyst](https://www.linkedin.com/jobs/view/underwriting-analyst-at-insurelab-4506552637) | InsureLab | India |
 | 2026-12-29 | [Risk Analyst - Rmcc Risk Analyst, Integrated Risk, Management Analyst](https://www.linkedin.com/jobs/view/risk-analyst-rmcc-risk-analyst-integrated-risk-management-analyst-at-planet-solutions-4505857515) | Planet Solutions | Navi Mumbai, Maharashtra, India |
 | 2026-12-29 | [Credit Officer - C13 - MUMBAI](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer---C13---MUMBAI_261018148) | Citi | Mumbai Maharashtra India |
 | — | [Risk Analyst](https://careers.ey.com/ey/job/Bengaluru-Risk-Analyst-KA-560048/1469548533/) | EY | Bengaluru |
@@ -1695,7 +1700,6 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-12-19 | [Credit/Infra_Senior Associate](https://www.linkedin.com/jobs/view/credit-infra-senior-associate-at-pwc-acceleration-center-india-4477314039) | PwC Acceleration Center India | Bengaluru, Karnataka, India |
 | 2026-12-19 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-4503320772) | uttkarsh micro finance bank | Basti, Uttar Pradesh, India |
 | 2026-12-19 | [Credit Support Specialist](https://www.linkedin.com/jobs/view/credit-support-specialist-at-jpmorganchase-4504370215) | JPMorganChase | Bengaluru, Karnataka, India |
-| 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0140__1062713](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281002) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | 2026-12-18 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-yes-bank-4504178580) | YES BANK | Mumbai Metropolitan Region |
 | 2026-12-18 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-elysium-capital-4502089872) | Elysium Capital | Mumbai, Maharashtra, India |
 | 2026-12-18 | [Credit Analyst_SUPPORT SERVICES_0140__1096807](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281400) | Kotak Mahindra Bank | Maharashtra, India |
@@ -2332,10 +2336,11 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>174 roles taken off the list because the firm closed the posting</summary>
+<summary>175 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 30 Dec, 19:35 | Credit Analyst_SUPPORT SERVICES_0140__1062713 | Kotak Mahindra Bank |
 | Wed 30 Dec, 18:47 | Vendor Risk Analyst | Ameriprise Financial |
 | Wed 30 Dec, 18:11 | EA RESIG Fund Accountant | EisnerAmper India |
 | Wed 30 Dec, 18:09 | Financial Analyst, 529 Back Office - India | Ascensus |
