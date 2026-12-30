@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 30 Dec, 20:50** (UK time) · **1118 open roles** at 561 firms · the radar checks every board about once an hour.
+Updated **Wed 30 Dec, 21:53** (UK time) · **1118 open roles** at 561 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 30 Dec, 20:41** · hourly scan · checked 101 boards · **0 new roles**
+**Wed 30 Dec, 21:41** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Wed 30 Dec, 19:52** (1: Credit 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Wednesday 30 December
 
-<sub>Nothing new at: 20:41</sub>
+<sub>Nothing new at: 21:41, 20:41</sub>
 
 <details>
 <summary><b>19:52</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -1166,7 +1166,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 22:41, 21:37, 20:57</sub>
+<sub>Nothing new at: 22:41</sub>
 
 ## All open roles by CV
 
@@ -2333,7 +2333,7 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>176 roles taken off the list because the firm closed the posting</summary>
+<summary>174 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2511,7 +2511,5 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | Thu 24 Dec, 00:40 | Investment Banking_ Rating Advisory, Gurgaon | Acuity Analytics |
 | Thu 24 Dec, 00:40 | Analyst II FP&A | Revantage, A Blackstone Portfolio Company |
 | Thu 24 Dec, 00:01 | Finance Analyst, Processor | Qualcomm |
-| Wed 23 Dec, 20:59 | FP&A Associate | Cushman & Wakefield |
-| Wed 23 Dec, 20:59 | Financial Analyst - Information Memorandum, Teasers, Pitch Books | PRP Professional Edge Associates Pvt Ltd |
 
 </details>
