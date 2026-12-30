@@ -2368,5 +2368,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-associate-deep-tech-venture-capital-at-intellectual-capital-hr-consulting-pvt-ltd-4505313906 | Intellectual Capital HR Consulting Pvt. Ltd. | Investment Associate - Deep-Tech Venture Capital | Delhi, India | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/consultant-m-a-at-erm-4505347277 | ERM | Consultant- M&A | New Delhi, Delhi, India | posted: 2026-12-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-fundraiser-at-tnc-aviation-4505865533 | TNC AVIATION | Financial Analyst ( Fundraiser ) | New Delhi, Delhi, India | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-3-to-6-years-qualified-ca-or-cfa-at-eunoia-consulting-llp-4505331987 | Eunoia Consulting LLP | FP&A (3 to 6 Years) (Qualified CA or CFA) | Pune City, Maharashtra, India | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-at-credalis-4505354336 | Credalis | Investment Associate | Raipur, Chhattisgarh, India | posted: 2026-12-30 | note: via LinkedIn
 
 ## Processed
