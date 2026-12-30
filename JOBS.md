@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Tue 29 Dec, 23:52** (UK time) · **1119 open roles** at 562 firms · the radar checks every board about once an hour.
+Updated **Wed 30 Dec, 00:52** (UK time) · **1119 open roles** at 562 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,49 +10,45 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Tue 29 Dec, 23:42** · hourly scan · checked 101 boards · **1 new role**
+**Wed 30 Dec, 00:43** · hourly scan · checked 101 boards · **0 new roles**
 
-### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-29 | [Investment Associate - Deep-Tech Venture Capital](https://www.linkedin.com/jobs/view/investment-associate-deep-tech-venture-capital-at-intellectual-capital-hr-consulting-pvt-ltd-4505313906) | Intellectual Capital HR Consulting Pvt. Ltd. | Delhi, India |
+Nothing new this time. The last scan that found something was **Tue 29 Dec, 23:42** (1: Investment 1); open it in the scan log below.
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (244 matching)
+**Finance (FP&A) CV** (232 matching)
 
 1. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 
-**Credit CV** (119 matching)
+**Credit CV** (111 matching)
 
 1. [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) · Risk Resources · Hyderabad, Telangana, India · posted 2026-12-22
 2. [Analyst, Credit Risk Management](https://www.linkedin.com/jobs/view/analyst-credit-risk-management-at-phonepe-4505002001) · PhonePe · Bengaluru, Karnataka, India · posted 2026-12-28
 
-**Equity CV** (58 matching)
+**Equity CV** (54 matching)
 
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-aptita-4505627073) · Aptita · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Equity Research Analyst (Fresher)](https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580) · HDFC SKY · Mumbai, Maharashtra, India · posted 2026-12-22
 
-**Investment (IB / PE) CV** (74 matching)
+**Investment (IB / PE) CV** (70 matching)
 
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-maatrum-technologies-4506223142) · Maatrum Technologies · Chennai, Tamil Nadu, India · posted 2026-12-29
 
-**Consulting CV** (21 matching)
+**Consulting CV** (20 matching)
 
 1. [Business Strategy Analyst J129](https://www.linkedin.com/jobs/view/business-strategy-analyst-j129-at-jobaaj-com-4505200405) · Jobaaj.com · Hyderabad, Telangana, India · posted 2026-12-24
 2. [Consultant / GBS Strategy & Ops / Mumbai / Finance Transformation / Global Business Services](https://southasiacareers.deloitte.com/job/Mumbai-Consultant-GBS-Strategy-&-Ops-Mumbai-Finance-Transformation-Global-Business-Services/62274244/) · Deloitte India · Mumbai
 
-**Real Estate CV** (28 matching)
+**Real Estate CV** (24 matching)
 
 1. [Property Accountant](https://www.linkedin.com/jobs/view/property-accountant-at-versatile-club-employer-of-record-4505561491) · Versatile Club Employer of Record · India · posted 2026-12-28
 2. [Real Estate Portfolio Analyst](https://www.linkedin.com/jobs/view/real-estate-portfolio-analyst-at-medline-4500392840) · Medline · Pune Division, Maharashtra, India · posted 2026-12-15
 
-**Fund CV (written for India; tweak the header for UK roles)** (38 matching)
+**Fund CV (written for India; tweak the header for UK roles)** (36 matching)
 
 1. [Fund Accounting &/or Reporting Analyst, AS](https://www.linkedin.com/jobs/view/fund-accounting-or-reporting-analyst-as-at-deutsche-bank-4504866310) · Deutsche Bank · Mumbai, Maharashtra, India · posted 2026-12-21
 2. [Fund Accounting Analyst](https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Fund-Accounting-Analyst_261019145) · Citi · Pune Maharashtra India · posted 2026-12-29
@@ -60,6 +56,10 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 ## Scan log (last 7 days)
 
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
+
+### Wednesday 30 December
+
+<sub>Nothing new at: 00:43</sub>
 
 ### Tuesday 29 December
 
@@ -1196,8 +1196,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-22 | [Fund Accountant - CA Fresher Bangalore](https://www.linkedin.com/jobs/view/fund-accountant-ca-fresher-bangalore-at-csc-4503543896) | CSC | Mumbai, Maharashtra, India |
 
 </details>
-
-<sub>Nothing new at: 00:42</sub>
 
 ## All open roles by CV
 
@@ -2365,7 +2363,7 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>183 roles taken off the list because the firm closed the posting</summary>
+<summary>182 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2551,6 +2549,5 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 | Wed 23 Dec, 03:44 | Equity Research (Banking & Insurance Sector) | Acuity Analytics |
 | Wed 23 Dec, 03:03 | Procurement Risk Analyst | Cummins India |
 | Wed 23 Dec, 01:41 | Consultant - Personal property valuation | KPMG India |
-| Wed 23 Dec, 00:44 | Accountant | Pune Technical Trading Company |
 
 </details>
