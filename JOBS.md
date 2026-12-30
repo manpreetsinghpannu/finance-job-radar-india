@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 30 Dec, 04:09** (UK time) · **1119 open roles** at 562 firms · the radar checks every board about once an hour.
+Updated **Wed 30 Dec, 04:52** (UK time) · **1120 open roles** at 563 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 30 Dec, 03:57** · hourly scan · checked 101 boards · **0 new roles**
+**Wed 30 Dec, 04:42** · hourly scan · checked 101 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Tue 29 Dec, 23:42** (1: Investment 1); open it in the scan log below.
+### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-30 | [Consultant- M&A](https://www.linkedin.com/jobs/view/consultant-m-a-at-erm-4505347277) | ERM | New Delhi, Delhi, India |
 
 ## Top picks for each CV
 
@@ -33,12 +37,12 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-aptita-4505627073) · Aptita · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Equity Research Analyst (Fresher)](https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580) · HDFC SKY · Mumbai, Maharashtra, India · posted 2026-12-22
 
-**Investment (IB / PE) CV** (70 matching)
+**Investment (IB / PE) CV** (71 matching)
 
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-maatrum-technologies-4506223142) · Maatrum Technologies · Chennai, Tamil Nadu, India · posted 2026-12-29
 
-**Consulting CV** (20 matching)
+**Consulting CV** (21 matching)
 
 1. [Business Strategy Analyst J129](https://www.linkedin.com/jobs/view/business-strategy-analyst-j129-at-jobaaj-com-4505200405) · Jobaaj.com · Hyderabad, Telangana, India · posted 2026-12-24
 2. [Consultant / GBS Strategy & Ops / Mumbai / Finance Transformation / Global Business Services](https://southasiacareers.deloitte.com/job/Mumbai-Consultant-GBS-Strategy-&-Ops-Mumbai-Finance-Transformation-Global-Business-Services/62274244/) · Deloitte India · Mumbai
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 30 December
+
+<details>
+<summary><b>04:42</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
+
+#### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-30 | [Consultant- M&A](https://www.linkedin.com/jobs/view/consultant-m-a-at-erm-4505347277) | ERM | New Delhi, Delhi, India |
+
+</details>
 
 <sub>Nothing new at: 03:57, 02:43, 01:41, 00:43</sub>
 
@@ -1171,11 +1186,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 04:40</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (476)](#finance-fpa-cv-476) · [Credit (249)](#credit-cv-249) · [Equity (86)](#equity-cv-86) · [Investment (143)](#investment-ib--pe-cv-143) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (476)](#finance-fpa-cv-476) · [Credit (249)](#credit-cv-249) · [Equity (86)](#equity-cv-86) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
 ### Finance (FP&A) CV: 476
 
@@ -2003,10 +2016,11 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 143
+### Investment (IB / PE) CV: 144
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-30 | [Consultant- M&A](https://www.linkedin.com/jobs/view/consultant-m-a-at-erm-4505347277) | ERM | New Delhi, Delhi, India |
 | 2026-12-29 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-maatrum-technologies-4506223142) | Maatrum Technologies | Chennai, Tamil Nadu, India |
 | 2026-12-29 | [Investment Associate - Deep-Tech Venture Capital](https://www.linkedin.com/jobs/view/investment-associate-deep-tech-venture-capital-at-intellectual-capital-hr-consulting-pvt-ltd-4505313906) | Intellectual Capital HR Consulting Pvt. Ltd. | Delhi, India |
 | 2026-12-28 | [Corporate Finance and Development (ID # 942)](https://www.linkedin.com/jobs/view/corporate-finance-and-development-id-%23-942-at-aviate-4501526603) | Aviate | Bengaluru, Karnataka, India |
@@ -2339,7 +2353,7 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>179 roles taken off the list because the firm closed the posting</summary>
+<summary>177 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2520,7 +2534,5 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 | Wed 23 Dec, 07:19 | Treasury Executive – Banking & Cash Operations | P3S Ventures Pvt. Ltd. |
 | Wed 23 Dec, 05:44 | E&E Finance Business Partner | British Council |
 | Wed 23 Dec, 05:44 | Junior – Investment Operations (Fixed Income & Equity) | Gland Family Office |
-| Wed 23 Dec, 04:42 | Financial Analyst | Practicing Talent Business Services |
-| Wed 23 Dec, 04:41 | Accountant | Client of Shree Vardhaman Services |
 
 </details>
