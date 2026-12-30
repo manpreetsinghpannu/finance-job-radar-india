@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 30 Dec, 19:41** (UK time) · **1119 open roles** at 562 firms · the radar checks every board about once an hour.
+Updated **Wed 30 Dec, 20:04** (UK time) · **1119 open roles** at 562 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 30 Dec, 19:33** · hourly scan · checked 101 boards · **1 new role**
+**Wed 30 Dec, 19:52** · hourly scan · checked 101 boards · **1 new role**
 
 ### Credit CV: 1
 
@@ -64,7 +64,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Wednesday 30 December
 
 <details>
-<summary><b>19:33</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
+<summary><b>19:52</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
 
 #### Credit CV: 1
 
@@ -2340,7 +2340,7 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Wed 30 Dec, 19:35 | Credit Analyst_SUPPORT SERVICES_0140__1062713 | Kotak Mahindra Bank |
+| Wed 30 Dec, 19:54 | Credit Analyst_SUPPORT SERVICES_0140__1062713 | Kotak Mahindra Bank |
 | Wed 30 Dec, 18:47 | Vendor Risk Analyst | Ameriprise Financial |
 | Wed 30 Dec, 18:11 | EA RESIG Fund Accountant | EisnerAmper India |
 | Wed 30 Dec, 18:09 | Financial Analyst, 529 Back Office - India | Ascensus |
