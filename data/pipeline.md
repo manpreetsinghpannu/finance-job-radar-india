@@ -2375,4 +2375,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---Treasury-4B_JR10043370 | Genpact | Specialist - F&A - Treasury 4B | 1401-G-India: Stellar, STPI, Noida | posted: 2026-12-30
 - [ ] https://www.linkedin.com/jobs/view/junior-fp-a-associate-at-access-healthcare-4506510595 | Access Healthcare | Junior FP&A Associate | Ambattur, Tamil Nadu, India | posted: 2026-12-30 | note: via LinkedIn
 
+- [ ] https://careers.ey.com/ey/job/Consultant-junior-en-mod%C3%A9lisation-quantitative-HF/1469783033/ | EY | Consultant junior en modélisation quantitative H/F
+
 ## Processed

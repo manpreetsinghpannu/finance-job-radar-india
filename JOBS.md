@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 30 Dec, 10:11** (UK time) · **1122 open roles** at 565 firms · the radar checks every board about once an hour.
+Updated **Wed 30 Dec, 10:53** (UK time) · **1122 open roles** at 565 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 30 Dec, 10:00** · hourly scan · checked 101 boards · **2 new roles**
+**Wed 30 Dec, 10:42** · hourly scan · checked 101 boards · **1 new role**
 
-### Finance (FP&A) CV: 2
+### Consulting CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-30 | [Junior FP&A Associate](https://www.linkedin.com/jobs/view/junior-fp-a-associate-at-access-healthcare-4506510595) | Access Healthcare | Ambattur, Tamil Nadu, India |
-| 2026-12-30 | [Specialist - F&A - Treasury 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---Treasury-4B_JR10043370) | Genpact | 1401-G-India: Stellar, STPI, Noida |
+| — | [Consultant junior en modélisation quantitative H/F](https://careers.ey.com/ey/job/Consultant-junior-en-mod%C3%A9lisation-quantitative-HF/1469783033/) | EY |  |
 
 ## Top picks for each CV
 
@@ -28,10 +27,10 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 
-**Credit CV** (112 matching)
+**Credit CV** (111 matching)
 
 1. [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) · Risk Resources · Hyderabad, Telangana, India · posted 2026-12-22
-2. [Credit Analyst – Loan Underwriting](https://www.linkedin.com/jobs/view/credit-analyst-%E2%80%93-loan-underwriting-at-staffnix-4506299943) · Staffnix · Pune City, Maharashtra, India · posted 2026-12-30
+2. [Analyst, Credit Risk Management](https://www.linkedin.com/jobs/view/analyst-credit-risk-management-at-phonepe-4505002001) · PhonePe · Bengaluru, Karnataka, India · posted 2026-12-28
 
 **Equity CV** (54 matching)
 
@@ -43,7 +42,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-maatrum-technologies-4506223142) · Maatrum Technologies · Chennai, Tamil Nadu, India · posted 2026-12-29
 
-**Consulting CV** (21 matching)
+**Consulting CV** (22 matching)
 
 1. [Business Strategy Analyst J129](https://www.linkedin.com/jobs/view/business-strategy-analyst-j129-at-jobaaj-com-4505200405) · Jobaaj.com · Hyderabad, Telangana, India · posted 2026-12-24
 2. [Consultant / GBS Strategy & Ops / Mumbai / Finance Transformation / Global Business Services](https://southasiacareers.deloitte.com/job/Mumbai-Consultant-GBS-Strategy-&-Ops-Mumbai-Finance-Transformation-Global-Business-Services/62274244/) · Deloitte India · Mumbai
@@ -63,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 30 December
+
+<details>
+<summary><b>10:42</b> · hourly scan · <b>1 new</b> → Consulting 1</summary>
+
+#### Consulting CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| — | [Consultant junior en modélisation quantitative H/F](https://careers.ey.com/ey/job/Consultant-junior-en-mod%C3%A9lisation-quantitative-HF/1469783033/) | EY |  |
+
+</details>
 
 <details>
 <summary><b>10:00</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -1167,38 +1177,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 11:39, 10:57</sub>
 
-<details>
-<summary><b>10:39</b> · hourly scan · <b>5 new</b> → Finance 2 · Credit 1 · Investment 2</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-23 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-ayvens-4503585764) | Ayvens | Mumbai, Maharashtra, India |
-| 2026-12-23 | [Treasury Operations Associate](https://www.linkedin.com/jobs/view/treasury-operations-associate-at-vensure-employer-solutions-4503581905) | Vensure Employer Solutions | Thiruvananthapuram, Kerala, India |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-23 | [Associate / Sr. Associate - Market Risk](https://www.linkedin.com/jobs/view/associate-sr-associate-market-risk-at-teli-labs-4504658556) | Teli Labs | Bengaluru, Karnataka, India |
-
-#### Investment (IB / PE) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-23 | [Investment Banking Analyst – Equity (Front-end: Origination to Closure)](https://www.linkedin.com/jobs/view/investment-banking-analyst-%E2%80%93-equity-front-end-origination-to-closure-at-dealplexus-4504668155) | Dealplexus | Gurgaon, Haryana, India |
-| 2026-12-23 | [Cross-border M&A Origination & Coverage - India](https://www.linkedin.com/jobs/view/cross-border-m-a-origination-coverage-india-at-garyo-finance-4502315190) | GARYO FINANCE | India |
-
-<sub>3 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (479)](#finance-fpa-cv-479) · [Credit (250)](#credit-cv-250) · [Equity (86)](#equity-cv-86) · [Investment (145)](#investment-ib--pe-cv-145) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (477)](#finance-fpa-cv-477) · [Credit (249)](#credit-cv-249) · [Equity (86)](#equity-cv-86) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (44)](#consulting-cv-44) · [Real Estate (26)](#real-estate-cv-26) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 479
+### Finance (FP&A) CV: 477
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1680,11 +1663,10 @@ Everything matched so far, newest first within each CV: [Finance (479)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 250
+### Credit CV: 249
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-30 | [Credit Analyst – Loan Underwriting](https://www.linkedin.com/jobs/view/credit-analyst-%E2%80%93-loan-underwriting-at-staffnix-4506299943) | Staffnix | Pune City, Maharashtra, India |
 | 2026-12-29 | [Risk Analyst - Rmcc Risk Analyst, Integrated Risk, Management Analyst](https://www.linkedin.com/jobs/view/risk-analyst-rmcc-risk-analyst-integrated-risk-management-analyst-at-planet-solutions-4505857515) | Planet Solutions | Navi Mumbai, Maharashtra, India |
 | 2026-12-29 | [Credit Officer - C13 - MUMBAI](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer---C13---MUMBAI_261018148) | Citi | Mumbai Maharashtra India |
 | — | [Risk Analyst](https://careers.ey.com/ey/job/Bengaluru-Risk-Analyst-KA-560048/1469548533/) | EY | Bengaluru |
@@ -2026,7 +2008,7 @@ Everything matched so far, newest first within each CV: [Finance (479)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 145
+### Investment (IB / PE) CV: 144
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2103,7 +2085,6 @@ Everything matched so far, newest first within each CV: [Finance (479)](#finance
 | 2026-12-07 | [Consultant, Portfolio Valuation](https://www.linkedin.com/jobs/view/consultant-portfolio-valuation-at-kroll-4496803136) | Kroll | Mumbai Metropolitan Region |
 | 2026-12-07 | [Alternatives Fund Accountant (Hedge Funds/ Private Equity)](https://www.linkedin.com/jobs/view/alternatives-fund-accountant-hedge-funds-private-equity-at-ss-c-technologies-4499244366) | SS&C Technologies | Gurgaon, Haryana, India |
 | 2026-12-07 | [Investment Associate/Analyst](https://www.linkedin.com/jobs/view/investment-associate-analyst-at-satguru-builders-4496443391) | SATGURU BUILDERS | Bandra, Maharashtra, India |
-| 2026-12-07 | [Analyst Financial Advisory Support](https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/11073-Ameriprise-India---Noida---Embassy-Oxygen-Business-Park/Analyst-Financial-Advisory-Support_R26_3404) | Ameriprise Financial | 11073 Ameriprise India - Noida - Embassy Oxygen Bu |
 | 2026-12-05 | [Investment Banking AI Research Contributor](https://www.linkedin.com/jobs/view/investment-banking-ai-research-contributor-at-aptura-4472336627) | Aptura | India |
 | 2026-12-05 | [Private Equity AI Research Contributor](https://www.linkedin.com/jobs/view/private-equity-ai-research-contributor-at-aptura-4472334578) | Aptura | India |
 | 2026-12-04 | [M&A- Integration and Separation](https://www.linkedin.com/jobs/view/m-a-integration-and-separation-mumbai-chennai-bangalore-at-kpmg-india-4498517333) | KPMG India | Mumbai |
@@ -2176,10 +2157,11 @@ Everything matched so far, newest first within each CV: [Finance (479)](#finance
 | 2026-11-07 | [Consultant, Valuation Services](https://www.linkedin.com/jobs/view/consultant-valuation-services-at-kroll-4469776072) | Kroll | Mumbai Metropolitan Region |
 | — | [Associate/Senior Associate, Private Equity Capital Solutions (Based in New York)](https://jobs.temasek.com.sg/job/New-York-AssociateSenior-Associate%2C-Private-Equity-Capital-Solutions-%28Based-in-New-York%29-NY-10152/1374510657/) | Temasek |  |
 
-### Consulting CV: 43
+### Consulting CV: 44
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| — | [Consultant junior en modélisation quantitative H/F](https://careers.ey.com/ey/job/Consultant-junior-en-mod%C3%A9lisation-quantitative-HF/1469783033/) | EY |  |
 | 2026-12-24 | [Business Strategy Analyst J129](https://www.linkedin.com/jobs/view/business-strategy-analyst-j129-at-jobaaj-com-4505200405) | Jobaaj.com | Hyderabad, Telangana, India |
 | 2026-12-21 | [Credit Strategy Associate - Card Portfolio Risk Strategy](https://www.linkedin.com/jobs/view/credit-strategy-associate-card-portfolio-risk-strategy-at-jpmorganchase-4504833300) | JPMorganChase | Mumbai, Maharashtra, India |
 | — | [Consultant / Strategic Portfolio Management / Bengaluru / ServiceNow](https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-Strategic-Portfolio-Management-Bengaluru-ServiceNow/62505644/) | Deloitte India | Bengaluru |
@@ -2364,10 +2346,11 @@ Everything matched so far, newest first within each CV: [Finance (479)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>174 roles taken off the list because the firm closed the posting</summary>
+<summary>175 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 30 Dec, 10:44 | Analyst Financial Advisory Support | Ameriprise Financial |
 | Wed 30 Dec, 10:06 | Finance Executive - R2R & Treasury | Coats |
 | Wed 30 Dec, 10:03 | Financial Planning & Analysis Representa | Accenture |
 | Wed 30 Dec, 05:44 | Finance Analyst – Treasury | Time Hack Consulting |

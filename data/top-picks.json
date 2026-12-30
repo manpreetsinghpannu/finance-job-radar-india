@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T10:11:32.585Z",
+ "generated_at": "2026-12-30T10:53:40.903Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 112,
+   "matching": 111,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -73,14 +73,14 @@
      "sponsor": null
     },
     {
-     "title": "Credit Analyst – Loan Underwriting",
-     "company": "Staffnix",
-     "location": "Pune City, Maharashtra, India",
-     "posted": "2026-12-30",
-     "url": "https://www.linkedin.com/jobs/view/credit-analyst-%E2%80%93-loan-underwriting-at-staffnix-4506299943",
+     "title": "Analyst, Credit Risk Management",
+     "company": "PhonePe",
+     "location": "Bengaluru, Karnataka, India",
+     "posted": "2026-12-28",
+     "url": "https://www.linkedin.com/jobs/view/analyst-credit-risk-management-at-phonepe-4505002001",
      "score": 18,
      "why": [
-      "Credit Analyst"
+      "Credit Risk"
      ],
      "sponsor": null
     }
@@ -155,7 +155,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 21,
+   "matching": 22,
    "picks": [
     {
      "title": "Business Strategy Analyst J129",
@@ -3175,11 +3175,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 5
   },
-  "https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/11073-Ameriprise-India---Noida---Embassy-Oxygen-Business-Park/Analyst-Financial-Advisory-Support_R26_3404": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 8
-  },
   "https://jobs.temasek.com.sg/job/Associate-Senior-Associate%2C-Treasury-%28Cash-Management%29-238891/1379443557/": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5859,6 +5854,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://careers.ey.com/ey/job/Consultant-junior-en-mod%C3%A9lisation-quantitative-HF/1469783033/": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 8
   }
  }
 }
