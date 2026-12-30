@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T12:13:43.625Z",
+ "generated_at": "2026-12-30T12:51:34.281Z",
  "order": [
   "finance",
   "credit",
@@ -89,7 +89,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 54,
+   "matching": 55,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -188,7 +188,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 24,
+   "matching": 25,
    "picks": [
     {
      "title": "Property Accountant",
@@ -2324,11 +2324,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/derrivates-research-analyst-at-72-street-4494508123": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/cfin-p2p-treasury-solution-architect-at-abb-4441971216": {
    "id": "finance",
@@ -5849,6 +5844,11 @@
    "id": "consulting",
    "cv": "Consulting CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/investment-analyst-at-kodo-4506512925": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 13
   }
  }
 }

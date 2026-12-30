@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 30 Dec, 12:13** (UK time) · **1120 open roles** at 564 firms · the radar checks every board about once an hour.
+Updated **Wed 30 Dec, 12:51** (UK time) · **1120 open roles** at 564 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 30 Dec, 12:02** · hourly scan · checked 101 boards · **0 new roles**
+**Wed 30 Dec, 12:43** · hourly scan · checked 101 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Wed 30 Dec, 10:42** (1: Consulting 1); open it in the scan log below.
+### Equity CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-30 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-kodo-4506512925) | Kodo | Mumbai Metropolitan Region |
 
 ## Top picks for each CV
 
@@ -28,7 +32,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) · Risk Resources · Hyderabad, Telangana, India · posted 2026-12-22
 2. [Analyst, Credit Risk Management](https://www.linkedin.com/jobs/view/analyst-credit-risk-management-at-phonepe-4505002001) · PhonePe · Bengaluru, Karnataka, India · posted 2026-12-28
 
-**Equity CV** (54 matching)
+**Equity CV** (55 matching)
 
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-aptita-4505627073) · Aptita · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Equity Research Analyst, MENA Focused](https://mlp.eightfold.ai/careers/job/755960573779) · Millennium · Bangalore, Karnataka, India · posted 2026-12-23
@@ -43,7 +47,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Business Strategy Analyst J129](https://www.linkedin.com/jobs/view/business-strategy-analyst-j129-at-jobaaj-com-4505200405) · Jobaaj.com · Hyderabad, Telangana, India · posted 2026-12-24
 2. [Consultant / GBS Strategy & Ops / Mumbai / Finance Transformation / Global Business Services](https://southasiacareers.deloitte.com/job/Mumbai-Consultant-GBS-Strategy-&-Ops-Mumbai-Finance-Transformation-Global-Business-Services/62274244/) · Deloitte India · Mumbai
 
-**Real Estate CV** (24 matching)
+**Real Estate CV** (25 matching)
 
 1. [Property Accountant](https://www.linkedin.com/jobs/view/property-accountant-at-versatile-club-employer-of-record-4505561491) · Versatile Club Employer of Record · India · posted 2026-12-28
 2. [Real Estate Portfolio Analyst](https://www.linkedin.com/jobs/view/real-estate-portfolio-analyst-at-medline-4500392840) · Medline · Pune Division, Maharashtra, India · posted 2026-12-15
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 30 December
+
+<details>
+<summary><b>12:43</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
+
+#### Equity CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-30 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-kodo-4506512925) | Kodo | Mumbai Metropolitan Region |
+
+</details>
 
 <sub>Nothing new at: 12:02</sub>
 
@@ -1162,17 +1177,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>12:39</b> · hourly scan · <b>1 new</b> → Other 1</summary>
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-23 | [Rates/FX Valuations Control](https://www.linkedin.com/jobs/view/rates-fx-valuations-control-at-ubs-4504683146) | UBS | Mumbai, Maharashtra, India |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (476)](#finance-fpa-cv-476) · [Credit (248)](#credit-cv-248) · [Equity (86)](#equity-cv-86) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (44)](#consulting-cv-44) · [Real Estate (26)](#real-estate-cv-26) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
@@ -1915,6 +1919,7 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-30 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-kodo-4506512925) | Kodo | Mumbai Metropolitan Region |
 | 2026-12-29 | [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-cfa-society-india-4505082748) | CFA Society India | Mumbai, Maharashtra, India |
 | 2026-12-29 | [Operations and Research Analyst](https://www.linkedin.com/jobs/view/operations-and-research-analyst-at-zephyr-wealth-4506225882) | Zephyr Wealth | Greater Bengaluru Area |
 | 2026-12-26 | [Climate Research Analyst](https://www.linkedin.com/jobs/view/climate-research-analyst-at-iss-stoxx-4498561361) | ISS STOXX | Mumbai Metropolitan Region |
@@ -1974,7 +1979,6 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 | 2026-12-01 | [Oliver Wyman - Research Analyst - Corporate and Institutional Banking- Gurugram](https://www.linkedin.com/jobs/view/oliver-wyman-research-analyst-corporate-and-institutional-banking-gurugram-at-oliver-wyman-4496721768) | Oliver Wyman | Gurugram, Haryana, India |
 | 2026-12-01 | [Investment Analyst – Ferns Investments - Ulsoor Bangalore](https://www.linkedin.com/jobs/view/investment-analyst-%E2%80%93-ferns-investments-ulsoor-bangalore-at-rosetta-hospitality-4496605676) | Rosetta Hospitality | Bengaluru East, Karnataka, India |
 | 2026-12-01 | [Equity Research Specialist](https://www.linkedin.com/jobs/view/equity-research-specialist-at-grd-securities-ltd-4494814615) | GRD SECURITIES LTD | Kolkata, West Bengal, India |
-| 2026-11-30 | [Derrivates research analyst](https://www.linkedin.com/jobs/view/derrivates-research-analyst-at-72-street-4494508123) | 72 Street | Mumbai, Maharashtra, India |
 | 2026-11-30 | [Equity Research Contributor](https://www.linkedin.com/jobs/view/equity-research-contributor-at-shree-sharda-group-4495905446) | Shree Sharda Group | New Delhi, Delhi, India |
 | 2026-11-26 | [Equity Research Analyst - Global Research Center, Mumbai](https://www.linkedin.com/jobs/view/equity-research-analyst-global-research-center-mumbai-at-jpmorganchase-4487297697) | JPMorganChase | Mumbai, Maharashtra, India |
 | 2026-11-26 | [Multi Assets Index Quant Research Analyst](https://www.linkedin.com/jobs/view/multi-assets-index-quant-research-analyst-at-msci-inc-4493802851) | MSCI Inc. | Mumbai Metropolitan Region |
@@ -2344,6 +2348,7 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 30 Dec, 12:50 | Derrivates research analyst | 72 Street |
 | Wed 30 Dec, 12:08 | Treasury Executive | Confidential |
 | Wed 30 Dec, 12:04 | Digital Forensics & Insider Risk Analyst | Shell |
 | Wed 30 Dec, 10:44 | Analyst Financial Advisory Support | Ameriprise Financial |
@@ -2519,6 +2524,5 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 | Wed 23 Dec, 15:42 | Financial Planning & Analysis Executive (FP&A) | HireFlexperts |
 | Wed 23 Dec, 14:59 | Credit Transaction Management (Credit Operations) - Associate | BNP Paribas |
 | Wed 23 Dec, 13:43 | Research Analyst | S&P Global |
-| Wed 23 Dec, 12:42 | FP&A Analyst – Financial Planning, Reporting & Analysis | Geist Brewing Co. |
 
 </details>
