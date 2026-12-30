@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T09:49:49.559Z",
+ "generated_at": "2026-12-30T10:11:32.585Z",
  "order": [
   "finance",
   "credit",
@@ -1290,11 +1290,6 @@
    "cv": "Consulting CV",
    "score": 10
   },
-  "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Gurugram/Financial-Planning---Analysis-Representa_ATCI-5672707-S2068125-1": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
-  },
   "https://southasiacareers.deloitte.com/job/Bengaluru-Executive-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/61681944/": {
    "id": "credit",
    "cv": "Credit CV",
@@ -2349,11 +2344,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/finance-executive-r2r-treasury-at-coats-4495913491": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-jivo-wellness-4495921533": {
    "id": "finance",
@@ -5868,11 +5858,6 @@
   "https://www.linkedin.com/jobs/view/junior-fp-a-associate-at-access-healthcare-4506510595": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/credit-analyst-%E2%80%93-loan-underwriting-at-staffnix-4506299943": {
-   "id": "credit",
-   "cv": "Credit CV",
    "score": 18
   }
  }
