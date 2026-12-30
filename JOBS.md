@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 30 Dec, 05:51** (UK time) · **1119 open roles** at 563 firms · the radar checks every board about once an hour.
+Updated **Wed 30 Dec, 06:51** (UK time) · **1119 open roles** at 563 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 30 Dec, 05:41** · hourly scan · checked 101 boards · **1 new role**
+**Wed 30 Dec, 06:41** · hourly scan · checked 101 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-30 | [Financial Analyst ( Fundraiser )](https://www.linkedin.com/jobs/view/financial-analyst-fundraiser-at-tnc-aviation-4505865533) | TNC AVIATION | New Delhi, Delhi, India |
+Nothing new this time. The last scan that found something was **Wed 30 Dec, 05:41** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 30 December
+
+<sub>Nothing new at: 06:41</sub>
 
 <details>
 <summary><b>05:41</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1183,8 +1181,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-23 | [Mutual Fund Research Analyst](https://www.linkedin.com/jobs/view/mutual-fund-research-analyst-at-nj-indiainvest-private-limited-4503579660) | NJ IndiaInvest Private Limited | Surat, Gujarat, India |
 
 </details>
-
-<sub>Nothing new at: 06:42</sub>
 
 ## All open roles by CV
 
