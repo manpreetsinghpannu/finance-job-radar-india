@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T04:52:51.852Z",
+ "generated_at": "2026-12-30T05:51:20.195Z",
  "order": [
   "finance",
   "credit",
@@ -2345,11 +2345,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-for-global-functions-at-elsevier-4495699386": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/equity-research-contributor-at-shree-sharda-group-4495905446": {
    "id": "equity",
    "cv": "Equity CV",
@@ -3579,11 +3574,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/finance-analyst-%E2%80%93-treasury-at-time-hack-consulting-4500816189": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
   },
   "https://www.linkedin.com/jobs/view/associate-fund-accounting-uk-shift-gurgaon-at-acuity-analytics-4498726903": {
    "id": "fund",
@@ -5849,6 +5839,11 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-fundraiser-at-tnc-aviation-4505865533": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }

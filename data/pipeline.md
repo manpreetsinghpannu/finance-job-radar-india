@@ -2367,5 +2367,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-talent-connect-pro-4506242778 | Talent Connect Pro | Financial Analyst | Gurugram, Haryana, India | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-associate-deep-tech-venture-capital-at-intellectual-capital-hr-consulting-pvt-ltd-4505313906 | Intellectual Capital HR Consulting Pvt. Ltd. | Investment Associate - Deep-Tech Venture Capital | Delhi, India | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/consultant-m-a-at-erm-4505347277 | ERM | Consultant- M&A | New Delhi, Delhi, India | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-fundraiser-at-tnc-aviation-4505865533 | TNC AVIATION | Financial Analyst ( Fundraiser ) | New Delhi, Delhi, India | posted: 2026-12-30 | note: via LinkedIn
 
 ## Processed

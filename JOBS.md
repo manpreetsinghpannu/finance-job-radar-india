@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 30 Dec, 04:52** (UK time) · **1120 open roles** at 563 firms · the radar checks every board about once an hour.
+Updated **Wed 30 Dec, 05:51** (UK time) · **1119 open roles** at 563 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 30 Dec, 04:42** · hourly scan · checked 101 boards · **1 new role**
+**Wed 30 Dec, 05:41** · hourly scan · checked 101 boards · **1 new role**
 
-### Investment (IB / PE) CV: 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-30 | [Consultant- M&A](https://www.linkedin.com/jobs/view/consultant-m-a-at-erm-4505347277) | ERM | New Delhi, Delhi, India |
+| 2026-12-30 | [Financial Analyst ( Fundraiser )](https://www.linkedin.com/jobs/view/financial-analyst-fundraiser-at-tnc-aviation-4505865533) | TNC AVIATION | New Delhi, Delhi, India |
 
 ## Top picks for each CV
 
@@ -62,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 30 December
+
+<details>
+<summary><b>05:41</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-30 | [Financial Analyst ( Fundraiser )](https://www.linkedin.com/jobs/view/financial-analyst-fundraiser-at-tnc-aviation-4505865533) | TNC AVIATION | New Delhi, Delhi, India |
+
+</details>
 
 <details>
 <summary><b>04:42</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
@@ -1175,25 +1186,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 06:42</sub>
 
-<details>
-<summary><b>05:40</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-23 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-aptita-4505627073) | Aptita | Mumbai, Maharashtra, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (476)](#finance-fpa-cv-476) · [Credit (249)](#credit-cv-249) · [Equity (86)](#equity-cv-86) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (475)](#finance-fpa-cv-475) · [Credit (249)](#credit-cv-249) · [Equity (86)](#equity-cv-86) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 476
+### Finance (FP&A) CV: 475
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-30 | [Financial Analyst ( Fundraiser )](https://www.linkedin.com/jobs/view/financial-analyst-fundraiser-at-tnc-aviation-4505865533) | TNC AVIATION | New Delhi, Delhi, India |
 | 2026-12-29 | [Financial Planning Analyst - Budgeting, Variance Analysis, Forecasting](https://www.linkedin.com/jobs/view/financial-planning-analyst-budgeting-variance-analysis-forecasting-at-auditics-private-limited-4505858357) | Auditics Private Limited | Navi Mumbai, Maharashtra, India |
 | 2026-12-29 | [Finance Analyst - Electronica](https://www.linkedin.com/jobs/view/finance-analyst-electronica-at-acura-solutions-ltd-4505856480) | ACURA SOLUTIONS LTD | Ahmedabad, Gujarat, India |
 | 2026-12-29 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-ceragon-networks-4507015910) | Ceragon Networks | Bengaluru, Karnataka, India |
@@ -1384,7 +1385,6 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 | 2026-12-11 | [S4HANA Treasury implementation](https://www.linkedin.com/jobs/view/s4hana-treasury-implementation-at-infinite-computer-solutions-4500102989) | Infinite Computer Solutions | Bengaluru, Karnataka, India |
 | 2026-12-11 | [Specialist, Product Control](https://www.linkedin.com/jobs/view/specialist-product-control-at-standard-chartered-india-4500143144) | Standard Chartered India | Bengaluru East, Karnataka, India |
 | 2026-12-11 | [Specialist, Product Control GBS](https://www.linkedin.com/jobs/view/specialist-product-control-gbs-at-standard-chartered-india-4500105583) | Standard Chartered India | Bengaluru East, Karnataka, India |
-| 2026-12-10 | [Finance Analyst – Treasury](https://www.linkedin.com/jobs/view/finance-analyst-%E2%80%93-treasury-at-time-hack-consulting-4500816189) | Time Hack Consulting | Bengaluru, Karnataka, India |
 | 2026-12-10 | [Financial Planning & Analysis Assistant](https://www.linkedin.com/jobs/view/financial-planning-analysis-assistant-at-cotecna-4498740389) | Cotecna | Mumbai, Maharashtra, India |
 | 2026-12-10 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-gartner-4491446178) | Gartner | Gurgaon, Haryana, India |
 | 2026-12-10 | [Associate Service Finance Analyst](https://www.linkedin.com/jobs/view/associate-service-finance-analyst-at-ge-healthcare-4498718258) | GE HealthCare | Bengaluru, Karnataka, India |
@@ -1498,7 +1498,6 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 | 2026-11-30 | [Financial Analyst - Accounting](https://www.linkedin.com/jobs/view/financial-analyst-accounting-at-input-zero-technologies-4496372750) | Input Zero Technologies | Gurugram, Haryana, India |
 | 2026-11-30 | [Financial Analyst II, INOPs Finance](https://www.linkedin.com/jobs/view/financial-analyst-ii-inops-finance-at-amazon-4496507144) | Amazon | Bengaluru, Karnataka, India |
 | 2026-11-30 | [Associate - FP&A](https://www.linkedin.com/jobs/view/associate-fp-a-at-cognizant-4495939105) | Cognizant | Gurgaon, Haryana, India |
-| 2026-11-30 | [Finance Business Partner for Global Functions](https://www.linkedin.com/jobs/view/finance-business-partner-for-global-functions-at-elsevier-4495699386) | Elsevier | Chennai, Tamil Nadu, India |
 | 2026-11-30 | [Finance Executive - R2R & Treasury](https://www.linkedin.com/jobs/view/finance-executive-r2r-treasury-at-coats-4495913491) | Coats | Bengaluru, Karnataka, India |
 | 2026-11-30 | [Financial Controller - Analyst](https://www.linkedin.com/jobs/view/financial-controller-analyst-at-jpmorganchase-4377562034) | JPMorganChase | Bengaluru, Karnataka, India |
 | 2026-11-29 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-plastic-bank-4494500294) | Plastic Bank | Greater Bengaluru Area |
@@ -2357,6 +2356,8 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 30 Dec, 05:44 | Finance Analyst – Treasury | Time Hack Consulting |
+| Wed 30 Dec, 05:42 | Finance Business Partner for Global Functions | Elsevier |
 | Tue 29 Dec, 23:03 | Treasury Executive | Rassense Private Limited |
 | Tue 29 Dec, 19:51 | Financial Planning and Analyst (3–6 years) (CA or CFA) | Eunoia Consulting LLP |
 | Tue 29 Dec, 18:46 | Finance Associate | ACT |
@@ -2532,7 +2533,5 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 | Wed 23 Dec, 08:41 | Financial Analyst-Supply Chain | HP |
 | Wed 23 Dec, 07:47 | Plant Finance Analyst | Mondelēz International |
 | Wed 23 Dec, 07:19 | Treasury Executive – Banking & Cash Operations | P3S Ventures Pvt. Ltd. |
-| Wed 23 Dec, 05:44 | E&E Finance Business Partner | British Council |
-| Wed 23 Dec, 05:44 | Junior – Investment Operations (Fixed Income & Equity) | Gland Family Office |
 
 </details>
