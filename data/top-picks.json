@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T20:04:48.241Z",
+ "generated_at": "2026-12-30T20:50:25.437Z",
  "order": [
   "finance",
   "credit",
@@ -2344,11 +2344,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/investment-banking-analyst-at-elevora-capital-advisors-4494517751": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-fixed-assets-at-ralph-lauren-4494513986": {
    "id": "finance",
