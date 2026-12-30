@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Wed 30 Dec, 18:18** (UK time) · **1120 open roles** at 561 firms · the radar checks every board about once an hour.
+Updated **Wed 30 Dec, 18:55** (UK time) · **1119 open roles** at 561 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Wed 30 Dec, 18:08** · hourly scan · checked 101 boards · **0 new roles**
+**Wed 30 Dec, 18:42** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Wed 30 Dec, 17:41** (1: Equity 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Wednesday 30 December
 
-<sub>Nothing new at: 18:08</sub>
+<sub>Nothing new at: 18:42, 18:08</sub>
 
 <details>
 <summary><b>17:41</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
@@ -1166,11 +1166,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 18:39</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (249)](#credit-cv-249) · [Equity (88)](#equity-cv-88) · [Investment (145)](#investment-ib--pe-cv-145) · [Consulting (44)](#consulting-cv-44) · [Real Estate (26)](#real-estate-cv-26) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (248)](#credit-cv-248) · [Equity (88)](#equity-cv-88) · [Investment (145)](#investment-ib--pe-cv-145) · [Consulting (44)](#consulting-cv-44) · [Real Estate (26)](#real-estate-cv-26) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
 ### Finance (FP&A) CV: 473
 
@@ -1650,7 +1648,7 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 249
+### Credit CV: 248
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1821,7 +1819,6 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-11-25 | [Security Risk Analyst](https://www.linkedin.com/jobs/view/security-risk-analyst-at-mccormick-company-4393834451) | McCormick & Company | Gurugram, Haryana, India |
 | 2026-11-25 | [Consultant Expert - Credit Monitoring](https://www.linkedin.com/jobs/view/consultant-expert-credit-monitoring-at-societe-generale-global-solution-centre-4495227006) | Societe Generale Global Solution Centre | Bengaluru, Karnataka, India |
 | 2026-11-24 | [US Credit Research Analyst](https://www.linkedin.com/jobs/view/us-credit-research-analyst-at-guidepoint-4494101022) | Guidepoint | Mumbai Metropolitan Region |
-| 2026-11-24 | [Vendor Risk Analyst](https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/Noida-Uttar-Pradesh-India/Vendor-Risk-Analyst_R26_4508) | Ameriprise Financial | Noida, Uttar Pradesh, India |
 | 2026-11-24 | [Vendor Risk Analyst](https://www.linkedin.com/jobs/view/vendor-risk-analyst-at-ameriprise-financial-services-llc-4494111895) | Ameriprise Financial Services, LLC | Noida, Uttar Pradesh, India |
 | 2026-11-24 | [Risk Analyst 2](https://www.linkedin.com/jobs/view/risk-analyst-2-at-jupiter-4480628073) | Jupiter | Bengaluru, Karnataka, India |
 | 2026-11-24 | [Analyst Pricing Credit](https://www.linkedin.com/jobs/view/analyst-pricing-credit-at-medline-4476030004) | Medline | Pune Division, Maharashtra, India |
@@ -2335,10 +2332,11 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>175 roles taken off the list because the firm closed the posting</summary>
+<summary>174 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 30 Dec, 18:47 | Vendor Risk Analyst | Ameriprise Financial |
 | Wed 30 Dec, 18:11 | EA RESIG Fund Accountant | EisnerAmper India |
 | Wed 30 Dec, 18:09 | Financial Analyst, 529 Back Office - India | Ascensus |
 | Wed 30 Dec, 15:43 | Financial Planning Analyst | MEDGENOME |
@@ -2512,7 +2510,5 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | Thu 24 Dec, 00:01 | Finance Analyst, Processor | Qualcomm |
 | Wed 23 Dec, 20:59 | FP&A Associate | Cushman & Wakefield |
 | Wed 23 Dec, 20:59 | Financial Analyst - Information Memorandum, Teasers, Pitch Books | PRP Professional Edge Associates Pvt Ltd |
-| Wed 23 Dec, 18:19 | Officer, Specialist, Loan Operations, Corporate Banking, Technology and Operations | DBS Bank |
-| Wed 23 Dec, 18:19 | Team Member - Credit Monitoring_SUPPORT SERVICES_0212_1288_1046371 | Kotak Mahindra Bank |
 
 </details>
