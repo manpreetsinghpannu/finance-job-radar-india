@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T16:52:28.899Z",
+ "generated_at": "2026-12-30T17:56:26.567Z",
  "order": [
   "finance",
   "credit",
@@ -89,7 +89,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 56,
+   "matching": 57,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -5854,6 +5854,11 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/portfolio-analyst-at-russell-investments-4506531948": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 13
   }
  }
 }

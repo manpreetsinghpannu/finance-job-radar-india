@@ -2381,5 +2381,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/analyst-credit-risk-at-hsbc-4507382192 | HSBC | Analyst- Credit Risk | Bengaluru, Karnataka, India | posted: 2026-12-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/research-analyst-gess-global-capability-center-at-alvarez-marsal-4500274393 | Alvarez & Marsal | Research Analyst, GESS - Global Capability Center | Gurugram, Haryana, India | posted: 2026-12-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-at-pinterview-management-consultant-coaching-4505389168 | PInterview- Management Consultant Coaching | Investment Banking Analyst | Delhi, India | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/portfolio-analyst-at-russell-investments-4506531948 | Russell Investments | Portfolio Analyst | Mumbai Metropolitan Region | posted: 2026-12-30 | note: via LinkedIn
 
 ## Processed
