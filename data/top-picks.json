@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T17:56:26.567Z",
+ "generated_at": "2026-12-30T18:18:30.376Z",
  "order": [
   "finance",
   "credit",
@@ -2020,11 +2020,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-529-back-office-india-at-ascensus-4487703727": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-magna-international-4479521033": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3098,11 +3093,6 @@
   "https://www.linkedin.com/jobs/view/alternatives-fund-accountant-hedge-funds-private-equity-at-ss-c-technologies-4499244366": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/ea-resig-fund-accountant-at-eisneramper-india-4499254116": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 10
   },
   "https://jobs.bt.com/job/Financial-Reporting-Analyst/64894-en_GB": {
