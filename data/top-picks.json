@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T08:52:19.912Z",
+ "generated_at": "2026-12-30T09:49:49.559Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 234,
+   "matching": 236,
    "picks": [
     {
      "title": "Financial Analyst (FP&A) J150",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 111,
+   "matching": 112,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -73,14 +73,14 @@
      "sponsor": null
     },
     {
-     "title": "Analyst, Credit Risk Management",
-     "company": "PhonePe",
-     "location": "Bengaluru, Karnataka, India",
-     "posted": "2026-12-28",
-     "url": "https://www.linkedin.com/jobs/view/analyst-credit-risk-management-at-phonepe-4505002001",
+     "title": "Credit Analyst – Loan Underwriting",
+     "company": "Staffnix",
+     "location": "Pune City, Maharashtra, India",
+     "posted": "2026-12-30",
+     "url": "https://www.linkedin.com/jobs/view/credit-analyst-%E2%80%93-loan-underwriting-at-staffnix-4506299943",
      "score": 18,
      "why": [
-      "Credit Risk"
+      "Credit Analyst"
      ],
      "sponsor": null
     }
@@ -5859,6 +5859,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 19
+  },
+  "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---Treasury-4B_JR10043370": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 2
+  },
+  "https://www.linkedin.com/jobs/view/junior-fp-a-associate-at-access-healthcare-4506510595": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/credit-analyst-%E2%80%93-loan-underwriting-at-staffnix-4506299943": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 18
   }
  }
 }
