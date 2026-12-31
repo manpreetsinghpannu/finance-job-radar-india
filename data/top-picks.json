@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T21:53:26.167Z",
+ "generated_at": "2026-12-31T22:26:27.508Z",
  "order": [
   "finance",
   "credit",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 76,
+   "matching": 75,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -5190,11 +5190,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/capital-markets-services-representative-at-accenture-in-india-4506150892": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 6
-  },
   "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6304110004": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5549,11 +5544,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 13
-  },
-  "https://www.linkedin.com/jobs/view/quantitative-finance-trading-systems-expert-at-giantmind-solutions-4505842853": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/fund-accountant-at-thoughtfocus-4505869223": {
    "id": "fund",
