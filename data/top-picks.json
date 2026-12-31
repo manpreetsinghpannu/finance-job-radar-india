@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T16:41:02.078Z",
+ "generated_at": "2026-12-31T17:05:28.874Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 224,
+   "matching": 226,
    "picks": [
     {
      "title": "Financial Analyst – Oracle ERP & FP&A",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 77,
+   "matching": 76,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -5725,11 +5725,6 @@
    "cv": "Equity CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/investment-banking-analyst-at-pinterview-management-consultant-coaching-4505389168": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/portfolio-analyst-at-russell-investments-4506531948": {
    "id": "equity",
    "cv": "Equity CV",
@@ -5814,6 +5809,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/team-member-credit-collect-t3-ii-at-american-express-4506710979": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 8
   }
  }
 }

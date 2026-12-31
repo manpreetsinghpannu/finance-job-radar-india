@@ -2401,5 +2401,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/valuation-4505729587 | Dot Value Consultancy | Valuation | Morbi, Gujarat, India | posted: 2026-12-31 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-oracle-erp-fp-a-at-flexing-it%C2%AE-4507592179 | Flexing It® | Financial Analyst – Oracle ERP & FP&A | Bengaluru, Karnataka, India | posted: 2026-12-31 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-analyst-at-eaton-4505748114 | Eaton | Finance business partner - Analyst | Pune Division, Maharashtra, India | posted: 2026-12-31 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/team-member-credit-collect-t3-ii-at-american-express-4506710979 | American Express | Team Member Credit & Collect-T3-II | Gurugram, Haryana, India | posted: 2026-12-31 | note: via LinkedIn
 
 ## Processed
