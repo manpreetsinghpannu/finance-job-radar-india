@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:19:33.385Z",
+ "generated_at": "2026-12-31T00:53:41.604Z",
  "order": [
   "finance",
   "credit",
@@ -2329,6 +2329,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/analyst-fixed-income-product-controller-at-jefferies-4495929467": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   },
   "https://www.linkedin.com/jobs/view/corporate-finance-at-zeta-global-4495919791": {
    "id": "investment",
@@ -5414,6 +5419,11 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/chartered-accountant-at-duruper-4503580104": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 6
   },
   "https://www.linkedin.com/jobs/view/accountant-4505280648": {
    "id": "finance",
