@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 31 Dec, 07:38** (UK time) · **1114 open roles** at 557 firms · the radar checks every board about once an hour.
+Updated **Thu 31 Dec, 07:56** (UK time) · **1115 open roles** at 558 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 31 Dec, 07:24** · hourly scan · checked 101 boards · **0 new roles**
+**Thu 31 Dec, 07:48** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Thu 31 Dec, 04:41** (1: Investment 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Thursday 31 December
 
-<sub>Nothing new at: 07:24, 06:40, 05:40</sub>
+<sub>Nothing new at: 07:48, 06:40, 05:40</sub>
 
 <details>
 <summary><b>04:41</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
@@ -1159,19 +1159,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-24 | [Cost Accountant](https://www.linkedin.com/jobs/view/cost-accountant-at-tvat-ai-lab-private-limited-4503893369) | Tvat AI Lab Private Limited | Indore, Madhya Pradesh, India |
 
 <sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
-<details>
-<summary><b>07:38</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-24 | [Investment Banking Division - Associate, Investment Banking (Mumbai)](https://morganstanley.eightfold.ai/careers?pid=549801588448&domain=morganstanley.com) | Morgan Stanley | Mumbai, Maharashtra, India |
-
-<sub>3 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -2336,7 +2323,7 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>172 roles taken off the list because the firm closed the posting</summary>
+<summary>170 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2511,6 +2498,5 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 | Thu 24 Dec, 10:41 | Financial Analyst | KOEL Fluid Dynamics |
 | Thu 24 Dec, 10:40 | Research Associate - Auto | Emkay Global Financial Services Ltd |
 | Thu 24 Dec, 08:55 | AI Investment / Value Creation Research Associate Strategic Research, AI Value Creation, and Finance and Investment Research | Axience |
-| Thu 24 Dec, 07:39 | Associate – GMO Back Office Treasury | Natixis Services in India |
 
 </details>
