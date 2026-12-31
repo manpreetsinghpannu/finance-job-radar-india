@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T04:50:25.448Z",
+ "generated_at": "2026-12-31T05:55:27.225Z",
  "order": [
   "finance",
   "credit",
@@ -2280,11 +2280,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 1
   },
-  "https://www.linkedin.com/jobs/view/investment-banking-associate-at-spa-merchant-bankers-ltd-4495610689": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/financial-reporting-at-makemytrip-4428833379": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2719,11 +2714,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/in-senior-associate-irda-debt-debt-advisory-gurugram-at-pwc-india-4495472541": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/equity-research-analyst-at-teamlease-edtech-4497123910": {
    "id": "equity",
