@@ -2391,4 +2391,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Financial-Analyst--Transaction-Opinions---Fund-Opinions---CVAS_R2543-1 | Houlihan Lokey (Lateral) | Financial Analyst, Transaction Opinions / Fund Opinions / CVAS | Mumbai, India | posted: 2026-12-31
 - [ ] https://www.linkedin.com/jobs/view/analyst-private-equity-portfolio-monitoring-at-mnc-group-4507549822 | MNC Group | Analyst : Private Equity - Portfolio Monitoring | Bengaluru, Karnataka, India | posted: 2026-12-31 | note: via LinkedIn
 
+- [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-New-Associate_AIOC-S01682005-1 | Accenture | Capital Markets Services New Associate | Bengaluru | posted: 2026-12-31
+- [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Associate_AIOC-S01681639-1 | Accenture | Capital Markets Services Associate | Mumbai | posted: 2026-12-30
+
 ## Processed

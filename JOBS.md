@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 31 Dec, 07:56** (UK time) · **1115 open roles** at 558 firms · the radar checks every board about once an hour.
+Updated **Thu 31 Dec, 08:25** (UK time) · **1115 open roles** at 556 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,14 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 31 Dec, 07:48** · hourly scan · checked 101 boards · **0 new roles**
+**Thu 31 Dec, 08:15** · hourly scan · checked 101 boards · **2 new roles**
 
-Nothing new this time. The last scan that found something was **Thu 31 Dec, 04:41** (1: Investment 1); open it in the scan log below.
+### Investment (IB / PE) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-30 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Associate_AIOC-S01681639-1) | Accenture | Mumbai |
+| 2026-12-31 | [Capital Markets Services New Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-New-Associate_AIOC-S01682005-1) | Accenture | Bengaluru |
 
 ## Top picks for each CV
 
@@ -33,7 +38,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-aptita-4505627073) · Aptita · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Equity Research Analyst, MENA Focused](https://mlp.eightfold.ai/careers/job/755960573779) · Millennium · Bangalore, Karnataka, India · posted 2026-12-23
 
-**Investment (IB / PE) CV** (76 matching)
+**Investment (IB / PE) CV** (78 matching)
 
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [Financial Analyst, IP Valuation & Advisory Services](https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Experienced-Financial-Analyst_R3055) · Houlihan Lokey · Mumbai, India · posted 2026-12-31
@@ -59,7 +64,19 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Thursday 31 December
 
-<sub>Nothing new at: 07:48, 06:40, 05:40</sub>
+<details>
+<summary><b>08:15</b> · hourly scan · <b>2 new</b> → Investment 2</summary>
+
+#### Investment (IB / PE) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-30 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Associate_AIOC-S01681639-1) | Accenture | Mumbai |
+| 2026-12-31 | [Capital Markets Services New Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-New-Associate_AIOC-S01682005-1) | Accenture | Bengaluru |
+
+</details>
+
+<sub>Nothing new at: 07:24, 06:40, 05:40</sub>
 
 <details>
 <summary><b>04:41</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
@@ -1164,7 +1181,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (475)](#finance-fpa-cv-475) · [Credit (244)](#credit-cv-244) · [Equity (87)](#equity-cv-87) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (475)](#finance-fpa-cv-475) · [Credit (244)](#credit-cv-244) · [Equity (86)](#equity-cv-86) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
 ### Finance (FP&A) CV: 475
 
@@ -1895,7 +1912,7 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 87
+### Equity CV: 86
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1957,7 +1974,6 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 | 2026-12-02 | [Portfolio Analyst-Program & Loyalty](https://www.linkedin.com/jobs/view/portfolio-analyst-program-loyalty-at-idfc-first-bank-4481101141) | IDFC FIRST Bank | Mumbai, Maharashtra, India |
 | 2026-12-02 | [Asset & Wealth Management- WIS Quantitative Equity Solutions Client Portfolio Management- Associate-Bengaluru](https://www.linkedin.com/jobs/view/asset-wealth-management-wis-quantitative-equity-solutions-client-portfolio-management-associate-bengaluru-at-goldman-sachs-4427495217) | Goldman Sachs | Bengaluru, Karnataka, India |
 | 2026-12-01 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-edelweiss-financial-services-limited-4496595019) | Edelweiss Financial Services Limited | Mumbai, Maharashtra, India |
-| 2026-12-01 | [Investment Research Analyst](https://www.linkedin.com/jobs/view/investment-research-analyst-at-axanoun-investments-4494819313) | Axanoun Investments | Surat, Gujarat, India |
 | 2026-12-01 | [Oliver Wyman - Research Analyst - Corporate and Institutional Banking- Gurugram](https://www.linkedin.com/jobs/view/oliver-wyman-research-analyst-corporate-and-institutional-banking-gurugram-at-oliver-wyman-4496721768) | Oliver Wyman | Gurugram, Haryana, India |
 | 2026-12-01 | [Investment Analyst – Ferns Investments - Ulsoor Bangalore](https://www.linkedin.com/jobs/view/investment-analyst-%E2%80%93-ferns-investments-ulsoor-bangalore-at-rosetta-hospitality-4496605676) | Rosetta Hospitality | Bengaluru East, Karnataka, India |
 | 2026-12-01 | [Equity Research Specialist](https://www.linkedin.com/jobs/view/equity-research-specialist-at-grd-securities-ltd-4494814615) | GRD SECURITIES LTD | Kolkata, West Bengal, India |
@@ -1987,13 +2003,15 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 144
+### Investment (IB / PE) CV: 146
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-31 | [Analyst : Private Equity - Portfolio Monitoring](https://www.linkedin.com/jobs/view/analyst-private-equity-portfolio-monitoring-at-mnc-group-4507549822) | MNC Group | Bengaluru, Karnataka, India |
+| 2026-12-31 | [Capital Markets Services New Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-New-Associate_AIOC-S01682005-1) | Accenture | Bengaluru |
 | 2026-12-30 | [Investment Banking Analyst](https://www.linkedin.com/jobs/view/investment-banking-analyst-at-pinterview-management-consultant-coaching-4505389168) | PInterview- Management Consultant Coaching | Delhi, India |
 | 2026-12-30 | [Consultant- M&A](https://www.linkedin.com/jobs/view/consultant-m-a-at-erm-4505347277) | ERM | New Delhi, Delhi, India |
+| 2026-12-30 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Associate_AIOC-S01681639-1) | Accenture | Mumbai |
 | 2026-12-30 | [Investment Associate](https://www.linkedin.com/jobs/view/investment-associate-at-credalis-4505354336) | Credalis | Raipur, Chhattisgarh, India |
 | 2026-12-29 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-maatrum-technologies-4506223142) | Maatrum Technologies | Chennai, Tamil Nadu, India |
 | 2026-12-29 | [Investment Associate - Deep-Tech Venture Capital](https://www.linkedin.com/jobs/view/investment-associate-deep-tech-venture-capital-at-intellectual-capital-hr-consulting-pvt-ltd-4505313906) | Intellectual Capital HR Consulting Pvt. Ltd. | Delhi, India |
@@ -2327,6 +2345,7 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 31 Dec, 08:18 | Investment Research Analyst | Axanoun Investments |
 | Thu 31 Dec, 07:28 | Credit & Collections Analyst | emagine |
 | Thu 31 Dec, 06:43 | Credit Support Specialist | JPMorgan Chase |
 | Thu 31 Dec, 05:44 | IN_Senior Associate_ IRDA-Debt_ Debt - Advisory_Gurugram | PwC India |
