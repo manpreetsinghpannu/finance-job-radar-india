@@ -2386,4 +2386,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/executive-accounts-treasury-mis-in-mumbai-at-flipspaces-4507541406 | Flipspaces | Executive Accounts & Treasury MIS in Mumbai | Mumbai Metropolitan Region | posted: 2026-12-31 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/agm-treasury-at-vodafone-idea-limited-4505375910 | Vodafone Idea Limited | AGM- Treasury | Mumbai Metropolitan Region | posted: 2026-12-30 | note: via LinkedIn
 
+- [ ] https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Experienced-Financial-Analyst_R3055 | Houlihan Lokey (Lateral) | Financial Analyst, IP Valuation & Advisory Services | Mumbai, India | posted: 2026-12-31
+- [ ] https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory---Structured-Products_R1880 | Houlihan Lokey (Lateral) | Financial Analyst, Portfolio Valuation and Fund Advisory – Structured Products | Mumbai, India | posted: 2026-12-31
+- [ ] https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Financial-Analyst--Transaction-Opinions---Fund-Opinions---CVAS_R2543-1 | Houlihan Lokey (Lateral) | Financial Analyst, Transaction Opinions / Fund Opinions / CVAS | Mumbai, India | posted: 2026-12-31
+
 ## Processed

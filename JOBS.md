@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 31 Dec, 01:15** (UK time) · **1117 open roles** at 560 firms · the radar checks every board about once an hour.
+Updated **Thu 31 Dec, 01:51** (UK time) · **1118 open roles** at 559 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,20 +10,21 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 31 Dec, 01:08** · hourly scan · checked 101 boards · **2 new roles**
+**Thu 31 Dec, 01:41** · hourly scan · checked 101 boards · **3 new roles**
 
-### Finance (FP&A) CV: 2
+### Finance (FP&A) CV: 3
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-31 | [Executive Accounts & Treasury MIS in Mumbai](https://www.linkedin.com/jobs/view/executive-accounts-treasury-mis-in-mumbai-at-flipspaces-4507541406) | Flipspaces | Mumbai Metropolitan Region |
-| 2026-12-30 | [AGM- Treasury](https://www.linkedin.com/jobs/view/agm-treasury-at-vodafone-idea-limited-4505375910) | Vodafone Idea Limited | Mumbai Metropolitan Region |
+| 2026-12-31 | [Financial Analyst, IP Valuation & Advisory Services](https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Experienced-Financial-Analyst_R3055) | Houlihan Lokey | Mumbai, India |
+| 2026-12-31 | [Financial Analyst, Portfolio Valuation and Fund Advisory – Structured Products](https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory---Structured-Products_R1880) | Houlihan Lokey | Mumbai, India |
+| 2026-12-31 | [Financial Analyst, Transaction Opinions / Fund Opinions / CVAS](https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Financial-Analyst--Transaction-Opinions---Fund-Opinions---CVAS_R2543-1) | Houlihan Lokey | Mumbai, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (220 matching)
+**Finance (FP&A) CV** (222 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
@@ -38,22 +39,22 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-aptita-4505627073) · Aptita · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Equity Research Analyst, MENA Focused](https://mlp.eightfold.ai/careers/job/755960573779) · Millennium · Bangalore, Karnataka, India · posted 2026-12-23
 
-**Investment (IB / PE) CV** (72 matching)
+**Investment (IB / PE) CV** (75 matching)
 
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
-2. [Investment Banking Analyst](https://www.linkedin.com/jobs/view/investment-banking-analyst-at-pinterview-management-consultant-coaching-4505389168) · PInterview- Management Consultant Coaching · Delhi, India · posted 2026-12-30
+2. [Financial Analyst, IP Valuation & Advisory Services](https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Experienced-Financial-Analyst_R3055) · Houlihan Lokey · Mumbai, India · posted 2026-12-31
 
-**Consulting CV** (21 matching)
+**Consulting CV** (22 matching)
 
-1. [Business Strategy Analyst J129](https://www.linkedin.com/jobs/view/business-strategy-analyst-j129-at-jobaaj-com-4505200405) · Jobaaj.com · Hyderabad, Telangana, India · posted 2026-12-24
+1. [Financial Analyst, IP Valuation & Advisory Services](https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Experienced-Financial-Analyst_R3055) · Houlihan Lokey · Mumbai, India · posted 2026-12-31
 2. [Consultant / GBS Strategy & Ops / Mumbai / Finance Transformation / Global Business Services](https://southasiacareers.deloitte.com/job/Mumbai-Consultant-GBS-Strategy-&-Ops-Mumbai-Finance-Transformation-Global-Business-Services/62274244/) · Deloitte India · Mumbai
 
-**Real Estate CV** (24 matching)
+**Real Estate CV** (26 matching)
 
 1. [Property Accountant](https://www.linkedin.com/jobs/view/property-accountant-at-versatile-club-employer-of-record-4505561491) · Versatile Club Employer of Record · India · posted 2026-12-28
 2. [Real Estate Portfolio Analyst](https://www.linkedin.com/jobs/view/real-estate-portfolio-analyst-at-medline-4500392840) · Medline · Pune Division, Maharashtra, India · posted 2026-12-15
 
-**Fund CV (written for India; tweak the header for UK roles)** (35 matching)
+**Fund CV (written for India; tweak the header for UK roles)** (37 matching)
 
 1. [Fund Accounting &/or Reporting Analyst, AS](https://www.linkedin.com/jobs/view/fund-accounting-or-reporting-analyst-as-at-deutsche-bank-4504866310) · Deutsche Bank · Mumbai, Maharashtra, India · posted 2026-12-21
 2. [Fund Accounting Analyst](https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Fund-Accounting-Analyst_261019145) · Citi · Pune Maharashtra India · posted 2026-12-29
@@ -63,6 +64,19 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 31 December
+
+<details>
+<summary><b>01:41</b> · hourly scan · <b>3 new</b> → Finance 3</summary>
+
+#### Finance (FP&A) CV: 3
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-31 | [Financial Analyst, IP Valuation & Advisory Services](https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Experienced-Financial-Analyst_R3055) | Houlihan Lokey | Mumbai, India |
+| 2026-12-31 | [Financial Analyst, Portfolio Valuation and Fund Advisory – Structured Products](https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory---Structured-Products_R1880) | Houlihan Lokey | Mumbai, India |
+| 2026-12-31 | [Financial Analyst, Transaction Opinions / Fund Opinions / CVAS](https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Financial-Analyst--Transaction-Opinions---Fund-Opinions---CVAS_R2543-1) | Houlihan Lokey | Mumbai, India |
+
+</details>
 
 <details>
 <summary><b>01:08</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -1016,7 +1030,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>14:40</b> · hourly scan · <b>4 new</b> → Finance 2 · Equity 1 · Consulting 1</summary>
+<summary><b>14:40</b> · hourly scan · <b>3 new</b> → Finance 2 · Equity 1</summary>
 
 #### Finance (FP&A) CV: 2
 
@@ -1031,13 +1045,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|
 | 2026-12-24 | [Financial Research Analyst - Equity & Valuation (Fresher) J130](https://www.linkedin.com/jobs/view/financial-research-analyst-equity-valuation-fresher-j130-at-jobaaj-com-4504998425) | Jobaaj.com | Pune City, Maharashtra, India |
 
-#### Consulting CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-24 | [Business Strategy Analyst J129](https://www.linkedin.com/jobs/view/business-strategy-analyst-j129-at-jobaaj-com-4505200405) | Jobaaj.com | Hyderabad, Telangana, India |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
+<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1172,16 +1180,19 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 05:42, 04:38, 03:55, 02:37, 01:41</sub>
+<sub>Nothing new at: 05:42, 04:38, 03:55, 02:37</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (247)](#credit-cv-247) · [Equity (88)](#equity-cv-88) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (44)](#consulting-cv-44) · [Real Estate (26)](#real-estate-cv-26) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (475)](#finance-fpa-cv-475) · [Credit (247)](#credit-cv-247) · [Equity (88)](#equity-cv-88) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 473
+### Finance (FP&A) CV: 475
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-31 | [Financial Analyst, IP Valuation & Advisory Services](https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Experienced-Financial-Analyst_R3055) | Houlihan Lokey | Mumbai, India |
+| 2026-12-31 | [Financial Analyst, Portfolio Valuation and Fund Advisory – Structured Products](https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory---Structured-Products_R1880) | Houlihan Lokey | Mumbai, India |
+| 2026-12-31 | [Financial Analyst, Transaction Opinions / Fund Opinions / CVAS](https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Financial-Analyst--Transaction-Opinions---Fund-Opinions---CVAS_R2543-1) | Houlihan Lokey | Mumbai, India |
 | 2026-12-31 | [Executive Accounts & Treasury MIS in Mumbai](https://www.linkedin.com/jobs/view/executive-accounts-treasury-mis-in-mumbai-at-flipspaces-4507541406) | Flipspaces | Mumbai Metropolitan Region |
 | 2026-12-30 | [Financial Planning and Analysis Analyst - Fp and , Variance Analysis, Budgeting](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-analyst-fp-and-variance-analysis-budgeting-at-auditics-private-limited-4506504722) | Auditics Private Limited | Mumbai, Maharashtra, India |
 | 2026-12-30 | [Financial Analyst ( Fundraiser )](https://www.linkedin.com/jobs/view/financial-analyst-fundraiser-at-tnc-aviation-4505865533) | TNC AVIATION | New Delhi, Delhi, India |
@@ -1257,7 +1268,6 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-12-23 | [Treasury Operations Associate](https://www.linkedin.com/jobs/view/treasury-operations-associate-at-vensure-employer-solutions-4503581905) | Vensure Employer Solutions | Thiruvananthapuram, Kerala, India |
 | 2026-12-23 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-ubs-4504671659) | UBS | Pune Division, Maharashtra, India |
 | — | [Associate / Accounts Payable / Bengaluru Eco space / Finance Transformation / Finance Operate](https://southasiacareers.deloitte.com/job/Bengaluru-Eco-space-Associate-Accounts-Payable-Bengaluru-Eco-space-Finance-Transformation-Finance-Operate/62613744/) | Deloitte India | Bengaluru Eco Space |
-| 2026-12-22 | [Financial Analyst (Treasury Operation)](https://www.linkedin.com/jobs/view/financial-analyst-treasury-operation-at-michael-page-4504613481) | Michael Page | Chennai, Tamil Nadu, India |
 | 2026-12-22 | [Associate Financial Analyst - fCOE](https://www.linkedin.com/jobs/view/associate-financial-analyst-fcoe-at-flex-4504425417) | Flex | Chennai, Tamil Nadu, India |
 | 2026-12-22 | [Financial Analyst II-Investments [T500-31698]](https://www.linkedin.com/jobs/view/financial-analyst-ii-investments-t500-31698-at-ansr-4505168562) | ANSR | Bengaluru, Karnataka, India |
 | 2026-12-22 | [Financial Analyst II-Investments [T500-31711]](https://www.linkedin.com/jobs/view/financial-analyst-ii-investments-t500-31711-at-ansr-4505176573) | ANSR | Bengaluru, Karnataka, India |
@@ -2150,12 +2160,11 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | 2026-11-07 | [Consultant, Valuation Services](https://www.linkedin.com/jobs/view/consultant-valuation-services-at-kroll-4469776072) | Kroll | Mumbai Metropolitan Region |
 | — | [Associate/Senior Associate, Private Equity Capital Solutions (Based in New York)](https://jobs.temasek.com.sg/job/New-York-AssociateSenior-Associate%2C-Private-Equity-Capital-Solutions-%28Based-in-New-York%29-NY-10152/1374510657/) | Temasek |  |
 
-### Consulting CV: 44
+### Consulting CV: 43
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | — | [Consultant junior en modélisation quantitative H/F](https://careers.ey.com/ey/job/Consultant-junior-en-mod%C3%A9lisation-quantitative-HF/1469783033/) | EY |  |
-| 2026-12-24 | [Business Strategy Analyst J129](https://www.linkedin.com/jobs/view/business-strategy-analyst-j129-at-jobaaj-com-4505200405) | Jobaaj.com | Hyderabad, Telangana, India |
 | 2026-12-21 | [Credit Strategy Associate - Card Portfolio Risk Strategy](https://www.linkedin.com/jobs/view/credit-strategy-associate-card-portfolio-risk-strategy-at-jpmorganchase-4504833300) | JPMorganChase | Mumbai, Maharashtra, India |
 | — | [Consultant / Strategic Portfolio Management / Bengaluru / ServiceNow](https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-Strategic-Portfolio-Management-Bengaluru-ServiceNow/62505644/) | Deloitte India | Bengaluru |
 | — | [Consultant / Quants Gen AI / Chennai / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Chennai-Consultant-Quants-Gen-AI-Chennai-Regulatory-&-Financial-Risk/61687344/) | Deloitte India | Chennai |
@@ -2338,10 +2347,12 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>174 roles taken off the list because the firm closed the posting</summary>
+<summary>173 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 31 Dec, 01:43 | Financial Analyst (Treasury Operation) | Michael Page |
+| Thu 31 Dec, 01:42 | Business Strategy Analyst J129 | Jobaaj.com |
 | Wed 30 Dec, 22:45 | JUNIOR TREASURY -Manufacturing only | Client of Talent-S-Get |
 | Wed 30 Dec, 22:44 | Financial Analyst // 3+ years // CMA/ CFA /CA/ MBA-Finance // Hyderabad // upto 15 LPA | Talentiser |
 | Wed 30 Dec, 22:41 | Wealth - Model Risk Management Analyst II | Citi |
@@ -2513,8 +2524,5 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | Thu 24 Dec, 04:40 | Credit Risk Analyst I - C09 - MUMBAI | Citi |
 | Thu 24 Dec, 03:58 | Associate - Treasury Operations, Investments | AXA XL |
 | Thu 24 Dec, 03:56 | Investment Banking Associate | Intellectual Capital HR Consulting Pvt. Ltd. |
-| Thu 24 Dec, 01:46 | Credit Review-Lending Services (Empowering Talent: Job Opportunities for Persons with Disabilities) | Acuity Analytics |
-| Thu 24 Dec, 01:44 | Research Analyst | CoKaCo |
-| Thu 24 Dec, 01:43 | Financial Analyst - Corporate Development | HighRadius |
 
 </details>
