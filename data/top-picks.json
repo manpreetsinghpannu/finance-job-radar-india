@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T05:55:27.225Z",
+ "generated_at": "2026-12-31T06:47:53.634Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 104,
+   "matching": 103,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -4664,11 +4664,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 6
-  },
-  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210814703": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": -2
   },
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210817778": {
    "id": "credit",
