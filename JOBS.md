@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 31 Dec, 09:48** (UK time) · **1119 open roles** at 559 firms · the radar checks every board about once an hour.
+Updated **Thu 31 Dec, 10:53** (UK time) · **1118 open roles** at 559 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 31 Dec, 09:40** · hourly scan · checked 101 boards · **2 new roles**
+**Thu 31 Dec, 10:46** · hourly scan · checked 101 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-31 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-consolidated-analytics-4507579537) | Consolidated Analytics | Chennai, Tamil Nadu, India |
-
-### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| — | [Consultor/a de Riesgo de Crédito](https://careers.ey.com/ey/job/Barcelona-Consultora-de-Riesgo-de-Cr%C3%A9dito-08017/1469956033/) | EY |  |
+Nothing new this time. The last scan that found something was **Thu 31 Dec, 09:40** (2: Finance 1 · Other 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -68,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 31 December
+
+<sub>Nothing new at: 10:46</sub>
 
 <details>
 <summary><b>09:40</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
@@ -1170,26 +1162,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>10:38</b> · hourly scan · <b>2 new</b> → Investment 1 · Other 1</summary>
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-24 | [Capital Markets Services Representative](https://www.linkedin.com/jobs/view/capital-markets-services-representative-at-accenture-in-india-4506150892) | Accenture in India | Bengaluru, Karnataka, India |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-24 | [Quantitative Researcher](https://www.linkedin.com/jobs/view/quantitative-researcher-at-worldquant-4506123408) | WorldQuant | Mumbai, Maharashtra, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (477)](#finance-fpa-cv-477) · [Credit (246)](#credit-cv-246) · [Equity (86)](#equity-cv-86) · [Investment (145)](#investment-ib--pe-cv-145) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (47)](#other-fits-no-cv-closely-may-still-be-worth-a-look-47)
+Everything matched so far, newest first within each CV: [Finance (477)](#finance-fpa-cv-477) · [Credit (246)](#credit-cv-246) · [Equity (86)](#equity-cv-86) · [Investment (145)](#investment-ib--pe-cv-145) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
 ### Finance (FP&A) CV: 477
 
@@ -2298,7 +2273,7 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | 2026-11-09 | [Operations Team Member_Capital Market Operation-Fund Accounting_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/274517) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | — | [Associate, Fund Accounting (Public Credit)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Senior-Associate--Fund-Accounting--Public-Credit-_R8303) | Ares Management | Mumbai, India |
 
-### Other (fits no CV closely, may still be worth a look): 47
+### Other (fits no CV closely, may still be worth a look): 46
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2329,7 +2304,6 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | 2026-12-02 | [Quantitative Researcher](https://www.linkedin.com/jobs/view/quantitative-researcher-at-groww-4496913931) | Groww | Bengaluru, Karnataka, India |
 | 2026-12-02 | [Quantitative Researcher - Early Career (INDIA)](https://www.linkedin.com/jobs/view/quantitative-researcher-early-career-india-at-trexquant-investment-lp-4317149828) | Trexquant Investment LP | Gurugram, Haryana, India |
 | 2026-12-01 | [Fixed Income Division - Associate/Senior Associate, Rates Trading Assistant (Mumbai)](https://morganstanley.eightfold.ai/careers?pid=549801634533&domain=morganstanley.com) | Morgan Stanley | Mumbai, Maharashtra, India |
-| 2026-11-30 | [Analyst - Fixed Income Product controller](https://www.linkedin.com/jobs/view/analyst-fixed-income-product-controller-at-jefferies-4495929467) | Jefferies | Mumbai, Maharashtra, India |
 | 2026-11-30 | [Associate - Fixed Income Product controller](https://www.linkedin.com/jobs/view/associate-fixed-income-product-controller-at-jefferies-4495937118) | Jefferies | Mumbai, Maharashtra, India |
 | 2026-11-28 | [Monitoring and Evaluation Officer, South Asia Hub – Health Systems (Learning and Impact)](https://www.linkedin.com/jobs/view/monitoring-and-evaluation-officer-south-asia-hub-%E2%80%93-health-systems-learning-and-impact-at-path-4483333221) | PATH | Greater Delhi Area |
 | 2026-11-28 | [Cost and Management Accountants (CMA)- Articleship- 15 months 1](https://www.linkedin.com/jobs/view/cost-and-management-accountants-cma-articleship-15-months-1-at-holcim-4463351288) | Holcim | Navi Mumbai, Maharashtra, India |
@@ -2353,10 +2327,11 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>171 roles taken off the list because the firm closed the posting</summary>
+<summary>169 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 31 Dec, 10:46 | Analyst - Fixed Income Product controller | Jefferies |
 | Thu 31 Dec, 09:43 | Investor Relations- Private Equity Group | JPMorgan Chase |
 | Thu 31 Dec, 08:18 | Investment Research Analyst | Axanoun Investments |
 | Thu 31 Dec, 06:43 | Credit Support Specialist | JPMorgan Chase |
@@ -2525,8 +2500,5 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | Thu 24 Dec, 12:39 | Financial Reporting Specialist | Alter Domus |
 | Thu 24 Dec, 12:03 | Risk Associate | JuicyScore |
 | Thu 24 Dec, 11:46 | Executive - SaT - National - SaT - TCF - Valuation - Mumbai | EY |
-| Thu 24 Dec, 10:41 | Financial Analyst | Navsan |
-| Thu 24 Dec, 10:41 | Financial Analyst | KOEL Fluid Dynamics |
-| Thu 24 Dec, 10:40 | Research Associate - Auto | Emkay Global Financial Services Ltd |
 
 </details>

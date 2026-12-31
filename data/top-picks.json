@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T09:48:37.263Z",
+ "generated_at": "2026-12-31T10:53:28.403Z",
  "order": [
   "finance",
   "credit",
@@ -2319,11 +2319,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/analyst-fixed-income-product-controller-at-jefferies-4495929467": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/corporate-finance-at-zeta-global-4495919791": {
    "id": "investment",
