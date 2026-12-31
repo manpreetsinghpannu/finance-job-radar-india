@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 31 Dec, 10:53** (UK time) · **1118 open roles** at 559 firms · the radar checks every board about once an hour.
+Updated **Thu 31 Dec, 11:49** (UK time) · **1117 open roles** at 558 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 31 Dec, 10:46** · hourly scan · checked 101 boards · **0 new roles**
+**Thu 31 Dec, 11:40** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Thu 31 Dec, 09:40** (2: Finance 1 · Other 1); open it in the scan log below.
 
@@ -23,7 +23,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
 
-**Credit CV** (104 matching)
+**Credit CV** (103 matching)
 
 1. [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) · Risk Resources · Hyderabad, Telangana, India · posted 2026-12-22
 2. [Credit Analyst:Corporate Credit_AFL](https://www.linkedin.com/jobs/view/credit-analyst-corporate-credit-afl-at-axis-finance-limited-4505737320) · Axis Finance Limited · Mumbai, Maharashtra, India · posted 2026-12-31
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Thursday 31 December
 
-<sub>Nothing new at: 10:46</sub>
+<sub>Nothing new at: 11:40, 10:46</sub>
 
 <details>
 <summary><b>09:40</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
@@ -1139,32 +1139,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>11:39</b> · hourly scan · <b>3 new</b> → Finance 1 · Credit 1 · Other 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-24 | [Financial Controller - Operating Company Finance - Associate](https://www.kkr.com/careers/career-opportunities/post?gh_jid=6304110004) | KKR | Gurugram |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-24 | [Associate, Specialist, Credit Analysis - Digital Economy Group, Corporate Banking](https://www.linkedin.com/jobs/view/associate-specialist-credit-analysis-digital-economy-group-corporate-banking-at-dbs-bank-4506162506) | DBS Bank | Bengaluru, Karnataka, India |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-24 | [Crypto Trading Analyst](https://www.linkedin.com/jobs/view/crypto-trading-analyst-at-mudrex-4504997004) | Mudrex | Bengaluru, Karnataka, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (477)](#finance-fpa-cv-477) · [Credit (246)](#credit-cv-246) · [Equity (86)](#equity-cv-86) · [Investment (145)](#investment-ib--pe-cv-145) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (477)](#finance-fpa-cv-477) · [Credit (245)](#credit-cv-245) · [Equity (86)](#equity-cv-86) · [Investment (145)](#investment-ib--pe-cv-145) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
 ### Finance (FP&A) CV: 477
 
@@ -1648,7 +1625,7 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 246
+### Credit CV: 245
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1672,7 +1649,6 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | 2026-12-24 | [Associate, Specialist, Credit Analysis - Digital Economy Group, Corporate Banking](https://www.linkedin.com/jobs/view/associate-specialist-credit-analysis-digital-economy-group-corporate-banking-at-dbs-bank-4506162506) | DBS Bank | Bengaluru, Karnataka, India |
 | 2026-12-23 | [Commercial Lending Management Credit Underwriting - SVP](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Commercial-Lending-Management-Credit-Underwriting---SVP_261015664) | Citi | Mumbai Maharashtra India |
 | 2026-12-23 | [Credit Risk Operations Associate](https://www.linkedin.com/jobs/view/credit-risk-operations-associate-at-stripe-4505993537) | Stripe | Bengaluru, Karnataka, India |
-| 2026-12-23 | [Associate / Sr. Associate - Market Risk](https://www.linkedin.com/jobs/view/associate-sr-associate-market-risk-at-teli-labs-4504658556) | Teli Labs | Bengaluru, Karnataka, India |
 | 2026-12-23 | [Credit Specialist](https://www.linkedin.com/jobs/view/credit-specialist-at-johnson-controls-4503867230) | Johnson Controls | Gurgaon, Haryana, India |
 | 2026-12-22 | [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) | Risk Resources | Hyderabad, Telangana, India |
 | 2026-12-22 | [AWM Credit Risk Associate](https://www.linkedin.com/jobs/view/awm-credit-risk-associate-at-jpmorganchase-4505185195) | JPMorganChase | Mumbai, Maharashtra, India |
@@ -2331,6 +2307,7 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 31 Dec, 11:41 | Associate / Sr. Associate - Market Risk | Teli Labs |
 | Thu 31 Dec, 10:46 | Analyst - Fixed Income Product controller | Jefferies |
 | Thu 31 Dec, 09:43 | Investor Relations- Private Equity Group | JPMorgan Chase |
 | Thu 31 Dec, 08:18 | Investment Research Analyst | Axanoun Investments |
@@ -2499,6 +2476,5 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | Thu 24 Dec, 12:39 | Research Analyst | IdeaTown Investments |
 | Thu 24 Dec, 12:39 | Financial Reporting Specialist | Alter Domus |
 | Thu 24 Dec, 12:03 | Risk Associate | JuicyScore |
-| Thu 24 Dec, 11:46 | Executive - SaT - National - SaT - TCF - Valuation - Mumbai | EY |
 
 </details>

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:53:28.403Z",
+ "generated_at": "2026-12-31T11:49:09.479Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 104,
+   "matching": 103,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -5104,11 +5104,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/associate-sr-associate-market-risk-at-teli-labs-4504658556": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 7
   },
   "https://www.linkedin.com/jobs/view/investment-banking-analyst-%E2%80%93-equity-front-end-origination-to-closure-at-dealplexus-4504668155": {
    "id": "investment",
