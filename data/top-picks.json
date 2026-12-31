@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T02:47:56.449Z",
+ "generated_at": "2026-12-31T03:47:51.614Z",
  "order": [
   "finance",
   "credit",
@@ -589,11 +589,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 2
-  },
-  "https://www.linkedin.com/jobs/view/research-associate-india-at-alliancebernstein-4480258651": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 3
   },
   "https://www.linkedin.com/jobs/view/credit-management-specialist-at-avient-corporation-4424899430": {
    "id": "credit",
