@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 31 Dec, 14:51** (UK time) · **1115 open roles** at 558 firms · the radar checks every board about once an hour.
+Updated **Thu 31 Dec, 15:49** (UK time) · **1116 open roles** at 559 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,24 +10,30 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 31 Dec, 14:42** · hourly scan · checked 101 boards · **1 new role**
+**Thu 31 Dec, 15:42** · hourly scan · checked 101 boards · **2 new roles**
 
-### Investment (IB / PE) CV: 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-31 | [Valuation](https://www.linkedin.com/jobs/view/valuation-4505729587) | Dot Value Consultancy | Morbi, Gujarat, India |
+| 2026-12-31 | [Financial Analyst – Oracle ERP & FP&A](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-oracle-erp-fp-a-at-flexing-it%C2%AE-4507592179) | Flexing It® | Bengaluru, Karnataka, India |
+
+### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-31 | [Team Member Credit & Collect-T3-II](https://www.linkedin.com/jobs/view/team-member-credit-collect-t3-ii-at-american-express-4506710979) | American Express | Gurugram, Haryana, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (224 matching)
+**Finance (FP&A) CV** (225 matching)
 
-1. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
-2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
+1. [Financial Analyst – Oracle ERP & FP&A](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-oracle-erp-fp-a-at-flexing-it%C2%AE-4507592179) · Flexing It® · Bengaluru, Karnataka, India · posted 2026-12-31
+2. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
 
-**Credit CV** (103 matching)
+**Credit CV** (104 matching)
 
 1. [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) · Risk Resources · Hyderabad, Telangana, India · posted 2026-12-22
 2. [Credit Analyst:Corporate Credit_AFL](https://www.linkedin.com/jobs/view/credit-analyst-corporate-credit-afl-at-axis-finance-limited-4505737320) · Axis Finance Limited · Mumbai, Maharashtra, India · posted 2026-12-31
@@ -62,6 +68,23 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 31 December
+
+<details>
+<summary><b>15:42</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-31 | [Financial Analyst – Oracle ERP & FP&A](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-oracle-erp-fp-a-at-flexing-it%C2%AE-4507592179) | Flexing It® | Bengaluru, Karnataka, India |
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-31 | [Team Member Credit & Collect-T3-II](https://www.linkedin.com/jobs/view/team-member-credit-collect-t3-ii-at-american-express-4506710979) | American Express | Gurugram, Haryana, India |
+
+</details>
 
 <details>
 <summary><b>14:42</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
@@ -1088,28 +1111,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>15:39</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-24 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4B_JR10043073) | Genpact | 1401-G-India: Stellar, STPI, Noida |
-| 2026-12-24 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---FP-A-4B_JR10043072) | Genpact | 1401-G-India: Stellar, STPI, Noida |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (476)](#finance-fpa-cv-476) · [Credit (245)](#credit-cv-245) · [Equity (85)](#equity-cv-85) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (477)](#finance-fpa-cv-477) · [Credit (246)](#credit-cv-246) · [Equity (85)](#equity-cv-85) · [Investment (145)](#investment-ib--pe-cv-145) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 476
+### Finance (FP&A) CV: 477
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-31 | [Financial Analyst – Oracle ERP & FP&A](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-oracle-erp-fp-a-at-flexing-it%C2%AE-4507592179) | Flexing It® | Bengaluru, Karnataka, India |
 | 2026-12-31 | [Financial Analyst, IP Valuation & Advisory Services](https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Experienced-Financial-Analyst_R3055) | Houlihan Lokey | Mumbai, India |
 | 2026-12-31 | [Financial Analyst, Portfolio Valuation and Fund Advisory – Structured Products](https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory---Structured-Products_R1880) | Houlihan Lokey | Mumbai, India |
 | 2026-12-31 | [Financial Analyst, Transaction Opinions / Fund Opinions / CVAS](https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Financial-Analyst--Transaction-Opinions---Fund-Opinions---CVAS_R2543-1) | Houlihan Lokey | Mumbai, India |
@@ -1587,11 +1597,12 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 245
+### Credit CV: 246
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-31 | [Credit Analyst:Corporate Credit_AFL](https://www.linkedin.com/jobs/view/credit-analyst-corporate-credit-afl-at-axis-finance-limited-4505737320) | Axis Finance Limited | Mumbai, Maharashtra, India |
+| 2026-12-31 | [Team Member Credit & Collect-T3-II](https://www.linkedin.com/jobs/view/team-member-credit-collect-t3-ii-at-american-express-4506710979) | American Express | Gurugram, Haryana, India |
 | 2026-12-30 | [Analyst- Credit Risk](https://www.linkedin.com/jobs/view/analyst-credit-risk-at-hsbc-4507382192) | HSBC | Bengaluru, Karnataka, India |
 | 2026-12-30 | [Underwriting Analyst](https://www.linkedin.com/jobs/view/underwriting-analyst-at-insurelab-4506552637) | InsureLab | India |
 | 2026-12-29 | [Risk Analyst - Rmcc Risk Analyst, Integrated Risk, Management Analyst](https://www.linkedin.com/jobs/view/risk-analyst-rmcc-risk-analyst-integrated-risk-management-analyst-at-planet-solutions-4505857515) | Planet Solutions | Navi Mumbai, Maharashtra, India |
@@ -1927,7 +1938,7 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 146
+### Investment (IB / PE) CV: 145
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2051,7 +2062,6 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 | 2026-11-18 | [Capital Markets Operations Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Navi-Mumbai/Capital-Markets-Operations-Analyst_AIOC-S01675294-1) | Accenture | Navi Mumbai |
 | 2026-11-18 | [Capital Markets Operations Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Operations-Analyst_AIOC-S01675111-1) | Accenture | Bengaluru |
 | 2026-11-18 | [Capital Markets Operations Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Operations-Analyst_AIOC-S01675114-1) | Accenture | Bengaluru |
-| 2026-11-18 | [Capital Markets Operations Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Navi-Mumbai/Capital-Markets-Operations-Associate_AIOC-S01675293-1) | Accenture | Navi Mumbai |
 | 2026-11-18 | [Capital Markets Operations Specialist](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Operations-Specialist_AIOC-S01675113-1) | Accenture | Bengaluru |
 | — | [Associate - SaT - CHS - SaT - TCF - M&A Advisory - New Delhi](https://careers.ey.com/ey/job/New-Delhi-Associate-SaT-CHS-SaT-TCF-M&A-Advisory-New-Delhi-Nati-110037/1439233033/) | EY | New Delhi |
 | 2026-11-16 | [Consultant : M&A Tech](https://www.linkedin.com/jobs/view/consultant-m-a-tech-at-kpmg-india-4405315691) | KPMG India | Gurgaon, Haryana, India |
@@ -2264,10 +2274,11 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>163 roles taken off the list because the firm closed the posting</summary>
+<summary>160 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 31 Dec, 15:44 | Capital Markets Operations Associate | Accenture |
 | Thu 31 Dec, 14:47 | Financial Research Analyst - Equity & Valuation (Fresher) J130 | Jobaaj.com |
 | Thu 31 Dec, 13:43 | Associate Team Lead- Treasury | Bunge |
 | Thu 31 Dec, 13:43 | Supervisor - Fund Accounting (Immediate Joiner) | Fundtec |
@@ -2427,9 +2438,5 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 | Thu 24 Dec, 18:41 | BPO PE and Fund Accounting Analyst | NTT DATA North America |
 | Thu 24 Dec, 16:48 | Wholesale Credit Risk EMEA Associate - Technology, Media & Telecoms | JPMorganChase |
 | Thu 24 Dec, 16:47 | Treasury Assistant | Mafatlal Industries Limited |
-| Thu 24 Dec, 15:45 | Treasury Risk | Three Across |
-| Thu 24 Dec, 15:43 | Equity Research Analyst | Intellectual Capital HR Consulting Pvt. Ltd. |
-| Thu 24 Dec, 15:42 | Valuation Controller-Associate | JPMorganChase |
-| Thu 24 Dec, 15:40 | BPO PE and Fund accounting Advisor | NTT DATA North America |
 
 </details>
