@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T19:50:45.560Z",
+ "generated_at": "2026-12-31T20:54:51.946Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 226,
+   "matching": 224,
    "picks": [
     {
      "title": "Financial Analyst – Oracle ERP & FP&A",
@@ -1214,11 +1214,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 3
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-corporate-fp-a-at-veradigm%C2%AE-4476326973": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 21
   },
   "https://www.linkedin.com/jobs/view/financial-planning-analysis-analyst-at-ralph-lauren-4491358883": {
    "id": "finance",
@@ -4100,11 +4095,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 5
   },
-  "https://visa.wd5.myworkdayjobs.com/visa/job/IN---Bengaluru-India/Finance-Analyst--Accounts-Receivable--Billing--Cash-Application--Pricing---3-5-years-_REF091527W": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://careers.idfcfirst.bank.in/global/en/job/P-238730/Trader-Fixed-Income-Derivatives": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -5679,11 +5669,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/fp-a-3-to-6-years-qualified-ca-or-cfa-at-eunoia-consulting-llp-4505331987": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/investment-associate-at-credalis-4505354336": {
    "id": "investment",
