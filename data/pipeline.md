@@ -2396,4 +2396,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-analyst-corporate-credit-afl-at-axis-finance-limited-4505737320 | Axis Finance Limited | Credit Analyst:Corporate Credit_AFL | Mumbai, Maharashtra, India | posted: 2026-12-31 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-business-support-executive-mis-b-com-at-proteam-solutions-private-limited-4506598850 | ProTEAM Solutions Private Limited | Financial Analyst - Business Support Executive, MIS, B.com | Thane, Maharashtra, India | posted: 2026-12-31 | note: via LinkedIn
 
+- [ ] https://careers.ey.com/ey/job/Barcelona-Consultora-de-Riesgo-de-Cr%C3%A9dito-08017/1469956033/ | EY | Consultor/a de Riesgo de Crédito
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-consolidated-analytics-4507579537 | Consolidated Analytics | Financial Planning Analyst | Chennai, Tamil Nadu, India | posted: 2026-12-31 | note: via LinkedIn
+
 ## Processed
