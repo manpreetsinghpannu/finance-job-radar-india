@@ -2398,5 +2398,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://careers.ey.com/ey/job/Barcelona-Consultora-de-Riesgo-de-Cr%C3%A9dito-08017/1469956033/ | EY | Consultor/a de Riesgo de Crédito
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-consolidated-analytics-4507579537 | Consolidated Analytics | Financial Planning Analyst | Chennai, Tamil Nadu, India | posted: 2026-12-31 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/valuation-4505729587 | Dot Value Consultancy | Valuation | Morbi, Gujarat, India | posted: 2026-12-31 | note: via LinkedIn
 
 ## Processed
