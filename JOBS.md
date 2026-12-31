@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 31 Dec, 18:56** (UK time) · **1114 open roles** at 557 firms · the radar checks every board about once an hour.
+Updated **Thu 31 Dec, 19:50** (UK time) · **1114 open roles** at 557 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 31 Dec, 18:41** · hourly scan · checked 101 boards · **0 new roles**
+**Thu 31 Dec, 19:40** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Thu 31 Dec, 16:51** (2: Finance 1 · Credit 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Thursday 31 December
 
-<sub>Nothing new at: 18:41, 17:40</sub>
+<sub>Nothing new at: 19:40, 18:41, 17:40</sub>
 
 <details>
 <summary><b>16:51</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
@@ -1061,7 +1061,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 20:36, 19:38, 19:20</sub>
+<sub>Nothing new at: 20:36</sub>
 
 ## All open roles by CV
 
@@ -2224,7 +2224,7 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>158 roles taken off the list because the firm closed the posting</summary>
+<summary>155 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2383,8 +2383,5 @@ Everything matched so far, newest first within each CV: [Finance (476)](#finance
 | Thu 24 Dec, 20:41 | Financial Analyst | Hummingbird Talent |
 | Thu 24 Dec, 20:41 | Financial Planning Analyst | CodeGoTrendz |
 | Thu 24 Dec, 20:38 | Financial Analyst /Associate (CA Inter/CFA)-Jasola, Delhi | Inversion Advisory Services Private Limited |
-| Thu 24 Dec, 19:44 | Financial Planning & Analysis Consultant | FutureBridge |
-| Thu 24 Dec, 19:44 | Accountant/Bookkeeper | Team Everest NGO |
-| Thu 24 Dec, 19:24 | Chartered Accountant | Best NanoTech |
 
 </details>
