@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T08:25:35.484Z",
+ "generated_at": "2026-12-31T08:46:53.583Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 222,
+   "matching": 223,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 103,
+   "matching": 104,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -73,14 +73,14 @@
      "sponsor": null
     },
     {
-     "title": "Analyst- Credit Risk",
-     "company": "HSBC",
-     "location": "Bengaluru, Karnataka, India",
-     "posted": "2026-12-30",
-     "url": "https://www.linkedin.com/jobs/view/analyst-credit-risk-at-hsbc-4507382192",
-     "score": 18,
+     "title": "Credit Analyst:Corporate Credit_AFL",
+     "company": "Axis Finance Limited",
+     "location": "Mumbai, Maharashtra, India",
+     "posted": "2026-12-31",
+     "url": "https://www.linkedin.com/jobs/view/credit-analyst-corporate-credit-afl-at-axis-finance-limited-4505737320",
+     "score": 19,
      "why": [
-      "Credit Risk"
+      "Credit Analyst"
      ],
      "sponsor": null
     }
@@ -2464,6 +2464,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/credit-collections-analyst-at-emagine-4496622761": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 8
   },
   "https://www.linkedin.com/jobs/view/credit-risk-specialist-at-r-systems-4496647018": {
    "id": "credit",
@@ -5824,6 +5829,16 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/credit-analyst-corporate-credit-afl-at-axis-finance-limited-4505737320": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-business-support-executive-mis-b-com-at-proteam-solutions-private-limited-4506598850": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }

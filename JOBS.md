@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 31 Dec, 08:25** (UK time) · **1115 open roles** at 556 firms · the radar checks every board about once an hour.
+Updated **Thu 31 Dec, 08:46** (UK time) · **1118 open roles** at 558 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,28 +10,33 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 31 Dec, 08:15** · hourly scan · checked 101 boards · **2 new roles**
+**Thu 31 Dec, 08:40** · hourly scan · checked 101 boards · **2 new roles**
 
-### Investment (IB / PE) CV: 2
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2026-12-30 | [Capital Markets Services Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Associate_AIOC-S01681639-1) | Accenture | Mumbai |
-| 2026-12-31 | [Capital Markets Services New Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-New-Associate_AIOC-S01682005-1) | Accenture | Bengaluru |
+| 2026-12-31 | [Financial Analyst - Business Support Executive, MIS, B.com](https://www.linkedin.com/jobs/view/financial-analyst-business-support-executive-mis-b-com-at-proteam-solutions-private-limited-4506598850) | ProTEAM Solutions Private Limited | Thane, Maharashtra, India |
+
+### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-31 | [Credit Analyst:Corporate Credit_AFL](https://www.linkedin.com/jobs/view/credit-analyst-corporate-credit-afl-at-axis-finance-limited-4505737320) | Axis Finance Limited | Mumbai, Maharashtra, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (222 matching)
+**Finance (FP&A) CV** (223 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
 
-**Credit CV** (103 matching)
+**Credit CV** (104 matching)
 
 1. [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) · Risk Resources · Hyderabad, Telangana, India · posted 2026-12-22
-2. [Analyst- Credit Risk](https://www.linkedin.com/jobs/view/analyst-credit-risk-at-hsbc-4507382192) · HSBC · Bengaluru, Karnataka, India · posted 2026-12-30
+2. [Credit Analyst:Corporate Credit_AFL](https://www.linkedin.com/jobs/view/credit-analyst-corporate-credit-afl-at-axis-finance-limited-4505737320) · Axis Finance Limited · Mumbai, Maharashtra, India · posted 2026-12-31
 
 **Equity CV** (56 matching)
 
@@ -63,6 +68,23 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 31 December
+
+<details>
+<summary><b>08:40</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-31 | [Financial Analyst - Business Support Executive, MIS, B.com](https://www.linkedin.com/jobs/view/financial-analyst-business-support-executive-mis-b-com-at-proteam-solutions-private-limited-4506598850) | ProTEAM Solutions Private Limited | Thane, Maharashtra, India |
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-31 | [Credit Analyst:Corporate Credit_AFL](https://www.linkedin.com/jobs/view/credit-analyst-corporate-credit-afl-at-axis-finance-limited-4505737320) | Axis Finance Limited | Mumbai, Maharashtra, India |
+
+</details>
 
 <details>
 <summary><b>08:15</b> · hourly scan · <b>2 new</b> → Investment 2</summary>
@@ -1181,15 +1203,16 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (475)](#finance-fpa-cv-475) · [Credit (244)](#credit-cv-244) · [Equity (86)](#equity-cv-86) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (476)](#finance-fpa-cv-476) · [Credit (246)](#credit-cv-246) · [Equity (86)](#equity-cv-86) · [Investment (146)](#investment-ib--pe-cv-146) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 475
+### Finance (FP&A) CV: 476
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-31 | [Financial Analyst, IP Valuation & Advisory Services](https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Experienced-Financial-Analyst_R3055) | Houlihan Lokey | Mumbai, India |
 | 2026-12-31 | [Financial Analyst, Portfolio Valuation and Fund Advisory – Structured Products](https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory---Structured-Products_R1880) | Houlihan Lokey | Mumbai, India |
 | 2026-12-31 | [Financial Analyst, Transaction Opinions / Fund Opinions / CVAS](https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Financial-Analyst--Transaction-Opinions---Fund-Opinions---CVAS_R2543-1) | Houlihan Lokey | Mumbai, India |
+| 2026-12-31 | [Financial Analyst - Business Support Executive, MIS, B.com](https://www.linkedin.com/jobs/view/financial-analyst-business-support-executive-mis-b-com-at-proteam-solutions-private-limited-4506598850) | ProTEAM Solutions Private Limited | Thane, Maharashtra, India |
 | 2026-12-31 | [Executive Accounts & Treasury MIS in Mumbai](https://www.linkedin.com/jobs/view/executive-accounts-treasury-mis-in-mumbai-at-flipspaces-4507541406) | Flipspaces | Mumbai Metropolitan Region |
 | 2026-12-30 | [Financial Planning and Analysis Analyst - Fp and , Variance Analysis, Budgeting](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-analyst-fp-and-variance-analysis-budgeting-at-auditics-private-limited-4506504722) | Auditics Private Limited | Mumbai, Maharashtra, India |
 | 2026-12-30 | [Financial Analyst ( Fundraiser )](https://www.linkedin.com/jobs/view/financial-analyst-fundraiser-at-tnc-aviation-4505865533) | TNC AVIATION | New Delhi, Delhi, India |
@@ -1663,10 +1686,11 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 244
+### Credit CV: 246
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-31 | [Credit Analyst:Corporate Credit_AFL](https://www.linkedin.com/jobs/view/credit-analyst-corporate-credit-afl-at-axis-finance-limited-4505737320) | Axis Finance Limited | Mumbai, Maharashtra, India |
 | 2026-12-30 | [Analyst- Credit Risk](https://www.linkedin.com/jobs/view/analyst-credit-risk-at-hsbc-4507382192) | HSBC | Bengaluru, Karnataka, India |
 | 2026-12-30 | [Underwriting Analyst](https://www.linkedin.com/jobs/view/underwriting-analyst-at-insurelab-4506552637) | InsureLab | India |
 | 2026-12-29 | [Risk Analyst - Rmcc Risk Analyst, Integrated Risk, Management Analyst](https://www.linkedin.com/jobs/view/risk-analyst-rmcc-risk-analyst-integrated-risk-management-analyst-at-planet-solutions-4505857515) | Planet Solutions | Navi Mumbai, Maharashtra, India |
@@ -1808,6 +1832,7 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 | 2026-12-01 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-ashland-4496739084) | Ashland | Greater Hyderabad Area |
 | 2026-12-01 | [Asset & Wealth Management, Investment Grade Private Credit / Structured Corporate Credit – Analyst - Bengaluru](https://www.linkedin.com/jobs/view/asset-wealth-management-investment-grade-private-credit-structured-corporate-credit-%E2%80%93-analyst-bengaluru-at-goldman-sachs-4496609414) | Goldman Sachs | Bengaluru, Karnataka, India |
 | 2026-12-01 | [AWM Private- Credit Asset Management Americas- Analyst- Bengaluru](https://www.linkedin.com/jobs/view/awm-private-credit-asset-management-americas-analyst-bengaluru-at-goldman-sachs-4496616219) | Goldman Sachs | Bengaluru, Karnataka, India |
+| 2026-12-01 | [Credit & Collections Analyst](https://www.linkedin.com/jobs/view/credit-collections-analyst-at-emagine-4496622761) | emagine | Bengaluru, Karnataka, India |
 | 2026-12-01 | [Central Securities Depository Risk Analyst](https://www.linkedin.com/jobs/view/central-securities-depository-risk-analyst-at-hsbc-4497049700) | HSBC | Bengaluru, Karnataka, India |
 | 2026-12-01 | [Corporate Credit Analysis - Singapore Coverage - Officer](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Corporate-Credit-Analysis---Singapore-Coverage---Officer_261009526) | Citi | Mumbai Maharashtra India |
 | 2026-12-01 | [Credit Risk Specialist](https://www.linkedin.com/jobs/view/credit-risk-specialist-at-r-systems-4496647018) | R Systems | Bengaluru, Karnataka, India |
@@ -2341,12 +2366,11 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>170 roles taken off the list because the firm closed the posting</summary>
+<summary>171 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
 | Thu 31 Dec, 08:18 | Investment Research Analyst | Axanoun Investments |
-| Thu 31 Dec, 07:28 | Credit & Collections Analyst | emagine |
 | Thu 31 Dec, 06:43 | Credit Support Specialist | JPMorgan Chase |
 | Thu 31 Dec, 05:44 | IN_Senior Associate_ IRDA-Debt_ Debt - Advisory_Gurugram | PwC India |
 | Thu 31 Dec, 05:44 | IN_Senior Associate_ IRDA-Debt_ Debt - Advisory_Gurugram | PwC India |

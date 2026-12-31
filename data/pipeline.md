@@ -2393,5 +2393,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-New-Associate_AIOC-S01682005-1 | Accenture | Capital Markets Services New Associate | Bengaluru | posted: 2026-12-31
 - [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Capital-Markets-Services-Associate_AIOC-S01681639-1 | Accenture | Capital Markets Services Associate | Mumbai | posted: 2026-12-30
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-corporate-credit-afl-at-axis-finance-limited-4505737320 | Axis Finance Limited | Credit Analyst:Corporate Credit_AFL | Mumbai, Maharashtra, India | posted: 2026-12-31 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-business-support-executive-mis-b-com-at-proteam-solutions-private-limited-4506598850 | ProTEAM Solutions Private Limited | Financial Analyst - Business Support Executive, MIS, B.com | Thane, Maharashtra, India | posted: 2026-12-31 | note: via LinkedIn
 
 ## Processed
