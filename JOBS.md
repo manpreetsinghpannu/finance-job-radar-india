@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 31 Dec, 00:53** (UK time) · **1115 open roles** at 559 firms · the radar checks every board about once an hour.
+Updated **Thu 31 Dec, 01:15** (UK time) · **1117 open roles** at 560 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,20 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 31 Dec, 00:41** · hourly scan · checked 101 boards · **0 new roles**
+**Thu 31 Dec, 01:08** · hourly scan · checked 101 boards · **2 new roles**
 
-Nothing new this time. The last scan that found something was **Wed 30 Dec, 19:52** (1: Credit 1); open it in the scan log below.
+### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-31 | [Executive Accounts & Treasury MIS in Mumbai](https://www.linkedin.com/jobs/view/executive-accounts-treasury-mis-in-mumbai-at-flipspaces-4507541406) | Flipspaces | Mumbai Metropolitan Region |
+| 2026-12-30 | [AGM- Treasury](https://www.linkedin.com/jobs/view/agm-treasury-at-vodafone-idea-limited-4505375910) | Vodafone Idea Limited | Mumbai Metropolitan Region |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (218 matching)
+**Finance (FP&A) CV** (220 matching)
 
 1. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-hh-global-4505692659) · HH Global · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
@@ -58,6 +63,18 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 31 December
+
+<details>
+<summary><b>01:08</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-31 | [Executive Accounts & Treasury MIS in Mumbai](https://www.linkedin.com/jobs/view/executive-accounts-treasury-mis-in-mumbai-at-flipspaces-4507541406) | Flipspaces | Mumbai Metropolitan Region |
+| 2026-12-30 | [AGM- Treasury](https://www.linkedin.com/jobs/view/agm-treasury-at-vodafone-idea-limited-4505375910) | Vodafone Idea Limited | Mumbai Metropolitan Region |
+
+</details>
 
 <sub>Nothing new at: 00:41, 00:09</sub>
 
@@ -1159,17 +1176,19 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (471)](#finance-fpa-cv-471) · [Credit (247)](#credit-cv-247) · [Equity (88)](#equity-cv-88) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (44)](#consulting-cv-44) · [Real Estate (26)](#real-estate-cv-26) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (473)](#finance-fpa-cv-473) · [Credit (247)](#credit-cv-247) · [Equity (88)](#equity-cv-88) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (44)](#consulting-cv-44) · [Real Estate (26)](#real-estate-cv-26) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
-### Finance (FP&A) CV: 471
+### Finance (FP&A) CV: 473
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-31 | [Executive Accounts & Treasury MIS in Mumbai](https://www.linkedin.com/jobs/view/executive-accounts-treasury-mis-in-mumbai-at-flipspaces-4507541406) | Flipspaces | Mumbai Metropolitan Region |
 | 2026-12-30 | [Financial Planning and Analysis Analyst - Fp and , Variance Analysis, Budgeting](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-analyst-fp-and-variance-analysis-budgeting-at-auditics-private-limited-4506504722) | Auditics Private Limited | Mumbai, Maharashtra, India |
 | 2026-12-30 | [Financial Analyst ( Fundraiser )](https://www.linkedin.com/jobs/view/financial-analyst-fundraiser-at-tnc-aviation-4505865533) | TNC AVIATION | New Delhi, Delhi, India |
 | 2026-12-30 | [Junior FP&A Associate](https://www.linkedin.com/jobs/view/junior-fp-a-associate-at-access-healthcare-4506510595) | Access Healthcare | Ambattur, Tamil Nadu, India |
 | 2026-12-30 | [Financial Analyst executive](https://www.linkedin.com/jobs/view/financial-analyst-executive-at-codegotrendz-4506524584) | CodeGoTrendz | Noida, Uttar Pradesh, India |
 | 2026-12-30 | [FP&A (3 to 6 Years) (Qualified CA or CFA)](https://www.linkedin.com/jobs/view/fp-a-3-to-6-years-qualified-ca-or-cfa-at-eunoia-consulting-llp-4505331987) | Eunoia Consulting LLP | Pune City, Maharashtra, India |
+| 2026-12-30 | [AGM- Treasury](https://www.linkedin.com/jobs/view/agm-treasury-at-vodafone-idea-limited-4505375910) | Vodafone Idea Limited | Mumbai Metropolitan Region |
 | 2026-12-30 | [Specialist - F&A - Treasury 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---Treasury-4B_JR10043370) | Genpact | 1401-G-India: Stellar, STPI, Noida |
 | 2026-12-29 | [Financial Planning Analyst - Budgeting, Variance Analysis, Forecasting](https://www.linkedin.com/jobs/view/financial-planning-analyst-budgeting-variance-analysis-forecasting-at-auditics-private-limited-4505858357) | Auditics Private Limited | Navi Mumbai, Maharashtra, India |
 | 2026-12-29 | [Finance Analyst - Electronica](https://www.linkedin.com/jobs/view/finance-analyst-electronica-at-acura-solutions-ltd-4505856480) | ACURA SOLUTIONS LTD | Ahmedabad, Gujarat, India |

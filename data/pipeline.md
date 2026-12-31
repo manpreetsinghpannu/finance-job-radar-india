@@ -2383,5 +2383,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-at-pinterview-management-consultant-coaching-4505389168 | PInterview- Management Consultant Coaching | Investment Banking Analyst | Delhi, India | posted: 2026-12-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/portfolio-analyst-at-russell-investments-4506531948 | Russell Investments | Portfolio Analyst | Mumbai Metropolitan Region | posted: 2026-12-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/underwriting-analyst-at-insurelab-4506552637 | InsureLab | Underwriting Analyst | India | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/executive-accounts-treasury-mis-in-mumbai-at-flipspaces-4507541406 | Flipspaces | Executive Accounts & Treasury MIS in Mumbai | Mumbai Metropolitan Region | posted: 2026-12-31 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/agm-treasury-at-vodafone-idea-limited-4505375910 | Vodafone Idea Limited | AGM- Treasury | Mumbai Metropolitan Region | posted: 2026-12-30 | note: via LinkedIn
 
 ## Processed
