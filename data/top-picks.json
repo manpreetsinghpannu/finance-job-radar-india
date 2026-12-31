@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T06:47:53.634Z",
+ "generated_at": "2026-12-31T07:38:15.067Z",
  "order": [
   "finance",
   "credit",
@@ -2469,11 +2469,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/credit-collections-analyst-at-emagine-4496622761": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/credit-risk-specialist-at-r-systems-4496647018": {
    "id": "credit",
