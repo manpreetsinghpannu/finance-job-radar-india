@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T15:49:31.685Z",
+ "generated_at": "2026-12-31T16:09:58.552Z",
  "order": [
   "finance",
   "credit",
@@ -2394,11 +2394,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/treasury-analyst-at-greystar-4496599671": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Mumbai-India/Valuation-Governance--Tech---Ops--Associate_R267301": {
    "id": "investment",
@@ -5819,11 +5814,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/team-member-credit-collect-t3-ii-at-american-express-4506710979": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-oracle-erp-fp-a-at-flexing-it%C2%AE-4507592179": {
    "id": "finance",

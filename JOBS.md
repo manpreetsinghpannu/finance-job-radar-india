@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 31 Dec, 15:49** (UK time) · **1116 open roles** at 559 firms · the radar checks every board about once an hour.
+Updated **Thu 31 Dec, 16:09** (UK time) · **1115 open roles** at 559 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 31 Dec, 15:42** · hourly scan · checked 101 boards · **2 new roles**
+**Thu 31 Dec, 16:01** · hourly scan · checked 101 boards · **1 new role**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-31 | [Financial Analyst – Oracle ERP & FP&A](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-oracle-erp-fp-a-at-flexing-it%C2%AE-4507592179) | Flexing It® | Bengaluru, Karnataka, India |
-
-### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-31 | [Team Member Credit & Collect-T3-II](https://www.linkedin.com/jobs/view/team-member-credit-collect-t3-ii-at-american-express-4506710979) | American Express | Gurugram, Haryana, India |
 
 ## Top picks for each CV
 
@@ -70,19 +64,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Thursday 31 December
 
 <details>
-<summary><b>15:42</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
+<summary><b>16:01</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
 
 #### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-31 | [Financial Analyst – Oracle ERP & FP&A](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-oracle-erp-fp-a-at-flexing-it%C2%AE-4507592179) | Flexing It® | Bengaluru, Karnataka, India |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-31 | [Team Member Credit & Collect-T3-II](https://www.linkedin.com/jobs/view/team-member-credit-collect-t3-ii-at-american-express-4506710979) | American Express | Gurugram, Haryana, India |
 
 </details>
 
@@ -1422,7 +1410,6 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 | 2026-12-01 | [Credit & Financial Analyst – CMA Data, Project Reports (DPR) & MSME Loans](https://www.linkedin.com/jobs/view/credit-financial-analyst-%E2%80%93-cma-data-project-reports-dpr-msme-loans-at-techdome-4496233917) | Techdome | Hyderabad, Telangana, India |
 | 2026-12-01 | [Ralph Lauren Financial Analyst, Fixed Assets](https://www.linkedin.com/jobs/view/ralph-lauren-financial-analyst-fixed-assets-at-bof-careers-4496255601) | BoF Careers | Bangalore Urban, Karnataka, India |
 | 2026-12-01 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-nch-4496755556) | NCH | Hyderabad, Telangana, India |
-| 2026-12-01 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-greystar-4496599671) | Greystar | Bengaluru, Karnataka, India |
 | 2026-12-01 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-franklin-templeton-4487218101) | Franklin Templeton | Greater Hyderabad Area |
 | 2026-11-30 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-jivo-wellness-4495921533) | Jivo Wellness | New Delhi, Delhi, India |
 | 2026-11-30 | [Financial Analyst, Fixed Assets](https://www.linkedin.com/jobs/view/financial-analyst-fixed-assets-at-ralph-lauren-4494513986) | Ralph Lauren | Bengaluru, Karnataka, India |
@@ -2278,7 +2265,7 @@ Everything matched so far, newest first within each CV: [Finance (477)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Thu 31 Dec, 15:44 | Capital Markets Operations Associate | Accenture |
+| Thu 31 Dec, 16:01 | Treasury Analyst | Greystar |
 | Thu 31 Dec, 14:47 | Financial Research Analyst - Equity & Valuation (Fresher) J130 | Jobaaj.com |
 | Thu 31 Dec, 13:43 | Associate Team Lead- Treasury | Bunge |
 | Thu 31 Dec, 13:43 | Supervisor - Fund Accounting (Immediate Joiner) | Fundtec |
