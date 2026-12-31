@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 31 Dec, 03:47** (UK time) · **1117 open roles** at 559 firms · the radar checks every board about once an hour.
+Updated **Thu 31 Dec, 04:50** (UK time) · **1118 open roles** at 560 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 31 Dec, 03:40** · hourly scan · checked 101 boards · **0 new roles**
+**Thu 31 Dec, 04:41** · hourly scan · checked 101 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Thu 31 Dec, 01:41** (3: Finance 3); open it in the scan log below.
+### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-31 | [Analyst : Private Equity - Portfolio Monitoring](https://www.linkedin.com/jobs/view/analyst-private-equity-portfolio-monitoring-at-mnc-group-4507549822) | MNC Group | Bengaluru, Karnataka, India |
 
 ## Top picks for each CV
 
@@ -28,12 +32,12 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) · Risk Resources · Hyderabad, Telangana, India · posted 2026-12-22
 2. [Analyst- Credit Risk](https://www.linkedin.com/jobs/view/analyst-credit-risk-at-hsbc-4507382192) · HSBC · Bengaluru, Karnataka, India · posted 2026-12-30
 
-**Equity CV** (55 matching)
+**Equity CV** (56 matching)
 
 1. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-aptita-4505627073) · Aptita · Mumbai, Maharashtra, India · posted 2026-12-23
 2. [Equity Research Analyst, MENA Focused](https://mlp.eightfold.ai/careers/job/755960573779) · Millennium · Bangalore, Karnataka, India · posted 2026-12-23
 
-**Investment (IB / PE) CV** (75 matching)
+**Investment (IB / PE) CV** (76 matching)
 
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [Financial Analyst, IP Valuation & Advisory Services](https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Experienced-Financial-Analyst_R3055) · Houlihan Lokey · Mumbai, India · posted 2026-12-31
@@ -48,16 +52,27 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Property Accountant](https://www.linkedin.com/jobs/view/property-accountant-at-versatile-club-employer-of-record-4505561491) · Versatile Club Employer of Record · India · posted 2026-12-28
 2. [Real Estate Portfolio Analyst](https://www.linkedin.com/jobs/view/real-estate-portfolio-analyst-at-medline-4500392840) · Medline · Pune Division, Maharashtra, India · posted 2026-12-15
 
-**Fund CV (written for India; tweak the header for UK roles)** (37 matching)
+**Fund CV (written for India; tweak the header for UK roles)** (38 matching)
 
 1. [Fund Accounting &/or Reporting Analyst, AS](https://www.linkedin.com/jobs/view/fund-accounting-or-reporting-analyst-as-at-deutsche-bank-4504866310) · Deutsche Bank · Mumbai, Maharashtra, India · posted 2026-12-21
-2. [Fund Accounting Analyst](https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Fund-Accounting-Analyst_261019145) · Citi · Pune Maharashtra India · posted 2026-12-29
+2. [Analyst : Private Equity - Portfolio Monitoring](https://www.linkedin.com/jobs/view/analyst-private-equity-portfolio-monitoring-at-mnc-group-4507549822) · MNC Group · Bengaluru, Karnataka, India · posted 2026-12-31
 
 ## Scan log (last 7 days)
 
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 31 December
+
+<details>
+<summary><b>04:41</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
+
+#### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2026-12-31 | [Analyst : Private Equity - Portfolio Monitoring](https://www.linkedin.com/jobs/view/analyst-private-equity-portfolio-monitoring-at-mnc-group-4507549822) | MNC Group | Bengaluru, Karnataka, India |
+
+</details>
 
 <sub>Nothing new at: 03:40, 02:41</sub>
 
@@ -1176,11 +1191,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 05:42, 04:38, 03:55</sub>
+<sub>Nothing new at: 05:42</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (475)](#finance-fpa-cv-475) · [Credit (247)](#credit-cv-247) · [Equity (87)](#equity-cv-87) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
+Everything matched so far, newest first within each CV: [Finance (475)](#finance-fpa-cv-475) · [Credit (247)](#credit-cv-247) · [Equity (87)](#equity-cv-87) · [Investment (145)](#investment-ib--pe-cv-145) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (46)](#other-fits-no-cv-closely-may-still-be-worth-a-look-46)
 
 ### Finance (FP&A) CV: 475
 
@@ -2006,10 +2021,11 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 144
+### Investment (IB / PE) CV: 145
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2026-12-31 | [Analyst : Private Equity - Portfolio Monitoring](https://www.linkedin.com/jobs/view/analyst-private-equity-portfolio-monitoring-at-mnc-group-4507549822) | MNC Group | Bengaluru, Karnataka, India |
 | 2026-12-30 | [Investment Banking Analyst](https://www.linkedin.com/jobs/view/investment-banking-analyst-at-pinterview-management-consultant-coaching-4505389168) | PInterview- Management Consultant Coaching | Delhi, India |
 | 2026-12-30 | [Consultant- M&A](https://www.linkedin.com/jobs/view/consultant-m-a-at-erm-4505347277) | ERM | New Delhi, Delhi, India |
 | 2026-12-30 | [Investment Associate](https://www.linkedin.com/jobs/view/investment-associate-at-credalis-4505354336) | Credalis | Raipur, Chhattisgarh, India |
@@ -2342,7 +2358,7 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>174 roles taken off the list because the firm closed the posting</summary>
+<summary>169 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2515,10 +2531,5 @@ Everything matched so far, newest first within each CV: [Finance (475)](#finance
 | Thu 24 Dec, 07:39 | Associate – GMO Back Office Treasury | Natixis Services in India |
 | Thu 24 Dec, 06:41 | Investment Research Analyst | Keiretsu Forum |
 | Thu 24 Dec, 05:46 | Qualitative & Quantitative Research-Investment Banking & Private Markets (Empowering Talent: Job Opportunities for Persons with Disabilities) | Acuity Analytics |
-| Thu 24 Dec, 04:41 | Credit Research - Corporate Sector | Acuity Analytics |
-| Thu 24 Dec, 04:41 | Financial Analyst | Jobgether |
-| Thu 24 Dec, 04:40 | Credit Risk Analyst I - C09 - MUMBAI | Citi |
-| Thu 24 Dec, 03:58 | Associate - Treasury Operations, Investments | AXA XL |
-| Thu 24 Dec, 03:56 | Investment Banking Associate | Intellectual Capital HR Consulting Pvt. Ltd. |
 
 </details>

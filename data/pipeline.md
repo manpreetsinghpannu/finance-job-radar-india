@@ -2389,5 +2389,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Experienced-Financial-Analyst_R3055 | Houlihan Lokey (Lateral) | Financial Analyst, IP Valuation & Advisory Services | Mumbai, India | posted: 2026-12-31
 - [ ] https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory---Structured-Products_R1880 | Houlihan Lokey (Lateral) | Financial Analyst, Portfolio Valuation and Fund Advisory – Structured Products | Mumbai, India | posted: 2026-12-31
 - [ ] https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Financial-Analyst--Transaction-Opinions---Fund-Opinions---CVAS_R2543-1 | Houlihan Lokey (Lateral) | Financial Analyst, Transaction Opinions / Fund Opinions / CVAS | Mumbai, India | posted: 2026-12-31
+- [ ] https://www.linkedin.com/jobs/view/analyst-private-equity-portfolio-monitoring-at-mnc-group-4507549822 | MNC Group | Analyst : Private Equity - Portfolio Monitoring | Bengaluru, Karnataka, India | posted: 2026-12-31 | note: via LinkedIn
 
 ## Processed

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T03:47:51.614Z",
+ "generated_at": "2026-12-31T04:50:25.448Z",
  "order": [
   "finance",
   "credit",
@@ -89,7 +89,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 55,
+   "matching": 56,
    "picks": [
     {
      "title": "Equity Research Analyst",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 75,
+   "matching": 76,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -219,7 +219,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 37,
+   "matching": 38,
    "picks": [
     {
      "title": "Fund Accounting &/or Reporting Analyst, AS",
@@ -235,14 +235,14 @@
      "sponsor": null
     },
     {
-     "title": "Fund Accounting Analyst",
-     "company": "Citi",
-     "location": "Pune Maharashtra India",
-     "posted": "2026-12-29",
-     "url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Fund-Accounting-Analyst_261019145",
+     "title": "Analyst : Private Equity - Portfolio Monitoring",
+     "company": "MNC Group",
+     "location": "Bengaluru, Karnataka, India",
+     "posted": "2026-12-31",
+     "url": "https://www.linkedin.com/jobs/view/analyst-private-equity-portfolio-monitoring-at-mnc-group-4507549822",
      "score": 18,
      "why": [
-      "Fund Accounting"
+      "Portfolio Monitoring"
      ],
      "sponsor": null
     }
@@ -5834,6 +5834,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/analyst-private-equity-portfolio-monitoring-at-mnc-group-4507549822": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 18
   }
  }
 }
