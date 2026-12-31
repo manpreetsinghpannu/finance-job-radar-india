@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Thu 31 Dec, 22:26** (UK time) · **1109 open roles** at 554 firms · the radar checks every board about once an hour.
+Updated **Thu 31 Dec, 22:47** (UK time) · **1109 open roles** at 554 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Thu 31 Dec, 22:19** · hourly scan · checked 101 boards · **0 new roles**
+**Thu 31 Dec, 22:40** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Thu 31 Dec, 16:51** (2: Finance 1 · Credit 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Thursday 31 December
 
-<sub>Nothing new at: 22:19, 21:40, 20:42, 19:40, 18:41, 17:40</sub>
+<sub>Nothing new at: 22:40, 22:19, 21:40, 20:42, 19:40, 18:41, 17:40</sub>
 
 <details>
 <summary><b>16:51</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
@@ -1037,10 +1037,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <sub>Nothing new at: 04:40, 03:39, 02:42, 01:38, 00:39, 00:00</sub>
-
-### Thursday 24 December
-
-<sub>Nothing new at: 22:39</sub>
 
 ## All open roles by CV
 
@@ -2198,7 +2194,7 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>155 roles taken off the list because the firm closed the posting</summary>
+<summary>153 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2355,7 +2351,5 @@ Everything matched so far, newest first within each CV: [Finance (473)](#finance
 | Fri 25 Dec, 02:44 | Equity Research Analyst (Buy Side) | Roan Analytics |
 | Fri 25 Dec, 00:07 | COST ACCOUNTANT / FP&A – PLANT FINANCE | RSAJ & Co. |
 | Thu 24 Dec, 22:48 | Financial Analyst - Reinsurance | Santam Insurance |
-| Thu 24 Dec, 22:45 | Credit Risk - Professional II | Fiserv |
-| Thu 24 Dec, 22:40 | Credit Field Intelligence | Navi |
 
 </details>
