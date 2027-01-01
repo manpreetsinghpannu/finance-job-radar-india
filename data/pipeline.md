@@ -2404,5 +2404,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/team-member-credit-collect-t3-ii-at-american-express-4506710979 | American Express | Team Member Credit & Collect-T3-II | Gurugram, Haryana, India | posted: 2026-12-31 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-analysis-fp-a-business-controlling-at-siemens-4506756096 | Siemens | Financial Planning & Analysis (FP&A) | Business Controlling | Thane, Maharashtra, India | posted: 2026-12-31 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/risk-analyst-relay-product-excellence-at-amazon-4507828439 | Amazon | Risk Analyst, Relay Product Excellence | Bengaluru, Karnataka, India | posted: 2026-12-31 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/wealth-credit-reit-invit-distribution-at-ionic-wealth-4505787202 | Ionic Wealth | Wealth credit reit invit distribution | Mumbai Metropolitan Region | posted: 2027-01-01 | note: via LinkedIn
 
 ## Processed
