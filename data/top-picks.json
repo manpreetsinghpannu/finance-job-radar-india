@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T22:50:18.571Z",
+ "generated_at": "2027-01-01T23:50:14.597Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 103,
+   "matching": 102,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 73,
+   "matching": 72,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -2473,11 +2473,6 @@
    "cv": "Credit CV",
    "score": 5
   },
-  "https://www.linkedin.com/jobs/view/investment-associate-at-climate-fund-managers-4497664308": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 5
-  },
   "https://www.linkedin.com/jobs/view/property-valuation-specialist-4494867480": {
    "id": "real_estate",
    "cv": "Real Estate CV",
@@ -3997,11 +3992,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 5
-  },
-  "https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Banking---Corporate-Banking--Full-Time-Analyst--India---APAC--2027_261002954": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
   },
   "https://www.linkedin.com/jobs/view/credit-portfolio-associate-at-wells-fargo-4503242193": {
    "id": "credit",
