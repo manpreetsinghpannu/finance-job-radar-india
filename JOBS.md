@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 1 Jan, 13:46** (UK time) · **1095 open roles** at 550 firms · the radar checks every board about once an hour.
+Updated **Fri 1 Jan, 14:56** (UK time) · **1095 open roles** at 550 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 1 Jan, 13:40** · hourly scan · checked 101 boards · **1 new role**
+**Fri 1 Jan, 14:41** · hourly scan · checked 101 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2027-01-01 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-vora-corporate-finance-4505799520) | Vora Corporate Finance | Ahmedabad, Gujarat, India |
+Nothing new this time. The last scan that found something was **Fri 1 Jan, 13:40** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 1 January
+
+<sub>Nothing new at: 14:41</sub>
 
 <details>
 <summary><b>13:40</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1017,7 +1015,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 16:38, 15:39, 15:16, 14:39</sub>
+<sub>Nothing new at: 16:38, 15:39, 15:16</sub>
 
 ## All open roles by CV
 
@@ -2161,7 +2159,7 @@ Everything matched so far, newest first within each CV: [Finance (466)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>159 roles taken off the list because the firm closed the posting</summary>
+<summary>156 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2321,8 +2319,5 @@ Everything matched so far, newest first within each CV: [Finance (466)](#finance
 | Fri 25 Dec, 19:40 | Finance Business Partner CDH | ERM |
 | Fri 25 Dec, 15:22 | Financial Analyst - US | Winter |
 | Fri 25 Dec, 15:18 | Investment Analyst | Westraty Ventures |
-| Fri 25 Dec, 14:40 | Risk Analyst, CAT Modeling - UW Services Ops | AXA XL |
-| Fri 25 Dec, 14:40 | Credit Officer - C13 - MUMBAI | Citi |
-| Fri 25 Dec, 14:40 | Credit Officer - C12 - MUMBAI | Citi |
 
 </details>
