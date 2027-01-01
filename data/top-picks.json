@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T02:52:09.550Z",
+ "generated_at": "2027-01-01T03:29:33.340Z",
  "order": [
   "finance",
   "credit",
@@ -89,14 +89,14 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 54,
+   "matching": 53,
    "picks": [
     {
-     "title": "Equity Research Analyst",
-     "company": "Aptita",
+     "title": "Equity Research Analyst (Fresher)",
+     "company": "HDFC SKY",
      "location": "Mumbai, Maharashtra, India",
-     "posted": "2026-12-23",
-     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-at-aptita-4505627073",
+     "posted": "2026-12-22",
+     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580",
      "score": 25,
      "why": [
       "Equity Research",
@@ -105,11 +105,11 @@
      "sponsor": null
     },
     {
-     "title": "Equity Research Analyst (Fresher)",
-     "company": "HDFC SKY",
+     "title": "Equity Research Analyst",
+     "company": "Stockinvesta",
      "location": "Mumbai, Maharashtra, India",
-     "posted": "2026-12-22",
-     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580",
+     "posted": "2026-12-21",
+     "url": "https://www.linkedin.com/jobs/view/equity-research-analyst-at-stockinvesta-4502860761",
      "score": 25,
      "why": [
       "Equity Research",
@@ -5012,11 +5012,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 24
-  },
-  "https://www.linkedin.com/jobs/view/equity-research-analyst-at-aptita-4505627073": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 25
   },
   "https://southasiacareers.deloitte.com/job/Bengaluru-Eco-space-Associate-Accounts-Payable-Bengaluru-Eco-space-Finance-Transformation-Finance-Operate/62613744/": {
    "id": "finance",
