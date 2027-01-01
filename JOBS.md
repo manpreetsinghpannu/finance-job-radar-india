@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 1 Jan, 00:49** (UK time) · **1106 open roles** at 551 firms · the radar checks every board about once an hour.
+Updated **Fri 1 Jan, 01:48** (UK time) · **1104 open roles** at 550 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 1 Jan, 00:41** · hourly scan · checked 101 boards · **0 new roles**
+**Fri 1 Jan, 01:41** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Thu 31 Dec, 23:41** (1: Credit 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 1 January
 
-<sub>Nothing new at: 00:41</sub>
+<sub>Nothing new at: 01:41, 00:41</sub>
 
 ### Thursday 31 December
 
@@ -1038,13 +1038,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 04:40, 03:39, 02:42, 01:38</sub>
+<sub>Nothing new at: 04:40, 03:39, 02:42</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (469)](#finance-fpa-cv-469) · [Credit (247)](#credit-cv-247) · [Equity (84)](#equity-cv-84) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
+Everything matched so far, newest first within each CV: [Finance (468)](#finance-fpa-cv-468) · [Credit (246)](#credit-cv-246) · [Equity (84)](#equity-cv-84) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
 
-### Finance (FP&A) CV: 469
+### Finance (FP&A) CV: 468
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1459,7 +1459,6 @@ Everything matched so far, newest first within each CV: [Finance (469)](#finance
 | 2026-11-18 | [Financial Analyst-Lease Enablement](https://www.linkedin.com/jobs/view/financial-analyst-lease-enablement-at-hp-4492072091) | HP | Bengaluru, Karnataka, India |
 | 2026-11-18 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-rsm-us-llp-4481103051) | RSM US LLP | Bengaluru, Karnataka, India |
 | 2026-11-18 | [Analyst Treasury](https://www.linkedin.com/jobs/view/analyst-treasury-at-apollo-global-management-inc-4483882084) | Apollo Global Management, Inc. | Mumbai Metropolitan Region |
-| 2026-11-18 | [Treasury and Risk Analyst](https://www.linkedin.com/jobs/view/treasury-and-risk-analyst-at-accenture-in-india-4492056436) | Accenture in India | Pune Division, Maharashtra, India |
 | — | [FAAS MS Financial Reporting_Senior](https://careers.ey.com/ey/job/Noida-FAAS-MS-Financial-Reporting_Senior-UP-201301/1444324433/) | EY | Noida |
 | 2026-11-18 | [Associate, Specialist, Treasury Operations, Gen Ops-GFM](https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Gandhi-Nagar---GIFT-City/Associate--Specialist--Treasury-Operations--Gen-Ops-GFM_WD89818) | DBS Bank | Gandhi Nagar - GIFT City |
 | 2026-11-17 | [FP&A Financial Analyst - CP&O](https://www.linkedin.com/jobs/view/fp-a-financial-analyst-cp-o-at-hitachi-energy-4467496909) | Hitachi Energy | Bengaluru, Karnataka, India |
@@ -1518,7 +1517,7 @@ Everything matched so far, newest first within each CV: [Finance (469)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 247
+### Credit CV: 246
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1647,7 +1646,6 @@ Everything matched so far, newest first within each CV: [Finance (469)](#finance
 | 2026-12-07 | [Credit & Collections Analyst 1-Fin](https://www.linkedin.com/jobs/view/credit-collections-analyst-1-fin-at-oracle-4496805125) | Oracle | Bengaluru, Karnataka, India |
 | 2026-12-07 | [Securities Research Associate - Corporate Banking - Shift timings 4 PM to 2 AM](https://www.linkedin.com/jobs/view/securities-research-associate-corporate-banking-shift-timings-4-pm-to-2-am-at-wells-fargo-4499253107) | Wells Fargo | Greater Hyderabad Area |
 | 2026-12-07 | [Specialist, Credit](https://www.linkedin.com/jobs/view/specialist-credit-at-first-abu-dhabi-bank-fab-4496465091) | First Abu Dhabi Bank | Mumbai Metropolitan Region |
-| 2026-12-05 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-4497726942) | Singhal vyapar pvt ltd | Gurugram, Haryana, India |
 | 2026-12-04 | [Credit Analyst II](https://www.linkedin.com/jobs/view/credit-analyst-ii-at-kimberly-clark-4496135026) | Kimberly-Clark | Pune Division, Maharashtra, India |
 | 2026-12-04 | [Banking Operations Analyst -Credit Bureau Dispute](https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Banking-Operations-Analyst--Credit-Bureau-Dispute_26990751) | Citi | Pune Maharashtra India |
 | 2026-12-04 | [Branch credit officer](https://www.linkedin.com/jobs/view/branch-credit-officer-at-aye-finance-ltd-4495765623) | Aye Finance Ltd | Madhupur, Jharkhand, India |
@@ -2193,10 +2191,12 @@ Everything matched so far, newest first within each CV: [Finance (469)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>155 roles taken off the list because the firm closed the posting</summary>
+<summary>157 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 1 Jan, 01:45 | Treasury and Risk Analyst | Accenture in India |
+| Fri 1 Jan, 01:42 | Credit Officer | Singhal vyapar pvt ltd |
 | Fri 1 Jan, 00:45 | Executive - FInancial Planning and Analysis - GO/JC/4934/2026 | Golden Opportunities |
 | Fri 1 Jan, 00:43 | Specialist - F&A - FP&A 4B | Genpact |
 | Thu 31 Dec, 23:43 | Treasury Analyst | Optimas International |

@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T00:49:53.672Z",
+ "generated_at": "2027-01-01T01:48:36.515Z",
  "order": [
   "finance",
   "credit",
@@ -1187,11 +1187,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/treasury-and-risk-analyst-at-accenture-in-india-4492056436": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
   },
   "https://eofh.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/57467": {
    "id": "credit",
@@ -2852,11 +2847,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/credit-officer-4497726942": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/investment-banking-ai-research-contributor-at-aptura-4472336627": {
    "id": "investment",
