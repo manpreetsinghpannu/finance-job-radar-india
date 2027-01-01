@@ -2407,5 +2407,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/wealth-credit-reit-invit-distribution-at-ionic-wealth-4505787202 | Ionic Wealth | Wealth credit reit invit distribution | Mumbai Metropolitan Region | posted: 2027-01-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/associate-investment-advisory-financial-planning-at-precision-wealth-4505792306 | Precision Wealth | Associate - Investment Advisory & Financial Planning | Hyderabad, Telangana, India | posted: 2027-01-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-associate-at-somaiya-vidyavihar-4505789890 | Somaiya Vidyavihar | Investment Associate | Mumbai, Maharashtra, India | posted: 2027-01-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-vora-corporate-finance-4505799520 | Vora Corporate Finance | Financial Analyst | Ahmedabad, Gujarat, India | posted: 2027-01-01 | note: via LinkedIn
 
 ## Processed

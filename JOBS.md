@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 1 Jan, 13:16** (UK time) · **1096 open roles** at 550 firms · the radar checks every board about once an hour.
+Updated **Fri 1 Jan, 13:46** (UK time) · **1095 open roles** at 550 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 1 Jan, 13:07** · hourly scan · checked 101 boards · **1 new role**
+**Fri 1 Jan, 13:40** · hourly scan · checked 101 boards · **1 new role**
 
-### Investment (IB / PE) CV: 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2027-01-01 | [Investment Associate](https://www.linkedin.com/jobs/view/investment-associate-at-somaiya-vidyavihar-4505789890) | Somaiya Vidyavihar | Mumbai, Maharashtra, India |
+| 2027-01-01 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-vora-corporate-finance-4505799520) | Vora Corporate Finance | Ahmedabad, Gujarat, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (212 matching)
+**Finance (FP&A) CV** (213 matching)
 
 1. [Financial Analyst – Oracle ERP & FP&A](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-oracle-erp-fp-a-at-flexing-it%C2%AE-4507592179) · Flexing It® · Bengaluru, Karnataka, India · posted 2026-12-31
 2. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
@@ -62,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 1 January
+
+<details>
+<summary><b>13:40</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2027-01-01 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-vora-corporate-finance-4505799520) | Vora Corporate Finance | Ahmedabad, Gujarat, India |
+
+</details>
 
 <details>
 <summary><b>13:07</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
@@ -1006,16 +1017,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 16:38, 15:39, 15:16, 14:39, 13:40</sub>
+<sub>Nothing new at: 16:38, 15:39, 15:16, 14:39</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (467)](#finance-fpa-cv-467) · [Credit (240)](#credit-cv-240) · [Equity (83)](#equity-cv-83) · [Investment (143)](#investment-ib--pe-cv-143) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
+Everything matched so far, newest first within each CV: [Finance (466)](#finance-fpa-cv-466) · [Credit (240)](#credit-cv-240) · [Equity (83)](#equity-cv-83) · [Investment (143)](#investment-ib--pe-cv-143) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
 
-### Finance (FP&A) CV: 467
+### Finance (FP&A) CV: 466
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2027-01-01 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-vora-corporate-finance-4505799520) | Vora Corporate Finance | Ahmedabad, Gujarat, India |
 | 2027-01-01 | [Associate - Investment Advisory & Financial Planning](https://www.linkedin.com/jobs/view/associate-investment-advisory-financial-planning-at-precision-wealth-4505792306) | Precision Wealth | Hyderabad, Telangana, India |
 | 2026-12-31 | [Financial Analyst – Oracle ERP & FP&A](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-oracle-erp-fp-a-at-flexing-it%C2%AE-4507592179) | Flexing It® | Bengaluru, Karnataka, India |
 | 2026-12-31 | [Financial Analyst, IP Valuation & Advisory Services](https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Experienced-Financial-Analyst_R3055) | Houlihan Lokey | Mumbai, India |
@@ -1241,7 +1253,6 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 | 2026-12-09 | [Specialist, Accountant Representative II](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/84692) | BNY | Pune, MH, India · Hybrid |
 | 2026-12-08 | [P&I Finance Analyst](https://jobs.bt.com/job/P-I-Finance-Analyst/64412-en_GB) | BT Group | Gurugram IQ, Gurugram, India, |
 | 2026-12-08 | [Financial Planning Associate Analyst](https://www.linkedin.com/jobs/view/financial-planning-associate-analyst-at-the-cigna-group-4499835900) | The Cigna Group | Greater Hyderabad Area |
-| 2026-12-08 | [Financial Planning Associate Analyst- HIH- Evernorth](https://www.linkedin.com/jobs/view/financial-planning-associate-analyst-hih-evernorth-at-evernorth-health-services-4499840777) | Evernorth Health Services | Greater Hyderabad Area |
 | 2026-12-08 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-electronic-arts-ea-4497455702) | Electronic Arts | Hyderabad, Telangana, India |
 | 2026-12-08 | [Financial Planning & Analysis Professional](https://www.linkedin.com/jobs/view/financial-planning-analysis-professional-at-umicore-4497421908) | Umicore | Pune Division, Maharashtra, India |
 | 2026-12-08 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-The-Square-4th-Floor-Andheri-East-Mumbai/Specialist---F-A---FP-A-4B_JR10039933) | Genpact | 1401-GIPL: The Square, 4th Floor, Andheri East, Mu |
@@ -1308,7 +1319,6 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 | 2026-12-02 | [Financial Controller - Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210716618) | JPMorgan Chase | Mumbai, Maharashtra, India |
 | 2026-12-02 | [Operations Analyst-Treasury Operations](https://www.linkedin.com/jobs/view/operations-analyst-treasury-operations-at-the-citco-group-limited-4495193338) | The Citco Group Limited | Pune Division, Maharashtra, India |
 | 2026-12-02 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-valethi-technologies-4496921401) | Valethi Technologies | Noida, Uttar Pradesh, India |
-| 2026-12-02 | [Structured Finance Associate](https://www.linkedin.com/jobs/view/structured-finance-associate-at-deutsche-bank-4495150872) | Deutsche Bank | Mumbai, Maharashtra, India |
 | 2026-12-02 | [International Finance & Treasury](https://www.linkedin.com/jobs/view/international-finance-treasury-at-emotorad-4497290938) | EMotorad | Pune/Pimpri-Chinchwad Area |
 | 2026-12-02 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-millennium-4488660500) | Millennium | Bengaluru, Karnataka, India |
 | 2026-12-02 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-adani-global-capability-centre-4497299118) | Adani Global Capability Centre | Ahmedabad, Gujarat, India |
@@ -2151,10 +2161,12 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>160 roles taken off the list because the firm closed the posting</summary>
+<summary>159 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 1 Jan, 13:41 | Financial Planning Associate Analyst- HIH- Evernorth | Evernorth Health Services |
+| Fri 1 Jan, 13:40 | Structured Finance Associate | Deutsche Bank |
 | Fri 1 Jan, 12:09 | Credit Officer - MUMBAI | Citi |
 | Fri 1 Jan, 09:41 | FINANCIAL ANALYST TRAINEE - MOHALI | ONE BCG - ONE Business Consulting Group |
 | Fri 1 Jan, 08:44 | Capital Markets Operations Analyst | Accenture in India |
@@ -2312,8 +2324,5 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 | Fri 25 Dec, 14:40 | Risk Analyst, CAT Modeling - UW Services Ops | AXA XL |
 | Fri 25 Dec, 14:40 | Credit Officer - C13 - MUMBAI | Citi |
 | Fri 25 Dec, 14:40 | Credit Officer - C12 - MUMBAI | Citi |
-| Fri 25 Dec, 13:43 | Financial Analyst | Planify Capital Limited |
-| Fri 25 Dec, 13:42 | Financial Planning Analyst | Viega India |
-| Fri 25 Dec, 13:41 | Credit Risk Underwriter | Fiserv |
 
 </details>
