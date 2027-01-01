@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 1 Jan, 12:49** (UK time) · **1095 open roles** at 549 firms · the radar checks every board about once an hour.
+Updated **Fri 1 Jan, 13:16** (UK time) · **1096 open roles** at 550 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 1 Jan, 12:40** · hourly scan · checked 101 boards · **0 new roles**
+**Fri 1 Jan, 13:07** · hourly scan · checked 101 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Fri 1 Jan, 09:39** (1: Finance 1); open it in the scan log below.
+### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2027-01-01 | [Investment Associate](https://www.linkedin.com/jobs/view/investment-associate-at-somaiya-vidyavihar-4505789890) | Somaiya Vidyavihar | Mumbai, Maharashtra, India |
 
 ## Top picks for each CV
 
@@ -33,7 +37,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Equity Research Analyst (Fresher)](https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580) · HDFC SKY · Mumbai, Maharashtra, India · posted 2026-12-22
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-stockinvesta-4502860761) · Stockinvesta · Mumbai, Maharashtra, India · posted 2026-12-21
 
-**Investment (IB / PE) CV** (73 matching)
+**Investment (IB / PE) CV** (74 matching)
 
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [Financial Analyst, IP Valuation & Advisory Services](https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Experienced-Financial-Analyst_R3055) · Houlihan Lokey · Mumbai, India · posted 2026-12-31
@@ -59,7 +63,18 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 1 January
 
-<sub>Nothing new at: 12:40, 12:05, 10:40</sub>
+<details>
+<summary><b>13:07</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
+
+#### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2027-01-01 | [Investment Associate](https://www.linkedin.com/jobs/view/investment-associate-at-somaiya-vidyavihar-4505789890) | Somaiya Vidyavihar | Mumbai, Maharashtra, India |
+
+</details>
+
+<sub>Nothing new at: 12:05, 10:40</sub>
 
 <details>
 <summary><b>09:39</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -995,7 +1010,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (467)](#finance-fpa-cv-467) · [Credit (240)](#credit-cv-240) · [Equity (83)](#equity-cv-83) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
+Everything matched so far, newest first within each CV: [Finance (467)](#finance-fpa-cv-467) · [Credit (240)](#credit-cv-240) · [Equity (83)](#equity-cv-83) · [Investment (143)](#investment-ib--pe-cv-143) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
 
 ### Finance (FP&A) CV: 467
 
@@ -1802,10 +1817,11 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 142
+### Investment (IB / PE) CV: 143
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2027-01-01 | [Investment Associate](https://www.linkedin.com/jobs/view/investment-associate-at-somaiya-vidyavihar-4505789890) | Somaiya Vidyavihar | Mumbai, Maharashtra, India |
 | 2026-12-31 | [Analyst : Private Equity - Portfolio Monitoring](https://www.linkedin.com/jobs/view/analyst-private-equity-portfolio-monitoring-at-mnc-group-4507549822) | MNC Group | Bengaluru, Karnataka, India |
 | 2026-12-31 | [Valuation](https://www.linkedin.com/jobs/view/valuation-4505729587) | Dot Value Consultancy | Morbi, Gujarat, India |
 | 2026-12-31 | [Capital Markets Services New Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Services-New-Associate_AIOC-S01682005-1) | Accenture | Bengaluru |
