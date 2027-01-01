@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 1 Jan, 04:48** (UK time) · **1101 open roles** at 550 firms · the radar checks every board about once an hour.
+Updated **Fri 1 Jan, 05:48** (UK time) · **1100 open roles** at 550 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 1 Jan, 04:41** · hourly scan · checked 101 boards · **1 new role**
+**Fri 1 Jan, 05:40** · hourly scan · checked 101 boards · **0 new roles**
 
-### Real Estate CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2027-01-01 | [Wealth credit reit invit distribution](https://www.linkedin.com/jobs/view/wealth-credit-reit-invit-distribution-at-ionic-wealth-4505787202) | Ionic Wealth | Mumbai Metropolitan Region |
+Nothing new this time. The last scan that found something was **Fri 1 Jan, 04:41** (1: Real Estate 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 1 January
+
+<sub>Nothing new at: 05:40</sub>
 
 <details>
 <summary><b>04:41</b> · hourly scan · <b>1 new</b> → Real Estate 1</summary>
@@ -1042,20 +1040,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>05:38</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-24 | [Financial Planning and Analysis (FP&A) X9](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-fp-a-x9-at-ntt-data-north-america-4506310562) | NTT DATA North America | Bengaluru, Karnataka, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (467)](#finance-fpa-cv-467) · [Credit (244)](#credit-cv-244) · [Equity (83)](#equity-cv-83) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
+Everything matched so far, newest first within each CV: [Finance (467)](#finance-fpa-cv-467) · [Credit (244)](#credit-cv-244) · [Equity (83)](#equity-cv-83) · [Investment (143)](#investment-ib--pe-cv-143) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
 
 ### Finance (FP&A) CV: 467
 
@@ -1866,7 +1853,7 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 144
+### Investment (IB / PE) CV: 143
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1937,7 +1924,6 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 | 2026-12-10 | [Deals Advisory - Tangible Valuation - Associate](https://www.linkedin.com/jobs/view/deals-advisory-tangible-valuation-associate-at-pwc-acceleration-center-india-4498779035) | PwC Acceleration Center India | Kolkata, West Bengal, India |
 | 2026-12-10 | [Head - Corporate Finance & Strategic Investments](https://www.linkedin.com/jobs/view/head-corporate-finance-strategic-investments-at-mask-tv-4498399554) | Mask TV | Mumbai, Maharashtra, India |
 | 2026-12-09 | [Associate - Valuation](https://www.linkedin.com/jobs/view/associate-valuation-at-bnp-paribas-4500423072) | BNP Paribas | Tamil Nadu, India |
-| 2026-12-08 | [Banking - Investment Banking, Full Time Analyst, India - APAC, 2027](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Banking---Investment-Banking--Full-Time-Analyst--India---APAC--2027_261002962) | Citi | Mumbai Maharashtra India |
 | 2026-12-08 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-wipfli-india-4496870633) | Wipfli India | Greater Bengaluru Area |
 | 2026-12-08 | [Land & Building Valuation](https://www.linkedin.com/jobs/view/land-building-valuation-4496882522) | SAPIENT SERVICES PRIVATE LIMITED | Delhi, India |
 | 2026-12-08 | [Investment Associate, Private Capital](https://www.linkedin.com/jobs/view/investment-associate-private-capital-at-ontario-teachers-%E2%80%8B-pension-plan-4499803755) | Ontario Teachers' Pension Plan | Mumbai Metropolitan Region |
@@ -2201,10 +2187,11 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>157 roles taken off the list because the firm closed the posting</summary>
+<summary>156 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 1 Jan, 05:44 | Banking - Investment Banking, Full Time Analyst, India - APAC, 2027 | Citi |
 | Fri 1 Jan, 04:43 | Liquidity Risk Reporting - BA3 | Barclays |
 | Fri 1 Jan, 04:43 | Financial Controller - Analyst | Barclays |
 | Fri 1 Jan, 04:03 | Central Securities Depository Risk Analyst | HSBC |
@@ -2360,7 +2347,5 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 | Fri 25 Dec, 13:41 | Credit Risk Underwriter | Fiserv |
 | Fri 25 Dec, 11:41 | Investment Research Analyst | Algo One AI |
 | Fri 25 Dec, 07:39 | Equity Research Associate - Chemical Sector (Only CA Freshers) | Asian Markets Securities |
-| Fri 25 Dec, 05:41 | Financial Planning and Analysis, Capital Reporting, Liquidity Reporting, Fin-Reporting | Tata Consultancy Services |
-| Fri 25 Dec, 05:40 | IN_Specialist 3_ Financial Modelling_Valuations_ Advisory_ Mumbai | PwC India |
 
 </details>

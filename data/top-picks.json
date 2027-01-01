@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T04:48:56.667Z",
+ "generated_at": "2027-01-01T05:48:44.351Z",
  "order": [
   "finance",
   "credit",
@@ -3167,11 +3167,6 @@
    "id": "real_estate",
    "cv": "Real Estate CV",
    "score": 10
-  },
-  "https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Banking---Investment-Banking--Full-Time-Analyst--India---APAC--2027_261002962": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/financial-planning-analysis-professional-at-umicore-4497421908": {
    "id": "finance",
