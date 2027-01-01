@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 1 Jan, 03:29** (UK time) · **1103 open roles** at 549 firms · the radar checks every board about once an hour.
+Updated **Fri 1 Jan, 03:49** (UK time) · **1100 open roles** at 548 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 1 Jan, 03:21** · hourly scan · checked 101 boards · **0 new roles**
+**Fri 1 Jan, 03:41** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Thu 31 Dec, 23:41** (1: Credit 1); open it in the scan log below.
 
@@ -18,7 +18,7 @@ Nothing new this time. The last scan that found something was **Thu 31 Dec, 23:4
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (212 matching)
+**Finance (FP&A) CV** (211 matching)
 
 1. [Financial Analyst – Oracle ERP & FP&A](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-oracle-erp-fp-a-at-flexing-it%C2%AE-4507592179) · Flexing It® · Bengaluru, Karnataka, India · posted 2026-12-31
 2. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 1 January
 
-<sub>Nothing new at: 03:21, 02:41, 01:41, 00:41</sub>
+<sub>Nothing new at: 03:41, 03:21, 02:41, 01:41, 00:41</sub>
 
 ### Thursday 31 December
 
@@ -1038,13 +1038,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 04:40, 03:39</sub>
+<sub>Nothing new at: 04:40</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (468)](#finance-fpa-cv-468) · [Credit (246)](#credit-cv-246) · [Equity (83)](#equity-cv-83) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
+Everything matched so far, newest first within each CV: [Finance (467)](#finance-fpa-cv-467) · [Credit (244)](#credit-cv-244) · [Equity (83)](#equity-cv-83) · [Investment (144)](#investment-ib--pe-cv-144) · [Consulting (43)](#consulting-cv-43) · [Real Estate (26)](#real-estate-cv-26) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
 
-### Finance (FP&A) CV: 468
+### Finance (FP&A) CV: 467
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1111,7 +1111,6 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 | 2026-12-24 | [Senor Financial Analyst](https://www.linkedin.com/jobs/view/senor-financial-analyst-at-visa-4504987124) | Visa | Bengaluru, Karnataka, India |
 | 2026-12-24 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-safeguard-global-4506180901) | Safeguard Global | India |
 | 2026-12-24 | [XBRL Financial Analyst, Int](https://www.linkedin.com/jobs/view/xbrl-financial-analyst-int-at-toppan-merrill-4505211342) | Toppan Merrill | Coimbatore, Tamil Nadu, India |
-| 2026-12-24 | [Treasury- Accounts and Finance from Logistics industry (TMS knowledge FX experience)](https://www.linkedin.com/jobs/view/treasury-accounts-and-finance-from-logistics-industry-tms-knowledge-fx-experience-4503878834) | Client of Talent Leads HR Solutions Pvt Ltd | Mumbai, Maharashtra, India |
 | 2026-12-24 | [Financial Controller - Operating Company Finance - Associate](https://www.kkr.com/careers/career-opportunities/post?gh_jid=6304110004) | KKR | Gurugram |
 | 2026-12-24 | [Treasury Middle Office](https://www.linkedin.com/jobs/view/treasury-middle-office-at-adani-enterprises-limited-4504958801) | Adani Enterprises Limited | Ahmedabad, Gujarat, India |
 | 2026-12-24 | [Cost Accountant](https://www.linkedin.com/jobs/view/cost-accountant-at-tvat-ai-lab-private-limited-4503893369) | Tvat AI Lab Private Limited | Indore, Madhya Pradesh, India |
@@ -1517,7 +1516,7 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 246
+### Credit CV: 244
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1664,7 +1663,6 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 | 2026-12-01 | [Asset & Wealth Management, Investment Grade Private Credit / Structured Corporate Credit – Analyst - Bengaluru](https://www.linkedin.com/jobs/view/asset-wealth-management-investment-grade-private-credit-structured-corporate-credit-%E2%80%93-analyst-bengaluru-at-goldman-sachs-4496609414) | Goldman Sachs | Bengaluru, Karnataka, India |
 | 2026-12-01 | [AWM Private- Credit Asset Management Americas- Analyst- Bengaluru](https://www.linkedin.com/jobs/view/awm-private-credit-asset-management-americas-analyst-bengaluru-at-goldman-sachs-4496616219) | Goldman Sachs | Bengaluru, Karnataka, India |
 | 2026-12-01 | [Credit & Collections Analyst](https://www.linkedin.com/jobs/view/credit-collections-analyst-at-emagine-4496622761) | emagine | Bengaluru, Karnataka, India |
-| 2026-12-01 | [Central Securities Depository Risk Analyst](https://www.linkedin.com/jobs/view/central-securities-depository-risk-analyst-at-hsbc-4497049700) | HSBC | Bengaluru, Karnataka, India |
 | 2026-12-01 | [Corporate Credit Analysis - Singapore Coverage - Officer](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Corporate-Credit-Analysis---Singapore-Coverage---Officer_261009526) | Citi | Mumbai Maharashtra India |
 | 2026-12-01 | [Credit Risk Specialist](https://www.linkedin.com/jobs/view/credit-risk-specialist-at-r-systems-4496647018) | R Systems | Bengaluru, Karnataka, India |
 | 2026-11-30 | [Analyst/Agent - Credit & Collections](https://www.linkedin.com/jobs/view/analyst-agent-credit-collections-at-othain-group-inc-4494556434) | Othain Group Inc. | Hyderabad, Telangana, India |
@@ -1762,7 +1760,6 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 | 2026-11-07 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-at-abc-aditya-birla-housing-finance-limited-4463366436) | ABC - Aditya Birla Housing Finance Limited | Maharashtra, India |
 | 2026-11-07 | [Team Member- Debt Market Operations](https://www.linkedin.com/jobs/view/team-member-debt-market-operations-at-aditya-birla-capital-4463363463) | Aditya Birla Capital | Maharashtra, India |
 | 2026-11-07 | [Credit and Risk Officer](https://www.linkedin.com/jobs/view/credit-and-risk-officer-at-yes-bank-4435899891) | YES BANK | Gandhinagar, Gujarat, India |
-| 2026-11-07 | [Specialist, Credit Services II](https://www.linkedin.com/jobs/view/specialist-credit-services-ii-at-bny-4462890565) | BNY | Pune/Pimpri-Chinchwad Area |
 | — | [Analyst, Portfolio Management - US Direct Lending](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Analyst--Portfolio-Management---US-Direct-Lending_R8811) | Ares Management | Mumbai, India |
 | — | [SVP/MD, Head, Credit Risk Management](https://careers.gic.com.sg/job/Singapore-SVPMD%2C-Head%2C-Credit-Risk-Management/1357172566/) | GIC |  |
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
@@ -2190,10 +2187,13 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>156 roles taken off the list because the firm closed the posting</summary>
+<summary>159 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 1 Jan, 03:45 | Central Securities Depository Risk Analyst | HSBC |
+| Fri 1 Jan, 03:45 | Specialist, Credit Services II | BNY |
+| Fri 1 Jan, 03:42 | Treasury- Accounts and Finance from Logistics industry (TMS knowledge FX experience) | Client of Talent Leads HR Solutions Pvt Ltd |
 | Fri 1 Jan, 03:23 | Equity Research Analyst | Aptita |
 | Fri 1 Jan, 01:45 | Treasury and Risk Analyst | Accenture in India |
 | Fri 1 Jan, 01:42 | Credit Officer | Singhal vyapar pvt ltd |

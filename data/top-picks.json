@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T03:29:33.340Z",
+ "generated_at": "2027-01-01T03:49:17.620Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 212,
+   "matching": 211,
    "picks": [
     {
      "title": "Financial Analyst – Oracle ERP & FP&A",
@@ -307,11 +307,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/specialist-credit-services-ii-at-bny-4462890565": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": -5
   },
   "https://www.linkedin.com/jobs/view/credit-officer-at-abc-aditya-birla-housing-finance-limited-4463366436": {
    "id": "credit",
@@ -2427,11 +2422,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/central-securities-depository-risk-analyst-at-hsbc-4497049700": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-syneos-health-4497251677": {
    "id": "finance",
@@ -5122,11 +5112,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 6
-  },
-  "https://www.linkedin.com/jobs/view/treasury-accounts-and-finance-from-logistics-industry-tms-knowledge-fx-experience-4503878834": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
   },
   "https://morganstanley.eightfold.ai/careers?pid=549801588448&domain=morganstanley.com": {
    "id": "investment",
