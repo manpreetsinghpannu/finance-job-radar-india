@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 1 Jan, 08:47** (UK time) · **1096 open roles** at 549 firms · the radar checks every board about once an hour.
+Updated **Fri 1 Jan, 09:46** (UK time) · **1096 open roles** at 549 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 1 Jan, 08:40** · hourly scan · checked 101 boards · **0 new roles**
+**Fri 1 Jan, 09:39** · hourly scan · checked 101 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Fri 1 Jan, 04:41** (1: Real Estate 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2027-01-01 | [Associate - Investment Advisory & Financial Planning](https://www.linkedin.com/jobs/view/associate-investment-advisory-financial-planning-at-precision-wealth-4505792306) | Precision Wealth | Hyderabad, Telangana, India |
 
 ## Top picks for each CV
 
@@ -38,7 +42,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [Financial Analyst, IP Valuation & Advisory Services](https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Experienced-Financial-Analyst_R3055) · Houlihan Lokey · Mumbai, India · posted 2026-12-31
 
-**Consulting CV** (19 matching)
+**Consulting CV** (20 matching)
 
 1. [Financial Analyst, IP Valuation & Advisory Services](https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Experienced-Financial-Analyst_R3055) · Houlihan Lokey · Mumbai, India · posted 2026-12-31
 2. [Credit Strategy Associate - Card Portfolio Risk Strategy](https://www.linkedin.com/jobs/view/credit-strategy-associate-card-portfolio-risk-strategy-at-jpmorganchase-4504833300) · JPMorganChase · Mumbai, Maharashtra, India · posted 2026-12-21
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 1 January
+
+<details>
+<summary><b>09:39</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2027-01-01 | [Associate - Investment Advisory & Financial Planning](https://www.linkedin.com/jobs/view/associate-investment-advisory-financial-planning-at-precision-wealth-4505792306) | Precision Wealth | Hyderabad, Telangana, India |
+
+</details>
 
 <sub>Nothing new at: 08:40, 07:41, 06:40, 05:40</sub>
 
@@ -667,13 +682,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>12:45</b> · hourly scan · <b>3 new</b> → Finance 1 · Credit 2</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-28 | [FINANCIAL ANALYST TRAINEE - MOHALI](https://www.linkedin.com/jobs/view/financial-analyst-trainee-mohali-at-one-bcg-one-business-consulting-group-4505577555) | ONE BCG - ONE Business Consulting Group | Sahibzada Ajit Singh Nagar, Punjab, India |
+<summary><b>12:45</b> · hourly scan · <b>2 new</b> → Credit 2</summary>
 
 #### Credit CV: 2
 
@@ -682,7 +691,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-28 | [Associate, Transactional Processing (Credit Management)](https://www.linkedin.com/jobs/view/associate-transactional-processing-credit-management-at-harman-india-4504798409) | HARMAN India | Bengaluru, Karnataka, India |
 | 2026-12-28 | [Associate, Specialist, Market Risk, Risk Management Group](https://www.linkedin.com/jobs/view/associate-specialist-market-risk-risk-management-group-at-dbs-bank-4499248291) | DBS Bank | Mumbai, Maharashtra, India |
 
-<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
+<sub>3 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1016,17 +1025,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>09:39</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-25 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-the-nature-conservancy-4497147078) | The Nature Conservancy | New Delhi, Delhi, India |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (467)](#finance-fpa-cv-467) · [Credit (241)](#credit-cv-241) · [Equity (83)](#equity-cv-83) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
@@ -1035,6 +1033,7 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2027-01-01 | [Associate - Investment Advisory & Financial Planning](https://www.linkedin.com/jobs/view/associate-investment-advisory-financial-planning-at-precision-wealth-4505792306) | Precision Wealth | Hyderabad, Telangana, India |
 | 2026-12-31 | [Financial Analyst – Oracle ERP & FP&A](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-oracle-erp-fp-a-at-flexing-it%C2%AE-4507592179) | Flexing It® | Bengaluru, Karnataka, India |
 | 2026-12-31 | [Financial Analyst, IP Valuation & Advisory Services](https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Experienced-Financial-Analyst_R3055) | Houlihan Lokey | Mumbai, India |
 | 2026-12-31 | [Financial Analyst, Portfolio Valuation and Fund Advisory – Structured Products](https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory---Structured-Products_R1880) | Houlihan Lokey | Mumbai, India |
@@ -1071,7 +1070,6 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 | 2026-12-28 | [Operations Finance Analyst](https://www.linkedin.com/jobs/view/operations-finance-analyst-at-foundrings-llp-4506696190) | Foundrings LLP | Ahmedabad, Gujarat, India |
 | 2026-12-28 | [Financial Analyst - CA](https://www.linkedin.com/jobs/view/financial-analyst-ca-at-techwise-digital-4505555991) | TechWise Digital | Bengaluru, Karnataka, India |
 | 2026-12-28 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-rzr-4499225095) | RZR | Bengaluru, Karnataka, India |
-| 2026-12-28 | [FINANCIAL ANALYST TRAINEE - MOHALI](https://www.linkedin.com/jobs/view/financial-analyst-trainee-mohali-at-one-bcg-one-business-consulting-group-4505577555) | ONE BCG - ONE Business Consulting Group | Sahibzada Ajit Singh Nagar, Punjab, India |
 | 2026-12-28 | [Finance Analyst [T500-29867]](https://www.linkedin.com/jobs/view/finance-analyst-t500-29867-at-costco-it-4506819175) | Costco IT | Hyderabad, Telangana, India |
 | 2026-12-28 | [AGM-Corp FP&A PF Member Opex](https://www.linkedin.com/jobs/view/agm-corp-fp-a-pf-member-opex-at-vodafone-idea-limited-4505030017) | Vodafone Idea Limited | Mumbai Metropolitan Region |
 | 2026-12-28 | [Treasury Associate](https://www.linkedin.com/jobs/view/treasury-associate-at-nuuk-4504998167) | NUUK | Gurugram, Haryana, India |
@@ -2170,10 +2168,11 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>159 roles taken off the list because the firm closed the posting</summary>
+<summary>160 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 1 Jan, 09:41 | FINANCIAL ANALYST TRAINEE - MOHALI | ONE BCG - ONE Business Consulting Group |
 | Fri 1 Jan, 08:44 | Capital Markets Operations Analyst | Accenture in India |
 | Fri 1 Jan, 06:44 | Credit & Collections Analyst | emagine |
 | Fri 1 Jan, 06:43 | Securities Research Associate - Corporate Banking - Shift timings 4 PM to 2 AM | Wells Fargo |

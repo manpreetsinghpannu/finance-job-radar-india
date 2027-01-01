@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T08:47:53.573Z",
+ "generated_at": "2027-01-01T09:46:28.694Z",
  "order": [
   "finance",
   "credit",
@@ -155,7 +155,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 19,
+   "matching": 20,
    "picks": [
     {
      "title": "Financial Analyst, IP Valuation & Advisory Services",
@@ -5388,11 +5388,6 @@
    "cv": "Credit CV",
    "score": 2
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-trainee-mohali-at-one-bcg-one-business-consulting-group-4505577555": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 16
-  },
   "https://www.linkedin.com/jobs/view/credit-collections-representative-contract-at-cai-software-llc-4504797760": {
    "id": "credit",
    "cv": "Credit CV",
@@ -5726,6 +5721,11 @@
   "https://www.linkedin.com/jobs/view/wealth-credit-reit-invit-distribution-at-ionic-wealth-4505787202": {
    "id": "real_estate",
    "cv": "Real Estate CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/associate-investment-advisory-financial-planning-at-precision-wealth-4505792306": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
    "score": 15
   }
  }
