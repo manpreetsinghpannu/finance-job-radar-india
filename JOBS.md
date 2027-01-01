@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 1 Jan, 12:12** (UK time) · **1095 open roles** at 549 firms · the radar checks every board about once an hour.
+Updated **Fri 1 Jan, 12:49** (UK time) · **1095 open roles** at 549 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 1 Jan, 12:05** · hourly scan · checked 101 boards · **0 new roles**
+**Fri 1 Jan, 12:40** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 1 Jan, 09:39** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 1 January
 
-<sub>Nothing new at: 12:05, 10:40</sub>
+<sub>Nothing new at: 12:40, 12:05, 10:40</sub>
 
 <details>
 <summary><b>09:39</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -991,7 +991,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 16:38, 15:39, 15:16, 14:39, 13:40, 12:39</sub>
+<sub>Nothing new at: 16:38, 15:39, 15:16, 14:39, 13:40</sub>
 
 ## All open roles by CV
 
@@ -2135,7 +2135,7 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>159 roles taken off the list because the firm closed the posting</summary>
+<summary>160 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
