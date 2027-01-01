@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 1 Jan, 09:46** (UK time) · **1096 open roles** at 549 firms · the radar checks every board about once an hour.
+Updated **Fri 1 Jan, 10:49** (UK time) · **1096 open roles** at 549 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 1 Jan, 09:39** · hourly scan · checked 101 boards · **1 new role**
+**Fri 1 Jan, 10:40** · hourly scan · checked 101 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2027-01-01 | [Associate - Investment Advisory & Financial Planning](https://www.linkedin.com/jobs/view/associate-investment-advisory-financial-planning-at-precision-wealth-4505792306) | Precision Wealth | Hyderabad, Telangana, India |
+Nothing new this time. The last scan that found something was **Fri 1 Jan, 09:39** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 1 January
+
+<sub>Nothing new at: 10:40</sub>
 
 <details>
 <summary><b>09:39</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1009,19 +1007,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2026-12-25 | [Associate, Specialist, Operations, Project Management, Corporate Banking, Technology and Operations](https://www.linkedin.com/jobs/view/associate-specialist-operations-project-management-corporate-banking-technology-and-operations-at-dbs-bank-4495811215) | DBS Bank | Bharatpur-I, West Bengal, India |
-
-</details>
-
-<sub>Nothing new at: 10:38</sub>
-
-<details>
-<summary><b>10:18</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| — | [Officer- Financial Planning and Analysis - C11](https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Officer--Financial-Planning-and-Analysis---C11_25839729) | Citi | Mumbai Maharashtra India |
 
 </details>
 
