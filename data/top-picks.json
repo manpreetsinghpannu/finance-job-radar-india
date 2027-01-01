@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T16:51:40.586Z",
+ "generated_at": "2027-01-01T17:50:26.442Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 212,
+   "matching": 211,
    "picks": [
     {
      "title": "Financial Analyst – Oracle ERP & FP&A",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 74,
+   "matching": 73,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -2363,11 +2363,6 @@
    "cv": "Credit CV",
    "score": 9
   },
-  "https://www.linkedin.com/jobs/view/accountant-at-franklin-templeton-4487218101": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 1
-  },
   "https://www.linkedin.com/jobs/view/awm-private-credit-asset-management-americas-analyst-bengaluru-at-goldman-sachs-4496616219": {
    "id": "credit",
    "cv": "Credit CV",
@@ -2387,11 +2382,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 2
-  },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-nch-4496755556": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/credit-risk-specialist-at-r-systems-4496647018": {
    "id": "credit",
@@ -4303,11 +4293,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/treasury-finance-analyst-at-arivupro-4503938748": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/deal-origination-%E2%80%93-investment-banking-mumbai-ahmedabad-at-monarch-networth-capital-ltd-4502082199": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -4632,11 +4617,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/capital-markets-services-associate-at-accenture-in-india-4504542886": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/accountant-at-chitravanshm-society-4502837814": {
    "id": "finance",
