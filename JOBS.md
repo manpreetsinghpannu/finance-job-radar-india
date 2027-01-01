@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 1 Jan, 01:48** (UK time) · **1104 open roles** at 550 firms · the radar checks every board about once an hour.
+Updated **Fri 1 Jan, 02:52** (UK time) · **1104 open roles** at 550 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 1 Jan, 01:41** · hourly scan · checked 101 boards · **0 new roles**
+**Fri 1 Jan, 02:41** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Thu 31 Dec, 23:41** (1: Credit 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 1 January
 
-<sub>Nothing new at: 01:41, 00:41</sub>
+<sub>Nothing new at: 02:41, 01:41, 00:41</sub>
 
 ### Thursday 31 December
 
@@ -1038,7 +1038,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 04:40, 03:39, 02:42</sub>
+<sub>Nothing new at: 04:40, 03:39</sub>
 
 ## All open roles by CV
 
@@ -2191,7 +2191,7 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>157 roles taken off the list because the firm closed the posting</summary>
+<summary>155 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2350,7 +2350,5 @@ Everything matched so far, newest first within each CV: [Finance (468)](#finance
 | Fri 25 Dec, 05:40 | IN_Specialist 3_ Financial Modelling_Valuations_ Advisory_ Mumbai | PwC India |
 | Fri 25 Dec, 04:47 | Accountant | Gainex R and D Solutions Pvt Ltd |
 | Fri 25 Dec, 04:41 | Business Process Consulting_Treasury (Integrity) | Zensar Technologies |
-| Fri 25 Dec, 02:45 | Leveraged Finance Credit Underwriting - Officer | Citi |
-| Fri 25 Dec, 02:44 | Equity Research Analyst (Buy Side) | Roan Analytics |
 
 </details>
