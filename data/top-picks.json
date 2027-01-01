@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T21:50:38.440Z",
+ "generated_at": "2027-01-01T22:50:18.571Z",
  "order": [
   "finance",
   "credit",
@@ -2037,11 +2037,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/financial-modelling-analyst-%E2%80%93-private-equity-credit-remote-at-bullpen-talent-4488111669": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/operations-strategy-analyst-at-samarthya-financial-services-pvt-ltd-4493880505": {
    "id": "consulting",

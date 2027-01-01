@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 1 Jan, 21:50** (UK time) · **1080 open roles** at 538 firms · the radar checks every board about once an hour.
+Updated **Fri 1 Jan, 22:50** (UK time) · **1079 open roles** at 537 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 1 Jan, 21:41** · hourly scan · checked 101 boards · **0 new roles**
+**Fri 1 Jan, 22:41** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 1 Jan, 19:40** (1: Other 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 1 January
 
-<sub>Nothing new at: 21:41, 21:01</sub>
+<sub>Nothing new at: 22:41, 21:41, 21:01</sub>
 
 <details>
 <summary><b>19:40</b> · hourly scan · <b>1 new</b> → Other 1</summary>
@@ -989,7 +989,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (457)](#finance-fpa-cv-457) · [Credit (239)](#credit-cv-239) · [Equity (83)](#equity-cv-83) · [Investment (138)](#investment-ib--pe-cv-138) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
+Everything matched so far, newest first within each CV: [Finance (457)](#finance-fpa-cv-457) · [Credit (239)](#credit-cv-239) · [Equity (83)](#equity-cv-83) · [Investment (137)](#investment-ib--pe-cv-137) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
 
 ### Finance (FP&A) CV: 457
 
@@ -1785,7 +1785,7 @@ Everything matched so far, newest first within each CV: [Finance (457)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 138
+### Investment (IB / PE) CV: 137
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1880,7 +1880,6 @@ Everything matched so far, newest first within each CV: [Finance (457)](#finance
 | 2026-11-30 | [Corporate Finance](https://www.linkedin.com/jobs/view/corporate-finance-at-zeta-global-4495919791) | Zeta Global | Hyderabad, Telangana, India |
 | 2026-11-28 | [Team Member - Valuation & IFRS](https://www.linkedin.com/jobs/view/team-member-valuation-ifrs-at-aditya-birla-health-insurance-company-limited-4463351993) | Aditya Birla Health Insurance Company Limited | Maharashtra, India |
 | 2026-11-27 | [Investment Banking Analyst (Front office) - Officer](https://www.linkedin.com/jobs/view/investment-banking-analyst-front-office-officer-at-citi-4486902954) | Citi | Mumbai, Maharashtra, India |
-| 2026-11-27 | [Financial Modelling Analyst – Private Equity & Credit (Remote)](https://www.linkedin.com/jobs/view/financial-modelling-analyst-%E2%80%93-private-equity-credit-remote-at-bullpen-talent-4488111669) | Bullpen Talent | India |
 | 2026-11-27 | [Credit Analysis & Valuation – Officer](https://www.linkedin.com/jobs/view/credit-analysis-valuation-%E2%80%93-officer-at-citi-4486907751) | Citi | Mumbai, Maharashtra, India |
 | 2026-11-27 | [Capital Markets Services Specialist](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Operations-Specialist_AIOC-S01660005-1) | Accenture | Bengaluru |
 | 2026-11-26 | [Valuation Controller-Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811553) | JPMorgan Chase | Bengaluru, Karnataka, India |
@@ -2114,10 +2113,11 @@ Everything matched so far, newest first within each CV: [Finance (457)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>165 roles taken off the list because the firm closed the posting</summary>
+<summary>166 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 1 Jan, 22:41 | Financial Modelling Analyst – Private Equity & Credit (Remote) | Bullpen Talent |
 | Fri 1 Jan, 21:43 | Financial Analyst | Rrayze Business Solutions |
 | Fri 1 Jan, 21:02 | International Finance & Treasury | EMotorad |
 | Fri 1 Jan, 21:02 | Treasury Operations Specialist | Adani Global Capability Centre |
