@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:48:38.393Z",
+ "generated_at": "2027-01-01T00:49:53.672Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 223,
+   "matching": 212,
    "picks": [
     {
      "title": "Financial Analyst – Oracle ERP & FP&A",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 105,
+   "matching": 103,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 75,
+   "matching": 73,
    "picks": [
     {
      "title": "Deals Advisory - Valuation - Corporate Finance - Associate",
@@ -155,7 +155,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 22,
+   "matching": 19,
    "picks": [
     {
      "title": "Financial Analyst, IP Valuation & Advisory Services",
@@ -170,16 +170,14 @@
      "sponsor": null
     },
     {
-     "title": "Consultant / GBS Strategy & Ops / Mumbai / Finance Transformation / Global Business Services",
-     "company": "Deloitte India",
-     "location": "Mumbai",
-     "posted": null,
-     "url": "https://southasiacareers.deloitte.com/job/Mumbai-Consultant-GBS-Strategy-&-Ops-Mumbai-Finance-Transformation-Global-Business-Services/62274244/",
-     "score": 13,
+     "title": "Credit Strategy Associate - Card Portfolio Risk Strategy",
+     "company": "JPMorganChase",
+     "location": "Mumbai, Maharashtra, India",
+     "posted": "2026-12-21",
+     "url": "https://www.linkedin.com/jobs/view/credit-strategy-associate-card-portfolio-risk-strategy-at-jpmorganchase-4504833300",
+     "score": 12,
      "why": [
-      "Consultant",
-      "Strategy",
-      "Transformation"
+      "Strategy Associate"
      ],
      "sponsor": null
     }
@@ -188,7 +186,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 26,
+   "matching": 24,
    "picks": [
     {
      "title": "Real Estate Portfolio Analyst",
@@ -219,7 +217,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 37,
+   "matching": 36,
    "picks": [
     {
      "title": "Fund Accounting &/or Reporting Analyst, AS",
@@ -844,11 +842,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
-  },
-  "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-JLN-Marg-STPI-Jaipur/Specialist---F-A---FP-A-4B_JR10034191": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 1
   },
   "https://www.linkedin.com/jobs/view/credit-analyst-at-hp-4490736881": {
    "id": "credit",
@@ -1784,11 +1777,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/executive-financial-planning-and-analysis-go-jc-4934-2026-at-golden-opportunities-4486030493": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/risk-analyst-2-at-jupiter-4480628073": {
    "id": "credit",
