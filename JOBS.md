@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 1 Jan, 20:49** (UK time) · **1082 open roles** at 541 firms · the radar checks every board about once an hour.
+Updated **Fri 1 Jan, 21:15** (UK time) · **1081 open roles** at 539 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 1 Jan, 20:43** · hourly scan · checked 101 boards · **0 new roles**
+**Fri 1 Jan, 21:01** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 1 Jan, 19:40** (1: Other 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 1 January
 
-<sub>Nothing new at: 20:43</sub>
+<sub>Nothing new at: 21:01</sub>
 
 <details>
 <summary><b>19:40</b> · hourly scan · <b>1 new</b> → Other 1</summary>
@@ -987,22 +987,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 23:39, 22:59, 21:38</sub>
 
-<details>
-<summary><b>20:57</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-25 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-star-polymers-inc-4504258227) | Star polymers inc. | Amritsar, Punjab, India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (460)](#finance-fpa-cv-460) · [Credit (239)](#credit-cv-239) · [Equity (83)](#equity-cv-83) · [Investment (138)](#investment-ib--pe-cv-138) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (458)](#finance-fpa-cv-458) · [Credit (239)](#credit-cv-239) · [Equity (83)](#equity-cv-83) · [Investment (138)](#investment-ib--pe-cv-138) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
 
-### Finance (FP&A) CV: 460
+### Finance (FP&A) CV: 458
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1296,9 +1285,7 @@ Everything matched so far, newest first within each CV: [Finance (460)](#finance
 | 2026-12-02 | [Financial Controller - Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210716618) | JPMorgan Chase | Mumbai, Maharashtra, India |
 | 2026-12-02 | [Operations Analyst-Treasury Operations](https://www.linkedin.com/jobs/view/operations-analyst-treasury-operations-at-the-citco-group-limited-4495193338) | The Citco Group Limited | Pune Division, Maharashtra, India |
 | 2026-12-02 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-valethi-technologies-4496921401) | Valethi Technologies | Noida, Uttar Pradesh, India |
-| 2026-12-02 | [International Finance & Treasury](https://www.linkedin.com/jobs/view/international-finance-treasury-at-emotorad-4497290938) | EMotorad | Pune/Pimpri-Chinchwad Area |
 | 2026-12-02 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-millennium-4488660500) | Millennium | Bengaluru, Karnataka, India |
-| 2026-12-02 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-adani-global-capability-centre-4497299118) | Adani Global Capability Centre | Ahmedabad, Gujarat, India |
 | 2026-12-01 | [Credit & Financial Analyst – CMA Data, Project Reports (DPR) & MSME Loans](https://www.linkedin.com/jobs/view/credit-financial-analyst-%E2%80%93-cma-data-project-reports-dpr-msme-loans-at-techdome-4496233917) | Techdome | Hyderabad, Telangana, India |
 | 2026-12-01 | [Ralph Lauren Financial Analyst, Fixed Assets](https://www.linkedin.com/jobs/view/ralph-lauren-financial-analyst-fixed-assets-at-bof-careers-4496255601) | BoF Careers | Bangalore Urban, Karnataka, India |
 | 2026-11-30 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-jivo-wellness-4495921533) | Jivo Wellness | New Delhi, Delhi, India |
@@ -1329,7 +1316,6 @@ Everything matched so far, newest first within each CV: [Finance (460)](#finance
 | 2026-11-27 | [Specialist, Financial Planning & Analysis Representative](https://www.linkedin.com/jobs/view/specialist-financial-planning-analysis-representative-at-bny-4479792198) | BNY | Pune/Pimpri-Chinchwad Area |
 | 2026-11-27 | [Assistant Officer, Specialist, Operations, Trns Svcs-Treasury/Cash Mgmt, Corporate Banking, Technology and Operations](https://www.linkedin.com/jobs/view/assistant-officer-specialist-operations-trns-svcs-treasury-cash-mgmt-corporate-banking-technology-and-operations-at-dbs-bank-4443358975) | DBS Bank | Chennai, Tamil Nadu, India |
 | 2026-11-27 | [Assurance – Risk Modelling Services - Treasury Consulting Specialist – Associate](https://www.linkedin.com/jobs/view/assurance-%E2%80%93-risk-modelling-services-treasury-consulting-specialist-%E2%80%93-associate-at-pwc-acceleration-center-india-4477069571) | PwC Acceleration Center India | Bengaluru East, Karnataka, India |
-| 2026-11-26 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-solenis-4493819036) | Solenis | Hyderabad, Telangana, India |
 | 2026-11-26 | [Financial Planning and Analyst](https://www.linkedin.com/jobs/view/financial-planning-and-analyst-at-johnson-matthey-4483451025) | Johnson Matthey | Bawal, Haryana, India |
 | 2026-11-26 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-magna-international-4479521033) | Magna International | Bengaluru, Karnataka, India |
 | 2026-11-26 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-texas-instruments-india-4495039348) | Texas Instruments India | Bengaluru, Karnataka, India |
@@ -2127,13 +2113,14 @@ Everything matched so far, newest first within each CV: [Finance (460)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>165 roles taken off the list because the firm closed the posting</summary>
+<summary>166 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Fri 1 Jan, 20:45 | Quantitative Researcher | Groww |
-| Fri 1 Jan, 20:45 | Associate- Accounting & Financial Reporting Team | Houlihan Lokey |
-| Fri 1 Jan, 20:43 | Consultant - Business Valuation | Grant Thornton Bharat LLP |
+| Fri 1 Jan, 21:02 | International Finance & Treasury | EMotorad |
+| Fri 1 Jan, 21:02 | Treasury Operations Specialist | Adani Global Capability Centre |
+| Fri 1 Jan, 21:01 | Consultant - Business Valuation | Grant Thornton Bharat LLP |
+| Fri 1 Jan, 21:01 | FP&A Analyst | Solenis |
 | Fri 1 Jan, 19:41 | CA Article - Investment Banking | Finsmart Advisory |
 | Fri 1 Jan, 17:43 | Capital Markets Services Associate | Accenture in India |
 | Fri 1 Jan, 17:42 | Accountant | Franklin Templeton |

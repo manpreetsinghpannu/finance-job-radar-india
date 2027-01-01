@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T20:49:24.494Z",
+ "generated_at": "2027-01-01T21:15:37.913Z",
  "order": [
   "finance",
   "credit",
@@ -1923,11 +1923,6 @@
    "cv": "Equity CV",
    "score": 22
   },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-solenis-4493819036": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/officer-3-financial-reporting-at-iq-eq-4495272843": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2407,16 +2402,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/international-finance-treasury-at-emotorad-4497290938": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-adani-global-capability-centre-4497299118": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": -2
   },
   "https://www.linkedin.com/jobs/view/valuation-analyst-at-g-mohandas-and-associates-4497295770": {
    "id": "investment",
