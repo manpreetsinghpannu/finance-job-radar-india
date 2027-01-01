@@ -2409,5 +2409,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-associate-at-somaiya-vidyavihar-4505789890 | Somaiya Vidyavihar | Investment Associate | Mumbai, Maharashtra, India | posted: 2027-01-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-vora-corporate-finance-4505799520 | Vora Corporate Finance | Financial Analyst | Ahmedabad, Gujarat, India | posted: 2027-01-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-associate-at-ascend-capital-4506784658 | Ascend Capital | Finance Associate | Jaipur, Rajasthan, India | posted: 2027-01-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantitative-technology-trading-automation-associate-at-neo-wealth-and-asset-management-4506791040 | Neo Wealth and Asset Management | Quantitative Technology & Trading Automation Associate | Mumbai, Maharashtra, India | posted: 2027-01-01 | note: via LinkedIn
 
 ## Processed

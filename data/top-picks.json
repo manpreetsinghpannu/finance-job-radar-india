@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T18:48:08.569Z",
+ "generated_at": "2027-01-01T19:47:36.621Z",
  "order": [
   "finance",
   "credit",
@@ -2412,11 +2412,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/ca-article-investment-banking-at-finsmart-advisory-4495150565": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/international-finance-treasury-at-emotorad-4497290938": {
    "id": "finance",
@@ -5672,6 +5667,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/quantitative-technology-trading-automation-associate-at-neo-wealth-and-asset-management-4506791040": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
