@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 1 Jan, 06:47** (UK time) · **1097 open roles** at 549 firms · the radar checks every board about once an hour.
+Updated **Fri 1 Jan, 07:54** (UK time) · **1097 open roles** at 549 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 1 Jan, 06:40** · hourly scan · checked 101 boards · **0 new roles**
+**Fri 1 Jan, 07:41** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 1 Jan, 04:41** (1: Real Estate 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 1 January
 
-<sub>Nothing new at: 06:40, 05:40</sub>
+<sub>Nothing new at: 07:41, 06:40, 05:40</sub>
 
 <details>
 <summary><b>04:41</b> · hourly scan · <b>1 new</b> → Real Estate 1</summary>
@@ -1027,7 +1027,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 08:39, 07:38, 07:02</sub>
+<sub>Nothing new at: 08:39</sub>
 
 ## All open roles by CV
 
@@ -2173,7 +2173,7 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>159 roles taken off the list because the firm closed the posting</summary>
+<summary>158 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2335,6 +2335,5 @@ Everything matched so far, newest first within each CV: [Finance (467)](#finance
 | Fri 25 Dec, 13:42 | Financial Planning Analyst | Viega India |
 | Fri 25 Dec, 13:41 | Credit Risk Underwriter | Fiserv |
 | Fri 25 Dec, 11:41 | Investment Research Analyst | Algo One AI |
-| Fri 25 Dec, 07:39 | Equity Research Associate - Chemical Sector (Only CA Freshers) | Asian Markets Securities |
 
 </details>
