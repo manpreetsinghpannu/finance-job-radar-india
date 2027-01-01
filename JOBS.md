@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 1 Jan, 15:48** (UK time) · **1091 open roles** at 547 firms · the radar checks every board about once an hour.
+Updated **Fri 1 Jan, 16:51** (UK time) · **1089 open roles** at 546 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 1 Jan, 15:40** · hourly scan · checked 101 boards · **1 new role**
+**Fri 1 Jan, 16:41** · hourly scan · checked 101 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2027-01-01 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-ascend-capital-4506784658) | Ascend Capital | Jaipur, Rajasthan, India |
+Nothing new this time. The last scan that found something was **Fri 1 Jan, 15:40** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 1 January
+
+<sub>Nothing new at: 16:41</sub>
 
 <details>
 <summary><b>15:40</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1015,11 +1013,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 16:38</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (464)](#finance-fpa-cv-464) · [Credit (240)](#credit-cv-240) · [Equity (83)](#equity-cv-83) · [Investment (142)](#investment-ib--pe-cv-142) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (464)](#finance-fpa-cv-464) · [Credit (239)](#credit-cv-239) · [Equity (83)](#equity-cv-83) · [Investment (141)](#investment-ib--pe-cv-141) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
 ### Finance (FP&A) CV: 464
 
@@ -1490,7 +1486,7 @@ Everything matched so far, newest first within each CV: [Finance (464)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 240
+### Credit CV: 239
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1608,7 +1604,6 @@ Everything matched so far, newest first within each CV: [Finance (464)](#finance
 | 2026-12-08 | [External Reporting Controllers - Market Risk Associate](https://www.linkedin.com/jobs/view/external-reporting-controllers-market-risk-associate-at-jpmorganchase-4490184702) | JPMorganChase | Bengaluru, Karnataka, India |
 | 2026-12-08 | [Credit & Collections Analyst 2-Fin](https://www.linkedin.com/jobs/view/credit-collections-analyst-2-fin-at-oracle-4497464561) | Oracle | Bengaluru, Karnataka, India |
 | — | [OPS-GMO / Structured - Credit](https://careers.nomura.com/Nomura/job/Mumbai-OPS-GMO-Structured-Credit/1456666600/) | Nomura | Mumbai |
-| 2026-12-08 | [Consultant Expert - Credit Risk Modelling Data](https://www.linkedin.com/jobs/view/consultant-expert-credit-risk-modelling-data-at-societe-generale-global-solution-centre-4497407941) | Societe Generale Global Solution Centre | Bangalore Urban, Karnataka, India |
 | 2026-12-08 | [TM Credit & Collect-T2-II](https://www.linkedin.com/jobs/view/tm-credit-collect-t2-ii-at-american-express-4499810574) | American Express | Gurugram, Haryana, India |
 | 2026-12-07 | [Ratings Analyst – Credit Risk Ratings Team](https://www.linkedin.com/jobs/view/ratings-analyst-%E2%80%93-credit-risk-ratings-team-at-hdfc-bank-4496460235) | HDFC Bank | Kolkata, West Bengal, India |
 | 2026-12-07 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-wtw-4499271960) | WTW | Mumbai Metropolitan Region |
@@ -1823,7 +1818,7 @@ Everything matched so far, newest first within each CV: [Finance (464)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 142
+### Investment (IB / PE) CV: 141
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1926,7 +1921,6 @@ Everything matched so far, newest first within each CV: [Finance (464)](#finance
 | 2026-11-27 | [Capital Markets Services Specialist](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Operations-Specialist_AIOC-S01660005-1) | Accenture | Bengaluru |
 | 2026-11-26 | [Valuation Controller-Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811553) | JPMorgan Chase | Bengaluru, Karnataka, India |
 | 2026-11-26 | [Analyst, Restructuring India](https://www.linkedin.com/jobs/view/analyst-restructuring-india-at-kroll-4459572680) | Kroll | New Delhi, Delhi, India |
-| 2026-11-25 | [Specialist - M&A and Strategic Finance](https://www.linkedin.com/jobs/view/specialist-m-a-and-strategic-finance-at-darwinbox-4486889409) | Darwinbox | Hyderabad, Telangana, India |
 | 2026-11-24 | [UK-M&A- Annual Report & Accounts-Experienced Associate](https://www.linkedin.com/jobs/view/uk-m-a-annual-report-accounts-experienced-associate-at-pwc-acceleration-center-india-4492697669) | PwC Acceleration Center India | Kolkata, West Bengal, India |
 | — | [Industrial Trainee - SaT - National - SaT - TCF - Valuation - Mumbai](https://careers.ey.com/ey/job/Mumbai-Industrial-Trainee-SaT-National-SaT-TCF-Valuation-Mumbai-MH-400028/1420901233/) | EY | Mumbai |
 | 2026-11-23 | [Investment Banking Associate](https://www.linkedin.com/jobs/view/investment-banking-associate-at-indium-capital-advisors-4493729037) | Indium Capital Advisors | Bengaluru, Karnataka, India |
@@ -2155,10 +2149,12 @@ Everything matched so far, newest first within each CV: [Finance (464)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>159 roles taken off the list because the firm closed the posting</summary>
+<summary>161 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 1 Jan, 16:48 | Specialist - M&A and Strategic Finance | Darwinbox |
+| Fri 1 Jan, 16:45 | Consultant Expert - Credit Risk Modelling Data | Societe Generale Global Solution Centre |
 | Fri 1 Jan, 15:44 | Associate - Fixed Income Product controller | Jefferies |
 | Fri 1 Jan, 15:44 | Internal - Chartered Accountant | SSD Agencies |
 | Fri 1 Jan, 15:43 | 1. Finance & Accounts Executive/ 2. Capital Markets Executive | Oswal Computers & Consultants Pvt. Ltd |

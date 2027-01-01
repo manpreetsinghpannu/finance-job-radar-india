@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T15:48:23.423Z",
+ "generated_at": "2027-01-01T16:51:40.586Z",
  "order": [
   "finance",
   "credit",
@@ -1883,11 +1883,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/specialist-m-a-and-strategic-finance-at-darwinbox-4486889409": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 1
-  },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-emerson-4494678412": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3097,11 +3092,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 16
-  },
-  "https://www.linkedin.com/jobs/view/consultant-expert-credit-risk-modelling-data-at-societe-generale-global-solution-centre-4497407941": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/startup-investment-analyst-at-jindagi-live-angel-fund-4499833817": {
    "id": "equity",
