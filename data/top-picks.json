@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T19:47:36.621Z",
+ "generated_at": "2027-01-01T20:49:24.494Z",
  "order": [
   "finance",
   "credit",
@@ -1633,11 +1633,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 1
   },
-  "https://www.linkedin.com/jobs/view/associate-accounting-financial-reporting-team-at-houlihan-lokey-4383320762": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 2
-  },
   "https://www.linkedin.com/jobs/view/fund-accountant-at-kaufman-rossin-4493646181": {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
@@ -2423,11 +2418,6 @@
    "cv": "Finance (FP&A) CV",
    "score": -2
   },
-  "https://www.linkedin.com/jobs/view/consultant-business-valuation-at-grant-thornton-bharat-llp-4495169316": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/valuation-analyst-at-g-mohandas-and-associates-4497295770": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -2532,11 +2522,6 @@
    "id": "real_estate",
    "cv": "Real Estate CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/quantitative-researcher-at-groww-4496913931": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/analyst-credit-analyst-small-medium-enterprises-at-dbs-bank-4497800074": {
    "id": "credit",
