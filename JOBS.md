@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 1 Jan, 21:15** (UK time) · **1081 open roles** at 539 firms · the radar checks every board about once an hour.
+Updated **Fri 1 Jan, 21:50** (UK time) · **1080 open roles** at 538 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 1 Jan, 21:01** · hourly scan · checked 101 boards · **0 new roles**
+**Fri 1 Jan, 21:41** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 1 Jan, 19:40** (1: Other 1); open it in the scan log below.
 
@@ -18,7 +18,7 @@ Nothing new this time. The last scan that found something was **Fri 1 Jan, 19:40
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (211 matching)
+**Finance (FP&A) CV** (210 matching)
 
 1. [Financial Analyst – Oracle ERP & FP&A](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-oracle-erp-fp-a-at-flexing-it%C2%AE-4507592179) · Flexing It® · Bengaluru, Karnataka, India · posted 2026-12-31
 2. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 1 January
 
-<sub>Nothing new at: 21:01</sub>
+<sub>Nothing new at: 21:41, 21:01</sub>
 
 <details>
 <summary><b>19:40</b> · hourly scan · <b>1 new</b> → Other 1</summary>
@@ -985,13 +985,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 25 December
 
-<sub>Nothing new at: 23:39, 22:59, 21:38</sub>
+<sub>Nothing new at: 23:39, 22:59</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (458)](#finance-fpa-cv-458) · [Credit (239)](#credit-cv-239) · [Equity (83)](#equity-cv-83) · [Investment (138)](#investment-ib--pe-cv-138) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
+Everything matched so far, newest first within each CV: [Finance (457)](#finance-fpa-cv-457) · [Credit (239)](#credit-cv-239) · [Equity (83)](#equity-cv-83) · [Investment (138)](#investment-ib--pe-cv-138) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
 
-### Finance (FP&A) CV: 458
+### Finance (FP&A) CV: 457
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1085,7 +1085,6 @@ Everything matched so far, newest first within each CV: [Finance (458)](#finance
 | 2026-12-22 | [Treasury Solutions Specialist [T500-31697]](https://www.linkedin.com/jobs/view/treasury-solutions-specialist-t500-31697-at-adm-4505168548) | ADM | Bengaluru, Karnataka, India |
 | 2026-12-21 | [FP&A - Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-sun-pharma-4503108811) | SUN PHARMA | Mumbai Metropolitan Region |
 | 2026-12-21 | [Finance Analyst CE&B](https://www.linkedin.com/jobs/view/finance-analyst-ce-b-at-johnson-johnson-innovative-medicine-4504578848) | Johnson & Johnson Innovative Medicine | Bengaluru, Karnataka, India |
-| 2026-12-21 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-rrayze-business-solutions-4504593483) | Rrayze Business Solutions | Gurugram, Haryana, India |
 | 2026-12-21 | [Financial Planning and Analysis Executive](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-executive-at-jobaaj-com-4504010850) | Jobaaj.com | Hyderabad, Telangana, India |
 | 2026-12-21 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-cushman-wakefield-4504035633) | Cushman & Wakefield | Gurugram, Haryana, India |
 | 2026-12-21 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-johnson-matthey-4483451025) | Johnson Matthey | Bawal, Haryana, India |
@@ -1362,6 +1361,7 @@ Everything matched so far, newest first within each CV: [Finance (458)](#finance
 | 2026-11-23 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-hitachi-energy-4493677554) | Hitachi Energy | Savli, Gujarat, India |
 | 2026-11-23 | [Commercial Analyst India, Global Travel Retail](https://www.linkedin.com/jobs/view/commercial-analyst-india-global-travel-retail-at-bacardi-4493664165) | Bacardi | Gurgaon, Haryana, India |
 | 2026-11-23 | [Corporate Treasury Strats, Associate, Quantitative Strategists](https://morganstanley.eightfold.ai/careers?pid=549800817698&domain=morganstanley.com) | Morgan Stanley | Mumbai, Maharashtra, India |
+| 2026-11-23 | [Associate- Accounting & Financial Reporting Team](https://www.linkedin.com/jobs/view/associate-accounting-financial-reporting-team-at-houlihan-lokey-4383320762) | Houlihan Lokey | Gurugram, Haryana, India |
 | 2026-11-23 | [Accountant , Ahmedabad GUJ](https://www.linkedin.com/jobs/view/accountant-ahmedabad-guj-at-trelleborg-sealing-solutions-4429681745) | Trelleborg Sealing Solutions | Greater Ahmedabad Area |
 | 2026-11-22 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-4493154504) | shree insurance consultant | Jalgaon, Maharashtra, India |
 | 2026-11-22 | [Program Finance Analyst](https://www.linkedin.com/jobs/view/program-finance-analyst-at-opmobility-4466695792) | OPmobility | Mulshi, Maharashtra, India |
@@ -2061,7 +2061,7 @@ Everything matched so far, newest first within each CV: [Finance (458)](#finance
 | 2026-11-09 | [Operations Team Member_Capital Market Operation-Fund Accounting_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/274517) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | — | [Associate, Fund Accounting (Public Credit)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Senior-Associate--Fund-Accounting--Public-Credit-_R8303) | Ares Management | Mumbai, India |
 
-### Other (fits no CV closely, may still be worth a look): 44
+### Other (fits no CV closely, may still be worth a look): 45
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2089,6 +2089,7 @@ Everything matched so far, newest first within each CV: [Finance (458)](#finance
 | 2026-12-06 | [Quantitative Analyst](https://www.linkedin.com/jobs/view/quantitative-analyst-at-godrej-asset-management-4496402728) | Godrej Asset Management | Mumbai, Maharashtra, India |
 | 2026-12-03 | [Quantitative Analyst](https://www.tower-research.com/open-positions/?gh_jid=8441554) | Tower Research Capital | Gift City |
 | 2026-12-02 | [Risk & Quantitative Strats, Public Markets , Associate](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Mumbai-India/Risk---Quantitative-Strats--Public-Markets---Associate_R267275) | BlackRock | Mumbai, India |
+| 2026-12-02 | [Quantitative Researcher](https://www.linkedin.com/jobs/view/quantitative-researcher-at-groww-4496913931) | Groww | Bengaluru, Karnataka, India |
 | 2026-12-02 | [Quantitative Researcher - Early Career (INDIA)](https://www.linkedin.com/jobs/view/quantitative-researcher-early-career-india-at-trexquant-investment-lp-4317149828) | Trexquant Investment LP | Gurugram, Haryana, India |
 | 2026-12-01 | [Fixed Income Division - Associate/Senior Associate, Rates Trading Assistant (Mumbai)](https://morganstanley.eightfold.ai/careers?pid=549801634533&domain=morganstanley.com) | Morgan Stanley | Mumbai, Maharashtra, India |
 | 2026-11-28 | [Monitoring and Evaluation Officer, South Asia Hub – Health Systems (Learning and Impact)](https://www.linkedin.com/jobs/view/monitoring-and-evaluation-officer-south-asia-hub-%E2%80%93-health-systems-learning-and-impact-at-path-4483333221) | PATH | Greater Delhi Area |
@@ -2113,10 +2114,11 @@ Everything matched so far, newest first within each CV: [Finance (458)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>166 roles taken off the list because the firm closed the posting</summary>
+<summary>165 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 1 Jan, 21:43 | Financial Analyst | Rrayze Business Solutions |
 | Fri 1 Jan, 21:02 | International Finance & Treasury | EMotorad |
 | Fri 1 Jan, 21:02 | Treasury Operations Specialist | Adani Global Capability Centre |
 | Fri 1 Jan, 21:01 | Consultant - Business Valuation | Grant Thornton Bharat LLP |
@@ -2281,7 +2283,5 @@ Everything matched so far, newest first within each CV: [Finance (458)](#finance
 | Sat 26 Dec, 02:41 | Credit Analyst | Ayvens |
 | Sat 26 Dec, 02:41 | AM- Financial Planning & Analysis | Tata Communications |
 | Sat 26 Dec, 00:45 | Analyst - Treasury | McKinsey & Company |
-| Fri 25 Dec, 21:41 | Consultant, M&A Value Creation | ERM |
-| Fri 25 Dec, 21:40 | Credit Risk Analyst | Fiserv |
 
 </details>
