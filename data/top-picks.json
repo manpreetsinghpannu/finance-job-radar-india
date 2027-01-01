@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T07:54:02.900Z",
+ "generated_at": "2027-01-01T08:47:53.573Z",
  "order": [
   "finance",
   "credit",
@@ -847,11 +847,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/capital-markets-operations-analyst-at-accenture-in-india-4490736892": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/financial-planning-analysis-representa-at-accenture-in-india-4490736944": {
    "id": "finance",
