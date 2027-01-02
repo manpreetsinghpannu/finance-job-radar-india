@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 2 Jan, 02:34** (UK time) · **1073 open roles** at 536 firms · the radar checks every board about once an hour.
+Updated **Sat 2 Jan, 02:53** (UK time) · **1073 open roles** at 535 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 2 Jan, 02:20** · hourly scan · checked 101 boards · **0 new roles**
+**Sat 2 Jan, 02:44** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 1 Jan, 19:40** (1: Other 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 2 January
 
-<sub>Nothing new at: 02:20, 01:41, 00:40</sub>
+<sub>Nothing new at: 02:44, 02:03, 00:40</sub>
 
 ### Friday 1 January
 
@@ -985,13 +985,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 04:39, 03:39, 02:59, 02:38</sub>
+<sub>Nothing new at: 04:39, 03:39, 02:59</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (456)](#finance-fpa-cv-456) · [Credit (238)](#credit-cv-238) · [Equity (83)](#equity-cv-83) · [Investment (135)](#investment-ib--pe-cv-135) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (455)](#finance-fpa-cv-455) · [Credit (237)](#credit-cv-237) · [Equity (83)](#equity-cv-83) · [Investment (136)](#investment-ib--pe-cv-136) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
-### Finance (FP&A) CV: 456
+### Finance (FP&A) CV: 455
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1217,7 +1217,6 @@ Everything matched so far, newest first within each CV: [Finance (456)](#finance
 | 2026-12-09 | [QUANTUM TREASURY TECHNO-FUNCTIONAL CONSULTANT](https://www.linkedin.com/jobs/view/quantum-treasury-techno-functional-consultant-at-jsm-consulting-inc-4500234436) | JSM Consulting Inc. | Hyderabad, Telangana, India |
 | 2026-12-09 | [Specialist, Accountant Representative II](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/84692) | BNY | Pune, MH, India · Hybrid |
 | 2026-12-08 | [P&I Finance Analyst](https://jobs.bt.com/job/P-I-Finance-Analyst/64412-en_GB) | BT Group | Gurugram IQ, Gurugram, India, |
-| 2026-12-08 | [Financial Planning Associate Analyst](https://www.linkedin.com/jobs/view/financial-planning-associate-analyst-at-the-cigna-group-4499835900) | The Cigna Group | Greater Hyderabad Area |
 | 2026-12-08 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-electronic-arts-ea-4497455702) | Electronic Arts | Hyderabad, Telangana, India |
 | 2026-12-08 | [Financial Planning & Analysis Professional](https://www.linkedin.com/jobs/view/financial-planning-analysis-professional-at-umicore-4497421908) | Umicore | Pune Division, Maharashtra, India |
 | 2026-12-08 | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-The-Square-4th-Floor-Andheri-East-Mumbai/Specialist---F-A---FP-A-4B_JR10039933) | Genpact | 1401-GIPL: The Square, 4th Floor, Andheri East, Mu |
@@ -1341,7 +1340,6 @@ Everything matched so far, newest first within each CV: [Finance (456)](#finance
 | 2026-11-25 | [Team Member-Treasury](https://www.linkedin.com/jobs/view/team-member-treasury-at-adani-enterprises-limited-4434465587) | Adani Enterprises Limited | Ahmedabad, Gujarat, India |
 | 2026-11-25 | [Treasury Operations](https://mlp.eightfold.ai/careers/job/755959996243) | Millennium | Bangalore, Karnataka, India |
 | 2026-11-24 | [Financial Analyst, GFS Services FP&A](https://www.linkedin.com/jobs/view/financial-analyst-gfs-services-fp-a-at-amazon-4493961033) | Amazon | Hyderabad, Telangana, India |
-| 2026-11-24 | [Analyst, Financial Planning & Analysis](https://www.linkedin.com/jobs/view/analyst-financial-planning-analysis-at-cactus-communications-4485778270) | Cactus Communications | Mumbai, Maharashtra, India |
 | 2026-11-24 | [Financial Consultant - Financial Planning and Analysis,](https://www.linkedin.com/jobs/view/financial-consultant-financial-planning-and-analysis-at-optum-4493039970) | Optum | Gurgaon, Haryana, India |
 | 2026-11-24 | [Experienced Financial Analyst, IP Valuation & Advisory Services](https://www.linkedin.com/jobs/view/experienced-financial-analyst-ip-valuation-advisory-services-at-houlihan-lokey-4414668392) | Houlihan Lokey | Mumbai Metropolitan Region |
 | 2026-11-24 | [Analyst - Financial reporting](https://www.linkedin.com/jobs/view/analyst-financial-reporting-at-bnp-paribas-4486189789) | BNP Paribas | Mumbai, Maharashtra, India |
@@ -1452,7 +1450,7 @@ Everything matched so far, newest first within each CV: [Finance (456)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 238
+### Credit CV: 237
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1564,7 +1562,6 @@ Everything matched so far, newest first within each CV: [Finance (456)](#finance
 | 2026-12-09 | [Credit Process Assistant](https://www.linkedin.com/jobs/view/credit-process-assistant-at-fastrupees-4497938855) | FastRupees | Ahmedabad, Gujarat, India |
 | 2026-12-09 | [Associate, Specialist, Credit Analyst, Institutional Banking Group](https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Pune-DBIL/Associate--Specialist--Credit-Analyst--Institutional-Banking-Group_WD91603) | DBS Bank | Pune-DBIL |
 | 2026-12-09 | [Counterparty Risk Officer](https://www.linkedin.com/jobs/view/counterparty-risk-officer-at-bnp-paribas-4500406867) | BNP Paribas | Bengaluru, Karnataka, India |
-| 2026-12-08 | [Counterparty Market Risk - Risk Analyst](https://www.linkedin.com/jobs/view/counterparty-market-risk-risk-analyst-at-ubs-4498669801) | UBS | Pune Division, Maharashtra, India |
 | 2026-12-08 | [Credit Monitoring Executive_Comm. Bank HO & Support-Credit Monitoring Group_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279174) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | 2026-12-08 | [External Reporting Controllers - Market Risk Associate](https://www.linkedin.com/jobs/view/external-reporting-controllers-market-risk-associate-at-jpmorganchase-4490184702) | JPMorganChase | Bengaluru, Karnataka, India |
 | 2026-12-08 | [Credit & Collections Analyst 2-Fin](https://www.linkedin.com/jobs/view/credit-collections-analyst-2-fin-at-oracle-4497464561) | Oracle | Bengaluru, Karnataka, India |
@@ -2107,13 +2104,13 @@ Everything matched so far, newest first within each CV: [Finance (456)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>171 roles taken off the list because the firm closed the posting</summary>
+<summary>169 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sat 2 Jan, 02:23 | Financial Planning Analyst | Lear Corporation |
-| Sat 2 Jan, 02:23 | Capital Markets Operations Associate | Accenture |
-| Sat 2 Jan, 02:23 | Supervisor - Hedge Fund Accounting | The Citco Group Limited |
+| Sat 2 Jan, 02:45 | Counterparty Market Risk - Risk Analyst | UBS |
+| Sat 2 Jan, 02:45 | Financial Planning Associate Analyst | The Cigna Group |
+| Sat 2 Jan, 02:44 | Analyst, Financial Planning & Analysis | Cactus Communications |
 | Sat 2 Jan, 00:43 | Risk & Quantitative Strats, Public Markets , Associate | BlackRock |
 | Fri 1 Jan, 23:42 | Investment Associate | Climate Fund Managers |
 | Fri 1 Jan, 23:41 | Banking - Corporate Banking, Full Time Analyst, India – APAC, 2027 | Citi |
@@ -2280,7 +2277,5 @@ Everything matched so far, newest first within each CV: [Finance (456)](#finance
 | Sat 26 Dec, 05:44 | Treasury Analyst | Aptean India |
 | Sat 26 Dec, 03:43 | Junior Financial Analyst | Asia Pacific Inc. |
 | Sat 26 Dec, 03:03 | Credit Officer - MUMBAI | Citi |
-| Sat 26 Dec, 02:41 | Credit Analyst | Ayvens |
-| Sat 26 Dec, 02:41 | AM- Financial Planning & Analysis | Tata Communications |
 
 </details>

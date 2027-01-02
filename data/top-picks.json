@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T02:34:08.477Z",
+ "generated_at": "2027-01-02T02:53:35.573Z",
  "order": [
   "finance",
   "credit",
@@ -1748,11 +1748,6 @@
    "cv": "Credit CV",
    "score": -1
   },
-  "https://www.linkedin.com/jobs/view/analyst-financial-planning-analysis-at-cactus-communications-4485778270": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
-  },
   "https://www.linkedin.com/jobs/view/risk-analyst-2-at-jupiter-4480628073": {
    "id": "credit",
    "cv": "Credit CV",
@@ -3017,16 +3012,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/financial-planning-associate-analyst-at-the-cigna-group-4499835900": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/counterparty-market-risk-risk-analyst-at-ubs-4498669801": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 16
   },
   "https://www.linkedin.com/jobs/view/startup-investment-analyst-at-jindagi-live-angel-fund-4499833817": {
    "id": "equity",
