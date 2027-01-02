@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T09:53:09.660Z",
+ "generated_at": "2027-01-02T10:48:41.534Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 195,
+   "matching": 194,
    "picks": [
     {
      "title": "Financial Analyst – Oracle ERP & FP&A",
@@ -155,7 +155,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 20,
+   "matching": 19,
    "picks": [
     {
      "title": "Financial Analyst, IP Valuation & Advisory Services",
@@ -2523,19 +2523,9 @@
    "cv": "Real Estate CV",
    "score": 5
   },
-  "https://www.linkedin.com/jobs/view/associate-fp-a-analyst-at-boeing-4495452658": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/controllership-financial-analyst-at-hp-4498110412": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/credit-analyst-sme-me-at-standard-chartered-india-4497101974": {
-   "id": "credit",
-   "cv": "Credit CV",
    "score": 14
   },
   "https://www.linkedin.com/jobs/view/fund-accounting-operations-at-greenland-investment-management-4498130280": {
@@ -5561,11 +5551,6 @@
   "https://www.linkedin.com/jobs/view/wealth-credit-reit-invit-distribution-at-ionic-wealth-4505787202": {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/associate-investment-advisory-financial-planning-at-precision-wealth-4505792306": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
    "score": 15
   },
   "https://www.linkedin.com/jobs/view/investment-associate-at-somaiya-vidyavihar-4505789890": {
