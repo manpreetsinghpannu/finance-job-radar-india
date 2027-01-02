@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 2 Jan, 15:48** (UK time) · **1059 open roles** at 529 firms · the radar checks every board about once an hour.
+Updated **Sat 2 Jan, 16:07** (UK time) · **1063 open roles** at 529 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 2 Jan, 15:41** · hourly scan · checked 101 boards · **0 new roles**
+**Sat 2 Jan, 15:59** · hourly scan · checked 101 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Sat 2 Jan, 14:40** (1: Finance 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2027-01-02 | [Junior Finance Analyst](https://www.linkedin.com/jobs/view/junior-finance-analyst-at-franklin-templeton-4501381468) | Franklin Templeton | Greater Hyderabad Area |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (196 matching)
+**Finance (FP&A) CV** (197 matching)
 
 1. [Financial Analyst – Oracle ERP & FP&A](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-oracle-erp-fp-a-at-flexing-it%C2%AE-4507592179) · Flexing It® · Bengaluru, Karnataka, India · posted 2026-12-31
 2. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
@@ -60,6 +64,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Saturday 2 January
 
 <sub>Nothing new at: 15:41</sub>
+
+<details>
+<summary><b>15:59</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2027-01-02 | [Junior Finance Analyst](https://www.linkedin.com/jobs/view/junior-finance-analyst-at-franklin-templeton-4501381468) | Franklin Templeton | Greater Hyderabad Area |
+
+</details>
 
 <details>
 <summary><b>14:40</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -961,13 +976,14 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (452)](#finance-fpa-cv-452) · [Credit (233)](#credit-cv-233) · [Equity (82)](#equity-cv-82) · [Investment (132)](#investment-ib--pe-cv-132) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (454)](#finance-fpa-cv-454) · [Credit (234)](#credit-cv-234) · [Equity (82)](#equity-cv-82) · [Investment (133)](#investment-ib--pe-cv-133) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
-### Finance (FP&A) CV: 452
+### Finance (FP&A) CV: 454
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
 | 2027-01-02 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-paninian-aerospace-4506032248) | Paninian Aerospace | Telangana, India |
+| 2027-01-02 | [Junior Finance Analyst](https://www.linkedin.com/jobs/view/junior-finance-analyst-at-franklin-templeton-4501381468) | Franklin Templeton | Greater Hyderabad Area |
 | 2027-01-02 | [FP&A Head - Metallic Minerals Mining](https://www.linkedin.com/jobs/view/fp-a-head-metallic-minerals-mining-at-adani-natural-resources-4507980114) | Adani Natural Resources | Ahmedabad, Gujarat, India |
 | 2027-01-02 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-transedge-advisory-llp-4506047177) | TransEdge Advisory LLP | Pune, Maharashtra, India |
 | 2027-01-01 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-vora-corporate-finance-4505799520) | Vora Corporate Finance | Ahmedabad, Gujarat, India |

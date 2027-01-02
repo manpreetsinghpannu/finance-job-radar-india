@@ -2414,5 +2414,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-talentxo-4507970678 | TalentXO | Credit Analyst | Pune Division, Maharashtra, India | posted: 2027-01-02 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/fp-a-head-metallic-minerals-mining-at-adani-natural-resources-4507980114 | Adani Natural Resources | FP&A Head - Metallic Minerals Mining | Ahmedabad, Gujarat, India | posted: 2027-01-02 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-associate-at-transedge-advisory-llp-4506047177 | TransEdge Advisory LLP | Finance Associate | Pune, Maharashtra, India | posted: 2027-01-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-finance-analyst-at-franklin-templeton-4501381468 | Franklin Templeton | Junior Finance Analyst | Greater Hyderabad Area | posted: 2027-01-02 | note: via LinkedIn
 
 ## Processed
