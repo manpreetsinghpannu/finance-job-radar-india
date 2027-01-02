@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 2 Jan, 09:23** (UK time) · **1072 open roles** at 536 firms · the radar checks every board about once an hour.
+Updated **Sat 2 Jan, 09:53** (UK time) · **1070 open roles** at 534 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 2 Jan, 09:13** · hourly scan · checked 101 boards · **0 new roles**
+**Sat 2 Jan, 09:40** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 2 Jan, 07:40** (1: Credit 1); open it in the scan log below.
 
@@ -18,7 +18,7 @@ Nothing new this time. The last scan that found something was **Sat 2 Jan, 07:40
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (196 matching)
+**Finance (FP&A) CV** (195 matching)
 
 1. [Financial Analyst – Oracle ERP & FP&A](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-oracle-erp-fp-a-at-flexing-it%C2%AE-4507592179) · Flexing It® · Bengaluru, Karnataka, India · posted 2026-12-31
 2. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 2 January
 
-<sub>Nothing new at: 09:13, 08:39</sub>
+<sub>Nothing new at: 09:40, 09:13, 08:39</sub>
 
 <details>
 <summary><b>07:40</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -987,9 +987,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (456)](#finance-fpa-cv-456) · [Credit (237)](#credit-cv-237) · [Equity (83)](#equity-cv-83) · [Investment (134)](#investment-ib--pe-cv-134) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (455)](#finance-fpa-cv-455) · [Credit (237)](#credit-cv-237) · [Equity (83)](#equity-cv-83) · [Investment (134)](#investment-ib--pe-cv-134) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
-### Finance (FP&A) CV: 456
+### Finance (FP&A) CV: 455
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1112,7 +1112,6 @@ Everything matched so far, newest first within each CV: [Finance (456)](#finance
 | 2026-12-18 | [Intermediate Professional, Financial Planning and Analysis](https://www.linkedin.com/jobs/view/intermediate-professional-financial-planning-and-analysis-at-wsp-in-india-4502509556) | WSP in India | Mumbai, Maharashtra, India |
 | 2026-12-18 | [Finance Executive - Group Treasury](https://www.linkedin.com/jobs/view/finance-executive-group-treasury-at-equiniti-4503988330) | Equiniti | Chennai, Tamil Nadu, India |
 | 2026-12-18 | [Financial Controller - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210703311) | JPMorgan Chase | Mumbai, Maharashtra, India |
-| 2026-12-18 | [US Appfolio Accountant - Night Shift](https://www.linkedin.com/jobs/view/us-appfolio-accountant-night-shift-at-rhc-india-4503961679) | RHC India | Ahmedabad, Gujarat, India |
 | 2026-12-18 | [Treasury Specialist](https://www.linkedin.com/jobs/view/treasury-specialist-at-dow-4502572340) | Dow | Navi Mumbai, Maharashtra, India |
 | 2026-12-18 | [Group Treasury – Capital Forecasting Specialist](https://www.linkedin.com/jobs/view/group-treasury-%E2%80%93-capital-forecasting-specialist-at-ubs-4502918651) | UBS | Pune Division, Maharashtra, India |
 | 2026-12-17 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-johnson-matthey-4502018251) | Johnson Matthey | Bawal, Haryana, India |
@@ -2052,7 +2051,7 @@ Everything matched so far, newest first within each CV: [Finance (456)](#finance
 | 2026-11-09 | [Operations Team Member_Capital Market Operation-Fund Accounting_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/274517) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | — | [Associate, Fund Accounting (Public Credit)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Senior-Associate--Fund-Accounting--Public-Credit-_R8303) | Ares Management | Mumbai, India |
 
-### Other (fits no CV closely, may still be worth a look): 44
+### Other (fits no CV closely, may still be worth a look): 43
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2083,7 +2082,6 @@ Everything matched so far, newest first within each CV: [Finance (456)](#finance
 | 2026-12-02 | [Quantitative Researcher - Early Career (INDIA)](https://www.linkedin.com/jobs/view/quantitative-researcher-early-career-india-at-trexquant-investment-lp-4317149828) | Trexquant Investment LP | Gurugram, Haryana, India |
 | 2026-12-01 | [Fixed Income Division - Associate/Senior Associate, Rates Trading Assistant (Mumbai)](https://morganstanley.eightfold.ai/careers?pid=549801634533&domain=morganstanley.com) | Morgan Stanley | Mumbai, Maharashtra, India |
 | 2026-11-28 | [Monitoring and Evaluation Officer, South Asia Hub – Health Systems (Learning and Impact)](https://www.linkedin.com/jobs/view/monitoring-and-evaluation-officer-south-asia-hub-%E2%80%93-health-systems-learning-and-impact-at-path-4483333221) | PATH | Greater Delhi Area |
-| 2026-11-28 | [Cost and Management Accountants (CMA)- Articleship- 15 months 1](https://www.linkedin.com/jobs/view/cost-and-management-accountants-cma-articleship-15-months-1-at-holcim-4463351288) | Holcim | Navi Mumbai, Maharashtra, India |
 | 2026-11-27 | [Research Monitoring and Evaluation Officer](https://www.linkedin.com/jobs/view/research-monitoring-and-evaluation-officer-at-vowels-of-the-people-association-4495832437) | Vowels of the People Association | Pune Division, Maharashtra, India |
 | 2026-11-26 | [TCIO Product Controller Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811561) | JPMorgan Chase | Mumbai, Maharashtra, India |
 | 2026-11-26 | [Analyst - Quant Analytics - Analytics Centre of Excellence](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811901) | JPMorgan Chase | Mumbai, Maharashtra, India |
@@ -2104,10 +2102,12 @@ Everything matched so far, newest first within each CV: [Finance (456)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>166 roles taken off the list because the firm closed the posting</summary>
+<summary>168 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 2 Jan, 09:52 | Cost and Management Accountants (CMA)- Articleship- 15 months 1 | Holcim |
+| Sat 2 Jan, 09:47 | US Appfolio Accountant - Night Shift | RHC India |
 | Sat 2 Jan, 05:54 | Risk Analytics Consultant - Product & Valuation Control Analyst | Wells Fargo |
 | Sat 2 Jan, 05:44 | Corporate Credit Analysis - Greater China Coverage - Officer | Citi |
 | Sat 2 Jan, 05:43 | Valuation Analyst | Wipfli India |
