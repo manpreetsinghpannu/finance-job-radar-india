@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T02:10:14.433Z",
+ "generated_at": "2027-01-02T02:34:08.477Z",
  "order": [
   "finance",
   "credit",
@@ -1187,11 +1187,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 6
-  },
-  "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Navi-Mumbai/Capital-Markets-Operations-Associate_AIOC-S01675293-1": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 3
   },
   "https://www.linkedin.com/jobs/view/financial-planning-analysis-analyst-at-ralph-lauren-4491358883": {
    "id": "finance",
@@ -2388,11 +2383,6 @@
    "cv": "Credit CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-lear-corporation-4497287422": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://careers.ey.com/ey/job/Kochi-Management-Accountant-Supervising-Associate-KL-682313/1462403033/": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2452,11 +2442,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/supervisor-hedge-fund-accounting-at-the-citco-group-limited-4495196258": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/operations-analyst-treasury-operations-at-the-citco-group-limited-4495193338": {
    "id": "finance",

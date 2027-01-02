@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 2 Jan, 02:10** (UK time) · **1076 open roles** at 537 firms · the radar checks every board about once an hour.
+Updated **Sat 2 Jan, 02:34** (UK time) · **1073 open roles** at 536 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 2 Jan, 02:03** · hourly scan · checked 101 boards · **0 new roles**
+**Sat 2 Jan, 02:20** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 1 Jan, 19:40** (1: Other 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 2 January
 
-<sub>Nothing new at: 02:03, 00:40</sub>
+<sub>Nothing new at: 02:20, 01:41, 00:40</sub>
 
 ### Friday 1 January
 
@@ -989,9 +989,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (457)](#finance-fpa-cv-457) · [Credit (238)](#credit-cv-238) · [Equity (83)](#equity-cv-83) · [Investment (136)](#investment-ib--pe-cv-136) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (456)](#finance-fpa-cv-456) · [Credit (238)](#credit-cv-238) · [Equity (83)](#equity-cv-83) · [Investment (135)](#investment-ib--pe-cv-135) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
-### Finance (FP&A) CV: 457
+### Finance (FP&A) CV: 456
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1277,7 +1277,6 @@ Everything matched so far, newest first within each CV: [Finance (457)](#finance
 | 2026-12-03 | [AH Taxation,Treasury, & AR](https://www.linkedin.com/jobs/view/ah-taxation-treasury-ar-at-aditya-birla-group-4498134837) | Aditya Birla Group | Andhra Pradesh, India |
 | 2026-12-03 | [Commercial and Financial Planning & Analysis Specialist](https://www.linkedin.com/jobs/view/commercial-and-financial-planning-analysis-specialist-at-toll-group-4495706143) | Toll Group | Chennai, Tamil Nadu, India |
 | 2026-12-02 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-syneos-health-4497251677) | Syneos Health | Gurgaon, Haryana, India |
-| 2026-12-02 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-lear-corporation-4497287422) | Lear Corporation | Pune/Pimpri-Chinchwad Area |
 | 2026-12-02 | [R2R Finance Analyst](https://jobs.bt.com/job/R2R-Finance-Analyst/64414-en_GB) | BT Group | Gurugram IQ, Gurugram, India, |
 | 2026-12-02 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-cengage-4489008500) | Cengage | Noida, Uttar Pradesh, India |
 | — | [Management Accountant - Supervising Associate](https://careers.ey.com/ey/job/Kochi-Management-Accountant-Supervising-Associate-KL-682313/1462403033/) | EY | Kochi |
@@ -1784,7 +1783,7 @@ Everything matched so far, newest first within each CV: [Finance (457)](#finance
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-millennium-4443131347) | Millennium | Bengaluru, Karnataka, India |
 | 2026-11-07 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-4487618675) | Simpledha | Chennai, Tamil Nadu, India |
 
-### Investment (IB / PE) CV: 136
+### Investment (IB / PE) CV: 135
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1899,7 +1898,6 @@ Everything matched so far, newest first within each CV: [Finance (457)](#finance
 | 2026-11-18 | [Capital Markets Operations Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Navi-Mumbai/Capital-Markets-Operations-Analyst_AIOC-S01675294-1) | Accenture | Navi Mumbai |
 | 2026-11-18 | [Capital Markets Operations Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Operations-Analyst_AIOC-S01675111-1) | Accenture | Bengaluru |
 | 2026-11-18 | [Capital Markets Operations Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Operations-Analyst_AIOC-S01675114-1) | Accenture | Bengaluru |
-| 2026-11-18 | [Capital Markets Operations Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Navi-Mumbai/Capital-Markets-Operations-Associate_AIOC-S01675293-1) | Accenture | Navi Mumbai |
 | 2026-11-18 | [Capital Markets Operations Specialist](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Operations-Specialist_AIOC-S01675113-1) | Accenture | Bengaluru |
 | — | [Associate - SaT - CHS - SaT - TCF - M&A Advisory - New Delhi](https://careers.ey.com/ey/job/New-Delhi-Associate-SaT-CHS-SaT-TCF-M&A-Advisory-New-Delhi-Nati-110037/1439233033/) | EY | New Delhi |
 | 2026-11-16 | [Consultant : M&A Tech](https://www.linkedin.com/jobs/view/consultant-m-a-tech-at-kpmg-india-4405315691) | KPMG India | Gurgaon, Haryana, India |
@@ -2005,7 +2003,7 @@ Everything matched so far, newest first within each CV: [Finance (457)](#finance
 | — | [AM-Asset Management](https://careers.nomura.com/Nomura/job/Gurugram-AM-Asset-Management/1437613200/) | Nomura | Gurugram |
 | — | [Analyst/Associate, Real Estate Debt](https://careers.gic.com.sg/job/London-AnalystAssociate%2C-Real-Estate-Debt/1369516266/) | GIC |  |
 
-### Fund CV (written for India; tweak the header for UK roles): 48
+### Fund CV (written for India; tweak the header for UK roles): 47
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2039,7 +2037,6 @@ Everything matched so far, newest first within each CV: [Finance (457)](#finance
 | 2026-12-03 | [Fund Accounting & Reporting](https://www.linkedin.com/jobs/view/fund-accounting-reporting-at-deutsche-bank-4498142981) | Deutsche Bank | Bengaluru, Karnataka, India |
 | 2026-12-03 | [CA Fresher - Fund Accounting - Bangalore](https://www.linkedin.com/jobs/view/ca-fresher-fund-accounting-bangalore-at-csc-4495473841) | CSC | Bengaluru, Karnataka, India |
 | 2026-12-02 | [Controllers - AWM Public Fund Accounting - Associate - Hyderabad](https://www.linkedin.com/jobs/view/controllers-awm-public-fund-accounting-associate-hyderabad-at-goldman-sachs-4496911364) | Goldman Sachs | Hyderabad, Telangana, India |
-| 2026-12-02 | [Supervisor - Hedge Fund Accounting](https://www.linkedin.com/jobs/view/supervisor-hedge-fund-accounting-at-the-citco-group-limited-4495196258) | The Citco Group Limited | Maharashtra, India |
 | 2026-11-30 | [Implementation Associate, Portfolio Monitoring & Valuations](https://www.linkedin.com/jobs/view/implementation-associate-portfolio-monitoring-valuations-at-73-strings-4491171298) | 73 Strings | Hyderabad, Telangana, India |
 | 2026-11-26 | [Fund Accounting & Reporting, AS](https://www.linkedin.com/jobs/view/fund-accounting-reporting-as-at-deutsche-bank-4495545199) | Deutsche Bank | Bengaluru, Karnataka, India |
 | 2026-11-24 | [Fund Accounting, Associate (BLR)](https://www.linkedin.com/jobs/view/fund-accounting-associate-blr-at-alchelyst-4494366694) | Alchelyst | Bengaluru, Karnataka, India |
@@ -2110,10 +2107,13 @@ Everything matched so far, newest first within each CV: [Finance (457)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>168 roles taken off the list because the firm closed the posting</summary>
+<summary>171 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 2 Jan, 02:23 | Financial Planning Analyst | Lear Corporation |
+| Sat 2 Jan, 02:23 | Capital Markets Operations Associate | Accenture |
+| Sat 2 Jan, 02:23 | Supervisor - Hedge Fund Accounting | The Citco Group Limited |
 | Sat 2 Jan, 00:43 | Risk & Quantitative Strats, Public Markets , Associate | BlackRock |
 | Fri 1 Jan, 23:42 | Investment Associate | Climate Fund Managers |
 | Fri 1 Jan, 23:41 | Banking - Corporate Banking, Full Time Analyst, India – APAC, 2027 | Citi |
