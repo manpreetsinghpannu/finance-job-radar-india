@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T12:50:41.397Z",
+ "generated_at": "2027-01-02T13:51:04.464Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 194,
+   "matching": 195,
    "picks": [
     {
      "title": "Financial Analyst – Oracle ERP & FP&A",
@@ -1648,11 +1648,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 3
   },
-  "https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/Noida-Uttar-Pradesh-India/Analyst-Financial-Advisory-Support_R26_3400": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 5
-  },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-cleantech-industry-resources-cir-4399865536": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2368,11 +2363,6 @@
    "cv": "Credit CV",
    "score": 1
   },
-  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-lear-corporation-4497287422": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://careers.ey.com/ey/job/Kochi-Management-Accountant-Supervising-Associate-KL-682313/1462403033/": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2394,11 +2384,6 @@
    "score": 11
   },
   "https://www.linkedin.com/jobs/view/credit-analyst-at-cnh-4497613694": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 11
-  },
-  "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278260": {
    "id": "credit",
    "cv": "Credit CV",
    "score": 11
@@ -2427,11 +2412,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/supervisor-hedge-fund-accounting-at-the-citco-group-limited-4495196258": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 7
   },
   "https://www.linkedin.com/jobs/view/operations-analyst-treasury-operations-at-the-citco-group-limited-4495193338": {
    "id": "finance",
@@ -3337,11 +3317,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/credit-risk-modelling-specialist-4499792842": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/financial-research-analyst-at-masotech-recruitment-rpo-4501324382": {
    "id": "equity",
@@ -5577,6 +5552,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/fp-a-head-metallic-minerals-mining-at-adani-natural-resources-4507980114": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }
