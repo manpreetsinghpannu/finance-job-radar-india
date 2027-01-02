@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 2 Jan, 06:49** (UK time) · **1071 open roles** at 535 firms · the radar checks every board about once an hour.
+Updated **Sat 2 Jan, 07:48** (UK time) · **1072 open roles** at 536 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 2 Jan, 06:40** · hourly scan · checked 101 boards · **1 new role**
+**Sat 2 Jan, 07:40** · hourly scan · checked 101 boards · **1 new role**
 
-### Finance (FP&A) CV: 1
+### Credit CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2027-01-02 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-paninian-aerospace-4506032248) | Paninian Aerospace | Telangana, India |
+| 2027-01-02 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-talentxo-4507970678) | TalentXO | Pune Division, Maharashtra, India |
 
 ## Top picks for each CV
 
@@ -27,7 +27,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Financial Analyst – Oracle ERP & FP&A](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-oracle-erp-fp-a-at-flexing-it%C2%AE-4507592179) · Flexing It® · Bengaluru, Karnataka, India · posted 2026-12-31
 2. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
 
-**Credit CV** (97 matching)
+**Credit CV** (98 matching)
 
 1. [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) · Risk Resources · Hyderabad, Telangana, India · posted 2026-12-22
 2. [Credit Analyst:Corporate Credit_AFL](https://www.linkedin.com/jobs/view/credit-analyst-corporate-credit-afl-at-axis-finance-limited-4505737320) · Axis Finance Limited · Mumbai, Maharashtra, India · posted 2026-12-31
@@ -62,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 2 January
+
+<details>
+<summary><b>07:40</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2027-01-02 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-talentxo-4507970678) | TalentXO | Pune Division, Maharashtra, India |
+
+</details>
 
 <details>
 <summary><b>06:40</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -987,11 +998,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 08:39, 07:39</sub>
+<sub>Nothing new at: 08:39</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (456)](#finance-fpa-cv-456) · [Credit (236)](#credit-cv-236) · [Equity (83)](#equity-cv-83) · [Investment (134)](#investment-ib--pe-cv-134) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (456)](#finance-fpa-cv-456) · [Credit (237)](#credit-cv-237) · [Equity (83)](#equity-cv-83) · [Investment (134)](#investment-ib--pe-cv-134) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
 ### Finance (FP&A) CV: 456
 
@@ -1454,10 +1465,11 @@ Everything matched so far, newest first within each CV: [Finance (456)](#finance
 | 2026-11-07 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-signify-4453697466) | Signify | Gurgaon, Haryana, India |
 | 2026-11-07 | [Treasury Cash Management & Banking Operations Specialist - VOIS](https://www.linkedin.com/jobs/view/treasury-cash-management-banking-operations-specialist-vois-at-vois-4486637860) | VOIS | Ahmedabad, Gujarat, India |
 
-### Credit CV: 236
+### Credit CV: 237
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2027-01-02 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-talentxo-4507970678) | TalentXO | Pune Division, Maharashtra, India |
 | 2026-12-31 | [Credit Analyst:Corporate Credit_AFL](https://www.linkedin.com/jobs/view/credit-analyst-corporate-credit-afl-at-axis-finance-limited-4505737320) | Axis Finance Limited | Mumbai, Maharashtra, India |
 | 2026-12-31 | [Risk Analyst, Relay Product Excellence](https://www.linkedin.com/jobs/view/risk-analyst-relay-product-excellence-at-amazon-4507828439) | Amazon | Bengaluru, Karnataka, India |
 | 2026-12-31 | [Team Member Credit & Collect-T3-II](https://www.linkedin.com/jobs/view/team-member-credit-collect-t3-ii-at-american-express-4506710979) | American Express | Gurugram, Haryana, India |

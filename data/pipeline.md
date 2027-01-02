@@ -2411,5 +2411,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-associate-at-ascend-capital-4506784658 | Ascend Capital | Finance Associate | Jaipur, Rajasthan, India | posted: 2027-01-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantitative-technology-trading-automation-associate-at-neo-wealth-and-asset-management-4506791040 | Neo Wealth and Asset Management | Quantitative Technology & Trading Automation Associate | Mumbai, Maharashtra, India | posted: 2027-01-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-paninian-aerospace-4506032248 | Paninian Aerospace | Financial Analyst | Telangana, India | posted: 2027-01-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-talentxo-4507970678 | TalentXO | Credit Analyst | Pune Division, Maharashtra, India | posted: 2027-01-02 | note: via LinkedIn
 
 ## Processed

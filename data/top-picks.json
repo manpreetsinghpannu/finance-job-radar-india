@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T06:49:28.508Z",
+ "generated_at": "2027-01-02T07:48:33.439Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 97,
+   "matching": 98,
    "picks": [
     {
      "title": "Global Credit Research Role",
@@ -5601,6 +5601,11 @@
   "https://www.linkedin.com/jobs/view/financial-analyst-at-paninian-aerospace-4506032248": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/credit-analyst-at-talentxo-4507970678": {
+   "id": "credit",
+   "cv": "Credit CV",
    "score": 18
   }
  }
