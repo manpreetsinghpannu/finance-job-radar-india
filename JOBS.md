@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 2 Jan, 10:48** (UK time) · **1067 open roles** at 532 firms · the radar checks every board about once an hour.
+Updated **Sat 2 Jan, 11:48** (UK time) · **1067 open roles** at 532 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 2 Jan, 10:41** · hourly scan · checked 101 boards · **0 new roles**
+**Sat 2 Jan, 11:40** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 2 Jan, 07:40** (1: Credit 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 2 January
 
-<sub>Nothing new at: 10:41, 09:40, 09:13, 08:39</sub>
+<sub>Nothing new at: 11:40, 10:41, 09:40, 09:13, 08:39</sub>
 
 <details>
 <summary><b>07:40</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -959,7 +959,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 12:38, 11:44</sub>
+<sub>Nothing new at: 12:38</sub>
 
 ## All open roles by CV
 
@@ -2075,7 +2075,7 @@ Everything matched so far, newest first within each CV: [Finance (453)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>169 roles taken off the list because the firm closed the posting</summary>
+<summary>168 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2247,6 +2247,5 @@ Everything matched so far, newest first within each CV: [Finance (453)](#finance
 | Sat 26 Dec, 14:43 | Investment Banking Analyst | Pesh Group |
 | Sat 26 Dec, 14:41 | Chartered Accountant | U B G & Company |
 | Sat 26 Dec, 13:41 | Annual Reviews - FIG (Credit Analysis) | Evalueserve |
-| Sat 26 Dec, 11:44 | Research Analyst (Broker Price Opinion) | INSTANT BPO |
 
 </details>
