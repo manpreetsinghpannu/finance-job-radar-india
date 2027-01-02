@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Fri 1 Jan, 23:50** (UK time) · **1077 open roles** at 537 firms · the radar checks every board about once an hour.
+Updated **Sat 2 Jan, 00:53** (UK time) · **1076 open roles** at 537 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Fri 1 Jan, 23:40** · hourly scan · checked 101 boards · **0 new roles**
+**Sat 2 Jan, 00:40** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 1 Jan, 19:40** (1: Other 1); open it in the scan log below.
 
@@ -18,22 +18,22 @@ Nothing new this time. The last scan that found something was **Fri 1 Jan, 19:40
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (210 matching)
+**Finance (FP&A) CV** (195 matching)
 
 1. [Financial Analyst – Oracle ERP & FP&A](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-oracle-erp-fp-a-at-flexing-it%C2%AE-4507592179) · Flexing It® · Bengaluru, Karnataka, India · posted 2026-12-31
 2. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
 
-**Credit CV** (102 matching)
+**Credit CV** (97 matching)
 
 1. [Global Credit Research Role](https://www.linkedin.com/jobs/view/global-credit-research-role-at-risk-resources-4505144087) · Risk Resources · Hyderabad, Telangana, India · posted 2026-12-22
 2. [Credit Analyst:Corporate Credit_AFL](https://www.linkedin.com/jobs/view/credit-analyst-corporate-credit-afl-at-axis-finance-limited-4505737320) · Axis Finance Limited · Mumbai, Maharashtra, India · posted 2026-12-31
 
-**Equity CV** (53 matching)
+**Equity CV** (47 matching)
 
 1. [Equity Research Analyst (Fresher)](https://www.linkedin.com/jobs/view/equity-research-analyst-fresher-at-hdfc-sky-4505178580) · HDFC SKY · Mumbai, Maharashtra, India · posted 2026-12-22
 2. [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-stockinvesta-4502860761) · Stockinvesta · Mumbai, Maharashtra, India · posted 2026-12-21
 
-**Investment (IB / PE) CV** (72 matching)
+**Investment (IB / PE) CV** (69 matching)
 
 1. [Deals Advisory - Valuation - Corporate Finance - Associate](https://www.linkedin.com/jobs/view/deals-advisory-valuation-corporate-finance-associate-at-pwc-acceleration-center-india-4500319411) · PwC Acceleration Center India · Bengaluru East, Karnataka, India · posted 2026-12-14
 2. [Financial Analyst, IP Valuation & Advisory Services](https://hl.wd1.myworkdayjobs.com/lateral/job/Mumbai-India/Experienced-Financial-Analyst_R3055) · Houlihan Lokey · Mumbai, India · posted 2026-12-31
@@ -48,7 +48,7 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 1. [Wealth credit reit invit distribution](https://www.linkedin.com/jobs/view/wealth-credit-reit-invit-distribution-at-ionic-wealth-4505787202) · Ionic Wealth · Mumbai Metropolitan Region · posted 2027-01-01
 2. [Real Estate Portfolio Analyst](https://www.linkedin.com/jobs/view/real-estate-portfolio-analyst-at-medline-4500392840) · Medline · Pune Division, Maharashtra, India · posted 2026-12-15
 
-**Fund CV (written for India; tweak the header for UK roles)** (36 matching)
+**Fund CV (written for India; tweak the header for UK roles)** (34 matching)
 
 1. [Fund Accounting &/or Reporting Analyst, AS](https://www.linkedin.com/jobs/view/fund-accounting-or-reporting-analyst-as-at-deutsche-bank-4504866310) · Deutsche Bank · Mumbai, Maharashtra, India · posted 2026-12-21
 2. [Analyst : Private Equity - Portfolio Monitoring](https://www.linkedin.com/jobs/view/analyst-private-equity-portfolio-monitoring-at-mnc-group-4507549822) · MNC Group · Bengaluru, Karnataka, India · posted 2026-12-31
@@ -56,6 +56,10 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 ## Scan log (last 7 days)
 
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
+
+### Saturday 2 January
+
+<sub>Nothing new at: 00:40</sub>
 
 ### Friday 1 January
 
@@ -981,11 +985,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 04:39, 03:39, 02:59, 02:38, 01:53, 00:41</sub>
+<sub>Nothing new at: 04:39, 03:39, 02:59, 02:38, 01:53</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (457)](#finance-fpa-cv-457) · [Credit (238)](#credit-cv-238) · [Equity (83)](#equity-cv-83) · [Investment (136)](#investment-ib--pe-cv-136) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (45)](#other-fits-no-cv-closely-may-still-be-worth-a-look-45)
+Everything matched so far, newest first within each CV: [Finance (457)](#finance-fpa-cv-457) · [Credit (238)](#credit-cv-238) · [Equity (83)](#equity-cv-83) · [Investment (136)](#investment-ib--pe-cv-136) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
 ### Finance (FP&A) CV: 457
 
@@ -2054,7 +2058,7 @@ Everything matched so far, newest first within each CV: [Finance (457)](#finance
 | 2026-11-09 | [Operations Team Member_Capital Market Operation-Fund Accounting_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/274517) | Kotak Mahindra Bank | Mumbai, Maharashtra, India |
 | — | [Associate, Fund Accounting (Public Credit)](https://aresmgmt.wd1.myworkdayjobs.com/external/job/Mumbai-India/Senior-Associate--Fund-Accounting--Public-Credit-_R8303) | Ares Management | Mumbai, India |
 
-### Other (fits no CV closely, may still be worth a look): 45
+### Other (fits no CV closely, may still be worth a look): 44
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -2081,7 +2085,6 @@ Everything matched so far, newest first within each CV: [Finance (457)](#finance
 | 2026-12-07 | [Analyst - Financial Research & Market Intelligence](https://www.linkedin.com/jobs/view/analyst-financial-research-market-intelligence-at-upl-4496459190) | UPL | Mumbai, Maharashtra, India |
 | 2026-12-06 | [Quantitative Analyst](https://www.linkedin.com/jobs/view/quantitative-analyst-at-godrej-asset-management-4496402728) | Godrej Asset Management | Mumbai, Maharashtra, India |
 | 2026-12-03 | [Quantitative Analyst](https://www.tower-research.com/open-positions/?gh_jid=8441554) | Tower Research Capital | Gift City |
-| 2026-12-02 | [Risk & Quantitative Strats, Public Markets , Associate](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Mumbai-India/Risk---Quantitative-Strats--Public-Markets---Associate_R267275) | BlackRock | Mumbai, India |
 | 2026-12-02 | [Quantitative Researcher](https://www.linkedin.com/jobs/view/quantitative-researcher-at-groww-4496913931) | Groww | Bengaluru, Karnataka, India |
 | 2026-12-02 | [Quantitative Researcher - Early Career (INDIA)](https://www.linkedin.com/jobs/view/quantitative-researcher-early-career-india-at-trexquant-investment-lp-4317149828) | Trexquant Investment LP | Gurugram, Haryana, India |
 | 2026-12-01 | [Fixed Income Division - Associate/Senior Associate, Rates Trading Assistant (Mumbai)](https://morganstanley.eightfold.ai/careers?pid=549801634533&domain=morganstanley.com) | Morgan Stanley | Mumbai, Maharashtra, India |
@@ -2111,6 +2114,7 @@ Everything matched so far, newest first within each CV: [Finance (457)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 2 Jan, 00:43 | Risk & Quantitative Strats, Public Markets , Associate | BlackRock |
 | Fri 1 Jan, 23:42 | Investment Associate | Climate Fund Managers |
 | Fri 1 Jan, 23:41 | Banking - Corporate Banking, Full Time Analyst, India – APAC, 2027 | Citi |
 | Fri 1 Jan, 22:41 | Financial Modelling Analyst – Private Equity & Credit (Remote) | Bullpen Talent |
@@ -2278,6 +2282,5 @@ Everything matched so far, newest first within each CV: [Finance (457)](#finance
 | Sat 26 Dec, 03:03 | Credit Officer - MUMBAI | Citi |
 | Sat 26 Dec, 02:41 | Credit Analyst | Ayvens |
 | Sat 26 Dec, 02:41 | AM- Financial Planning & Analysis | Tata Communications |
-| Sat 26 Dec, 00:45 | Analyst - Treasury | McKinsey & Company |
 
 </details>
