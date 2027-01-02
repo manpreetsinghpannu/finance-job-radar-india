@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 2 Jan, 16:25** (UK time) · **1063 open roles** at 529 firms · the radar checks every board about once an hour.
+Updated **Sat 2 Jan, 16:54** (UK time) · **1061 open roles** at 528 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 2 Jan, 16:17** · hourly scan · checked 101 boards · **0 new roles**
+**Sat 2 Jan, 16:41** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 2 Jan, 15:59** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 2 January
 
-<sub>Nothing new at: 16:17</sub>
+<sub>Nothing new at: 16:41, 16:17</sub>
 
 <details>
 <summary><b>15:59</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -948,20 +948,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 23:36, 22:38, 21:39, 21:02, 20:31, 19:40, 18:39, 17:39</sub>
 
-<details>
-<summary><b>16:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-26 | [Transactional Accountant (India - Italian or German Speaking)](https://www.linkedin.com/jobs/view/transactional-accountant-india-italian-or-german-speaking-at-tag-software-group-4338416238) | TAG Software Group | India |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (454)](#finance-fpa-cv-454) · [Credit (234)](#credit-cv-234) · [Equity (82)](#equity-cv-82) · [Investment (133)](#investment-ib--pe-cv-133) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
+Everything matched so far, newest first within each CV: [Finance (454)](#finance-fpa-cv-454) · [Credit (234)](#credit-cv-234) · [Equity (80)](#equity-cv-80) · [Investment (133)](#investment-ib--pe-cv-133) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
 
 ### Finance (FP&A) CV: 454
 
@@ -1661,7 +1650,7 @@ Everything matched so far, newest first within each CV: [Finance (454)](#finance
 | — | [Credit Operations Analyst / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Operations-Analyst-Regulatory-&-Financial-Risk/59957544/) | Deloitte India | Bengaluru |
 | — | [Credit Underwriting / Bengaluru / Regulatory & Financial Risk](https://southasiacareers.deloitte.com/job/Bengaluru-Credit-Underwriting-Bengaluru-Regulatory-&-Financial-Risk/60041144/) | Deloitte India | Bengaluru |
 
-### Equity CV: 82
+### Equity CV: 80
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
@@ -1717,7 +1706,6 @@ Everything matched so far, newest first within each CV: [Finance (454)](#finance
 | 2026-12-06 | [Finance research analyst](https://www.linkedin.com/jobs/view/finance-research-analyst-at-incline-rise-4498007325) | Incline Rise | Delhi, India |
 | 2026-12-05 | [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-fairminds-4497717392) | Fairminds | Noida, Uttar Pradesh, India |
 | 2026-12-05 | [Property Research Analyst](https://www.linkedin.com/jobs/view/property-research-analyst-at-practomind-4498913397) | PractoMind | Bhubaneswar, Odisha, India |
-| 2026-12-03 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-teamlease-edtech-4497123910) | TeamLease Edtech | Delhi, India |
 | 2026-12-02 | [Portfolio Analyst-Program & Loyalty](https://www.linkedin.com/jobs/view/portfolio-analyst-program-loyalty-at-idfc-first-bank-4481101141) | IDFC FIRST Bank | Mumbai, Maharashtra, India |
 | 2026-12-02 | [Asset & Wealth Management- WIS Quantitative Equity Solutions Client Portfolio Management- Associate-Bengaluru](https://www.linkedin.com/jobs/view/asset-wealth-management-wis-quantitative-equity-solutions-client-portfolio-management-associate-bengaluru-at-goldman-sachs-4427495217) | Goldman Sachs | Bengaluru, Karnataka, India |
 | 2026-12-01 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-edelweiss-financial-services-limited-4496595019) | Edelweiss Financial Services Limited | Mumbai, Maharashtra, India |
@@ -1735,7 +1723,6 @@ Everything matched so far, newest first within each CV: [Finance (454)](#finance
 | 2026-11-21 | [Analyst - Investment Research](https://www.linkedin.com/jobs/view/analyst-investment-research-at-linedata-4476853339) | Linedata | Mumbai Metropolitan Region |
 | 2026-11-21 | [Stock market dealer and technical research analyst](https://www.linkedin.com/jobs/view/stock-market-dealer-and-technical-research-analyst-at-rising-bull-4492856795) | RISING BULL | Raipur district, Chhattisgarh, India |
 | 2026-11-21 | [Associate - Investment Research](https://www.linkedin.com/jobs/view/associate-investment-research-at-linedata-4476855229) | Linedata | Mumbai Metropolitan Region |
-| 2026-11-21 | [WCR Portfolio Analytics - Associate](https://www.linkedin.com/jobs/view/wcr-portfolio-analytics-associate-at-jpmorganchase-4468804954) | JPMorganChase | Mumbai, Maharashtra, India |
 | 2026-11-20 | [Equity Research Associate (Bernstein – India)](https://www.linkedin.com/jobs/view/equity-research-associate-bernstein-%E2%80%93-india-at-societe-generale-4484936771) | Societe Generale | Mumbai Metropolitan Region |
 | 2026-11-20 | [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-anand-rathi-share-and-stock-brokers-ltd-4491689904) | Anand Rathi Share and Stock Brokers Ltd | Mumbai, Maharashtra, India |
 | 2026-11-20 | [Research Analyst, Healthcare](https://www.linkedin.com/jobs/view/research-analyst-healthcare-at-millennium-4210404138) | Millennium | Mumbai, Maharashtra, India |
@@ -2073,6 +2060,9 @@ Everything matched so far, newest first within each CV: [Finance (454)](#finance
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 2 Jan, 16:44 | WCR Portfolio Analytics - Associate | JPMorganChase |
+| Sat 2 Jan, 16:44 | Equity Research Analyst | TeamLease Edtech |
+| Sat 2 Jan, 16:44 | Equity Research Analyst | TeamLease Edtech |
 | Sat 2 Jan, 14:42 | Treasury Analyst | Valethi Technologies |
 | Sat 2 Jan, 13:43 | Financial Planning Analyst | Lear Corporation |
 | Sat 2 Jan, 13:43 | Supervisor - Hedge Fund Accounting | The Citco Group Limited |
@@ -2242,8 +2232,5 @@ Everything matched so far, newest first within each CV: [Finance (454)](#finance
 | Sat 26 Dec, 18:41 | Associate - Equity Research - Avendus Spark | Avendus |
 | Sat 26 Dec, 17:40 | Credit Analyst | DBG ventures |
 | Sat 26 Dec, 17:39 | Assistant Accountant-Australian Accounting-Surat | Auzin Advisory Private Limited |
-| Sat 26 Dec, 16:30 | Analyst – Fund Accounting | BNP Paribas |
-| Sat 26 Dec, 16:30 | Fund Accountant - CA Fresher Chennai | CSC |
-| Sat 26 Dec, 16:30 | Analyst - Quant Analytics - Analytics Centre of Excellence | JPMorganChase |
 
 </details>

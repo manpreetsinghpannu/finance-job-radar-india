@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T16:25:26.534Z",
+ "generated_at": "2027-01-02T16:54:41.090Z",
  "order": [
   "finance",
   "credit",
@@ -1458,11 +1458,6 @@
    "cv": "Consulting CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/wcr-portfolio-analytics-associate-at-jpmorganchase-4468804954": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 3
-  },
   "https://eofh.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/57666": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -2507,11 +2502,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/equity-research-analyst-at-teamlease-edtech-4497123910": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 24
   },
   "https://www.linkedin.com/jobs/view/ppp-expert-financial-analyst-at-assystem-4424851729": {
    "id": "finance",
