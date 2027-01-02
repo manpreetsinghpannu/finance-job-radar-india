@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 2 Jan, 03:50** (UK time) · **1073 open roles** at 535 firms · the radar checks every board about once an hour.
+Updated **Sat 2 Jan, 04:55** (UK time) · **1073 open roles** at 535 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 2 Jan, 03:40** · hourly scan · checked 101 boards · **0 new roles**
+**Sat 2 Jan, 04:41** · hourly scan · checked 101 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 1 Jan, 19:40** (1: Other 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 2 January
 
-<sub>Nothing new at: 03:40, 02:44, 02:03, 00:40</sub>
+<sub>Nothing new at: 04:41, 03:40, 02:44, 02:03, 00:40</sub>
 
 ### Friday 1 January
 
@@ -984,8 +984,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-26 | [Associate - Business Valuation](https://www.linkedin.com/jobs/view/associate-business-valuation-at-whitecrown-consulting-4505272540) | WhiteCrown Consulting | Gurugram, Haryana, India |
 
 </details>
-
-<sub>Nothing new at: 04:39</sub>
 
 ## All open roles by CV
 
