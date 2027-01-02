@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 2 Jan, 13:51** (UK time) · **1062 open roles** at 529 firms · the radar checks every board about once an hour.
+Updated **Sat 2 Jan, 14:48** (UK time) · **1062 open roles** at 529 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 2 Jan, 13:40** · hourly scan · checked 101 boards · **1 new role**
+**Sat 2 Jan, 14:40** · hourly scan · checked 101 boards · **1 new role**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
-| 2027-01-02 | [FP&A Head - Metallic Minerals Mining](https://www.linkedin.com/jobs/view/fp-a-head-metallic-minerals-mining-at-adani-natural-resources-4507980114) | Adani Natural Resources | Ahmedabad, Gujarat, India |
+| 2027-01-02 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-transedge-advisory-llp-4506047177) | TransEdge Advisory LLP | Pune, Maharashtra, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (195 matching)
+**Finance (FP&A) CV** (196 matching)
 
 1. [Financial Analyst – Oracle ERP & FP&A](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-oracle-erp-fp-a-at-flexing-it%C2%AE-4507592179) · Flexing It® · Bengaluru, Karnataka, India · posted 2026-12-31
 2. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
@@ -62,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 2 January
+
+<details>
+<summary><b>14:40</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2027-01-02 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-transedge-advisory-llp-4506047177) | TransEdge Advisory LLP | Pune, Maharashtra, India |
+
+</details>
 
 <details>
 <summary><b>13:40</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -952,17 +963,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 15:39</sub>
 
-<details>
-<summary><b>14:38</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2026-12-26 | [Climate Research Analyst](https://www.linkedin.com/jobs/view/climate-research-analyst-at-iss-stoxx-4498561361) | ISS STOXX | Mumbai Metropolitan Region |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (453)](#finance-fpa-cv-453) · [Credit (234)](#credit-cv-234) · [Equity (82)](#equity-cv-82) · [Investment (133)](#investment-ib--pe-cv-133) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (43)](#other-fits-no-cv-closely-may-still-be-worth-a-look-43)
@@ -973,6 +973,7 @@ Everything matched so far, newest first within each CV: [Finance (453)](#finance
 |---|---|---|---|
 | 2027-01-02 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-paninian-aerospace-4506032248) | Paninian Aerospace | Telangana, India |
 | 2027-01-02 | [FP&A Head - Metallic Minerals Mining](https://www.linkedin.com/jobs/view/fp-a-head-metallic-minerals-mining-at-adani-natural-resources-4507980114) | Adani Natural Resources | Ahmedabad, Gujarat, India |
+| 2027-01-02 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-transedge-advisory-llp-4506047177) | TransEdge Advisory LLP | Pune, Maharashtra, India |
 | 2027-01-01 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-vora-corporate-finance-4505799520) | Vora Corporate Finance | Ahmedabad, Gujarat, India |
 | 2027-01-01 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-ascend-capital-4506784658) | Ascend Capital | Jaipur, Rajasthan, India |
 | 2026-12-31 | [Financial Analyst – Oracle ERP & FP&A](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-oracle-erp-fp-a-at-flexing-it%C2%AE-4507592179) | Flexing It® | Bengaluru, Karnataka, India |
@@ -1256,7 +1257,6 @@ Everything matched so far, newest first within each CV: [Finance (453)](#finance
 | 2026-12-02 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-cengage-4489008500) | Cengage | Noida, Uttar Pradesh, India |
 | 2026-12-02 | [Financial Controller - Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210716618) | JPMorgan Chase | Mumbai, Maharashtra, India |
 | 2026-12-02 | [Operations Analyst-Treasury Operations](https://www.linkedin.com/jobs/view/operations-analyst-treasury-operations-at-the-citco-group-limited-4495193338) | The Citco Group Limited | Pune Division, Maharashtra, India |
-| 2026-12-02 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-valethi-technologies-4496921401) | Valethi Technologies | Noida, Uttar Pradesh, India |
 | 2026-12-02 | [Chartered Accountant](https://www.linkedin.com/jobs/view/chartered-accountant-at-millennium-4488660500) | Millennium | Bengaluru, Karnataka, India |
 | 2026-12-01 | [Credit & Financial Analyst – CMA Data, Project Reports (DPR) & MSME Loans](https://www.linkedin.com/jobs/view/credit-financial-analyst-%E2%80%93-cma-data-project-reports-dpr-msme-loans-at-techdome-4496233917) | Techdome | Hyderabad, Telangana, India |
 | 2026-12-01 | [Ralph Lauren Financial Analyst, Fixed Assets](https://www.linkedin.com/jobs/view/ralph-lauren-financial-analyst-fixed-assets-at-bof-careers-4496255601) | BoF Careers | Bangalore Urban, Karnataka, India |
@@ -2072,10 +2072,11 @@ Everything matched so far, newest first within each CV: [Finance (453)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>173 roles taken off the list because the firm closed the posting</summary>
+<summary>172 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 2 Jan, 14:42 | Treasury Analyst | Valethi Technologies |
 | Sat 2 Jan, 13:43 | Financial Planning Analyst | Lear Corporation |
 | Sat 2 Jan, 13:43 | Supervisor - Hedge Fund Accounting | The Citco Group Limited |
 | Sat 2 Jan, 13:42 | Credit Risk Modelling Specialist | Client of Anthroplace |
@@ -2247,7 +2248,5 @@ Everything matched so far, newest first within each CV: [Finance (453)](#finance
 | Sat 26 Dec, 16:30 | Analyst – Fund Accounting | BNP Paribas |
 | Sat 26 Dec, 16:30 | Fund Accountant - CA Fresher Chennai | CSC |
 | Sat 26 Dec, 16:30 | Analyst - Quant Analytics - Analytics Centre of Excellence | JPMorganChase |
-| Sat 26 Dec, 14:43 | Investment Banking Analyst | Pesh Group |
-| Sat 26 Dec, 14:41 | Chartered Accountant | U B G & Company |
 
 </details>
