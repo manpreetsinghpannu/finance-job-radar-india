@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 2 Jan, 07:48** (UK time) · **1072 open roles** at 536 firms · the radar checks every board about once an hour.
+Updated **Sat 2 Jan, 08:47** (UK time) · **1072 open roles** at 536 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 2 Jan, 07:40** · hourly scan · checked 101 boards · **1 new role**
+**Sat 2 Jan, 08:39** · hourly scan · checked 101 boards · **0 new roles**
 
-### Credit CV: 1
-
-| Posted | Role | Firm | Location |
-|---|---|---|---|
-| 2027-01-02 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-talentxo-4507970678) | TalentXO | Pune Division, Maharashtra, India |
+Nothing new this time. The last scan that found something was **Sat 2 Jan, 07:40** (1: Credit 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 2 January
+
+<sub>Nothing new at: 08:39</sub>
 
 <details>
 <summary><b>07:40</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -997,8 +995,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-26 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4505280648) | jivi overseas accounting pvt ltd company | Ajmer, Rajasthan, India |
 
 </details>
-
-<sub>Nothing new at: 08:39</sub>
 
 ## All open roles by CV
 
