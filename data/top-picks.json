@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T04:55:52.499Z",
+ "generated_at": "2027-01-02T05:57:24.342Z",
  "order": [
   "finance",
   "credit",
@@ -2098,11 +2098,6 @@
    "cv": "Finance (FP&A) CV",
    "score": -4
   },
-  "https://www.linkedin.com/jobs/view/corporate-credit-analysis-greater-china-coverage-officer-at-citi-4486906771": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 2
-  },
   "https://www.linkedin.com/jobs/view/investment-banking-analyst-front-office-officer-at-citi-4486902954": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -2432,11 +2427,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/risk-analytics-consultant-product-valuation-control-analyst-at-wells-fargo-4497629606": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/investment-banking-associate-deal-origination-execution-at-truework-capital-4495179649": {
    "id": "investment",
@@ -3012,11 +3002,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 6
-  },
-  "https://www.linkedin.com/jobs/view/valuation-analyst-at-wipfli-india-4496870633": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 14
   },
   "https://jobs.bt.com/job/P-I-Finance-Analyst/64412-en_GB": {
    "id": "finance",
