@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T14:48:02.361Z",
+ "generated_at": "2027-01-02T15:48:40.464Z",
  "order": [
   "finance",
   "credit",
@@ -307,11 +307,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/specialist-credit-services-ii-at-bny-4462890565": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": -5
   },
   "https://www.linkedin.com/jobs/view/credit-officer-at-abc-aditya-birla-housing-finance-limited-4463366436": {
    "id": "credit",
@@ -2108,11 +2103,6 @@
    "cv": "Credit CV",
    "score": 6
   },
-  "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Capital-Markets-Operations-Specialist_AIOC-S01660005-1": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": -5
-  },
   "https://www.linkedin.com/jobs/view/area-credit-head-at-aditya-birla-capital-4463362426": {
    "id": "credit",
    "cv": "Credit CV",
@@ -2412,11 +2402,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/operations-analyst-treasury-operations-at-the-citco-group-limited-4495193338": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
   },
   "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6275183004": {
    "id": "credit",
