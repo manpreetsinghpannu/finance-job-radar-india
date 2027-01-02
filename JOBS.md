@@ -1,6 +1,6 @@
 # Finance jobs found in India
 
-Updated **Sat 2 Jan, 05:57** (UK time) · **1070 open roles** at 534 firms · the radar checks every board about once an hour.
+Updated **Sat 2 Jan, 06:49** (UK time) · **1071 open roles** at 535 firms · the radar checks every board about once an hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. Roles 
 
 ## Latest scan
 
-**Sat 2 Jan, 05:42** · hourly scan · checked 101 boards · **0 new roles**
+**Sat 2 Jan, 06:40** · hourly scan · checked 101 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Fri 1 Jan, 19:40** (1: Other 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2027-01-02 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-paninian-aerospace-4506032248) | Paninian Aerospace | Telangana, India |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days, ranked on title fit, junior level, how recent and Mumbai. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (195 matching)
+**Finance (FP&A) CV** (196 matching)
 
 1. [Financial Analyst – Oracle ERP & FP&A](https://www.linkedin.com/jobs/view/financial-analyst-%E2%80%93-oracle-erp-fp-a-at-flexing-it%C2%AE-4507592179) · Flexing It® · Bengaluru, Karnataka, India · posted 2026-12-31
 2. [Financial Analyst (FP&A) J150](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-j150-at-jobaaj-com-4505532092) · Jobaaj.com · Bengaluru, Karnataka, India · posted 2026-12-27
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days, ranked on title fit, juni
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 2 January
+
+<details>
+<summary><b>06:40</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location |
+|---|---|---|---|
+| 2027-01-02 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-paninian-aerospace-4506032248) | Paninian Aerospace | Telangana, India |
+
+</details>
 
 <sub>Nothing new at: 05:42, 04:41, 03:40, 02:44, 02:03, 00:40</sub>
 
@@ -972,16 +987,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 08:39, 07:39, 06:40</sub>
+<sub>Nothing new at: 08:39, 07:39</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (455)](#finance-fpa-cv-455) · [Credit (236)](#credit-cv-236) · [Equity (83)](#equity-cv-83) · [Investment (134)](#investment-ib--pe-cv-134) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
+Everything matched so far, newest first within each CV: [Finance (456)](#finance-fpa-cv-456) · [Credit (236)](#credit-cv-236) · [Equity (83)](#equity-cv-83) · [Investment (134)](#investment-ib--pe-cv-134) · [Consulting (43)](#consulting-cv-43) · [Real Estate (27)](#real-estate-cv-27) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (44)](#other-fits-no-cv-closely-may-still-be-worth-a-look-44)
 
-### Finance (FP&A) CV: 455
+### Finance (FP&A) CV: 456
 
 | Posted | Role | Firm | Location |
 |---|---|---|---|
+| 2027-01-02 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-paninian-aerospace-4506032248) | Paninian Aerospace | Telangana, India |
 | 2027-01-01 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-vora-corporate-finance-4505799520) | Vora Corporate Finance | Ahmedabad, Gujarat, India |
 | 2027-01-01 | [Associate - Investment Advisory & Financial Planning](https://www.linkedin.com/jobs/view/associate-investment-advisory-financial-planning-at-precision-wealth-4505792306) | Precision Wealth | Hyderabad, Telangana, India |
 | 2027-01-01 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-ascend-capital-4506784658) | Ascend Capital | Jaipur, Rajasthan, India |
@@ -2091,7 +2107,7 @@ Everything matched so far, newest first within each CV: [Finance (455)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>168 roles taken off the list because the firm closed the posting</summary>
+<summary>166 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -2261,7 +2277,5 @@ Everything matched so far, newest first within each CV: [Finance (455)](#finance
 | Sat 26 Dec, 11:44 | Research Analyst (Broker Price Opinion) | INSTANT BPO |
 | Sat 26 Dec, 10:40 | Analyst, Portfolio Management US Direct Lending | Ares Management |
 | Sat 26 Dec, 09:58 | Research Associate – The Tony James Centre for Private Equity and Venture Capital | Indian Institute of Management Bangalore |
-| Sat 26 Dec, 06:43 | Quant Trader | Super Trading App |
-| Sat 26 Dec, 06:41 | Equity Research Analyst | Kenvi Capital |
 
 </details>
